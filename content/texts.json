@@ -1,0 +1,69 @@
+{
+"note":"Alle Personen, Firmen und Kontonummern in den Texten sind erfunden.",
+"texts": [
+{"id":"schilder","level":1,"icon":"🪧","kind":"Schilder","title":"Schilder lesen","titleTr":"Tabelaları okumak",
+ "lines":[{"de":"Eingang","tr":"Giriş"},{"de":"Ausgang","tr":"Çıkış"},{"de":"Geöffnet","tr":"Açık"},{"de":"Geschlossen","tr":"Kapalı"},{"de":"Bitte klingeln","tr":"Lütfen zile basın"},{"de":"Kasse","tr":"Kasa"}],
+ "questions":[
+  {"q":"Wo gehst du in das Geschäft hinein?","qTr":"Dükkâna nereden girersin?","opts":["Eingang","Ausgang","Kasse"],"a":0},
+  {"q":"Das Geschäft ist zu. Was steht auf dem Schild?","qTr":"Dükkân kapalı. Tabelada ne yazar?","opts":["Geschlossen","Geöffnet","Eingang"],"a":0}
+ ]},
+{"id":"whatsapp-tochter","level":1,"icon":"💬","kind":"Nachricht","title":"Nachricht von Elif","titleTr":"Elif'ten mesaj",
+ "lines":[{"de":"Hallo Mama!","tr":"Merhaba anne!"},{"de":"Ich komme heute um 18 Uhr.","tr":"Bugün saat 18'de geliyorum."},{"de":"Ich bringe Kuchen mit.","tr":"Pasta getiriyorum."},{"de":"Bis später! Elif","tr":"Sonra görüşürüz! Elif"}],
+ "questions":[
+  {"q":"Wann kommt Elif?","qTr":"Elif ne zaman geliyor?","opts":["um 18 Uhr","um 8 Uhr","morgen"],"a":0},
+  {"q":"Was bringt Elif mit?","qTr":"Elif ne getiriyor?","opts":["Kuchen","Brot","Blumen"],"a":0}
+ ]},
+{"id":"angebot","level":2,"icon":"🏷️","kind":"Werbung","title":"Angebot der Woche","titleTr":"Haftanın indirimi",
+ "lines":[{"de":"Angebot der Woche!","tr":"Haftanın indirimi!"},{"de":"Äpfel: 1 Kilo nur 1,99 €","tr":"Elma: 1 kilo sadece 1,99 €"},{"de":"Milch: 1 Liter 0,99 €","tr":"Süt: 1 litre 0,99 €"},{"de":"Brot: 2,49 €","tr":"Ekmek: 2,49 €"},{"de":"Gültig bis Samstag.","tr":"Cumartesiye kadar geçerli."}],
+ "questions":[
+  {"q":"Was kostet ein Kilo Äpfel?","qTr":"Bir kilo elma ne kadar?","opts":["1,99 €","0,99 €","2,49 €"],"a":0},
+  {"q":"Bis wann gibt es das Angebot?","qTr":"İndirim ne zamana kadar?","opts":["bis Samstag","bis Montag","immer"],"a":0}
+ ]},
+{"id":"sms-termin","level":2,"icon":"📱","kind":"SMS","unit":"arzt","title":"Terminerinnerung","titleTr":"Randevu hatırlatması",
+ "lines":[{"de":"Erinnerung: Ihr Termin bei Dr. Weber ist am Dienstag, 3. Dezember, um 9:30 Uhr.","tr":"Hatırlatma: Dr. Weber'deki randevunuz 3 Aralık Salı saat 9:30'da."},{"de":"Bitte bringen Sie Ihre Versichertenkarte mit.","tr":"Lütfen sigorta kartınızı getirin."},{"de":"Wenn Sie nicht kommen können, sagen Sie bitte bis Montag ab.","tr":"Gelemiyorsanız lütfen pazartesiye kadar iptal edin."}],
+ "questions":[
+  {"q":"Wann ist der Termin?","qTr":"Randevu ne zaman?","opts":["Dienstag, 9:30 Uhr","Montag, 9:30 Uhr","Dienstag, 3 Uhr"],"a":0},
+  {"q":"Was musst du tun, wenn du nicht kommen kannst?","qTr":"Gelemezsen ne yapmalısın?","opts":["bis Montag absagen","nichts","die Karte schicken"],"a":0}
+ ]},
+{"id":"hausflur","level":3,"icon":"🏢","kind":"Aushang","title":"Zettel im Hausflur","titleTr":"Apartman koridorundaki not",
+ "lines":[{"de":"Liebe Nachbarn,","tr":"Sevgili komşular,"},{"de":"am Mittwoch, 11. Dezember, repariert der Hausmeister die Heizung.","tr":"11 Aralık Çarşamba günü kapıcı kaloriferi tamir ediyor."},{"de":"Von 8 bis 12 Uhr gibt es kein warmes Wasser.","tr":"Saat 8'den 12'ye kadar sıcak su yok."},{"de":"Bitte lassen Sie die Tür zum Keller offen.","tr":"Lütfen bodrum kapısını açık bırakın."},{"de":"Vielen Dank! Ihre Hausverwaltung","tr":"Çok teşekkürler! Bina yönetiminiz"}],
+ "questions":[
+  {"q":"Was repariert der Hausmeister?","qTr":"Kapıcı neyi tamir ediyor?","opts":["die Heizung","die Tür","das Auto"],"a":0},
+  {"q":"Wann gibt es kein warmes Wasser?","qTr":"Ne zaman sıcak su yok?","opts":["Mittwoch, 8 bis 12 Uhr","den ganzen Tag","Donnerstag"],"a":0}
+ ]},
+{"id":"arbeitsplan","level":3,"icon":"📋","kind":"Arbeitsanweisung","unit":"kasse-2","title":"Info für die Kasse","titleTr":"Kasa için bilgi",
+ "lines":[{"de":"Info für alle Kassen – Montag","tr":"Tüm kasalar için bilgi – Pazartesi"},{"de":"Kasse 3 bleibt heute geschlossen.","tr":"3 numaralı kasa bugün kapalı kalıyor."},{"de":"Um 20 Uhr bitte den Pfandautomaten leeren.","tr":"Saat 20'de lütfen depozito otomatını boşaltın."},{"de":"Bei Problemen mit dem Kartenterminal: Frau Schmidt anrufen (Telefon 214).","tr":"Kart okuyucuyla ilgili sorunlarda: Schmidt Hanım'ı arayın (telefon 214)."},{"de":"Pause bitte nur nach Absprache.","tr":"Mola lütfen sadece haber vererek."}],
+ "questions":[
+  {"q":"Welche Kasse ist heute geschlossen?","qTr":"Bugün hangi kasa kapalı?","opts":["Kasse 3","Kasse 1","alle Kassen"],"a":0},
+  {"q":"Was machst du um 20 Uhr?","qTr":"Saat 20'de ne yaparsın?","opts":["den Pfandautomaten leeren","nach Hause gehen","Pause machen"],"a":0},
+  {"q":"Das Kartenterminal geht nicht. Was machst du?","qTr":"Kart okuyucu çalışmıyor. Ne yaparsın?","opts":["Frau Schmidt anrufen (214)","die Kasse schließen","nichts"],"a":0}
+ ]},
+{"id":"formular-vhs","level":3,"icon":"📝","kind":"Formular","unit":"briefe-formulare","title":"Ein Formular","titleTr":"Bir form",
+ "lines":[{"de":"Anmeldung zum Deutschkurs","tr":"Almanca kursuna kayıt"},{"de":"Vorname: ________","tr":"Ad: ________"},{"de":"Nachname: ________","tr":"Soyadı: ________"},{"de":"Geburtsdatum: __.__.____","tr":"Doğum tarihi: __.__.____"},{"de":"Straße, Hausnummer: ________","tr":"Sokak, kapı numarası: ________"},{"de":"PLZ, Ort: ________","tr":"Posta kodu, şehir: ________"},{"de":"Datum, Unterschrift: ________","tr":"Tarih, imza: ________"}],
+ "questions":[
+  {"q":"Wo schreibst du „Yılmaz“?","qTr":"„Yılmaz“ı nereye yazarsın?","opts":["bei Nachname","bei Vorname","bei Ort"],"a":0},
+  {"q":"Wo schreibst du deinen Geburtstag?","qTr":"Doğum gününü nereye yazarsın?","opts":["bei Geburtsdatum","bei Datum, Unterschrift","bei PLZ"],"a":0},
+  {"q":"Was machst du ganz unten?","qTr":"En altta ne yaparsın?","opts":["Datum schreiben und unterschreiben","die Telefonnummer schreiben","nichts"],"a":0}
+ ]},
+{"id":"rechnung-strom","level":4,"icon":"🧾","kind":"Rechnung","unit":"briefe-formulare","title":"Eine Rechnung","titleTr":"Bir fatura",
+ "lines":[{"de":"Stadtwerke Musterstadt","tr":"Musterstadt Belediye Hizmetleri (uydurma)"},{"de":"Betreff: Ihre Rechnung vom 1. Dezember","tr":"Konu: 1 Aralık tarihli faturanız"},{"de":"Sehr geehrte Frau Yılmaz,","tr":"Sayın Yılmaz Hanım,"},{"de":"für Strom im November berechnen wir Ihnen 84,20 €.","tr":"Kasım ayı elektriği için size 84,20 € fatura ediyoruz."},{"de":"Bitte überweisen Sie den Betrag bis zum 15. Dezember auf unser Konto.","tr":"Lütfen tutarı 15 Aralık'a kadar hesabımıza havale edin."},{"de":"IBAN: DE00 0000 0000 0000 0000 00","tr":"IBAN (uydurma)"},{"de":"Mit freundlichen Grüßen","tr":"Saygılarımızla"}],
+ "questions":[
+  {"q":"Wer schreibt?","qTr":"Kim yazıyor?","opts":["die Stadtwerke","der Arzt","die Bank"],"a":0},
+  {"q":"Wie viel musst du bezahlen?","qTr":"Ne kadar ödemelisin?","opts":["84,20 €","15 €","1 €"],"a":0},
+  {"q":"Bis wann musst du bezahlen?","qTr":"Ne zamana kadar ödemelisin?","opts":["bis 15. Dezember","bis 1. Dezember","im November"],"a":0}
+ ]},
+{"id":"krankenkasse-brief","level":4,"icon":"✉️","kind":"Brief","unit":"briefe-formulare","title":"Brief von der Krankenkasse","titleTr":"Sigortadan mektup",
+ "lines":[{"de":"Krankenkasse Gesund Plus","tr":"Gesund Plus Sağlık Sigortası (uydurma)"},{"de":"Betreff: Ihre neue Versichertenkarte","tr":"Konu: Yeni sigorta kartınız"},{"de":"Sehr geehrte Frau Yılmaz,","tr":"Sayın Yılmaz Hanım,"},{"de":"Ihre Versichertenkarte ist nur noch bis zum 31.12. gültig.","tr":"Sigorta kartınız sadece 31.12.'ye kadar geçerli."},{"de":"Bitte schicken Sie uns bis zum 30.11. ein aktuelles Foto.","tr":"Lütfen bize 30.11.'ye kadar güncel bir fotoğraf gönderin."},{"de":"Sie können das Foto auch in unserer App hochladen.","tr":"Fotoğrafı uygulamamıza da yükleyebilirsiniz."},{"de":"Dann bekommen Sie rechtzeitig eine neue Karte.","tr":"Böylece zamanında yeni bir kart alırsınız."}],
+ "questions":[
+  {"q":"Was sollst du schicken?","qTr":"Ne göndermelisin?","opts":["ein Foto","Geld","die alte Karte"],"a":0},
+  {"q":"Bis wann?","qTr":"Ne zamana kadar?","opts":["bis 30.11.","bis 31.12.","sofort"],"a":0}
+ ]},
+{"id":"mahnung","level":5,"icon":"⚠️","kind":"Mahnung","unit":"briefe-formulare","title":"Zahlungserinnerung","titleTr":"Ödeme hatırlatması",
+ "lines":[{"de":"Zahlungserinnerung","tr":"Ödeme hatırlatması"},{"de":"Sehr geehrte Frau Yılmaz,","tr":"Sayın Yılmaz Hanım,"},{"de":"leider haben wir für die Rechnung vom 1. November noch keine Zahlung erhalten.","tr":"maalesef 1 Kasım tarihli fatura için henüz ödeme almadık."},{"de":"Bitte überweisen Sie 47,50 € plus 5,00 € Mahngebühr bis zum 10. Dezember.","tr":"Lütfen 47,50 € artı 5,00 € ihtar ücretini 10 Aralık'a kadar havale edin."},{"de":"Falls Sie bereits bezahlt haben, betrachten Sie dieses Schreiben bitte als gegenstandslos.","tr":"Zaten ödediyseniz lütfen bu mektubu dikkate almayın."}],
+ "questions":[
+  {"q":"Warum kommt dieser Brief?","qTr":"Bu mektup neden geliyor?","opts":["Eine Rechnung ist noch nicht bezahlt.","Du bekommst Geld.","Du hast einen Termin."],"a":0},
+  {"q":"Wie viel musst du jetzt bezahlen?","qTr":"Şimdi ne kadar ödemelisin?","opts":["52,50 €","47,50 €","5,00 €"],"a":0},
+  {"q":"Was bedeutet der letzte Satz?","qTr":"Son cümle ne demek?","opts":["Wenn du schon bezahlt hast, ist der Brief nicht wichtig.","Du musst zweimal bezahlen.","Du sollst anrufen."],"a":0}
+ ]}
+]
+}

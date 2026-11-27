@@ -1,0 +1,1050 @@
+{
+ "order": [
+  "sprechen",
+  "hoeren",
+  "wortschatz",
+  "lesen",
+  "grammatik",
+  "alltag",
+  "schreiben"
+ ],
+ "areas": {
+  "sprechen": {
+   "de": "Sprechen",
+   "tr": "Konuşma",
+   "icon": "🗣️",
+   "start": 1,
+   "max": 4,
+   "intro": "Wir unterhalten uns kurz. Antworte so, wie du sprichst – es gibt kein Richtig oder Falsch.",
+   "introTr": "Kısaca sohbet edelim. Nasıl konuşuyorsan öyle cevap ver – doğru ya da yanlış yok.",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "free",
+      "mode": "speak",
+      "prompt": "Wie heißt du und woher kommst du?",
+      "promptTr": "Adın ne ve nerelisin?",
+      "minWords": 3,
+      "model": "Ich heiße Ayşe und ich komme aus der Türkei."
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "free",
+      "mode": "speak",
+      "prompt": "Was machst du normalerweise morgens?",
+      "promptTr": "Sabahları genelde ne yaparsın?",
+      "minWords": 5,
+      "model": "Morgens stehe ich um sechs Uhr auf und trinke Tee."
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "free",
+      "mode": "speak",
+      "prompt": "Erzähl mir von deinem gestrigen Tag.",
+      "promptTr": "Bana dünkü gününü anlat.",
+      "need": [
+       {
+        "label": "Vergangenheit",
+        "labelTr": "geçmiş zaman",
+        "any": [
+         "habe",
+         "bin",
+         "war",
+         "hatte",
+         "ist",
+         "hat"
+        ]
+       }
+      ],
+      "minWords": 8,
+      "model": "Gestern habe ich gearbeitet. Dann bin ich nach Hause gegangen und habe gekocht."
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "free",
+      "mode": "speak",
+      "formal": true,
+      "prompt": "Du brauchst einen Termin beim Arzt. Was sagst du am Telefon?",
+      "promptTr": "Doktordan randevuya ihtiyacın var. Telefonda ne dersin?",
+      "need": [
+       {
+        "label": "Termin",
+        "any": [
+         "termin"
+        ]
+       }
+      ],
+      "minWords": 8,
+      "model": "Guten Tag, ich möchte einen Termin machen. Ich habe seit drei Tagen Kopfschmerzen."
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "free",
+      "mode": "speak",
+      "formal": true,
+      "prompt": "An der Kasse beschwert sich ein Kunde: „Der Preis ist falsch!“ Was sagst du?",
+      "promptTr": "Kasada bir müşteri şikâyet ediyor: „Fiyat yanlış!“ Ne dersin?",
+      "need": [
+       {
+        "label": "Lösung",
+        "labelTr": "çözüm",
+        "any": [
+         "entschuldigung",
+         "leider",
+         "moment",
+         "prüfe",
+         "kollegin",
+         "tut mir leid",
+         "schaue",
+         "nachsehen"
+        ]
+       }
+      ],
+      "minWords": 10,
+      "model": "Entschuldigung, einen Moment bitte. Ich prüfe den Preis und rufe meine Kollegin."
+     }
+    }
+   ],
+   "cando": [
+    {
+     "level": 1,
+     "de": "Ich kann mich vorstellen (Name, woher ich komme).",
+     "tr": "Kendimi tanıtabilirim (adım, nereli olduğum)."
+    },
+    {
+     "level": 2,
+     "de": "Ich kann im Geschäft sagen, was ich möchte.",
+     "tr": "Dükkânda ne istediğimi söyleyebilirim."
+    },
+    {
+     "level": 3,
+     "de": "Ich kann am Telefon einen Arzttermin machen.",
+     "tr": "Telefonda doktordan randevu alabilirim."
+    },
+    {
+     "level": 4,
+     "de": "Ich kann beim Arzt genau erklären, was mir fehlt.",
+     "tr": "Doktorda neyim olduğunu ayrıntılı anlatabilirim."
+    },
+    {
+     "level": 5,
+     "de": "Ich kann mich beschweren und ein Problem lösen.",
+     "tr": "Şikâyet edip bir sorunu çözebilirim."
+    }
+   ]
+  },
+  "hoeren": {
+   "de": "Hören",
+   "tr": "Dinleme",
+   "icon": "👂",
+   "start": 2,
+   "max": 5,
+   "intro": "Hör gut zu und wähle die passende Antwort. Du kannst es mehrmals anhören.",
+   "introTr": "İyi dinle ve uygun cevabı seç. Birkaç kez dinleyebilirsin.",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "listen",
+      "say": "Guten Morgen!",
+      "opts": [
+       "🌅 Guten Morgen",
+       "🌙 Gute Nacht",
+       "👋 Tschüss"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 1,
+     "ex": {
+      "type": "listen",
+      "say": "Ich möchte ein Brot.",
+      "opts": [
+       "🍞",
+       "🥛",
+       "🍎"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "listen",
+      "say": "Der Bus kommt um acht Uhr.",
+      "opts": [
+       "🕗 8 Uhr",
+       "🕙 10 Uhr",
+       "🕒 3 Uhr"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "listen",
+      "say": "Das kostet drei Euro fünfzig.",
+      "opts": [
+       "3,50 €",
+       "5,30 €",
+       "13,50 €"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "listen",
+      "say": "Ihr Termin ist am Dienstag um halb zehn.",
+      "opts": [
+       "Dienstag, 9:30 Uhr",
+       "Donnerstag, 10:30 Uhr",
+       "Dienstag, 10:30 Uhr"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "listen",
+      "say": "Die Apotheke ist neben der Bank.",
+      "opts": [
+       "neben der Bank",
+       "im Bahnhof",
+       "hinter der Post"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "listen",
+      "instr": "Hör zu: Was sollst du mitbringen?",
+      "instrTr": "Dinle: Yanında ne getirmelisin?",
+      "say": "Bitte bringen Sie zum Termin Ihre Versichertenkarte und die Überweisung mit.",
+      "opts": [
+       "Versichertenkarte und Überweisung",
+       "Geld und Brot",
+       "nichts"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "listen",
+      "instr": "Hör zu: Wohin sollst du gehen?",
+      "instrTr": "Dinle: Nereye gitmelisin?",
+      "say": "Leider ist Kasse drei geschlossen. Bitte gehen Sie zu Kasse eins.",
+      "opts": [
+       "zu Kasse 1",
+       "zu Kasse 3",
+       "nach Hause"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "listen",
+      "instr": "Hör die Durchsage: Was ist das Problem?",
+      "instrTr": "Anonsu dinle: Sorun ne?",
+      "say": "Wegen Bauarbeiten fährt die Linie 903 heute nur bis zum Hauptbahnhof. Fahrgäste nach Meiderich nehmen bitte den Ersatzbus.",
+      "opts": [
+       "Die Bahn fährt nicht bis zum Ziel – man nimmt einen Bus.",
+       "Die Bahn fährt heute schneller.",
+       "Der Bahnhof ist geschlossen."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "listen",
+      "instr": "Hör zu: Was fehlt?",
+      "instrTr": "Dinle: Ne eksik?",
+      "say": "Ihr Antrag ist noch nicht vollständig. Es fehlen die Gehaltsnachweise der letzten drei Monate.",
+      "opts": [
+       "Nachweise über das Gehalt",
+       "ein Foto",
+       "die Unterschrift"
+      ],
+      "a": 0
+     }
+    }
+   ]
+  },
+  "wortschatz": {
+   "de": "Wörter",
+   "tr": "Kelimeler",
+   "icon": "🔤",
+   "start": 2,
+   "max": 5,
+   "intro": "Was bedeuten diese Wörter?",
+   "introTr": "Bu kelimeler ne demek?",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "pic": "🍞",
+      "q": "Was ist das?",
+      "opts": [
+       "das Brot",
+       "die Milch",
+       "der Käse"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "pic": "🔑",
+      "q": "Was ist das?",
+      "opts": [
+       "der Schlüssel",
+       "die Tür",
+       "das Auto"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „der Termin“?",
+      "opts": [
+       "randevu",
+       "fatura",
+       "anahtar"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „die Rechnung“?",
+      "opts": [
+       "fatura",
+       "reçete",
+       "mektup"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „die Überweisung“?",
+      "opts": [
+       "havale",
+       "indirim",
+       "imza"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "q": "Beim Arzt: „Welche Beschwerden haben Sie?“ bedeutet:",
+      "opts": [
+       "Şikâyetleriniz neler? (Neyiniz var?)",
+       "Ne kadar ödediniz?",
+       "Nerede oturuyorsunuz?"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „die Frist“?",
+      "opts": [
+       "son tarih, süre",
+       "fiyat",
+       "vardiya"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „die Kündigung“?",
+      "opts": [
+       "fesih / işten çıkarma",
+       "kira",
+       "randevu"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „die Erstattung“?",
+      "opts": [
+       "geri ödeme (para iadesi)",
+       "ceza",
+       "başvuru"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "q": "Was bedeutet „befristet“?",
+      "opts": [
+       "süreli (belirli bir süre için)",
+       "ücretsiz",
+       "acil"
+      ],
+      "a": 0
+     }
+    }
+   ]
+  },
+  "lesen": {
+   "de": "Lesen",
+   "tr": "Okuma",
+   "icon": "📖",
+   "start": 2,
+   "max": 5,
+   "intro": "Lies den Text und beantworte die Frage. Hier gibt es kein Vorlesen.",
+   "introTr": "Metni oku ve soruyu cevapla. Burada sesli okuma yok.",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "q": "Brot",
+      "opts": [
+       "🍞",
+       "🚗",
+       "🔑"
+      ],
+      "a": 0,
+      "instr": "Lies das Wort. Welches Bild passt?",
+      "instrTr": "Kelimeyi oku. Hangi resim uyar?"
+     }
+    },
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "q": "Ausgang",
+      "opts": [
+       "🚪➡️ hier geht man hinaus",
+       "🍽️ hier isst man",
+       "💊 hier gibt es Medikamente"
+      ],
+      "a": 0,
+      "instr": "Lies das Schild. Was bedeutet es?",
+      "instrTr": "Tabelayı oku. Ne demek?"
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Schild: „Heute geschlossen“",
+      "q": "Kannst du heute hineingehen?",
+      "opts": [
+       "Nein",
+       "Ja"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Nachricht: „Hallo! Ich komme um 18 Uhr. Elif“",
+      "q": "Wann kommt Elif?",
+      "opts": [
+       "um 18 Uhr",
+       "um 8 Uhr",
+       "morgen"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "SMS: „Erinnerung: Ihr Termin bei Dr. Weber ist am Dienstag, 3.12., um 9:30 Uhr. Bitte bringen Sie Ihre Versichertenkarte mit.“",
+      "q": "Was sollst du mitbringen?",
+      "opts": [
+       "die Versichertenkarte",
+       "Geld",
+       "ein Foto"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Zettel im Haus: „Liebe Nachbarn, am Mittwoch gibt es von 8 bis 12 Uhr kein Wasser.“",
+      "q": "Wann gibt es kein Wasser?",
+      "opts": [
+       "Mittwoch, 8 bis 12 Uhr",
+       "jeden Tag",
+       "Mittwochabend"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Rechnung: „Rechnungsbetrag: 84,20 €. Bitte überweisen Sie den Betrag bis zum 15.12. Bei Zahlungsverzug berechnen wir eine Mahngebühr.“",
+      "q": "Was passiert, wenn du zu spät bezahlst?",
+      "opts": [
+       "Du musst extra Geld bezahlen.",
+       "Nichts.",
+       "Du bekommst Geld zurück."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Arbeitsplan: „Frau Yılmaz: Mo–Mi Frühschicht (6–14 Uhr), Do frei, Fr Spätschicht (14–22 Uhr)“",
+      "q": "Wann arbeitet Frau Yılmaz am Freitag?",
+      "opts": [
+       "von 14 bis 22 Uhr",
+       "von 6 bis 14 Uhr",
+       "gar nicht"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Brief der Krankenkasse: „Ihre Versichertenkarte verliert zum 31.12. ihre Gültigkeit. Bitte senden Sie uns bis zum 30.11. ein aktuelles Passfoto, damit wir rechtzeitig eine neue Karte ausstellen können.“",
+      "q": "Was musst du tun?",
+      "opts": [
+       "Bis 30.11. ein Foto schicken",
+       "Am 31.12. anrufen",
+       "Nichts – die Karte bleibt gültig"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "noAudio": true,
+      "situation": "Vertrag: „Die Kündigungsfrist beträgt drei Monate zum Monatsende. Die Kündigung muss schriftlich erfolgen.“",
+      "q": "Wie kündigst du richtig?",
+      "opts": [
+       "schriftlich, drei Monate vorher zum Monatsende",
+       "per Telefon, sofort",
+       "gar nicht"
+      ],
+      "a": 0
+     }
+    }
+   ]
+  },
+  "grammatik": {
+   "de": "Sätze bauen",
+   "tr": "Cümle kurma",
+   "icon": "🧩",
+   "start": 2,
+   "max": 6,
+   "intro": "Welches Wort passt? Du musst keine Grammatik-Wörter kennen – nimm das, was richtig klingt.",
+   "introTr": "Hangi kelime uyar? Dilbilgisi terimlerini bilmen gerekmiyor – doğru gelen hangisiyse onu seç.",
+   "items": [
+    {
+     "level": 1,
+     "unit": "verbformen",
+     "ex": {
+      "type": "choice",
+      "q": "Ich ___ Ayşe.",
+      "opts": [
+       "heiße",
+       "heißt",
+       "heißen"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 1,
+     "unit": "verbformen",
+     "ex": {
+      "type": "choice",
+      "q": "Er ___ müde.",
+      "opts": [
+       "ist",
+       "bin",
+       "sind"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "unit": "verb-platz-2",
+     "ex": {
+      "type": "choice",
+      "q": "Morgen ___ zum Arzt.",
+      "opts": [
+       "gehe ich",
+       "ich gehe"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "unit": "verneinung",
+     "ex": {
+      "type": "choice",
+      "q": "Ich habe ___ Zeit.",
+      "opts": [
+       "keine",
+       "nicht"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "unit": "fragen",
+     "ex": {
+      "type": "choice",
+      "q": "___ Sie Zeit?",
+      "opts": [
+       "Haben",
+       "Hat",
+       "Habe"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "unit": "perfekt",
+     "ex": {
+      "type": "choice",
+      "q": "Gestern ___ ich zum Arzt gegangen.",
+      "opts": [
+       "bin",
+       "habe"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "unit": "modalverben",
+     "ex": {
+      "type": "choice",
+      "q": "Ich möchte einen Termin ___.",
+      "opts": [
+       "machen",
+       "mache",
+       "macht"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "unit": "mehrzahl",
+     "ex": {
+      "type": "choice",
+      "pic": "🍎🍎",
+      "q": "zwei ___",
+      "opts": [
+       "Äpfel",
+       "Apfel"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "unit": "wo-wohin",
+     "ex": {
+      "type": "choice",
+      "q": "Ich lege das Buch auf ___ Tisch.",
+      "opts": [
+       "den",
+       "dem"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "unit": "trennbare-verben",
+     "ex": {
+      "type": "choice",
+      "q": "Ich ___ um sechs Uhr ___.",
+      "opts": [
+       "stehe … auf",
+       "aufstehe … –"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "unit": "wo-wohin",
+     "ex": {
+      "type": "choice",
+      "q": "Ich gehe ___ Bank.",
+      "opts": [
+       "zur",
+       "zum",
+       "im"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "unit": "weil-dass",
+     "ex": {
+      "type": "choice",
+      "q": "Welcher Satz ist richtig geschrieben?",
+      "opts": [
+       "Ich komme nicht, weil ich krank bin.",
+       "Ich komme nicht, weil ich bin krank."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "unit": "weil-dass",
+     "ex": {
+      "type": "choice",
+      "q": "Welcher Satz ist richtig geschrieben?",
+      "opts": [
+       "Ich weiß, dass du morgen kommst.",
+       "Ich weiß, dass du kommst morgen."
+      ],
+      "a": 0
+     }
+    }
+   ]
+  },
+  "alltag": {
+   "de": "Alltagssituationen",
+   "tr": "Günlük durumlar",
+   "icon": "🏠",
+   "start": 2,
+   "max": 5,
+   "intro": "Was sagst oder machst du in dieser Situation?",
+   "introTr": "Bu durumda ne dersin veya ne yaparsın?",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "situation": "Du triffst morgens deine Nachbarin.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Guten Morgen!",
+       "Gute Nacht!",
+       "Auf Wiederhören!"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 1,
+     "ex": {
+      "type": "choice",
+      "situation": "Jemand hilft dir.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Danke!",
+       "Bitte nicht!",
+       "Tschüss!"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "situation": "Du bist in der Bäckerei.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Ich hätte gern zwei Brötchen, bitte.",
+       "Wo ist der Arzt?",
+       "Ich bin krank."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "choice",
+      "situation": "Du hast etwas nicht verstanden.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Wie bitte? Können Sie das wiederholen?",
+       "Ja, gut.",
+       "Tschüss!"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "situation": "Du rufst in der Arztpraxis an.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Guten Tag, ich möchte einen Termin vereinbaren.",
+       "Hallo, ich möchte ein Brot.",
+       "Ich gehe zur Bank."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "choice",
+      "situation": "Am Bankschalter. Du willst Bargeld von deinem Konto.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Ich möchte Geld abheben.",
+       "Ich möchte eine Tüte.",
+       "Ich brauche ein Rezept."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "situation": "Deine Bankkarte ist weg.",
+      "q": "Was machst du zuerst?",
+      "opts": [
+       "Die Karte sperren lassen (116 116)",
+       "Eine neue Wohnung suchen",
+       "Nichts"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "choice",
+      "situation": "Du kannst morgen nicht zum Arzttermin.",
+      "q": "Was sagst du am Telefon?",
+      "opts": [
+       "Ich muss meinen Termin leider absagen.",
+       "Ich möchte einen Termin machen.",
+       "Ich habe Hunger."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "situation": "An der Kasse: Die Karte des Kunden funktioniert nicht.",
+      "q": "Was sagst du?",
+      "opts": [
+       "Die Zahlung hat leider nicht geklappt. Möchten Sie es noch einmal versuchen oder bar zahlen?",
+       "Ihre Karte ist schlecht.",
+       "Gehen Sie bitte."
+      ],
+      "a": 0
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "choice",
+      "situation": "In der Nebenkostenabrechnung vom Vermieter ist ein Fehler.",
+      "q": "Was schreibst du?",
+      "opts": [
+       "Sehr geehrte Damen und Herren, in Ihrer Abrechnung ist leider ein Fehler. Bitte prüfen Sie den Betrag.",
+       "Hallo, Rechnung falsch. Tschüss.",
+       "Ich bezahle nicht!"
+      ],
+      "a": 0
+     }
+    }
+   ]
+  },
+  "schreiben": {
+   "de": "Schreiben",
+   "tr": "Yazma",
+   "icon": "✍️",
+   "start": 2,
+   "max": 5,
+   "intro": "Hör zu und schreib. Fehler sind okay – so sehen wir, womit wir anfangen.",
+   "introTr": "Dinle ve yaz. Hata yapmak sorun değil – böylece nereden başlayacağımızı görürüz.",
+   "items": [
+    {
+     "level": 1,
+     "ex": {
+      "type": "dictation",
+      "say": "Brot",
+      "a": "Brot"
+     }
+    },
+    {
+     "level": 1,
+     "ex": {
+      "type": "dictation",
+      "say": "Milch",
+      "a": "Milch"
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "dictation",
+      "say": "Termin",
+      "a": "Termin"
+     }
+    },
+    {
+     "level": 2,
+     "ex": {
+      "type": "dictation",
+      "say": "Straße",
+      "a": [
+       "Straße",
+       "Strasse"
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "dictation",
+      "say": "Ich habe morgen einen Termin.",
+      "a": "Ich habe morgen einen Termin."
+     }
+    },
+    {
+     "level": 3,
+     "ex": {
+      "type": "dictation",
+      "say": "Die Heizung ist kaputt.",
+      "a": "Die Heizung ist kaputt."
+     }
+    },
+    {
+     "level": 4,
+     "ex": {
+      "type": "free",
+      "mode": "write",
+      "prompt": "Schreib deiner Nachbarin eine kurze Nachricht: Du kannst heute nicht kommen.",
+      "promptTr": "Komşuna kısa bir mesaj yaz: Bugün gelemiyorsun.",
+      "need": [
+       {
+        "label": "nicht / leider",
+        "any": [
+         "nicht",
+         "leider",
+         "kein"
+        ]
+       }
+      ],
+      "minWords": 6,
+      "model": "Hallo Elif, leider kann ich heute nicht kommen. Liebe Grüße"
+     }
+    },
+    {
+     "level": 5,
+     "ex": {
+      "type": "free",
+      "mode": "write",
+      "prompt": "Schreib eine kurze E-Mail an deinen Vermieter: Die Heizung ist kaputt. Er soll jemanden schicken.",
+      "promptTr": "Ev sahibine kısa bir e-posta yaz: Kalorifer bozuk. Birini göndermesini iste.",
+      "need": [
+       {
+        "label": "Anrede",
+        "labelTr": "hitap",
+        "any": [
+         "sehr",
+         "guten",
+         "hallo",
+         "liebe",
+         "lieber"
+        ]
+       },
+       {
+        "label": "Heizung",
+        "any": [
+         "heizung"
+        ]
+       }
+      ],
+      "minWords": 12,
+      "model": "Sehr geehrter Herr Schulz, die Heizung in meiner Wohnung ist kaputt. Bitte schicken Sie jemanden. Mit freundlichen Grüßen"
+     }
+    }
+   ]
+  }
+ }
+}

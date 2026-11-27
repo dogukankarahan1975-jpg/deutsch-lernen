@@ -1,0 +1,163 @@
+{
+"dialogues": [
+{
+ "id":"smalltalk","cat":"sprechen","icon":"☕","level":1,"formal":false,"focus":["wortstellung","vergangenheit"],
+ "title":"Kennenlernen","titleTr":"Tanışma",
+ "intro":"Anna ist neu im Haus. Sie möchte dich kennenlernen. Antworte frei – wie im echten Leben.","introTr":"Anna binaya yeni taşındı. Seninle tanışmak istiyor. Serbestçe cevap ver – gerçek hayattaki gibi.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Hallo! Ich bin Anna, ich wohne jetzt im ersten Stock. Wie heißt du?","sayTr":"Merhaba! Ben Anna, artık birinci katta oturuyorum. Adın ne?","open":true,"next":"n2","react":"Schön, dich kennenzulernen!","help":["Ich heiße Ayşe."],"helpTr":"Adını söyle."},
+  "n2":{"say":"Woher kommst du?","sayTr":"Nerelisin?","simple":"Aus welchem Land kommst du?","simpleTr":"Hangi ülkeden geliyorsun?","open":true,"next":"n3","react":"Ah, interessant!","help":["Ich komme aus der Türkei."],"helpTr":"Nereli olduğunu söyle."},
+  "n3":{"say":"Seit wann wohnst du in Deutschland?","sayTr":"Ne zamandan beri Almanya'da oturuyorsun?","open":true,"next":"n4","react":"Oh, schon lange!","help":["Ich wohne seit 2000 in Deutschland."],"helpTr":"„seit“ ile söyle: Ich wohne seit … in Deutschland."},
+  "n4":{"say":"Was machst du gern in deiner Freizeit?","sayTr":"Boş zamanında ne yapmayı seversin?","simple":"Was machst du gern?","simpleTr":"Ne yapmayı seversin?","open":true,"next":"n5","react":"Das klingt schön!","help":["Ich koche gern.","Ich treffe gern meine Familie."],"helpTr":"„gern“ ile söyle: Ich … gern."},
+  "n5":{"say":"Und was hast du gestern gemacht?","sayTr":"Peki dün ne yaptın?","open":true,"next":"n6","react":"Aha!","help":["Gestern habe ich gearbeitet.","Gestern bin ich einkaufen gegangen."],"helpTr":"Dünü geçmiş zamanla anlat: Gestern habe ich … / Gestern bin ich …"},
+  "n6":{"say":"Und was machst du morgen?","sayTr":"Peki yarın ne yapıyorsun?","open":true,"next":"end","help":["Morgen gehe ich zum Arzt.","Morgen besuche ich meine Tochter."],"helpTr":"„Morgen“ ile başla – sonra hemen fiil gelir."},
+  "end":{"say":"Danke für das Gespräch! Du sprichst schon viel Deutsch. Bis bald!","sayTr":"Sohbet için teşekkürler! Zaten çok Almanca konuşuyorsun. Görüşmek üzere!","end":true}
+ }
+},
+{
+ "id":"mein-tag","cat":"sprechen","icon":"🌅","level":2,"formal":false,"focus":["trennbar","wortstellung"],
+ "title":"Mein Tag","titleTr":"Günüm",
+ "intro":"Deine Freundin Elif fragt dich nach deinem Tag. Erzähl!","introTr":"Arkadaşın Elif sana gününü soruyor. Anlat!",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Hallo! Sag mal, wann stehst du normalerweise auf?","sayTr":"Merhaba! Söylesene, normalde ne zaman kalkarsın?","open":true,"next":"n2","react":"So früh!","help":["Ich stehe um sechs Uhr auf."],"helpTr":"Ich stehe um … Uhr auf. („auf“ sona!)"},
+  "n2":{"say":"Was machst du dann?","sayTr":"Sonra ne yaparsın?","open":true,"next":"n3","react":"Aha.","help":["Dann trinke ich Tee.","Dann mache ich Frühstück."],"helpTr":"„Dann“ ile başla, sonra hemen fiil."},
+  "n3":{"say":"Arbeitest du heute?","sayTr":"Bugün çalışıyor musun?","open":true,"next":"n4","help":["Ja, heute arbeite ich bis 16 Uhr.","Nein, heute habe ich frei."],"helpTr":"Evet veya hayır de ve bir cümle ekle."},
+  "n4":{"say":"Und was machst du am Abend?","sayTr":"Akşam ne yapıyorsun?","open":true,"next":"n5","react":"Schön!","help":["Am Abend koche ich für meine Familie."],"helpTr":"„Am Abend“ ile başla."},
+  "n5":{"say":"Kaufst du heute noch ein?","sayTr":"Bugün alışveriş yapacak mısın?","open":true,"next":"end","help":["Ja, ich kaufe später im Supermarkt ein."],"helpTr":"einkaufen: Ich kaufe … ein."},
+  "end":{"say":"Toll! Bis bald, mach's gut!","sayTr":"Harika! Görüşürüz, kendine iyi bak!","end":true}
+ }
+},
+{
+ "id":"arzt-termin","cat":"alltag","icon":"📞","level":2,"formal":true,"unit":"arzt","focus":["hoeflichkeit","wortstellung"],
+ "title":"Arzttermin am Telefon","titleTr":"Telefonla doktor randevusu",
+ "intro":"Du rufst in der Praxis von Dr. Weber an. Du brauchst einen Termin.","introTr":"Dr. Weber'in muayenehanesini arıyorsun. Bir randevuya ihtiyacın var.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Praxis Dr. Weber, guten Tag. Was kann ich für Sie tun?","sayTr":"Dr. Weber muayenehanesi, iyi günler. Sizin için ne yapabilirim?","simple":"Möchten Sie einen Termin?","simpleTr":"Randevu mu istiyorsunuz?","intents":[{"m":[["termin"]],"next":"n2"},{"m":[["krank","schmerz","weh","fieber","husten","arzt"]],"next":"n2","say":"Oh, das tut mir leid. Dann machen wir einen Termin."}],"help":["Guten Tag, ich möchte einen Termin machen."],"helpTr":"Selam ver ve randevu istediğini söyle."},
+  "n2":{"say":"Wie ist Ihr Name, bitte?","sayTr":"Adınız, lütfen?","open":true,"next":"n3","help":["Mein Name ist Ayşe Yılmaz."],"helpTr":"Adını ve soyadını söyle."},
+  "n3":{"say":"Danke. Welche Beschwerden haben Sie?","sayTr":"Teşekkürler. Şikâyetleriniz neler?","simple":"Was tut Ihnen weh?","simpleTr":"Neresi ağrıyor?","intents":[{"m":[["schmerz","weh","fieber","husten","schnupfen","krank","erkältung","übel","schwindel","müde","bauch","kopf","rücken","hals","zahn"]],"next":"n4"}],"help":["Ich habe seit drei Tagen Kopfschmerzen.","Mir tut der Rücken weh."],"helpTr":"Neyin var? „Ich habe …“ veya „Mir tut … weh.“"},
+  "n4":{"say":"Können Sie morgen um zehn Uhr kommen?","sayTr":"Yarın saat onda gelebilir misiniz?","intents":[{"m":[["ja","gut","okay","geht","kann ich","passt","gern","prima","in ordnung"]],"next":"n5"},{"m":[["nein","nicht","leider","später","andere"]],"next":"n4b"}],"help":["Ja, das geht.","Nein, morgen kann ich leider nicht."],"helpTr":"Evet veya hayır de."},
+  "n4b":{"say":"Kein Problem. Geht es am Donnerstag um 15 Uhr?","sayTr":"Sorun değil. Perşembe saat 15 olur mu?","intents":[{"m":[["ja","gut","okay","geht","kann","passt","gern","prima"]],"next":"n5"},{"m":[["nein","nicht","leider"]],"next":"n4c"}],"help":["Ja, Donnerstag passt gut."],"helpTr":"Perşembe uyar mı? Evet veya hayır de."},
+  "n4c":{"say":"Dann nächste Woche: Montag um neun Uhr?","sayTr":"O zaman gelecek hafta: Pazartesi saat dokuz?","open":true,"next":"n5","help":["Ja, gut."],"helpTr":"Cevap ver."},
+  "n5":{"say":"Gut, ich habe Sie eingetragen. Bitte bringen Sie Ihre Versichertenkarte mit. Haben Sie noch eine Frage?","sayTr":"Tamam, sizi kaydettim. Lütfen sigorta kartınızı getirin. Başka sorunuz var mı?","intents":[{"m":[["nein","danke","alles","keine"]],"next":"end"},{"m":[["wie lange","dauert","wo","wann","frage","muss","soll","nüchtern","was"]],"next":"n6"}],"help":["Nein, danke.","Wie lange dauert es?"],"helpTr":"Sorun yoksa „Nein, danke.“ de."},
+  "n6":{"say":"Das besprechen Sie am besten mit Dr. Weber in der Praxis.","sayTr":"Bunu en iyisi muayenehanede Dr. Weber ile konuşun.","open":true,"next":"end","help":["Gut, danke."],"helpTr":"Teşekkür et."},
+  "end":{"say":"Auf Wiederhören!","sayTr":"Hoşça kalın! (telefonda)","end":true}
+ }
+},
+{
+ "id":"zahnarzt","cat":"alltag","icon":"🦷","level":3,"formal":true,"unit":"arzt","transfer":true,"focus":["hoeflichkeit"],
+ "title":"Neue Situation: Zahnarzt","titleTr":"Yeni durum: diş hekimi",
+ "intro":"Transfer-Aufgabe: Du hast Zahnschmerzen und rufst beim Zahnarzt an. Diesmal gibt es am Anfang keine Hilfe-Sätze.","introTr":"Transfer görevi: Dişin ağrıyor ve diş hekimini arıyorsun. Bu sefer başta yardım cümlesi yok.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Zahnarztpraxis Kaya, guten Morgen.","sayTr":"Kaya diş muayenehanesi, günaydın.","simple":"Brauchen Sie einen Termin?","simpleTr":"Randevuya ihtiyacınız var mı?","intents":[{"m":[["termin","zahn","schmerz","weh"]],"next":"n2"}],"help":["Guten Morgen, ich brauche einen Termin. Ich habe Zahnschmerzen."],"helpTr":"Randevu istediğini ve dişinin ağrıdığını söyle."},
+  "n2":{"say":"Seit wann haben Sie die Schmerzen?","sayTr":"Ağrılarınız ne zamandan beri var?","intents":[{"m":[["seit","gestern","heute","tag","woche","morgen"]],"next":"n3"}],"help":["Seit gestern."],"helpTr":"„seit“ ile söyle."},
+  "n3":{"say":"Das klingt dringend. Können Sie heute um 16 Uhr kommen?","sayTr":"Acil görünüyor. Bugün saat 16'da gelebilir misiniz?","intents":[{"m":[["ja","gut","okay","geht","kann","passt","gern"]],"next":"n4"},{"m":[["nein","nicht","leider"]],"next":"n3b"}],"help":["Ja, das geht."],"helpTr":"Evet veya hayır de."},
+  "n3b":{"say":"Dann morgen früh um acht Uhr?","sayTr":"O zaman yarın sabah saat sekizde?","open":true,"next":"n4","help":["Ja, gut."],"helpTr":"Cevap ver."},
+  "n4":{"say":"Wie ist Ihr Name?","sayTr":"Adınız ne?","open":true,"next":"end","help":["Mein Name ist Ayşe Yılmaz."],"helpTr":"Adını söyle."},
+  "end":{"say":"Danke, bis später. Gute Besserung!","sayTr":"Teşekkürler, sonra görüşürüz. Geçmiş olsun!","end":true}
+ }
+},
+{
+ "id":"arzt-praxis","cat":"alltag","icon":"🩺","level":3,"formal":true,"unit":"arzt","focus":["hoeflichkeit","vergangenheit"],
+ "title":"Im Sprechzimmer","titleTr":"Muayene odasında",
+ "intro":"Du sitzt bei Dr. Weber. Erkläre, was dir fehlt.","introTr":"Dr. Weber'in karşısındasın. Neyin olduğunu anlat.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Guten Tag, Frau Yılmaz. Was fehlt Ihnen?","sayTr":"İyi günler Yılmaz Hanım. Neyiniz var?","simple":"Was tut Ihnen weh?","simpleTr":"Neresi ağrıyor?","intents":[{"m":[["schmerz","weh","fieber","husten","schnupfen","krank","erkältung","übel","schwindel","müde","bauch","kopf","rücken","hals"]],"next":"n2"}],"help":["Ich habe Kopfschmerzen und Fieber."],"helpTr":"Şikâyetini anlat."},
+  "n2":{"say":"Seit wann haben Sie das?","sayTr":"Bu ne zamandan beri var?","intents":[{"m":[["seit","gestern","tag","woche","monat"]],"next":"n3"}],"help":["Seit drei Tagen."],"helpTr":"„seit“ ile söyle: Seit … Tagen."},
+  "n3":{"say":"Haben Sie schon Medikamente genommen?","sayTr":"İlaç aldınız mı?","intents":[{"m":[["ja","habe","genommen","tablette"]],"next":"n4"},{"m":[["nein","nicht","kein"]],"next":"n4"}],"help":["Ja, ich habe eine Tablette genommen.","Nein, noch nicht."],"helpTr":"Evet/hayır. Geçmiş: Ich habe … genommen."},
+  "n4":{"say":"Ich schreibe Ihnen ein Rezept. Nehmen Sie die Tabletten dreimal am Tag nach dem Essen. Haben Sie das verstanden?","sayTr":"Size bir reçete yazıyorum. Hapları günde üç kez yemekten sonra alın. Anladınız mı?","intents":[{"m":[["ja","verstanden","okay","gut","dreimal"]],"next":"n5"},{"m":[["nein","nicht","wiederholen","nochmal","noch einmal","bitte"]],"next":"n4b"}],"help":["Ja, dreimal am Tag nach dem Essen.","Können Sie das bitte wiederholen?"],"helpTr":"Anladıysan tekrarla; anlamadıysan tekrar etmesini iste."},
+  "n4b":{"say":"Natürlich: drei Tabletten pro Tag. Morgens, mittags, abends – immer nach dem Essen.","sayTr":"Tabii: günde üç hap. Sabah, öğle, akşam – hep yemekten sonra.","open":true,"next":"n5","help":["Danke, jetzt habe ich es verstanden."],"helpTr":"Teşekkür et."},
+  "n5":{"say":"Brauchen Sie eine Krankmeldung für die Arbeit?","sayTr":"İş için hastalık raporuna ihtiyacınız var mı?","intents":[{"m":[["ja","bitte","brauche"]],"next":"n6"},{"m":[["nein","nicht"]],"next":"end"}],"help":["Ja, bitte."],"helpTr":"Evet veya hayır de."},
+  "n6":{"say":"Gut, ich schreibe Sie bis Freitag krank.","sayTr":"Tamam, sizi cumaya kadar rapor yazıyorum.","open":true,"next":"end","help":["Vielen Dank!"],"helpTr":"Teşekkür et."},
+  "end":{"say":"Gute Besserung, Frau Yılmaz!","sayTr":"Geçmiş olsun Yılmaz Hanım!","end":true}
+ }
+},
+{
+ "id":"baeckerei","cat":"alltag","icon":"🥐","level":1,"formal":true,"focus":["hoeflichkeit"],
+ "title":"In der Bäckerei","titleTr":"Fırında",
+ "intro":"Du kaufst Brot in der Bäckerei.","introTr":"Fırından ekmek alıyorsun.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Guten Morgen! Was darf es sein?","sayTr":"Günaydın! Ne arzu edersiniz?","simple":"Was möchten Sie?","simpleTr":"Ne istersiniz?","intents":[{"m":[["brot","brötchen","kuchen","croissant","simit","sesam","laugen","möchte","hätte"]],"next":"n2"}],"help":["Ich hätte gern zwei Brötchen, bitte.","Ein Brot, bitte."],"helpTr":"Ne istediğini söyle: „Ich hätte gern …“ (… isterdim)."},
+  "n2":{"say":"Gern. Sonst noch etwas?","sayTr":"Tabii. Başka bir şey?","intents":[{"m":[["nein","danke","alles","das ist alles"]],"next":"n3"},{"m":[["ja","noch","und","kaffee","kuchen","brot","brötchen"]],"next":"n2b"}],"help":["Nein, danke. Das ist alles."],"helpTr":"Başka bir şey istemiyorsan „Nein, danke.“"},
+  "n2b":{"say":"Gern. Ist das dann alles?","sayTr":"Tabii. Hepsi bu mu?","open":true,"next":"n3","help":["Ja, das ist alles."],"helpTr":"Cevap ver."},
+  "n3":{"say":"Das macht drei Euro vierzig. Bar oder mit Karte?","sayTr":"3 euro 40 tutuyor. Nakit mi kartla mı?","intents":[{"m":[["bar","karte","geld","hier"]],"next":"end"}],"help":["Mit Karte, bitte.","Bar, bitte."],"helpTr":"Nasıl ödeyeceğini söyle."},
+  "end":{"say":"Danke schön! Schönen Tag noch!","sayTr":"Çok teşekkürler! İyi günler!","end":true}
+ }
+},
+{
+ "id":"bank-karte","cat":"alltag","icon":"🏦","level":3,"formal":true,"unit":"bank","focus":["hoeflichkeit","vergangenheit"],
+ "title":"Bank: Karte verloren","titleTr":"Banka: kart kayboldu",
+ "intro":"Du hast deine Bankkarte verloren. Du gehst zur Bank.","introTr":"Banka kartını kaybettin. Bankaya gidiyorsun.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Guten Tag, wie kann ich Ihnen helfen?","sayTr":"İyi günler, size nasıl yardımcı olabilirim?","intents":[{"m":[["karte"],["verloren","weg","gestohlen","finde","nicht mehr","sperren"]],"next":"n2"},{"m":[["karte"]],"next":"n1b"}],"help":["Ich habe meine Karte verloren.","Bitte sperren Sie meine Karte."],"helpTr":"Kartını kaybettiğini söyle: „Ich habe meine Karte verloren.“"},
+  "n1b":{"say":"Was ist mit Ihrer Karte?","sayTr":"Kartınıza ne oldu?","intents":[{"m":[["verloren","weg","gestohlen","finde","nicht mehr","sperren"]],"next":"n2"}],"help":["Ich habe sie verloren."],"helpTr":"Kaybettiğini söyle."},
+  "n2":{"say":"Oh, dann sperren wir die Karte sofort. Wie ist Ihr Name?","sayTr":"O zaman kartı hemen bloke ediyoruz. Adınız ne?","open":true,"next":"n3","help":["Mein Name ist Ayşe Yılmaz."],"helpTr":"Adını söyle."},
+  "n3":{"say":"Und Ihr Geburtsdatum, bitte?","sayTr":"Doğum tarihiniz, lütfen?","open":true,"next":"n4","help":["Der erste Mai 1970."],"helpTr":"Doğum tarihini söyle (uydurma olabilir)."},
+  "n4":{"say":"Danke. Die Karte ist jetzt gesperrt. Die neue Karte kommt in etwa einer Woche mit der Post. Haben Sie noch Fragen?","sayTr":"Teşekkürler. Kart şimdi bloke edildi. Yeni kart yaklaşık bir hafta içinde postayla gelir. Başka sorunuz var mı?","intents":[{"m":[["nein","danke","alles"]],"next":"end"},{"m":[["pin","geld","wann","wie","abheben"]],"next":"n5"}],"help":["Nein, danke.","Und die PIN?"],"helpTr":"Sorun var mı? Yoksa teşekkür et."},
+  "n5":{"say":"Die neue PIN kommt in einem eigenen Brief. Bargeld bekommen Sie bis dahin hier am Schalter.","sayTr":"Yeni şifre ayrı bir mektupla gelir. O zamana kadar nakit parayı burada gişeden alabilirsiniz.","open":true,"next":"end","help":["Vielen Dank!"],"helpTr":"Teşekkür et."},
+  "end":{"say":"Gern geschehen. Auf Wiedersehen!","sayTr":"Rica ederim. Hoşça kalın!","end":true}
+ }
+},
+{
+ "id":"nachbarin","cat":"alltag","icon":"🏘️","level":2,"formal":true,"focus":["modalverb"],
+ "title":"Die Nachbarin hat dein Paket","titleTr":"Komşunda paketin var",
+ "intro":"Frau Becker, deine Nachbarin, klingelt an deiner Tür.","introTr":"Komşun Becker Hanım kapını çalıyor.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Hallo Frau Yılmaz! Ich habe heute ein Paket für Sie angenommen.","sayTr":"Merhaba Yılmaz Hanım! Bugün sizin için bir paket teslim aldım.","intents":[{"m":[["danke","nett","toll","super","prima"]],"next":"n2"}],"help":["Oh, vielen Dank! Das ist sehr nett."],"helpTr":"Teşekkür et."},
+  "n2":{"say":"Gern! Sagen Sie, ich fahre am Wochenende weg. Können Sie meine Blumen gießen?","sayTr":"Rica ederim! Bakın, hafta sonu gidiyorum. Çiçeklerimi sulayabilir misiniz?","simple":"Können Sie am Wochenende meine Blumen gießen? Blumen gießen = Wasser für die Blumen.","simpleTr":"Hafta sonu çiçeklerimi sulayabilir misiniz?","intents":[{"m":[["ja","gern","klar","natürlich","kein problem","mache","kann"]],"next":"n3"},{"m":[["nein","leider","nicht","keine zeit"]],"next":"n3b"}],"help":["Ja, gern. Kein Problem.","Leider nicht, ich muss am Wochenende arbeiten."],"helpTr":"Evet veya hayır de; hayır diyorsan nedenini söyle."},
+  "n3":{"say":"Super, danke! Ich gebe Ihnen morgen den Schlüssel. Wann sind Sie zu Hause?","sayTr":"Süper, teşekkürler! Yarın size anahtarı veririm. Ne zaman evde olursunuz?","intents":[{"m":[["uhr","abend","morgen","mittag","nachmittag","immer","ab","nach","heute"]],"next":"end"}],"help":["Ab 17 Uhr bin ich zu Hause."],"helpTr":"Ne zaman evde olduğunu söyle."},
+  "n3b":{"say":"Kein Problem, ich frage Herrn Schulz.","sayTr":"Sorun değil, Schulz Bey'e sorarım.","open":true,"next":"end","help":["Danke für das Paket!"],"helpTr":"Paket için teşekkür et."},
+  "end":{"say":"Schönen Abend noch, Frau Yılmaz!","sayTr":"İyi akşamlar Yılmaz Hanım!","end":true}
+ }
+},
+{
+ "id":"kasse-kunde","cat":"beruf","icon":"🧾","level":2,"formal":true,"unit":"kasse-1","role":"kassiererin","focus":["hoeflichkeit"],
+ "title":"Du bist an der Kasse","titleTr":"Kasadasın",
+ "intro":"Rollenspiel: Du bist die Kassiererin. Die App spielt den Kunden. Du sprichst zuerst!","introTr":"Rol oyunu: Kasiyer sensin. Uygulama müşteriyi oynuyor. İlk sen konuşuyorsun!",
+ "start":"n1",
+ "nodes":{
+  "n1":{"cue":"Ein Kunde legt Brot, Milch und Äpfel aufs Band. Begrüße ihn.","cueTr":"Bir müşteri ekmek, süt ve elmaları banda koyuyor. Onu selamla.","intents":[{"m":[["guten","hallo","moin","tag"]],"next":"n2"}],"help":["Guten Tag!"],"helpTr":"Selam ver."},
+  "n2":{"say":"Hallo! Ich habe hier noch einen Pfandbon.","sayTr":"Merhaba! Burada bir de depozito fişim var.","intents":[{"m":[["danke","gern","okay","gut","ja","prima"]],"next":"n3"}],"help":["Danke schön."],"helpTr":"Fişi al ve teşekkür et."},
+  "n3":{"cue":"Du hast alles gescannt. Auf dem Bildschirm steht: 7,85 €. Sag den Preis.","cueTr":"Her şeyi okuttun. Ekranda 7,85 € yazıyor. Fiyatı söyle.","intents":[{"m":[["sieben","7"]],"next":"n4"}],"help":["Das macht sieben Euro fünfundachtzig."],"helpTr":"Fiyatı söyle: „Das macht … Euro …“"},
+  "n4":{"say":"Kann ich mit Karte zahlen?","sayTr":"Kartla ödeyebilir miyim?","intents":[{"m":[["ja","natürlich","klar","gern","bitte","sicher"]],"next":"n5"}],"help":["Ja, natürlich. Stecken Sie die Karte bitte ein."],"helpTr":"Evet de ve kartı takmasını söyle."},
+  "n5":{"cue":"Die Zahlung hat geklappt. Frag, ob der Kunde den Bon möchte.","cueTr":"Ödeme tamam. Müşteriye fişi isteyip istemediğini sor.","intents":[{"m":[["bon","kassenbon","kassenzettel","beleg","quittung"]],"next":"n6"}],"help":["Möchten Sie den Bon?"],"helpTr":"Fişi isteyip istemediğini sor."},
+  "n6":{"say":"Nein, danke. Tschüss!","sayTr":"Hayır, teşekkürler. Hoşça kalın!","intents":[{"m":[["tschüss","wiedersehen","schönen","danke","tag"]],"next":"end"}],"help":["Danke, schönen Tag noch!"],"helpTr":"Vedalaş."},
+  "end":{"say":"(Der Kunde geht zufrieden.)","sayTr":"(Müşteri memnun ayrılıyor.)","end":true}
+ }
+},
+{
+ "id":"kasse-problem","cat":"beruf","icon":"🛠️","level":4,"formal":true,"unit":"kasse-2","role":"kassiererin","focus":["hoeflichkeit","modalverb"],
+ "title":"Kasse: Die Karte geht nicht","titleTr":"Kasa: kart çalışmıyor",
+ "intro":"Rollenspiel: Du bist die Kassiererin. Eine Kundin hat ein Problem mit ihrer Karte.","introTr":"Rol oyunu: Kasiyer sensin. Bir müşterinin kartıyla sorunu var.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Oh nein, meine Karte geht nicht!","sayTr":"Ah hayır, kartım çalışmıyor!","intents":[{"m":[["noch einmal","nochmal","versuchen","andere","bar","moment","stecken"]],"next":"n2"}],"help":["Versuchen Sie es bitte noch einmal.","Haben Sie eine andere Karte?"],"helpTr":"Tekrar denemesini veya başka kart sor."},
+  "n2":{"say":"Es geht wieder nicht. Ich habe keine andere Karte und kein Bargeld.","sayTr":"Yine olmuyor. Başka kartım ve nakit param yok.","intents":[{"m":[["kollegin","kollege","chef","chefin","moment","zurück","automat","geldautomat","später","legen"]],"next":"n3"}],"help":["Einen Moment, ich rufe meine Kollegin.","Der Geldautomat ist gleich gegenüber."],"helpTr":"Yardım çağır veya bankamatiği göster."},
+  "n3":{"say":"Gibt es hier in der Nähe einen Geldautomaten?","sayTr":"Yakınlarda bankamatik var mı?","intents":[{"m":[["gegenüber","neben","da","dort","draußen","links","rechts","bank","ja","eingang","straße"]],"next":"n4"}],"help":["Ja, gleich gegenüber bei der Bank."],"helpTr":"Bankamatiğin nerede olduğunu söyle."},
+  "n4":{"say":"Danke! Können Sie meine Sachen kurz hier lassen? Ich komme gleich wieder.","sayTr":"Teşekkürler! Eşyalarımı kısa bir süre burada bırakabilir misiniz? Hemen geri geliyorum.","intents":[{"m":[["ja","gern","klar","natürlich","kein problem","okay","bis gleich"]],"next":"end"}],"help":["Ja, kein Problem. Bis gleich!"],"helpTr":"Evet de."},
+  "end":{"say":"(Die Kundin kommt mit Bargeld zurück und bezahlt. Gut gelöst!)","sayTr":"(Müşteri nakit parayla geri gelip ödüyor. İyi çözdün!)","end":true}
+ }
+},
+{
+ "id":"chef-krank","cat":"beruf","icon":"🤒","level":3,"formal":true,"focus":["hoeflichkeit","nebensatz"],
+ "title":"Krank melden beim Chef","titleTr":"Şefe hastalık bildirmek",
+ "intro":"Du bist krank und rufst morgens im Supermarkt an.","introTr":"Hastasın ve sabah süpermarketi arıyorsun.",
+ "start":"n1",
+ "nodes":{
+  "n1":{"say":"Supermarkt Neumann, Schmidt am Apparat.","sayTr":"Neumann Süpermarketi, ben Schmidt.","intents":[{"m":[["krank","fieber","schmerz","nicht kommen","arbeit"]],"next":"n2"},{"m":[["hier ist","ich bin","name","yılmaz","yilmaz","guten"]],"next":"n1b"}],"help":["Guten Morgen, hier ist Ayşe Yılmaz. Ich bin leider krank."],"helpTr":"Adını söyle ve hasta olduğunu söyle."},
+  "n1b":{"say":"Guten Morgen, Frau Yılmaz. Was gibt es?","sayTr":"Günaydın Yılmaz Hanım. Ne oldu?","intents":[{"m":[["krank","fieber","schmerz","nicht kommen"]],"next":"n2"}],"help":["Ich bin leider krank und kann heute nicht kommen."],"helpTr":"Hasta olduğunu ve gelemeyeceğini söyle."},
+  "n2":{"say":"Oh, das tut mir leid. Was haben Sie denn?","sayTr":"Ah, çok üzüldüm. Neyiniz var?","intents":[{"m":[["schmerz","weh","fieber","husten","schnupfen","erkältung","übel","grippe","bauch","kopf","rücken"]],"next":"n3"}],"help":["Ich habe Fieber und Halsschmerzen."],"helpTr":"Neyin olduğunu söyle."},
+  "n3":{"say":"Gehen Sie heute zum Arzt?","sayTr":"Bugün doktora gidiyor musunuz?","intents":[{"m":[["ja","heute","gehe","termin","nein","morgen","war"]],"next":"n4"}],"help":["Ja, ich habe heute um zehn Uhr einen Termin."],"helpTr":"Evet/hayır ve ne zaman."},
+  "n4":{"say":"Gut. Bitte schicken Sie mir die Krankmeldung, ja?","sayTr":"Tamam. Lütfen bana raporu gönderin, olur mu?","intents":[{"m":[["ja","mache","schicke","natürlich","gern","okay"]],"next":"end"}],"help":["Ja, das mache ich."],"helpTr":"Evet de."},
+  "end":{"say":"Dann gute Besserung, Frau Yılmaz!","sayTr":"Geçmiş olsun Yılmaz Hanım!","end":true}
+ }
+}
+]
+}
