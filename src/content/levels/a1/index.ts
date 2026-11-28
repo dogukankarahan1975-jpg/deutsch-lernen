@@ -2,20 +2,13 @@ import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { A1_CH1 } from './ch1';
 import { A1_CH2 } from './ch2';
+import { A1_CH3 } from './ch3';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 3 ve sonrası: plan (hazırlanıyor).
-const A1_CH3 = ch('a1-3', 'Sorular ve olumsuzluk', 'Soru sormak ve “hayır / değil” demek.', [
-  ['a1-3-1', 'Sorular', [
-    P('a1-w-fragen', 'Soru kelimeleri: wer, was, wo, wie, wann', 'Soru kelimeleriyle soru sormayı öğreneceksin.', ['Soru kelimesi + fiil + kişi: `Wo wohnst du?`']),
-    P('a1-ja-nein', 'Evet / hayır soruları', 'Fiille başlayan soruları öğreneceksin.', ['`Kommst du aus der Türkei?` – `Ja.` / `Nein.`']),
-  ]],
-  ['a1-3-2', 'Olumsuzluk', [P('a1-nicht-kein', 'nicht ve kein', '“değil” ve “yok” demenin iki yolunu öğreneceksin.', ['`Ich bin nicht müde.`', '`Ich habe kein Auto.`'])]],
-]);
-
+// Bölüm 4 ve sonrası: plan (hazırlanıyor).
 const A1_CH4 = ch('a1-4', 'Aile ve ev', 'Ailemi ve evimi anlatıyorum. İyelik kelimeleri ve çoğul.', [
   ['a1-4-1', 'Ailem', [
     P('a1-possessiv', 'mein, dein, sein, ihr', '“benim, senin, onun” demeyi öğreneceksin.'),
