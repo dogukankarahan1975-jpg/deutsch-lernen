@@ -1,0 +1,351 @@
+// Tests der Lern-Engine: Wiederholungssystem, Generatoren, Lektionsablauf, Wiederholungen/Tests, Speicher, Sicherung.
+import { beforeEach, describe, expect, it } from 'vitest';
+import { dayStartPlus, isWeak, recordResult, statusOf, type ItemStat } from '../src/engine/srs';
+import { compareTyped, meaningsOverlap, normSentence, orderTiles, wordTokens } from '../src/engine/text';
+import { distractors, genArticle, genDeToTr, genMatch, type GenCtx } from '../src/engine/generate';
+import { makeRng } from '../src/engine/rng';
+import { buildLessonPlan, PASS_RATIO } from '../src/engine/lessonPlan';
+import { buildReview, buildTest, studiedLessons, type ProgressView } from '../src/engine/sessions';
+import { lessonById, readyIndex, readyLessons, wordById, wordsUpTo } from '../src/content';
+import type { Exercise } from '../src/content/types';
+import { defaultData, useProgress } from '../src/store/progress';
+import { makeBackup, parseBackup } from '../src/store/backup';
+import type { LessonProgress } from '../src/store/types';
+
+const DAY = 86_400_000;
+const T0 = new Date(2026, 0, 5, 10, 0, 0).getTime(); // Montag, 10 Uhr
+
+describe('Wiederholungssystem (SRS)', () => {
+  it('neues Element hat Status "Yeni"', () => {
+    expect(statusOf(undefined, T0)).toBe('new');
+  });
+
+  it('eine richtige Antwort macht ein Element NICHT zu "gelernt"', () => {
+    const s = recordResult(undefined, true, T0);
+    expect(s.box).toBe(1);
+    expect(statusOf(s, T0)).toBe('learning');
+    // mehrere richtige Antworten am selben Tag zählen nur einmal
+    const s2 = recordResult(recordResult(s, true, T0 + 1000), true, T0 + 2000);
+    expect(s2.box).toBe(1);
+  });
+
+  it('erst nach zeitlich getrennten richtigen Antworten: Öğrenildi und Pekiştirildi', () => {
+    let s: ItemStat | undefined;
+    s = recordResult(s, true, T0); // Kasten 1, fällig morgen
+    expect(statusOf(s, T0 + DAY + 1)).toBe('review');
+    s = recordResult(s, true, T0 + DAY); // Kasten 2
+    expect(s.box).toBe(2);
+    s = recordResult(s, true, T0 + 4 * DAY); // Kasten 3
+    expect(s.box).toBe(3);
+    expect(statusOf(s, T0 + 4 * DAY)).toBe('learned');
+    s = recordResult(s, true, T0 + 11 * DAY); // Kasten 4
+    s = recordResult(s, true, T0 + 25 * DAY); // Kasten 5
+    expect(s.box).toBe(5);
+    expect(statusOf(s, T0 + 25 * DAY)).toBe('mastered');
+  });
+
+  it('nicht fällige richtige Antworten befördern nicht', () => {
+    let s = recordResult(undefined, true, T0);
+    s = recordResult(s, true, T0 + DAY); // Kasten 2, fällig in 3 Tagen
+    const before = s.box;
+    s = recordResult(s, true, T0 + 2 * DAY); // zu früh
+    expect(s.box).toBe(before);
+  });
+
+  it('Fehler: Kasten sinkt, sofort "Tekrar edilmeli", Korrektur am selben Tag befördert nicht', () => {
+    let s: ItemStat | undefined;
+    s = recordResult(s, true, T0);
+    s = recordResult(s, true, T0 + DAY);
+    s = recordResult(s, true, T0 + 4 * DAY);
+    expect(s.box).toBe(3);
+    s = recordResult(s, false, T0 + 11 * DAY);
+    expect(s.box).toBe(1);
+    expect(statusOf(s, T0 + 11 * DAY)).toBe('review');
+    expect(isWeak(s)).toBe(true);
+    s = recordResult(s, true, T0 + 11 * DAY + 60_000);
+    expect(s.box).toBe(1);
+    expect(s.due).toBe(dayStartPlus(T0 + 11 * DAY, 1));
+    expect(statusOf(s, T0 + 11 * DAY + 120_000)).toBe('learning');
+    s = recordResult(s, true, T0 + 12 * DAY);
+    expect(s.box).toBe(2);
+    expect(isWeak(s)).toBe(false);
+  });
+});
+
+describe('Text-Hilfen', () => {
+  it('zerlegt deutsche Texte in Wörter', () => {
+    expect(wordTokens('Ich bin {nicht} müde.')).toEqual(['ich', 'bin', 'nicht', 'müde']);
+    expect(wordTokens("Wie geht's? – Gut, danke!")).toEqual(['wie', "geht's", 'gut', 'danke']);
+    expect(wordTokens('Das ist ___ Lampe.')).toEqual(['das', 'ist', 'lampe']);
+  });
+
+  it('Satzbausteine und Vergleich', () => {
+    expect(orderTiles('Ja, danke!')).toEqual({ tiles: ['Ja,', 'danke'], end: '!' });
+    expect(normSentence('Ich  bin müde .')).toBe('Ich bin müde.');
+  });
+
+  it('getippte Antworten: Groß/Klein und Umlaute werden nachsichtig erkannt', () => {
+    expect(compareTyped('Haus', 'Haus')).toBe('exact');
+    expect(compareTyped('haus', 'Haus')).toBe('case');
+    expect(compareTyped('Kaese', 'Käse')).toBe('umlaut');
+    expect(compareTyped('gross', 'groß')).toBe('umlaut');
+    expect(compareTyped('Hund', 'Haus')).toBe('wrong');
+  });
+
+  it('erkennt sich überschneidende Bedeutungen', () => {
+    expect(meaningsOverlap('teşekkürler / sağ ol', 'çok teşekkürler')).toBe(true);
+    expect(meaningsOverlap('kız (evlat)', 'kız çocuk / kız')).toBe(true);
+    expect(meaningsOverlap('masa', 'sandalye')).toBe(false);
+  });
+});
+
+describe('Generatoren', () => {
+  const ctxFor = (lessonId: string, seed = 1): GenCtx => ({ pool: wordsUpTo(lessonId), options: 3, rng: makeRng(seed), prefix: 't' });
+
+  it('Ablenker: keine Synonyme, keine überschneidenden Bedeutungen', () => {
+    const w = wordById.get('auf-wiedersehen')!;
+    for (let seed = 1; seed < 30; seed++) {
+      const d = distractors(w, ctxFor('b-selam', seed), 2);
+      expect(d.map((x) => x.id)).not.toContain('tschuess');
+    }
+    const danke = wordById.get('danke-schoen')!;
+    const d2 = distractors(danke, ctxFor('b-nezaket'), 5);
+    expect(d2.map((x) => x.id)).not.toContain('danke');
+  });
+
+  it('Ablenker stammen nur aus bereits bekannten Wörtern', () => {
+    const w = wordById.get('hallo')!;
+    const ctx = ctxFor('b-kelime');
+    const allowed = new Set(wordsUpTo('b-kelime').map((x) => x.id));
+    for (const x of distractors(w, ctx, 5)) expect(allowed.has(x.id)).toBe(true);
+  });
+
+  it('erzeugt gültige Auswahlaufgaben', () => {
+    const w = wordById.get('tisch')!;
+    const e = genDeToTr(w, ctxFor('b-ev'))!;
+    expect(e.opts[e.a].tr).toBe('masa');
+    expect(new Set(e.opts.map((o) => o.tr)).size).toBe(e.opts.length);
+    const art = genArticle(w, ctxFor('b-ev'))!;
+    expect(art.opts[art.a].de).toBe('der');
+    const m = genMatch(lessonById.get('b-ev')!.words.slice(0, 4), ctxFor('b-ev'));
+    expect(m?.pairs.length).toBe(4);
+  });
+});
+
+describe('Lektionsablauf', () => {
+  it('ist für denselben Startwert identisch (Fortsetzen nach dem Schließen)', () => {
+    const l = lessonById.get('b-ich-bin')!;
+    const a = buildLessonPlan(l, 1234);
+    const b = buildLessonPlan(l, 1234);
+    const ids = (p: typeof a) => p.steps.flatMap((s) => (s.t === 'block' ? s.ex.map((e) => e.id) : [s.t]));
+    expect(ids(a)).toEqual(ids(b));
+  });
+
+  it('hat alle Abschnitte in der richtigen Reihenfolge', () => {
+    const l = lessonById.get('b-das-ist')!;
+    const p = buildLessonPlan(l, 7);
+    expect(p.steps[0].t).toBe('intro');
+    expect(p.steps[p.wordsStart].t).toBe('word');
+    expect(p.steps[p.explainStart].t).toBe('explain');
+    const review = p.steps[p.reviewStep];
+    const final = p.steps[p.finalStep];
+    expect(review.t === 'block' && review.phase).toBe('review');
+    expect(final.t === 'block' && final.phase).toBe('final');
+    expect(p.steps[p.summaryStep].t).toBe('summary');
+    expect(p.summaryStep).toBe(p.steps.length - 1);
+  });
+
+  it('Bestehensgrenze ist angemessen (75 %)', () => {
+    expect(PASS_RATIO).toBe(0.75);
+  });
+
+  it('jede Lektion hat 15–60 Übungen', () => {
+    for (const l of readyLessons) {
+      const p = buildLessonPlan(l, 99);
+      const n = p.steps.reduce((sum, s) => sum + (s.t === 'block' ? s.ex.length : 0), 0);
+      expect(n, l.id).toBeGreaterThanOrEqual(15);
+      expect(n, l.id).toBeLessThanOrEqual(60);
+    }
+  });
+});
+
+function progressWithStudied(ids: string[]): ProgressView {
+  const lessons: Record<string, LessonProgress> = {};
+  for (const id of ids) lessons[id] = { status: 'completed', run: null, reachedPractice: true, timesCompleted: 1, updatedAt: T0 };
+  return { lessons, items: {}, mistakes: [] };
+}
+
+function lessonOf(e: Exercise): string {
+  return e.lessonId ?? '?';
+}
+
+describe('Wiederholung und Tests: nur behandelte Inhalte', () => {
+  const studiedIds = readyLessons.slice(0, 4).map((l) => l.id);
+  const p = progressWithStudied(studiedIds);
+  const allowedLessons = new Set(studiedIds);
+  const allowedWords = new Set(readyLessons.slice(0, 4).flatMap((l) => l.words.map((w) => w.id)));
+
+  it('ohne bearbeitete Lektion gibt es keine Wiederholung und keinen Test', () => {
+    const empty = progressWithStudied([]);
+    expect('empty' in buildReview('due', undefined, empty, T0, 1)).toBe(true);
+    expect('empty' in buildTest('all', undefined, empty, T0, 1)).toBe(true);
+  });
+
+  for (const mode of ['due', 'words', 'random'] as const) {
+    it(`Wiederholung "${mode}" nutzt nur bearbeitete Lektionen`, () => {
+      for (let seed = 1; seed <= 5; seed++) {
+        const r = buildReview(mode, undefined, p, T0, seed);
+        expect('ex' in r).toBe(true);
+        if (!('ex' in r)) continue;
+        expect(r.ex.length).toBeGreaterThan(3);
+        for (const e of r.ex) {
+          expect(allowedLessons.has(lessonOf(e)), `${e.id}`).toBe(true);
+          for (const t of e.tests) if (t.startsWith('w:')) expect(allowedWords.has(t.slice(2))).toBe(true);
+          if (e.kind === 'choice' && e.gen) {
+            // Auch Ablenker nur aus bearbeiteten Lektionen
+            for (const o of e.opts) {
+              if (!o.tr) continue;
+              const match = readyLessons.flatMap((l) => l.words).find((w) => w.tr === o.tr);
+              if (match) expect(allowedWords.has(match.id), `Ablenker ${o.tr}`).toBe(true);
+            }
+          }
+        }
+      }
+    });
+  }
+
+  for (const type of ['all', 'vocab', 'random'] as const) {
+    it(`Test "${type}" nutzt nur bearbeitete Lektionen und ist abwechslungsreich`, () => {
+      const seen = new Set<string>();
+      for (let seed = 1; seed <= 5; seed++) {
+        const r = buildTest(type, undefined, p, T0, seed, 10);
+        expect('ex' in r).toBe(true);
+        if (!('ex' in r)) continue;
+        expect(r.ex.length).toBe(10);
+        expect(new Set(r.ex.map((e) => e.id)).size).toBe(10);
+        for (const e of r.ex) {
+          expect(allowedLessons.has(lessonOf(e))).toBe(true);
+          seen.add(e.id);
+        }
+      }
+      // verschiedene Durchläufe → nicht immer dieselben Fragen
+      expect(seen.size).toBeGreaterThan(12);
+    });
+  }
+
+  it('Kapiteltest für ein nicht bearbeitetes Kapitel ist leer', () => {
+    expect('empty' in buildTest('chapter', 'b4', p, T0, 3)).toBe(true);
+  });
+
+  it('Dilbilgisi-Test braucht bearbeitete Grammatik-Lektionen', () => {
+    expect('empty' in buildTest('grammar', undefined, p, T0, 3)).toBe(true);
+    const upTo = readyLessons.slice(0, (readyIndex.get('b-ich-bin') ?? 0) + 1).map((l) => l.id);
+    const r = buildTest('grammar', undefined, progressWithStudied(upTo), T0, 3, 10);
+    expect('ex' in r).toBe(true);
+  });
+
+  it('studiedLessons erkennt begonnene Lektionen erst nach Erreichen der Übungen', () => {
+    const lp: LessonProgress = { status: 'started', run: null, reachedPractice: false, timesCompleted: 0, updatedAt: T0 };
+    expect(studiedLessons({ lessons: { 'b-kelime': lp } }).length).toBe(0);
+    expect(studiedLessons({ lessons: { 'b-kelime': { ...lp, reachedPractice: true } } }).length).toBe(1);
+  });
+});
+
+describe('Speicher (Store)', () => {
+  beforeEach(() => {
+    useProgress.getState().resetAll();
+  });
+
+  it('Lektion: falsche Antwort wird einmal wiederholt, Abschlusskontrolle wertet erste Versuche', () => {
+    const s = useProgress.getState;
+    const l = lessonById.get('b-kelime')!;
+    s().openLesson(l.id);
+    const run = s().lessons[l.id].run!;
+    const plan = buildLessonPlan(l, run.seed, run.finalAttempt);
+    const block = plan.steps[plan.firstBlock];
+    if (block.t !== 'block') throw new Error('kein Block');
+    s().goToStep(l.id, plan.firstBlock);
+    s().initBlock(l.id, plan.firstBlock, block.ex.map((e) => e.id));
+    expect(s().lessons[l.id].reachedPractice).toBe(true);
+    const first = block.ex[0];
+    s().answerLesson(l.id, first, false, 'practice');
+    let b = s().lessons[l.id].run!.block!;
+    expect(b.queue[b.queue.length - 1]).toBe(first.id); // hinten wieder eingereiht
+    s().answerLesson(l.id, first, false, 'practice');
+    b = s().lessons[l.id].run!.block!;
+    // Die Wiederholung wurde beantwortet (wieder falsch) – sie wird nicht ein drittes Mal eingereiht.
+    expect(b.queue.filter((x) => x === first.id).length).toBe(0);
+    expect(b.retried).toEqual([first.id]);
+    expect(s().mistakes.length).toBe(1);
+
+    // Abschlusskontrolle: 6 von 8 richtig → bestanden
+    const final = plan.steps[plan.finalStep];
+    if (final.t !== 'block') throw new Error('kein Block');
+    s().goToStep(l.id, plan.finalStep);
+    s().initBlock(l.id, plan.finalStep, final.ex.map((e) => e.id));
+    final.ex.forEach((e, i) => s().answerLesson(l.id, e, i >= 2, 'final'));
+    expect(s().lessons[l.id].run!.block!.queue.length).toBe(0); // in der Kontrolle keine Wiederholung
+    const res = s().finishFinal(l.id)!;
+    expect(res.total).toBe(final.ex.length);
+    expect(res.passed).toBe(res.correct / res.total >= PASS_RATIO);
+    expect(s().lessons[l.id].status).toBe(res.passed ? 'completed' : 'started');
+  });
+
+  it('Abschlusskontrolle nicht bestanden → Lektion bleibt offen, neuer Versuch möglich', () => {
+    const s = useProgress.getState;
+    const l = lessonById.get('b-tanidik')!;
+    s().openLesson(l.id);
+    const run = s().lessons[l.id].run!;
+    const plan = buildLessonPlan(l, run.seed, run.finalAttempt);
+    const final = plan.steps[plan.finalStep];
+    if (final.t !== 'block') throw new Error('kein Block');
+    s().goToStep(l.id, plan.finalStep);
+    s().initBlock(l.id, plan.finalStep, final.ex.map((e) => e.id));
+    final.ex.forEach((e) => s().answerLesson(l.id, e, false, 'final'));
+    const res = s().finishFinal(l.id)!;
+    expect(res.passed).toBe(false);
+    expect(s().lessons[l.id].status).toBe('started');
+    s().retryFinal(l.id, plan.finalStep);
+    expect(s().lessons[l.id].run!.finalAttempt).toBe(1);
+    expect(s().lessons[l.id].run!.block).toBeNull();
+  });
+
+  it('Test-Sitzung ergibt ein Ergebnis mit Auswertung je Lektion', () => {
+    const s = useProgress.getState;
+    const p = progressWithStudied(readyLessons.slice(0, 3).map((l) => l.id));
+    const built = buildTest('all', undefined, p, T0, 5, 10);
+    if (!('ex' in built)) throw new Error('leer');
+    s().startSession({ id: 'x', kind: 'test', mode: 'all', title: built.title, ex: built.ex, queue: built.ex.map((_, i) => i), retried: [], answers: [], startedAt: T0 });
+    built.ex.forEach((_, i) => s().answerSession(i % 2 === 0));
+    expect(s().session!.queue.length).toBe(0); // im Test keine Wiederholung
+    const id = s().finishSession()!;
+    const r = s().tests.find((t) => t.id === id)!;
+    expect(r.total).toBe(10);
+    expect(r.correct).toBe(5);
+    expect(Object.values(r.byLesson).reduce((n, v) => n + v.t, 0)).toBe(10);
+    expect(s().session).toBeNull();
+  });
+});
+
+describe('Sicherung (Export/Import)', () => {
+  it('Export und Import ergeben denselben Lernstand', () => {
+    const d = defaultData(T0);
+    d.lessons['b-kelime'] = { status: 'completed', run: null, reachedPractice: true, timesCompleted: 1, bestScore: 88, updatedAt: T0 };
+    d.items['w:hallo'] = recordResult(undefined, true, T0);
+    const text = makeBackup(d);
+    const r = parseBackup(text);
+    expect(r.ok).toBe(true);
+    if (r.ok) {
+      expect(r.data.lessons['b-kelime'].bestScore).toBe(88);
+      expect(r.data.items['w:hallo'].box).toBe(1);
+    }
+  });
+
+  it('lehnt fremde oder kaputte Dateien mit türkischer Meldung ab', () => {
+    const a = parseBackup('kein json');
+    expect(a.ok).toBe(false);
+    const b = parseBackup(JSON.stringify({ app: 'etwas-anderes', data: {} }));
+    expect(b.ok).toBe(false);
+    if (!b.ok) expect(b.error).toMatch(/yedeği değil/);
+  });
+});

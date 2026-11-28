@@ -1,24 +1,13 @@
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { A1_CH1 } from './ch1';
+import { A1_CH2 } from './ch2';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 2 ve sonrası: plan (hazırlanıyor).
-const A1_CH2 = ch('a1-2', 'Kişiler ve fiiller', 'Bütün kişi zamirleri, sein ve haben, fiillerin kişiye göre değişmesi (şimdiki zaman).', [
-  ['a1-2-1', 'Kişi zamirleri ve sein', [
-    P('a1-zamirler', 'Bütün kişiler: ich, du, er, sie, es, wir, ihr, sie, Sie', 'Bütün kişi zamirlerini ve `sein` fiilinin bütün hallerini öğreneceksin.', ['der → er, die → sie, das → es', 'bin, bist, ist, sind, seid, sind']),
-  ]],
-  ['a1-2-2', 'Fiiller kişiye göre değişir', [
-    P('a1-fiil-ich-du', 'Ich arbeite – du arbeitest', 'Fiilin `ich` ve `du` ile nasıl değiştiğini öğreneceksin.', ['ich → -e, du → -st']),
-    P('a1-fiil-er', 'er, sie, es: Er arbeitet.', '`er`, `sie`, `es` ile fiilin sonunu öğreneceksin.', ['er/sie/es → -t']),
-    P('a1-fiil-wir', 'wir, ihr, sie: Wir arbeiten.', 'Çoğul kişilerle fiili öğreneceksin.', ['wir → -en, ihr → -t, sie/Sie → -en']),
-    P('a1-haben', 'haben – sahip olmak', '“Benim … var” demeyi öğreneceksin.', ['ich habe, du hast, er hat …']),
-  ]],
-]);
-
+// Bölüm 3 ve sonrası: plan (hazırlanıyor).
 const A1_CH3 = ch('a1-3', 'Sorular ve olumsuzluk', 'Soru sormak ve “hayır / değil” demek.', [
   ['a1-3-1', 'Sorular', [
     P('a1-w-fragen', 'Soru kelimeleri: wer, was, wo, wie, wann', 'Soru kelimeleriyle soru sormayı öğreneceksin.', ['Soru kelimesi + fiil + kişi: `Wo wohnst du?`']),

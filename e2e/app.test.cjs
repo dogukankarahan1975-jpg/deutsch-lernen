@@ -1,0 +1,278 @@
+// Browser-Tests (Playwright/Chromium, iPhone-13-Emulation).
+// Start: npm run test:e2e  (baut die E2E-Variante und startet einen lokalen Server)
+const { test, before, after, describe } = require('node:test');
+const assert = require('node:assert/strict');
+const { spawn } = require('node:child_process');
+const path = require('node:path');
+const { launch, go, answer, playLesson, BASE } = require('./helpers.cjs');
+
+let server;
+let ctx;
+
+async function waitForServer(url, ms = 20000) {
+  const start = Date.now();
+  while (Date.now() - start < ms) {
+    try {
+      const r = await fetch(url);
+      if (r.ok) return;
+    } catch {
+      /* noch nicht bereit */
+    }
+    await new Promise((r) => setTimeout(r, 250));
+  }
+  throw new Error('Server nicht erreichbar: ' + url);
+}
+
+before(async () => {
+  if (!process.env.E2E_URL) {
+    const root = path.join(__dirname, '..');
+    server = spawn(process.execPath, [path.join(root, 'node_modules/vite/bin/vite.js'), 'preview', '--outDir', 'dist-e2e', '--port', '4174', '--strictPort'], {
+      cwd: root,
+      stdio: 'ignore',
+    });
+    await waitForServer(BASE);
+  }
+  ctx = await launch();
+});
+
+after(async () => {
+  await ctx?.browser.close();
+  server?.kill();
+});
+
+async function noHorizontalScroll(page) {
+  const { sw, iw } = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
+  assert.ok(sw <= iw + 1, `horizontaler Scroll: ${sw} > ${iw}`);
+}
+
+describe('Almanca Öğreniyorum – Browser-Tests', () => {
+  test('Startseite: Türkçe, Hauptmenü, keine Fehler', async () => {
+    const { page, errors } = ctx;
+    await go(page, '/');
+    assert.equal(await page.getAttribute('html', 'lang'), 'tr');
+    await page.waitForSelector('[data-testid=continue-card]');
+    assert.match(await page.textContent('[data-testid=continue-card]'), /Merhaba! Almanca öğrenmeye devam edelim\./);
+    assert.match(await page.textContent('[data-testid=continue-btn]'), /İlk derse başla/);
+    for (const id of ['menu-course', 'menu-review', 'menu-test', 'menu-learned']) assert.equal(await page.locator(`[data-testid=${id}]`).count(), 1);
+    await noHorizontalScroll(page);
+    assert.deepEqual(errors, []);
+  });
+
+  test('Navigation: Menüs, Zurück und Ana sayfa führen nie ins Leere', async () => {
+    const { page } = ctx;
+    await go(page, '/');
+    await page.click('[data-testid=menu-course]');
+    await page.waitForSelector('[data-testid=level-basla]');
+    await noHorizontalScroll(page);
+    await page.click('[data-testid=level-basla]');
+    await page.waitForSelector('[data-testid=chapter-b1]');
+    await page.click('[data-testid=chapter-b1]');
+    await page.waitForSelector('[data-testid=lesson-b-kelime]');
+    await noHorizontalScroll(page);
+    await page.click('[data-testid=lesson-b-kelime]');
+    await page.waitForSelector('[data-testid=intro]');
+    await page.click('[data-testid=nav-back]');
+    await page.waitForSelector('[data-testid=lesson-b-kelime]');
+    await page.click('[data-testid=nav-home]');
+    await page.waitForSelector('[data-testid=continue-card]');
+    // Alle Hauptbereiche und ihr Zurück-Knopf
+    for (const [menu, marker] of [
+      ['menu-review', 'h1:has-text("Tekrar et")'],
+      ['menu-test', 'h1:has-text("Test yap")'],
+      ['menu-learned', 'h1:has-text("Öğrendiklerim")'],
+      ['home-settings', 'h1:has-text("Ayarlar")'],
+      ['home-help', 'h1:has-text("Yardım")'],
+    ]) {
+      await go(page, '/');
+      await page.click(`[data-testid=${menu}]`);
+      await page.waitForSelector(marker);
+      await noHorizontalScroll(page);
+      await page.click('[data-testid=nav-back]');
+      await page.waitForSelector('[data-testid=continue-card]');
+    }
+    // Geplante Lektion und unbekannte Adresse
+    await go(page, '/ders/a2-perfekt-haben');
+    await page.waitForSelector('text=Bu ders hazırlanıyor');
+    await go(page, '/bu-sayfa-yok');
+    await page.waitForSelector('text=Bu sayfa bulunamadı');
+    await page.click('text=Ana sayfaya dön');
+    await page.waitForSelector('[data-testid=continue-card]');
+  });
+
+  test('Lektion 1 vollständig: Übungen, Fehler, Wiederholung, Abschluss, Zusammenfassung', async () => {
+    const { page, errors } = ctx;
+    await go(page, '/');
+    await page.click('[data-testid=continue-btn]');
+    await page.waitForSelector('[data-testid=intro]');
+    const r = await playLesson(page, { wrongEvery: 6 });
+    assert.ok(r.done);
+    assert.ok(r.answered >= 15, `nur ${r.answered} Übungen`);
+    assert.ok(r.wrong > 0);
+    assert.ok(Object.keys(r.kinds).length >= 3, 'zu wenige Übungsarten: ' + JSON.stringify(r.kinds));
+    assert.match(await page.textContent('[data-testid=summary]'), /Ders tamamlandı!/);
+    assert.match(await page.textContent('[data-testid=summary]'), /Zorlandığın yerler/);
+    // Status im Kapitel
+    await go(page, '/bolum/b1');
+    assert.equal(await page.getAttribute('[data-testid=lesson-b-kelime]', 'data-state'), 'completed');
+    // Startseite zeigt die nächste Lektion
+    await go(page, '/');
+    assert.match(await page.textContent('[data-testid=continue-title]'), /Tanıdık kelimeler/);
+    assert.match(await page.textContent('[data-testid=continue-btn]'), /Dersime devam et/);
+    assert.equal(await page.locator('[data-testid=today]').count(), 1);
+    assert.deepEqual(errors, []);
+  });
+
+  test('Fortschritt bleibt nach dem Neuladen erhalten (Fortsetzen an derselben Stelle)', async () => {
+    const { page } = ctx;
+    await go(page, '/');
+    await page.click('[data-testid=continue-btn]');
+    await page.waitForSelector('[data-testid=lesson]');
+    // bis zur ersten Übung und zwei Antworten
+    for (let i = 0; i < 30 && !(await page.locator('[data-testid=exercise]').count()); i++) await page.click('[data-testid=step-next]');
+    await answer(page, true);
+    await answer(page, true);
+    const step = await page.getAttribute('[data-testid=lesson]', 'data-step');
+    const progress = await page.textContent('[data-testid=block-progress]');
+    await page.reload();
+    await page.waitForSelector('[data-testid=lesson]');
+    assert.equal(await page.getAttribute('[data-testid=lesson]', 'data-step'), step);
+    assert.equal(await page.textContent('[data-testid=block-progress]'), progress);
+    // Über die Startseite fortsetzen
+    await go(page, '/');
+    assert.match(await page.textContent('[data-testid=continue-card]'), /Kaldığın ders/);
+    await page.click('[data-testid=continue-btn]');
+    await page.waitForSelector('[data-testid=lesson]');
+    assert.equal(await page.getAttribute('[data-testid=lesson]', 'data-step'), step);
+  });
+
+  test('Abschlusskontrolle nicht bestanden → neuer Versuch möglich, Lektion nicht abgeschlossen', async () => {
+    const { page } = ctx;
+    await go(page, '/ders/b-tanidik');
+    await page.waitForSelector('[data-testid=lesson]');
+    const r = await playLesson(page, { failFinal: true });
+    assert.ok(r.failed, 'Kontrolle hätte nicht bestanden werden dürfen');
+    assert.match(await page.textContent('[data-testid=final-failed]'), /Henüz tamam değil/);
+    await go(page, '/bolum/b1');
+    assert.equal(await page.getAttribute('[data-testid=lesson-b-tanidik]', 'data-state'), 'started');
+    await go(page, '/ders/b-tanidik');
+    await page.click('[data-testid=final-retry]');
+    const r2 = await playLesson(page, {});
+    assert.ok(r2.done);
+    await go(page, '/bolum/b1');
+    assert.equal(await page.getAttribute('[data-testid=lesson-b-tanidik]', 'data-state'), 'completed');
+  });
+
+  test('Tekrar et: Tageswiederholung bis zum Ende', async () => {
+    const { page } = ctx;
+    await go(page, '/tekrar');
+    await page.click('[data-testid=review-due]');
+    await page.waitForSelector('[data-testid=session-review]');
+    for (let i = 0; i < 40 && !(await page.locator('[data-testid=review-done]').count()); i++) {
+      await answer(page, i % 4 !== 0);
+    }
+    await page.waitForSelector('[data-testid=review-done]');
+    assert.match(await page.textContent('[data-testid=review-done]'), /Tekrar bitti!/);
+    await page.click('[data-testid=review-finish]');
+    await page.waitForSelector('h1:has-text("Tekrar et")');
+    // Bereichs-Auswahl (Kapitel)
+    await page.click('[data-testid=review-pick-chapter]');
+    await page.click('[data-testid=pick-chapter-b1]');
+    await page.waitForSelector('[data-testid=session-review]');
+    await page.click('[data-testid=session-end]');
+    await page.click('[data-testid=dialog-confirm]');
+    await page.waitForSelector('h1:has-text("Tekrar et")');
+  });
+
+  test('Test yap: Genel test, Ergebnis, Vergleich und Wiederholung', async () => {
+    const { page } = ctx;
+    await go(page, '/test');
+    await page.click('[data-testid=size-10]');
+    await page.click('[data-testid=test-all]');
+    await page.waitForSelector('[data-testid=session-test]');
+    for (let i = 0; i < 10; i++) await answer(page, i % 3 !== 0);
+    await page.waitForSelector('[data-testid=test-result]');
+    const pct = await page.textContent('[data-testid=result-percent]');
+    assert.match(pct, /%\d+/);
+    // zweiter Test → Vergleich mit dem vorherigen
+    await page.click('[data-testid=result-again]');
+    await page.waitForSelector('[data-testid=session-test]');
+    for (let i = 0; i < 10; i++) await answer(page, true);
+    await page.waitForSelector('[data-testid=test-result]');
+    assert.equal(await page.locator('[data-testid=result-compare]').count(), 1);
+    await go(page, '/test');
+    assert.ok((await page.locator('[data-testid=recent-test]').count()) >= 2);
+    // Test vorzeitig beenden
+    await page.click('[data-testid=test-vocab]');
+    await page.waitForSelector('[data-testid=session-test]');
+    await answer(page, true);
+    await page.click('[data-testid=session-end]');
+    await page.click('[data-testid=dialog-confirm]');
+    await page.waitForSelector('[data-testid=test-result]');
+  });
+
+  test('Öğrendiklerim und Kelime listem zeigen den Lernstand', async () => {
+    const { page } = ctx;
+    await go(page, '/ogrendiklerim');
+    await page.waitForSelector('[data-testid=learned-words]');
+    assert.match(await page.textContent('[data-testid=learned-lessons]'), /Tamamlanan dersler/);
+    await page.click('[data-testid=learned-wordlist]');
+    await page.waitForSelector('[data-testid=word-list]');
+    assert.ok((await page.locator('[data-testid=word-list] > div').count()) >= 10);
+    await page.fill('[data-testid=word-search]', 'taksi');
+    assert.equal(await page.locator('[data-testid=word-list] > div').count(), 1);
+  });
+
+  test('Ayarlar: Schriftgröße, Okunuş, Sicherung und Wiederherstellung', async () => {
+    const { page } = ctx;
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=font-xlarge]');
+    assert.equal(await page.getAttribute('html', 'data-font'), 'xlarge');
+    await noHorizontalScroll(page);
+    await page.click('[data-testid=font-normal]');
+    // Okunuş ausschalten → auf Wortliste nicht mehr sichtbar
+    await page.click('[data-testid=toggle-okunus]');
+    await go(page, '/ogrendiklerim/kelimeler');
+    assert.equal(await page.locator('text=okunuşu').count(), 0);
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=toggle-okunus]');
+    // Sicherung als Text, alles löschen, wiederherstellen
+    await page.click('[data-testid=backup-show-code]');
+    const code = await page.inputValue('[data-testid=backup-code]');
+    assert.ok(code.includes('almanca-ogreniyorum'));
+    await page.click('[data-testid=reset-open]');
+    await page.click('[data-testid=dialog-confirm]');
+    await go(page, '/bolum/b1');
+    assert.equal(await page.getAttribute('[data-testid=lesson-b-kelime]', 'data-state'), 'new');
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=backup-paste-open]');
+    await page.fill('[data-testid=backup-paste]', code);
+    await page.click('[data-testid=backup-paste-apply]');
+    await page.click('[data-testid=dialog-confirm]');
+    await go(page, '/bolum/b1');
+    assert.equal(await page.getAttribute('[data-testid=lesson-b-kelime]', 'data-state'), 'completed');
+    // Fehlerhafte Sicherung
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=backup-paste-open]');
+    await page.fill('[data-testid=backup-paste]', '{"app":"x"}');
+    await page.click('[data-testid=backup-paste-apply]');
+    await page.waitForSelector('[data-testid=backup-error]');
+  });
+
+  test('Offline: nach dem ersten Laden funktioniert die App ohne Internet', async () => {
+    const { page, context } = ctx;
+    await go(page, '/');
+    await page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller !== null, null, { timeout: 15000 }).catch(async () => {
+      await page.reload();
+      await page.waitForFunction(() => navigator.serviceWorker.controller !== null, null, { timeout: 15000 });
+    });
+    await context.setOffline(true);
+    try {
+      await page.reload();
+      await page.waitForSelector('[data-testid=continue-card]', { timeout: 10000 });
+      await page.click('[data-testid=menu-course]');
+      await page.waitForSelector('[data-testid=level-basla]');
+    } finally {
+      await context.setOffline(false);
+    }
+  });
+});

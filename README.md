@@ -1,107 +1,163 @@
-# 🇩🇪 Deutsch lernen – Almanca öğren
+# Almanca Öğreniyorum – Persönliche Deutschlern-App
 
-Kostenlose Lern-App für Deutsch als Zweitsprache – gemacht für eine erwachsene Lernerin mit Türkisch als Muttersprache, die schon lange in Deutschland lebt und im Alltag Deutsch spricht, aber Grammatik, Lesen und Schreiben gezielt verbessern möchte.
+Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut null an** Schritt für Schritt durch die deutsche Sprache führt – zuerst ein Vor-A1-Kurs, dann A1, später A2, B1 und eine B2-Orientierung.
 
-**Ziel:** selbstständig zum Arzt, zur Bank, Briefe und Rechnungen verstehen, Formulare ausfüllen, Nachrichten schreiben – und an einer Supermarktkasse arbeiten.
+- **Oberfläche komplett auf Türkisch**, Deutsch ist nur die Lernsprache.
+- **Keine Sprachfunktionen:** kein Mikrofon, keine Audio-Aufgaben, keine Aussprachetests. Gelernt wird durch Lesen, Sehen, Auswählen, Zuordnen und Bauen.
+- **Kein Konto, kein Server, keine KI-Dienste, keine Kosten.** Alle Inhalte sind lokal in der App, der Lernstand bleibt auf dem Gerät.
+- Funktioniert **offline** und lässt sich auf dem iPhone wie eine App installieren.
 
-> Türkçe: Ücretsiz Almanca öğrenme uygulaması. Reklam yok, hesap yok. Bilgiler telefonda kalır.
+> 🇹🇷 **Kısaca:** Türkçe açıklamalarla sıfırdan Almanca öğrenme uygulaması. Reklam yok, hesap yok, ses yok. İlerleme telefonda kalır.
 
-**App öffnen:** <https://dogukankarahan1975-jpg.github.io/deutsch-lernen/>
+**App öffnen (nach der Veröffentlichung):** <https://dogukankarahan1975-jpg.github.io/deutsch-lernen/>
 
 ---
 
 ## Was die App kann
 
-- **Einstufung** in 7 Bereichen (Sprechen, Hören, Wörter, Lesen, Sätze bauen, Alltag, Schreiben) – getrennt bewertet, mit Kompetenzprofil
-- **Persönlicher Lernplan**: „Heute für dich“ mit Begründung („Warum?“)
-- **18 Lerneinheiten** mit je 10 Schritten – Grammatik über Alltagssituationen, ohne Fachwörter
-- **Jedes Wort antippbar** (Türkisch, einfache Erklärung, Beispiel, der/die/das, Mehrzahl, Verbformen)
-- **Satzanalyse** 🧩: „Wer? Was macht er/sie? Wann? Wohin?“
-- **Sprechen** mit der App (Mikrofon oder Tastatur) in 11 Rollenspielen – Arzt, Bank, Bäckerei, Nachbarin, Kasse
-- **Türkische Hilfe** jederzeit: „Türkçe anlat“, „Anlamadım“, „Daha yavaş“, „Tekrar“
-- **Fehlerkorrektur** in drei Stufen (🟢 später, 🟠 kurz erklärt, 🔴 Missverständnis klären)
-- **Wiederholen** zur richtigen Zeit – mit Erklärung, warum heute
-- **Lesen** (10 Alltagstexte) und **Schreiben** (vom Wort bis zur E-Mail)
-- **Fortschritt** ehrlich gemessen: mit Hilfe · nach Tipp · selbstständig · später wieder selbstständig
-- Funktioniert **offline**, **Sicherung** und **Wiederherstellung** per Datei
+| Bereich | Funktion |
+|---|---|
+| **Ana sayfa** | „Dersime devam et“ setzt genau an der letzten Stelle fort, Tagesstatistik, Hauptmenü |
+| **Derslerim** | Stufen → Kapitel → Unterkapitel → Lektionen, Fortschritt je Ebene, keine dauerhaften Sperren |
+| **Lektion** | 7 Abschnitte: Giriş, Yeni kelimeler, Açıklama, Alıştırmalar (Blöcke à 5), Tekrar, Son kontrol, Özet |
+| **Übungsarten** | Auswahl, Wort ↔ Bedeutung, Bild ↔ Wort, Lückentext, Satzbausteine ordnen, Fehler antippen, Satz korrigieren, Sätze vergleichen, Bedeutung eines Satzes, Situationen, Dialoge, Lesetexte, Richtig/Falsch, Buchstaben legen, Tippen (mit ä/ö/ü/ß-Tasten) |
+| **Tekrar et** | Tageswiederholung, nur Fehler, nur Wörter, nur Grammatik, zufällig, je Kapitel/Unterkapitel/Stufe |
+| **Test yap** | 8 Testarten (Genel, Bölüm, Konu, Seviye, Kelime, Dilbilgisi, Hatalarımdan, Karışık), 10/15/20 Fragen, Auswertung je Thema, Vergleich mit dem letzten Test |
+| **Öğrendiklerim** | Status aller Wörter und Themen, „Tekrar etmen gerekenler“, Wortliste mit Suche, Aktivität der letzten 7 Tage |
+| **Ayarlar** | Schriftgröße (3 Stufen), Lesehilfe „okunuş“ an/aus, Sicherung als Datei oder Text, Wiederherstellung, Zurücksetzen |
 
-Was die App **nicht** ist: Sie benutzt **keine KI-Sprachmodelle** (das würde Geld kosten oder Daten an Dritte schicken). Der „Lehrer“ ist regelbasiert und arbeitet mit vorbereiteten, geprüften Inhalten. Er erkennt typische Fehler – aber nicht alle. Details: [TECHNICAL_ARCHITECTURE.md](TECHNICAL_ARCHITECTURE.md).
+### Lernsystem
+- **Wiederholungssystem (Leitner):** Status *Yeni → Öğreniliyor → Tekrar edilmeli → Öğrenildi → Pekiştirildi*. Ein Inhalt gilt erst nach richtigen Antworten an **mindestens drei verschiedenen Tagen** als „Öğrenildi“, nach einer langen Pause als „Pekiştirildi“. Mehrere richtige Antworten am selben Tag zählen nur einmal.
+- **Fehler** werden in der Lektion einmal wiederholt, landen in „Hatalarım“ und kommen in Wiederholungen bevorzugt dran.
+- **Abschlusskontrolle:** 8 Fragen, ab 75 % gilt die Lektion als abgeschlossen. Sonst: neuer Versuch mit anderen Fragen, Erklärung erneut lesen oder Übungen wiederholen.
+- **Tests und Wiederholungen** verwenden **nur Inhalte aus bereits bearbeiteten Lektionen**, auch die falschen Antwortoptionen.
+- **Okunuş:** ungefähre Aussprache in türkischen Buchstaben als reine Lesehilfe (z. B. *Wasser [vasır]*), abschaltbar.
+
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
+
+### Stand der Inhalte (ehrlich)
+
+| Stufe | Stand |
+|---|---|
+| **Başlangıç (Vor-A1)** | ✅ 25 fertige Lektionen in 4 Kapiteln: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze |
+| **A1** | 🟡 Kapitel 1 „Tanışma“ fertig (5 Lektionen); Kapitel 2–12 sind gegliedert und als „Hazırlanıyor“ markiert |
+| **A2, B1, B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
+
+Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
 
 ---
 
-## 📱 Auf dem Handy installieren
+## 📱 Auf dem iPhone installieren
 
-### iPhone (Safari)
-1. Den Link oben in **Safari** öffnen (nicht in Chrome oder WhatsApp).
-2. Unten auf das **Teilen-Symbol** tippen (Viereck mit Pfeil nach oben).
-3. Nach unten scrollen → **„Zum Home-Bildschirm“** tippen.
-4. Oben rechts **„Hinzufügen“** tippen.
-5. Die App „Deutsch“ liegt jetzt auf dem Home-Bildschirm.
-
-Wichtig beim iPhone: Nur so bleiben die Lerndaten dauerhaft gespeichert. Falls das Mikrofon in der installierten App nicht geht: Link in Safari öffnen oder die Tastatur (mit 🎤-Diktat) benutzen.
-
-### Android (Chrome)
-1. Den Link in **Chrome** öffnen.
-2. Oben rechts auf **⋮** (drei Punkte) tippen.
-3. **„App installieren“** oder **„Zum Startbildschirm hinzufügen“** tippen.
-4. **„Installieren“** bestätigen.
+1. Den Link oben in **Safari** öffnen (nicht in Chrome oder in WhatsApp).
+2. Unten auf **Teilen** tippen (Quadrat mit Pfeil nach oben).
+3. **„Zum Home-Bildschirm“** wählen und **„Hinzufügen“** tippen.
+4. Die App heißt auf dem Home-Bildschirm **„Almanca“**. Immer von dort öffnen.
 
 ### 🇹🇷 Telefona kurulum (anne için)
-**iPhone:** Linki **Safari**'de aç → alttaki **paylaş** düğmesine bas (yukarı oklu kare) → **„Ana Ekrana Ekle“** → **„Ekle“**.
-**Android:** Linki **Chrome**'da aç → sağ üstteki **⋮** → **„Uygulamayı yükle“** veya **„Ana ekrana ekle“** → **„Yükle“**.
-Sonra uygulamayı ana ekrandaki **„Deutsch“** simgesinden aç.
+1. Linki **Safari**’de aç.
+2. Alttaki **Paylaş** düğmesine dokun (yukarı oklu kare).
+3. **„Ana Ekrana Ekle“** → **„Ekle“**.
+4. Uygulamayı her zaman ana ekrandaki **„Almanca“** simgesinden aç.
+5. Ara sıra **Ayarlar → “Yedek al”** ile ilerlemeni kaydet (örneğin kendine WhatsApp’tan gönder).
+
+Hinweis: iOS kann Website-Daten von Safari-Tabs nach längerer Nichtnutzung löschen. Als Home-Bildschirm-App ist der Lernstand deutlich sicherer. Trotzdem gelegentlich eine Sicherung anlegen (Ayarlar → Yedek al).
 
 ---
 
-## 🛠️ Veröffentlichen mit GitHub Pages (einmalig)
+## 🚀 Veröffentlichen mit GitHub Pages
 
-1. Auf GitHub das Repository **deutsch-lernen** öffnen.
-2. **Settings** (Zahnrad) → links **Pages**.
-3. Bei **Source**: „Deploy from a branch“.
-4. Bei **Branch**: `main` und Ordner `/ (root)` wählen → **Save**.
-5. Nach 1–2 Minuten ist die App unter <https://dogukankarahan1975-jpg.github.io/deutsch-lernen/> erreichbar.
+Die App wird mit **GitHub Actions** gebaut und veröffentlicht (`.github/workflows/deploy.yml`).
 
-Das Repository muss **öffentlich** sein, damit GitHub Pages kostenlos ist. Öffentlich ist nur der Code – die Lerndaten bleiben auf dem Handy.
+**Einmalige Einstellung im Repository:**
+1. Auf GitHub: **Settings → Pages**.
+2. Bei **Build and deployment → Source** die Option **„GitHub Actions“** wählen (nicht mehr „Deploy from a branch“).
+3. Die Änderungen in den Branch **`main`** übernehmen (z. B. Pull Request des Entwicklungs-Branches mergen).
+4. Unter **Actions** läuft „Veröffentlichen (GitHub Pages)“: zuerst die Tests, dann Build, dann Veröffentlichung. Nach 1–2 Minuten ist die App unter `https://<benutzer>.github.io/<repository>/` erreichbar.
 
-## ✏️ Änderungen und Updates
+Jeder weitere Push auf `main` veröffentlicht automatisch eine neue Version. Die installierte App lädt Updates im Hintergrund; der Lernstand bleibt erhalten.
 
-- Inhalte liegen in `content/` (JSON). Neue Wörter: `content/dictionary.json`; Einheiten: `content/units.json`; Gespräche: `content/dialogues.json`; Lesetexte: `content/texts.json`; Schreibaufgaben: `content/writing.json`; Einstufung: `content/placement.json`.
-- **Nach jeder Änderung** in `sw.js` die Zeile `const VERSION = '1.0.0'` erhöhen (z. B. `1.0.1`). Dann zeigt die App auf dem Handy „Neue Version – Neu laden“.
-- Neue Dateien zusätzlich in die Liste `ASSETS` in `sw.js` eintragen (ein Test prüft das).
+- Der Pfad wird im Workflow automatisch aus dem Repository-Namen gesetzt (`BASE_PATH`). Für eine eigene Domain `BASE_PATH=/` verwenden.
+- Es werden **Hash-Routen** verwendet (`…/#/dersler`). Dadurch gibt es auf GitHub Pages keine kaputten Routen beim Neuladen oder bei Direktlinks.
+- Auf allen anderen Branches und in Pull Requests prüft `.github/workflows/ci.yml` Typen, Tests und Build.
 
-### Aufbau einer Einheit (Kurzform)
-```jsonc
-{ "id": "arzt", "kind": "alltag", "level": 2, "icon": "🩺",
-  "title": "…", "titleTr": "…", "goal": "…", "goalTr": "…", "why": "…", "whyTr": "…",
-  "prereq": ["verb-platz-2"], "focus": ["hoeflichkeit"],
-  "words": ["arzt", "termin"],              // IDs aus dictionary.json
-  "explain": [{ "pic": "📞", "de": [{ "de": "Satz", "tr": "Çeviri", "parts": [["Ich","wer"],["gehe","verb"]] }], "text": "…", "textTr": "…", "compare": "DE↔TR" }],
-  "explainAlt": [ … ], "examples": [ … ],
-  "exercises": [{ "type": "choice", "q": "Ich ___ …", "opts": ["…"], "a": 0, "hint": "…", "hintTr": "…" }],
-  "apply": { "type": "free", "mode": "speak", "prompt": "…", "need": [{ "label": "Termin", "any": ["termin"] }], "model": "…" },
-  "final": [ …, { "type": "free", "transfer": true, … } ],
-  "patterns": [{ "id": "p-arzt-1", "q": "Ich habe ___ gestern Fieber.", "a": "seit", "opts": ["seit","um"] }] }
-```
-Übungstypen: `choice`, `listen`, `order`, `type`, `dictation`, `match`, `speak`, `free`.
+---
 
-## 🧪 Tests
+## 🛠️ Entwicklung
+
+Voraussetzung: Node.js 22.
 
 ```bash
-node --test tests/unit.test.mjs        # 61 Unit-Tests (keine Pakete nötig)
-python3 -m http.server 8765 &          # lokaler Server
-python3 tests/e2e.py                   # 45 Browser-Tests (Playwright + Chrome)
+npm install          # Abhängigkeiten (legacy-peer-deps ist in .npmrc gesetzt)
+npm run dev          # Entwicklungsserver: http://localhost:5173/deutsch-lernen/
+npm test             # Unit-Tests + automatische Inhaltsprüfung (Vitest)
+npm run test:e2e     # Browser-Tests (Playwright/Chromium, iPhone-Viewport)
+npm run build        # Typprüfung + Produktions-Build nach dist/
+npm run preview      # Produktions-Build lokal ansehen
+npm run icons        # App-Icons neu erzeugen (public/icons)
 ```
-Ergebnisse: [TEST_REPORT.md](TEST_REPORT.md).
 
-## 📚 Dokumentation
+### Projektstruktur
 
-- [LEARNING_METHODOLOGY.md](LEARNING_METHODOLOGY.md) – Lernmethoden, Forschung, Grenzen
-- [CURRICULUM.md](CURRICULUM.md) – Lehrplan, Reihenfolge, Abdeckung
-- [TECHNICAL_ARCHITECTURE.md](TECHNICAL_ARCHITECTURE.md) – Technik, was offline/online/browserabhängig ist
-- [PRIVACY.md](PRIVACY.md) – Datenschutz
-- [TEST_REPORT.md](TEST_REPORT.md) – Testbericht
+```
+src/
+  content/            Lerninhalte (strikt getrennt von der Oberfläche)
+    types.ts          Datentypen: Stufe, Kapitel, Unterkapitel, Lektion, Wort, Übung …
+    helpers.ts        Kurze Schreibhilfen für Wörter und Übungen
+    levels/basla/     Başlangıç (Vor-A1), 4 Kapitel
+    levels/a1/        A1 (Kapitel 1 fertig, Rest gegliedert)
+    levels/planned.ts Gliederung A2, B1, B1+, B2
+    index.ts          Registry (Nachschlagen von Lektionen, Wörtern, Übungen)
+  engine/             Lernlogik ohne Oberfläche
+    lessonPlan.ts     Ablauf einer Lektion (deterministisch per Startwert)
+    generate.ts       Automatische Wortübungen mit sinnvollen Ablenkern
+    srs.ts            Wiederholungssystem und Status
+    sessions.ts       Wiederholungen und Tests aus bearbeiteten Inhalten
+  store/              Lernstand (zustand + localStorage), Export/Import
+  components/         Übungskomponenten
+  pages/              Seiten (Startseite, Kurs, Lektion, Tekrar, Test, …)
+  ui/                 Designsystem (Buttons, Karten, Dialoge, Icons)
+tests/                Unit-Tests und Inhaltsprüfung
+e2e/                  Browser-Tests
+docs/                 Lehrplan, Architektur, Testbericht
+```
+
+### Neue Lektion hinzufügen
+
+Eine Lektion ist ein Datenobjekt (siehe `src/content/levels/basla/ch1.ts`):
+
+```ts
+const beispiel = lesson({
+  id: 'a1-beispiel',
+  title: 'Türkischer Titel',
+  goal: 'Was lernt sie heute? (Türkisch)',
+  intro: ['Einführung auf Türkisch …'],
+  words: [noun('tisch', 'der', 'Tisch', 'masa', { ok: 'tiş' })],
+  skills: [{ id: 'beispiel', title: 'Türkischer Name der Fähigkeit', type: 'grammar' }],
+  explain: [{ title: '…', text: ['…'], examples: [{ de: 'Ich arbeit{e}.', tr: 'Çalışıyorum.' }], warn: 'Typischer Fehler …' }],
+  practice: ex(gap('Ich ___ heute.', ['arbeite', 'arbeitest'], 0, 'Bugün çalışıyorum.'), order('Ich bin müde.', 'Ben yorgunum.')),
+  review: ex(/* neue Beispiele */),
+  test: ex(/* Aufgaben für Abschlusskontrolle und Tests */),
+  summary: ['Was gelernt wurde …'],
+});
+```
+
+Danach `npm test` ausführen. Die **Inhaltsprüfung** (`tests/content.test.ts`) meldet u. a.:
+- deutsche Wörter in Aufgaben, die bis zu dieser Lektion **noch nicht eingeführt** wurden,
+- ungültige Aufgaben (falscher Lösungsindex, doppelte Optionen, Fehlerindex außerhalb des Satzes …),
+- doppelte IDs, fehlende Artikel, fehlendes Okunuş in Vor-A1,
+- deutsche statt türkischer Aufgabenstellungen,
+- Lektionen mit zu wenigen Übungen.
+
+---
+
+## Datenschutz
+
+Siehe [PRIVACY.md](PRIVACY.md). Kurz: keine Server, kein Tracking, keine Weitergabe. Alles bleibt auf dem Gerät.
+
+## Dokumentation
+
+- [docs/CURRICULUM.md](docs/CURRICULUM.md) – Lehrplan und didaktische Prinzipien
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) – Technik und Lernsystem
+- [docs/TEST_REPORT.md](docs/TEST_REPORT.md) – Testbericht
 - [CHANGELOG.md](CHANGELOG.md) – Änderungen
-
-## Kosten
-
-0 €. Keine Abos, keine kostenpflichtigen Dienste, keine API-Schlüssel. Alle Inhalte sind selbst erstellt.
