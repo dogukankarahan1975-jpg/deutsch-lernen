@@ -1,0 +1,62 @@
+# Testbericht
+
+**Datum:** 28.11.2026 · **Version:** 2.0.0
+**Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
+
+## Ergebnisse
+
+| Prüfung | Befehl | Ergebnis |
+|---|---|---|
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, Service Worker mit 16 vorab gespeicherten Dateien |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 251 / 251 |
+| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 10 / 10 |
+| Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
+| GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
+
+### Inhaltsprüfung (`tests/content.test.ts`)
+Für **jede** der 43 fertigen Lektionen:
+- vollständiger Aufbau (Titel, Ziel, Einführung, Fähigkeit, Erklärung, Zusammenfassung, Wiederholungs- und Testpool)
+- gültige Aufgaben (Lösungsindex, keine doppelten Optionen, Satzbausteine, Fehlerindex, Tipp-Antworten)
+- **nur bereits eingeführte deutsche Wörter** – in Wortbeispielen, Erklärungen, Aufgaben, Antwortoptionen, Lesetexten und Dialogen
+- türkische Aufgabenstellungen, Artikel bei Nomen, Okunuş in Vor-A1
+- Ablauf mit Startwerten 1, 42, 99999: mindestens 15 Übungen, Abschlusskontrolle mit ≥ 5 Aufgaben, keine doppelten Aufgaben im Block, Wortübungen nur mit bekannten Wörtern
+- Kursstruktur: 6 Stufen, alle Kapitel mit Unterkapiteln und Lektionen, eindeutige IDs
+
+Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lektion 1) wurde erkannt.
+
+### Lern-Engine (`tests/engine.test.ts`)
+- Wiederholungssystem: eine richtige Antwort ≠ gelernt; mehrere am selben Tag zählen einmal; „Öğrenildi“ erst nach 3 Tagen, „Pekiştirildi“ nach langen Abständen; Fehler senken den Kasten, Korrektur am selben Tag befördert nicht
+- Text-Hilfen: Wortzerlegung, Satzbausteine, nachsichtiger Vergleich getippter Antworten (Groß/Klein, ä→ae, ß→ss)
+- Generatoren: Ablenker ohne Synonyme/überschneidende Bedeutungen, nur aus bekannten Wörtern
+- Lektionsablauf: deterministisch je Startwert (Fortsetzen), richtige Reihenfolge der Abschnitte, 15–60 Übungen pro Lektion
+- Wiederholung/Test: **nur bearbeitete Lektionen** (auch Ablenker), leere Auswahl mit Meldung, Kapiteltest für unbearbeitetes Kapitel leer, Tests variieren zwischen Durchläufen
+- Speicher: Wiederholung falscher Antworten (genau einmal), Abschlusskontrolle wertet erste Versuche, nicht bestanden → neuer Versuch, Testauswertung je Lektion
+- Sicherung: Export/Import ergibt denselben Stand; fremde/kaputte Dateien werden mit türkischer Meldung abgelehnt
+
+### Browser-Tests (`e2e/app.test.cjs`, iPhone 13)
+1. Startseite: `lang="tr"`, Begrüßung, alle Hauptmenüs, kein horizontaler Scroll, keine Fehler
+2. Navigation: Derslerim → Stufe → Kapitel → Lektion → Zurück → Ana sayfa; alle Bereiche mit Zurück; geplante Lektion („Bu ders hazırlanıyor“); unbekannte Adresse mit Weg zurück
+3. Lektion 1 komplett mit absichtlichen Fehlern: mind. 15 Übungen, ≥ 3 Übungsarten, Zusammenfassung mit „Zorlandığın yerler“, Status „abgeschlossen“, Startseite zeigt nächste Lektion und Tagesstatistik
+4. Neuladen mitten in einer Lektion: gleiche Stelle, gleicher Fortschritt; Fortsetzen über „Dersime devam et“
+5. Abschlusskontrolle absichtlich nicht bestanden → „Henüz tamam değil“, Lektion bleibt offen → neuer Versuch → abgeschlossen
+6. Tekrar et: Tageswiederholung bis „Tekrar bitti!“, Kapitel-Wiederholung starten und beenden
+7. Test yap: Genel test (10 Fragen) → Ergebnis; zweiter Test → Vergleich mit dem vorherigen; Liste der Tests; vorzeitig beenden → Ergebnis
+8. Öğrendiklerim und Wortliste mit Suche
+9. Ayarlar: Schriftgröße (kein horizontaler Scroll bei „Çok büyük“), Okunuş aus/an, Sicherung als Text → alles löschen → wiederherstellen; fehlerhafte Sicherung wird abgelehnt
+10. Offline: nach dem ersten Laden ohne Netz neu laden und navigieren
+
+### Sichtprüfung
+Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabelle, allen Übungsarten, Rückmeldung (richtig/falsch), Blockende, Zusammenfassung, Kursübersicht, Kapitel, Einstellungen wurden geprüft.
+Korrigiert wurden dabei u. a.: abgeschnittener Titel in der Lektionsleiste, uneinheitliche Bild-Zuordnung bei Begrüßungen, Abstand eines Hinweiskastens.
+
+## Bei der Prüfung gefundene und behobene Fehler
+- Inhaltsprüfung fand erfundene Wortformen als falsche Antwortoptionen („habst“, „wartt“) → durch echte, aber falsche Formen ersetzt
+- Inhaltsprüfung fand Wörter, die noch nicht eingeführt waren (z. B. „viel“, „an der Kasse“, „den Doktor“, „Kinder“ vor der Einführung) → ersetzt
+- Alternative Satzstellungen bei Satzbausteinen waren mit den Bausteinen nicht baubar (Großschreibung) → entfernt
+- Falsche türkische Übersetzung („Vaktim yok / Vaktim var“ für *Ich habe Zeit*) → korrigiert
+- Testerwartung zur Wiederholung falscher Antworten präzisiert (eine Wiederholung, nicht zwei)
+
+## Nicht getestet / Einschränkungen
+- **Echtes Safari/WebKit auf dem iPhone** (in dieser Umgebung nur Chromium verfügbar). Empfehlung: nach der Veröffentlichung einmal auf dem iPhone durchklicken und „Zum Home-Bildschirm“ testen.
+- Die eigentliche Veröffentlichung auf GitHub Pages (erfordert die einmalige Einstellung „Source: GitHub Actions“ und einen Merge nach `main`).
+- Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).

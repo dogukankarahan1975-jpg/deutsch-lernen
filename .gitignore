@@ -1,4 +1,9 @@
-tests/results.json
+node_modules/
+dist/
+dist-e2e/
+coverage/
+e2e/screenshots/
+*.log
+.DS_Store
 __pycache__/
 *.pyc
-.DS_Store

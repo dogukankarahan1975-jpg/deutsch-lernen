@@ -1,0 +1,98 @@
+# Architektur
+
+## Überblick
+
+| Schicht | Ordner | Aufgabe |
+|---|---|---|
+| Inhalte | `src/content/` | Stufen, Kapitel, Unterkapitel, Lektionen, Wörter, Übungen – reine Daten, getrennt von der Oberfläche |
+| Lernlogik | `src/engine/` | Lektionsablauf, automatische Wortübungen, Wiederholungssystem, Wiederholungen und Tests, Auswertungen |
+| Lernstand | `src/store/` | Zustand (zustand) mit sofortiger Speicherung in `localStorage`, Export/Import |
+| Oberfläche | `src/pages/`, `src/components/`, `src/ui/` | Seiten, Übungskomponenten, Designsystem |
+| Routing | `src/router.ts` | Kleiner Hash-Router (`#/dersler/…`) |
+| PWA | `vite.config.ts` | Manifest, Service Worker (Workbox, Vorab-Cache aller Dateien) |
+
+Technik: React 19, TypeScript (strict), Vite 8, Tailwind CSS 4, zustand 5, vite-plugin-pwa (Workbox). Keine Laufzeit-Abhängigkeit von externen Diensten.
+
+## Inhalte als Daten
+
+`src/content/types.ts` beschreibt alle Inhalte. Eine Lektion (`LessonInput`) enthält:
+
+- `words`: neue Wörter (Deutsch, Artikel, Mehrzahl, Türkisch, Okunuş, Bild/Farbe, Beispiel, Hinweis, Formen, Kategorie, Synonymgruppe)
+- `skills`: die Fähigkeiten der Lektion (Typ `grammar`, `vocab`, `letters`, `reading`, `communication`)
+- `explain`: Erklärkarten (Text, Beispiele, TR↔DE-Paare, Buchstabenkarten, Tabellen, Tipp, typischer Fehler)
+- `practice`, `review`, `test`: geschriebene Aufgaben für Übung, Wiederholung und Abschlusskontrolle/Tests
+- `summary`, `reuse` (frühere Wörter, die wieder geübt werden), `known` (zusätzlich eingeführte Formen), `gen` (Optionen für automatische Übungen)
+
+Geplante Lektionen (`PlannedLesson`) haben nur Titel, Ziel und Stichpunkte. Sie werden angezeigt, aber nie als gelernt gezählt und nie in Tests verwendet.
+
+Schreibhilfen (`src/content/helpers.ts`): `noun`, `verb`, `adj`, `phrase` … für Wörter; `gap`, `meaning`, `translate`, `situation`, `compare`, `fix`, `pick`, `order`, `err`, `tf`, `match`, `spell`, `typeIn`, `read` für Aufgaben.
+
+### Übungsarten
+
+| Art (`kind`) | Darstellung |
+|---|---|
+| `choice` | Auswahl – Bedeutung, Übersetzung, Lückentext, Situation, Dialog, Lesetext, Sätze vergleichen, Satz korrigieren, Bild ↔ Wort |
+| `tf` | Richtig/Falsch (Bild oder türkische Bedeutung gegenüber deutschem Satz) |
+| `match` | Paare zuordnen (Wort ↔ Bedeutung, Wort ↔ Bild, Person ↔ Verbform) |
+| `order` | Satzbausteine ordnen |
+| `error` | Falsches Wort im Satz antippen, danach die Korrektur sehen |
+| `spell` | Wort aus Buchstaben legen |
+| `type` | Wort eintippen (mit ä/ö/ü/ß-Tasten; Groß-/Kleinschreibung und ae/oe/ue/ss werden nachsichtig mit Hinweis akzeptiert) |
+
+## Lektionsablauf (`engine/lessonPlan.ts`)
+
+`buildLessonPlan(lesson, seed, finalAttempt)` erzeugt die Schritte:
+Giriş → Wortkarten → Wortübersicht → (kurzer Wiedererkennungsblock) → Erklärungen → Übungsblöcke à 5 → Tekrar → Son kontrol → Özet.
+
+- Automatische Wortübungen (`engine/generate.ts`): Wort→Bedeutung, Bedeutung→Wort, Bild→Wort, Wort→Bild, Richtig/Falsch, Zuordnen, Buchstaben, Artikel.
+- **Ablenker** stammen nur aus Wörtern, die bis zu dieser Lektion eingeführt wurden. Bevorzugt aus derselben Kategorie. Ausgeschlossen sind Wörter derselben Synonymgruppe (z. B. *tschüss*/*Auf Wiedersehen*) und Wörter mit überschneidender Bedeutung (z. B. *danke*/*danke schön*).
+- Reihenfolge: vom Wiedererkennen (Stufe 1) zum Zuordnen/Übersetzen (Stufe 2) zum Bilden (Stufe 3).
+- **Deterministisch:** Der Ablauf hängt nur vom Startwert ab. Der Startwert wird gespeichert, deshalb geht eine unterbrochene Lektion genau an derselben Aufgabe weiter. „Dersi baştan başlat“ erzeugt einen neuen Startwert und damit neue Aufgaben.
+
+Im Block: Eine falsche Antwort wird einmal hinten wieder eingereiht. In der Abschlusskontrolle gibt es keine Wiederholung. Gewertet werden die ersten Versuche; ab 75 % ist die Lektion abgeschlossen.
+
+## Wiederholungssystem (`engine/srs.ts`)
+
+Jedes Wort (`w:<id>`) und jede Fähigkeit (`s:<id>`) hat Statistik und einen Leitner-Kasten 0–6 (Abstände 0, 1, 3, 7, 14, 30, 60 Tage).
+
+- Erste richtige Antwort: Kasten 1, fällig morgen.
+- Beförderung nur, wenn das Element fällig ist **und** heute noch nicht befördert wurde. Mehrere richtige Antworten am selben Tag zählen einmal.
+- Falsche Antwort: Kasten −2 (mindestens 1), sofort fällig. Die nächste richtige Antwort plant nur „morgen“, befördert aber nicht.
+- Status: **Yeni** (nie geübt), **Öğreniliyor** (Kasten 1–2), **Tekrar edilmeli** (fällig oder letzter Versuch falsch), **Öğrenildi** (Kasten ≥ 3, also an mindestens drei Tagen richtig), **Pekiştirildi** (Kasten ≥ 5, auch nach 1–2 Wochen Pause richtig).
+
+## Wiederholungen und Tests (`engine/sessions.ts`)
+
+Als „bearbeitet“ gilt eine Lektion, die abgeschlossen ist oder in der die Übungen erreicht wurden. Nur diese Lektionen liefern Aufgaben – auch die Ablenker kommen nur aus ihren Wörtern.
+
+- **Tekrar et:** `due` (fällige und unsichere Elemente zuerst), `mistakes` (offene Fehler + unsichere Elemente), `words`, `grammar`, `random`, `level`/`chapter`/`topic`/`lesson`. In Wiederholungen werden falsche Antworten einmal wiederholt.
+- **Test yap:** `all`, `level`, `chapter`, `topic`, `vocab`, `grammar`, `mistakes`, `random`. Gleichmäßige Verteilung auf die Lektionen (Round-Robin), etwa halb geschriebene Aufgaben (bevorzugt aus dem Testpool) und halb Wortaufgaben. Keine langen Folgen derselben Aufgabenart. Jeder Test wird neu zusammengestellt.
+- **Ergebnis:** richtig/falsch, Prozent, Auswertung je Lektion und Bereich (Kelimeler, Dilbilgisi, Harfler ve okuma, Okuma ve anlama, Günlük konuşma), Vergleich mit dem letzten Test derselben Art, Empfehlungen.
+
+## Lernstand (`store/`)
+
+`useProgress` (zustand + `persist`) speichert unter dem Schlüssel `almanca-ogreniyorum` in `localStorage`:
+Einstellungen, letzte Position, Stand je Lektion (inkl. laufendem Durchgang: Startwert, Schritt, Block-Warteschlange), Statistik je Wort/Fähigkeit, Fehlerliste (max. 150), Testergebnisse (max. 60), Tagesaktivität (max. 400 Tage) und eine laufende Wiederholung/Test (zum Fortsetzen).
+
+Jede Antwort wird **sofort** gespeichert. Ist der Speicher nicht verfügbar (z. B. privater Modus), zeigt die Startseite eine Warnung.
+
+**Sicherung** (`store/backup.ts`): JSON mit Kennung `almanca-ogreniyorum`, Format 1. Export über das Teilen-Menü (iOS: z. B. WhatsApp, Dateien, Mail), Download oder als kopierbarer Text. Import aus Datei oder Text, mit Prüfung und Bestätigung.
+
+## Routing und Veröffentlichung
+
+- Hash-Routen (`#/`, `#/dersler`, `#/dersler/<stufe>`, `#/bolum/<kapitel>`, `#/ders/<lektion>`, `#/tekrar`, `#/tekrar/oturum`, `#/test`, `#/test/oturum`, `#/test/sonuc/<id>`, `#/ogrendiklerim`, `#/ogrendiklerim/kelimeler`, `#/ayarlar`, `#/yardim`). Unbekannte Adressen zeigen eine Seite mit Weg zurück.
+- „Geri“ führt immer zur logischen übergeordneten Seite (nicht zur Browser-Historie), damit es auch in der installierten iPhone-App ohne Browser-Zurück funktioniert.
+- Vite-`base` = `/deutsch-lernen/` (über `BASE_PATH` änderbar). Der Service Worker cached alle Dateien vorab; neue Versionen werden im Hintergrund geladen und aktiviert. Beim Start werden Caches der Vorgängerversion 1.x gelöscht.
+
+## Qualitätssicherung
+
+- `tests/content.test.ts`: Struktur, eindeutige IDs, gültige Aufgaben, **nur bekannte deutsche Wörter je Lektion**, türkische Aufgabenstellungen, Artikel und Okunuş, genug Übungen je Lektion.
+- `tests/engine.test.ts`: Wiederholungssystem, Text-Hilfen, Generatoren, Lektionsablauf, Wiederholung/Test nur aus bearbeiteten Inhalten, Speicherlogik, Sicherung.
+- `e2e/app.test.cjs`: Browser-Tests (Chromium mit iPhone-13-Emulation) gegen den E2E-Build (`--mode e2e`), in dem richtige Antworten als `data-correct` markiert sind, damit Lektionen automatisch gelöst werden können. Der Produktions-Build enthält diese Markierungen nicht.
+
+## Bekannte Grenzen
+
+- Getestet wurde in Chromium mit iPhone-Emulation, nicht in echtem Safari/WebKit. Auf echten iPhones bitte einmal durchklicken.
+- Okunuş ist eine **ungefähre** Lesehilfe in türkischen Buchstaben, keine exakte Lautschrift.
+- Bilder sind Emojis; ihr Aussehen hängt vom Betriebssystem ab (auf dem iPhone: Apple-Emojis).
+- iOS kann Daten von Websites, die lange nicht geöffnet wurden, löschen. Als Home-Bildschirm-App ist das deutlich seltener. Regelmäßige Sicherung wird empfohlen.
+- Satzbausteine prüfen die Reihenfolge des Hauptsatzes; alternative Wortstellungen werden nur akzeptiert, wenn sie in der Aufgabe hinterlegt sind.
