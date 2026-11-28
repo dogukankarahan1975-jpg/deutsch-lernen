@@ -13,7 +13,7 @@ Kompletter Neuaufbau als **„Almanca Öğreniyorum“** – für eine Lernerin,
 - Wiederholungssystem mit zeitlich getrennter Bestätigung (Yeni, Öğreniliyor, Tekrar edilmeli, Öğrenildi, Pekiştirildi)
 - Tekrar et (7 Modi), Test yap (8 Testarten, Auswertung, Vergleich), Öğrendiklerim, Wortliste
 - Sicherung/Wiederherstellung als Datei oder Text, Zurücksetzen
-- Inhalte: 25 Vor-A1-Lektionen, 13 A1-Lektionen (Kapitel 1–3), Gliederung aller weiteren Lektionen bis B2
+- Inhalte: 25 Vor-A1-Lektionen, 18 A1-Lektionen (Kapitel 1–4), Gliederung aller weiteren Lektionen bis B2
 - Qualitätssicherung: automatische Inhaltsprüfung (nur bekannte Wörter), Unit-Tests, Browser-Tests (iPhone-Viewport)
 - Veröffentlichung über GitHub Actions → GitHub Pages
 

@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
 
-**Stand:** 38 fertige Lektionen (Başlangıç komplett, A1 Kapitel 1–3), 239 eingeführte Wörter, rund 1 800 Übungen (je Durchgang neu zusammengestellt), 134 weitere Lektionen gegliedert.
+**Stand:** 43 fertige Lektionen (Başlangıç komplett, A1 Kapitel 1–4), 266 eingeführte Wörter, rund 2 000 Übungen (je Durchgang neu zusammengestellt), 129 weitere Lektionen gegliedert.
 
 ## Didaktische Grundsätze
 
@@ -26,7 +26,7 @@ Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, �
 | 2. Yeni kelimeler | Wortkarten: Deutsch mit farbigem Artikel, Okunuş, Türkisch, Bild/Farbe, Beispiel, Hinweis; danach Übersicht |
 | (kurze Wortübung) | Bei ≥ 3 neuen Wörtern direkt ein kleiner Block zum Wiedererkennen |
 | 3. Açıklama | Erklärkarten mit Beispielen, Gegenüberstellung TR↔DE, Tabellen, Tipp und typischem Fehler |
-| 4. Alıştırmalar | 15–45 Aufgaben in Blöcken à 5, vom Erkennen zum Bilden; falsche Antworten werden einmal wiederholt |
+| 4. Alıştırmalar | 15–50 Aufgaben in Blöcken à 5, vom Erkennen zum Bilden; falsche Antworten werden einmal wiederholt |
 | 5. Tekrar | Neue Beispiele, früher gelernte Wörter, Aufgaben aus den vorherigen Lektionen |
 | 6. Son kontrol | 8 Aufgaben, ab 75 % gilt die Lektion als abgeschlossen; sonst neuer Versuch mit anderen Fragen |
 | 7. Özet | Was gelernt wurde, schwierige Wörter/Themen, Status jedes Wortes, nächste Lektion |
@@ -69,7 +69,7 @@ Stand: 25 von 25 Lektionen fertig.
 
 Günlük hayatın temel cümleleri: tanışma, aile, ev, alışveriş, saat, günlük işler. Dilbilgisi adım adım.
 
-Stand: 13 von 49 Lektionen fertig.
+Stand: 18 von 49 Lektionen fertig.
 
 **Bölüm 1: Tanışma** – Adını, nereli olduğunu, hangi dilleri konuştuğunu ve kişisel bilgilerini söylemek. Basit formları anlamak.
 
@@ -86,10 +86,10 @@ Stand: 13 von 49 Lektionen fertig.
 - Konu 3.1 Sorular: Soru kelimeleri: wer, was, wo, wann … ✅ (4 kelime, ~43 alıştırma) · Evet / hayır soruları ✅ (4 kelime, ~44 alıştırma)
 - Konu 3.2 Olumsuzluk: nicht ve kein: “değil” ve “yok” ✅ (4 kelime, ~45 alıştırma)
 
-**Bölüm 4: Aile ve ev** – Ailemi ve evimi anlatıyorum. İyelik kelimeleri ve çoğul.
+**Bölüm 4: Aile ve ev** – Ailemi ve evimi anlatıyorum: benim/senin/onun, medeni hal, odalar, çoğul, yer bildirmek.
 
-- Konu 4.1 Ailem: mein, dein, sein, ihr 📝 · Ailemi anlatıyorum 📝
-- Konu 4.2 Evim: Evimdeki odalar 📝 · Tekil ve çoğul 📝 · Nerede? hier, da, links, rechts 📝
+- Konu 4.1 Ailem: benim, senin, onun: mein, dein, sein, ihr ✅ (6 kelime, ~47 alıştırma) · Ailemi anlatıyorum ✅ (7 kelime, ~50 alıştırma)
+- Konu 4.2 Evim: Evimdeki odalar ✅ (8 kelime, ~59 alıştırma) · Tekil ve çoğul ✅ (0 kelime, ~32 alıştırma) · Nerede? – hier, da, links, rechts ✅ (6 kelime, ~49 alıştırma)
 
 **Bölüm 5: Yemek ve alışveriş** – İstemek, fiyat sormak, markette ve fırında.
 

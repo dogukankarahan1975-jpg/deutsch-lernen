@@ -73,6 +73,8 @@ export interface ActiveSession {
   mode: ReviewMode | TestType;
   scope?: string;
   title: string;
+  /** Hinweis zur Sitzung (z. B. "nichts fällig"). */
+  note?: string;
   ex: Exercise[];
   /** Offene Aufgaben (Indizes in ex). */
   queue: number[];

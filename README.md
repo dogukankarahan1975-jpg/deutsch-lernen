@@ -35,14 +35,14 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 38 fertige Lektionen, 239 eingeführte Wörter, rund 1 800 Übungen; 134 weitere Lektionen bis B2 gegliedert.
+**Umfang heute:** 43 fertige Lektionen, 266 eingeführte Wörter, rund 2 000 Übungen; 129 weitere Lektionen bis B2 gegliedert.
 
 ### Stand der Inhalte (ehrlich)
 
 | Stufe | Stand |
 |---|---|
 | **Başlangıç (Vor-A1)** | ✅ 25 fertige Lektionen in 4 Kapiteln: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze |
-| **A1** | 🟡 Kapitel 1–3 fertig (13 Lektionen): Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein*. Kapitel 4–12 sind gegliedert und als „Hazırlanıyor“ markiert |
+| **A1** | 🟡 Kapitel 1–4 fertig (18 Lektionen): Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie und Familienstand, Wohnung, Plural, *links/rechts/oben/unten*. Kapitel 5–12 sind gegliedert und als „Hazırlanıyor“ markiert |
 | **A2, B1, B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
 
 Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
@@ -107,7 +107,7 @@ src/
     types.ts          Datentypen: Stufe, Kapitel, Unterkapitel, Lektion, Wort, Übung …
     helpers.ts        Kurze Schreibhilfen für Wörter und Übungen
     levels/basla/     Başlangıç (Vor-A1), 4 Kapitel
-    levels/a1/        A1 (Kapitel 1–3 fertig, Rest gegliedert)
+    levels/a1/        A1 (Kapitel 1–4 fertig, Rest gegliedert)
     levels/planned.ts Gliederung A2, B1, B1+, B2
     index.ts          Registry (Nachschlagen von Lektionen, Wörtern, Übungen)
   engine/             Lernlogik ohne Oberfläche

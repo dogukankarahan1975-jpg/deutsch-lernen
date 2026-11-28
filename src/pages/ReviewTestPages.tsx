@@ -405,6 +405,13 @@ export function SessionPage({ kind }: { kind: 'review' | 'test' }) {
         <ProgressBar value={done / total} label="İlerleme" />
       </div>
       <main className="mx-auto w-full max-w-xl flex-1 px-4 pb-8 pt-5">
+        {mine.note && mine.answers.length === 0 && !held && (
+          <div className="mb-4" data-testid="session-note">
+            <InfoBox tone="sky" icon="bulb">
+              {mine.note}
+            </InfoBox>
+          </div>
+        )}
         <ExerciseView
           key={`${seq}`}
           ex={ex}

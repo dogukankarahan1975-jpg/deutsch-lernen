@@ -18,11 +18,11 @@ const STATUS_HELP: Record<ItemStatus, string> = {
 
 function CountRow({ counts }: { counts: Record<ItemStatus, number> }) {
   return (
-    <div className="grid grid-cols-5 gap-1.5 text-center">
+    <div className="flex flex-col gap-1.5">
       {(['new', 'learning', 'review', 'learned', 'mastered'] as ItemStatus[]).map((st) => (
-        <div key={st} className="rounded-xl bg-sand px-1 py-2">
-          <div className="text-xl font-bold">{counts[st]}</div>
-          <div className="text-[0.7rem] font-semibold leading-tight text-ink-soft">{STATUS_LABEL[st]}</div>
+        <div key={st} className="flex items-center justify-between gap-3 rounded-xl bg-sand px-3 py-2">
+          <StatusPill status={st} />
+          <span className="text-xl font-bold tabular-nums">{counts[st]}</span>
         </div>
       ))}
     </div>

@@ -15,6 +15,7 @@ export function startReview(mode: ReviewMode, scope: string | undefined, state: 
     mode,
     scope,
     title: built.title,
+    note: built.note,
     ex: built.ex,
     queue: built.ex.map((_, i) => i),
     retried: [],
