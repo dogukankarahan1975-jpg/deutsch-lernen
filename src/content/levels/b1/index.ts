@@ -6,6 +6,7 @@ import { B1_CH1 } from './ch1';
 import { B1_CH2 } from './ch2';
 import { B1_CH3 } from './ch3';
 import { B1_CH4 } from './ch4';
+import { B1_CH5 } from './ch5';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -22,14 +23,7 @@ export const B1: LevelDef = {
     B1_CH2,
     B1_CH3,
     B1_CH4,
-    ch('b1-5', 'Sıfatlar ve karşılaştırma', 'der neue Tisch, ein neuer Tisch, größer, am größten.', [
-      ['b1-5-1', 'Sıfatlar', [
-        P('b1-adjektiv', 'Sıfat çekimi: der neue Tisch', 'İsimden önce gelen sıfatların sonlarını öğreneceksin.'),
-        P('b1-adjektiv-ein', 'Sıfat çekimi: ein neuer Tisch', '`ein`, `kein`, `mein` ile sıfat sonlarını öğreneceksin.'),
-        P('b1-komparativ', 'größer, am größten', 'Karşılaştırmayı öğreneceksin: groß – größer – am größten.'),
-        P('b1-vergleich', 'so … wie, … als', 'İki şeyi karşılaştırmayı öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH5,
     ch('b1-6', 'Edilgen yapı (Passiv)', 'Resmî yazılarda çok kullanılan yapı.', [
       ['b1-6-1', 'Passiv', [
         P('b1-passiv', 'Passiv: wird gemacht', '`wird gemacht` yapısını öğreneceksin.'),
