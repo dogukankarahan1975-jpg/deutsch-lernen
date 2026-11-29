@@ -368,10 +368,107 @@ const basvuru3 = vocab({
   ],
 });
 
+// ================================================================ Kapitel 5: Gesundheit und Zusammenleben
+const saglik1 = vocab({
+  id: 'b2-k-saglik1',
+  title: 'Sağlık sistemi',
+  about: 'uzman doktor, etken madde, reçete yazmak, enfeksiyon, iltihap, virüs, bağışıklık',
+  words: [
+    N('das', 'Gesundheitssystem', 'Gesundheitssysteme', 'sağlık sistemi', 'gezunthaytszüsteem', ['Das {Gesundheitssystem} ist sehr teuer.', 'Sağlık sistemi çok pahalı.']),
+    N('die', 'Fachärztin', 'Fachärztinnen', 'uzman doktor (kadın)', 'faheertstin', ['Ich habe einen Termin bei der {Fachärztin}.', 'Uzman doktordan randevum var.'], { cat: 'meslek' }),
+    N('der', 'Wirkstoff', 'Wirkstoffe', 'etken madde', 'virkştof', ['Welcher {Wirkstoff} ist in dem Medikament?', 'İlaçta hangi etken madde var?']),
+    V('verschreiben', 'verschreibt', 'hat verschrieben', 'reçete yazmak', 'ferşraybın', ['Der Arzt {verschreibt} mir ein Medikament.', 'Doktor bana bir ilaç yazıyor.']),
+    N('die', 'Infektion', 'Infektionen', 'enfeksiyon', 'infektsyoon', ['Ich habe eine {Infektion}.', 'Enfeksiyonum var.']),
+    N('die', 'Entzündung', 'Entzündungen', 'iltihap', 'enttsündung', ['Die {Entzündung} ist im Hals.', 'İltihap boğazda.']),
+    N('das', 'Virus', 'Viren', 'virüs', 'viirus', ['Ein {Virus} macht uns krank.', 'Bir virüs bizi hasta ediyor.']),
+    N('die', 'Bakterien', '-', 'bakteriler (hep çoğul)', 'bakteeriyın', ['Waschen Sie die Hände gegen {Bakterien}.', 'Bakterilere karşı ellerinizi yıkayın.']),
+    N('das', 'Immunsystem', 'Immunsysteme', 'bağışıklık sistemi', 'imuunzüsteem', ['Obst ist gut für das {Immunsystem}.', 'Meyve bağışıklık sistemi için iyidir.']),
+    A('chronisch', 'kronik', 'kroonış', ['Meine Mutter hat eine {chronische} Krankheit.', 'Annemin kronik bir hastalığı var.']),
+    A('akut', 'akut, ani', 'akuut', ['Das ist ein {akuter} Notfall.', 'Bu acil bir durum.']),
+    N('der', 'Kreislauf', 'Kreisläufe', 'kan dolaşımı', 'krayslauf', ['Mein {Kreislauf} ist schwach.', 'Kan dolaşımım zayıf.']),
+  ],
+});
+
+const saglik2 = vocab({
+  id: 'b2-k-saglik2',
+  title: 'Hastalıklar ve bakım',
+  about: 'kalp krizi, inme, kanser, fazla kilo, korunma, bakıma muhtaç, rehabilitasyon',
+  words: [
+    N('der', 'Herzinfarkt', 'Herzinfarkte', 'kalp krizi', 'hertsinfarkt', ['Mein Onkel hatte einen {Herzinfarkt}.', 'Amcam kalp krizi geçirdi.']),
+    N('der', 'Schlaganfall', 'Schlaganfälle', 'inme, felç', 'şlaakanfal', ['Nach dem {Schlaganfall} kann er nicht gut sprechen.', 'İnmeden sonra iyi konuşamıyor.']),
+    N('der', 'Krebs', '-', 'kanser', 'kreeps', ['Rauchen ist ein Risiko für {Krebs}.', 'Sigara kanser için bir risktir.']),
+    N('das', 'Übergewicht', '-', 'fazla kilo', 'üübırgeviht', ['Viele Kinder haben {Übergewicht}.', 'Birçok çocuğun fazla kilosu var.']),
+    N('die', 'Prävention', '-', 'korunma, önleme', 'preventsyoon', ['{Prävention} ist besser als Behandlung.', 'Korunmak tedaviden iyidir.']),
+    A('pflegebedürftig', 'bakıma muhtaç', 'pfleegebedürftih', ['Mein Vater ist {pflegebedürftig}.', 'Babam bakıma muhtaç.']),
+    N('die', 'Pflegekraft', 'Pflegekräfte', 'bakım personeli', 'pfleegekraft', ['Es gibt zu wenig {Pflegekräfte}.', 'Bakım personeli çok az.'], { cat: 'meslek' }),
+    N('die', 'Reha', 'Rehas', 'rehabilitasyon', 'reeha', ['Nach der Operation geht sie in die {Reha}.', 'Ameliyattan sonra rehabilitasyona gidiyor.']),
+    N('die', 'Kur', 'Kuren', 'kür, tedavi tatili', 'kuur', ['Meine Oma macht eine {Kur} am Meer.', 'Anneannem deniz kenarında kür yapıyor.']),
+    N('die', 'Genesung', '-', 'iyileşme', 'geneezung', ['Ich wünsche Ihnen eine schnelle {Genesung}.', 'Size acil şifalar dilerim.']),
+  ],
+});
+
+const ruh = vocab({
+  id: 'b2-k-ruh',
+  title: 'Ruh sağlığı',
+  about: 'ruhsal, depresyon, tükenmişlik, bitkinlik, terapist, bağımlılık',
+  words: [
+    A('psychisch', 'ruhsal, psikolojik', 'psüüşiş', ['Die {psychische} Gesundheit ist wichtig.', 'Ruh sağlığı önemli.']),
+    N('die', 'Psyche', 'Psychen', 'ruh, psikoloji', 'psüühe', ['Stress ist schlecht für die {Psyche}.', 'Stres ruh sağlığı için kötü.']),
+    N('die', 'Depression', 'Depressionen', 'depresyon', 'depresyoon', ['Sie hat eine {Depression}.', 'Depresyonda.']),
+    N('das', 'Burnout', '-', 'tükenmişlik sendromu', 'börnaut', ['Er hat ein {Burnout}.', 'Tükenmişlik sendromu yaşıyor.']),
+    N('die', 'Erschöpfung', '-', 'bitkinlik', 'erşöpfung', ['Die {Erschöpfung} ist groß.', 'Bitkinlik büyük.']),
+    A('erschöpft', 'bitkin', 'erşöpft', ['Nach der Schicht bin ich {erschöpft}.', 'Vardiyadan sonra bitkinim.']),
+    N('der', 'Therapeut', 'Therapeuten', 'terapist', 'terapoyt', ['Der {Therapeut} hört mir zu.', 'Terapist beni dinliyor.'], { cat: 'meslek' }),
+    N('die', 'Therapeutin', 'Therapeutinnen', 'terapist (kadın)', 'terapoytin', ['Die {Therapeutin} hilft mir sehr.', 'Terapist bana çok yardım ediyor.'], { cat: 'meslek' }),
+    N('die', 'Sucht', 'Süchte', 'bağımlılık (madde)', 'zuht', ['Rauchen ist eine {Sucht}.', 'Sigara bir bağımlılıktır.']),
+    A('süchtig', 'bağımlı', 'zühtih', ['Er ist {süchtig} nach seinem Handy.', 'Telefonuna bağımlı.']),
+    N('die', 'Abhängigkeit', 'Abhängigkeiten', 'bağımlılık', 'aphengihkayt', ['Die {Abhängigkeit} vom Handy ist ein Problem.', 'Telefon bağımlılığı bir sorun.']),
+  ],
+});
+
+const birlikte1 = vocab({
+  id: 'b2-k-birlikte1',
+  title: 'Birlikte yaşamak (B2-1)',
+  about: 'birlikte yaşam, tek ebeveyn, rol model, hoşgörü, eşitlik, kimlik, aidiyet, dayanışma',
+  words: [
+    N('das', 'Zusammenleben', '-', 'birlikte yaşam', 'tsuzamınleebın', ['Das {Zusammenleben} der Kulturen ist nicht immer leicht.', 'Kültürlerin birlikte yaşamı her zaman kolay değil.'], { id: 'zusammenleben-n' }),
+    N('die', 'Lebensgemeinschaft', 'Lebensgemeinschaften', 'evlilik dışı birliktelik', 'leebınsgemaynşaft', ['Sie leben in einer {Lebensgemeinschaft}.', 'Evlenmeden birlikte yaşıyorlar.']),
+    A('alleinerziehend', 'çocuğunu tek başına büyüten', 'alaynertsiiınt', ['Meine Nachbarin ist {alleinerziehend}.', 'Komşum çocuğunu tek başına büyütüyor.']),
+    N('die', 'Patchworkfamilie', 'Patchworkfamilien', 'birleşik aile', 'peçvörkfamiilye', ['Wir sind eine {Patchworkfamilie}.', 'Biz birleşik bir aileyiz.']),
+    N('die', 'Kindererziehung', '-', 'çocuk eğitimi', 'kindırertsiiung', ['Die {Kindererziehung} braucht viel Zeit.', 'Çocuk eğitimi çok zaman ister.']),
+    N('das', 'Vorbild', 'Vorbilder', 'örnek alınan kişi', 'foorbilt', ['Meine Mutter ist mein {Vorbild}.', 'Annem benim örnek aldığım kişi.']),
+    N('die', 'Toleranz', '-', 'hoşgörü', 'tolerants', ['{Toleranz} ist wichtig für das Zusammenleben.', 'Hoşgörü birlikte yaşam için önemli.']),
+    N('die', 'Gleichstellung', '-', 'eşitlik (haklarda)', 'glayhştelung', ['Die {Gleichstellung} von Mann und Frau ist ein Ziel.', 'Kadın ve erkek eşitliği bir hedef.']),
+    N('die', 'Identität', 'Identitäten', 'kimlik (kişilik)', 'identiteet', ['Die Sprache ist ein Teil meiner {Identität}.', 'Dil kimliğimin bir parçası.']),
+    N('die', 'Zugehörigkeit', '-', 'aidiyet', 'tsuugehöörihkayt', ['Ich habe ein Gefühl der {Zugehörigkeit}.', 'Bir aidiyet duygum var.']),
+    N('der', 'Konflikt', 'Konflikte', 'çatışma, anlaşmazlık', 'konflikt', ['Wir lösen den {Konflikt} zusammen.', 'Anlaşmazlığı birlikte çözüyoruz.']),
+    N('die', 'Solidarität', '-', 'dayanışma', 'zolidariteet', ['In der Krise brauchen wir {Solidarität}.', 'Krizde dayanışmaya ihtiyacımız var.']),
+  ],
+});
+
+const birlikte2 = vocab({
+  id: 'b2-k-birlikte2',
+  title: 'Birlikte yaşamak (B2-2)',
+  about: 'kıskançlık, barışma, şefkat, yardımseverlik, takdir, değer vermek',
+  words: [
+    A('solidarisch', 'dayanışma içinde', 'zolidaariş', ['Die Nachbarn sind sehr {solidarisch}.', 'Komşular büyük dayanışma içinde.']),
+    N('die', 'Eifersucht', '-', 'kıskançlık (sevgide)', 'ayfırzuht', ['{Eifersucht} macht die Beziehung kaputt.', 'Kıskançlık ilişkiyi bozar.']),
+    A('eifersüchtig', 'kıskanç', 'ayfırzühtih', ['Mein Mann ist nicht {eifersüchtig}.', 'Kocam kıskanç değil.']),
+    N('die', 'Versöhnung', 'Versöhnungen', 'barışma', 'ferzöönung', ['Nach dem Streit kommt die {Versöhnung}.', 'Kavgadan sonra barışma gelir.']),
+    N('das', 'Mitgefühl', '-', 'şefkat', 'mitgefüül', ['Sie zeigt viel {Mitgefühl}.', 'Çok şefkat gösteriyor.']),
+    N('die', 'Hilfsbereitschaft', '-', 'yardımseverlik', 'hilfsberaytşaft', ['Danke für Ihre {Hilfsbereitschaft}!', 'Yardımseverliğiniz için teşekkürler!']),
+    N('die', 'Anerkennung', 'Anerkennungen', 'takdir; tanınma (diploma)', 'anerkenung', ['Ich wünsche mir mehr {Anerkennung} für meine Arbeit.', 'İşim için daha çok takdir görmek istiyorum.']),
+    V('anerkennen', 'erkennt an', 'hat anerkannt', 'tanımak (resmî); takdir etmek', 'anerkenın', ['Mein Zeugnis wird hier {anerkannt}.', 'Diplomam burada tanınıyor.']),
+    N('die', 'Wertschätzung', '-', 'değer verme', 'veertşetsung', ['{Wertschätzung} ist im Team wichtig.', 'Ekipte değer vermek önemlidir.']),
+    V('schätzen', 'schätzt', 'hat geschätzt', 'takdir etmek; tahmin etmek', 'şetsın', ['Ich {schätze} deine Hilfe sehr.', 'Yardımını çok takdir ediyorum.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
   'b2-2': [resmi1, resmi2, edat, kalip1, kalip2],
   'b2-3': [tahmin1, tahmin2],
   'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3],
+  'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2],
 };
