@@ -4,6 +4,7 @@ import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { B1_CH1 } from './ch1';
 import { B1_CH2 } from './ch2';
+import { B1_CH3 } from './ch3';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -18,13 +19,7 @@ export const B1: LevelDef = {
   chapters: [
     B1_CH1,
     B1_CH2,
-    ch('b1-3', 'Kibar rica ve dilekler', 'würde, hätte, wäre, könnte: kibar konuşmak ve dilek bildirmek.', [
-      ['b1-3-1', 'Konjunktiv II', [
-        P('b1-wuerde', 'würde gern: dilekler', 'Dileklerini ve hayallerini anlatmayı öğreneceksin.'),
-        P('b1-haette-waere', 'hätte, wäre: eğer …', '`Wenn ich Zeit hätte, …` gibi cümleleri öğreneceksin.'),
-        P('b1-koennte-sollte', 'Könnten Sie …? Du solltest …', 'Kibar rica etmeyi ve tavsiye vermeyi öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH3,
     ch('b1-4', 'İlgi cümleleri', 'der Mann, der … – kelimeleri açıklayan cümleler.', [
       ['b1-4-1', 'Relativsätze', [
         P('b1-relativ', 'Relativsätze: der, die, das', '`Das ist die Frau, die …` gibi cümleleri öğreneceksin.'),
