@@ -1,5 +1,35 @@
 # Änderungen
 
+## 2.4.0 – 2026-11-29
+
+**B1 ist vollständig.** 40 neue Lektionen in 12 Kapiteln – wie bisher mit türkischen Erklärungen, Beispielen vor Regeln, Übungsblöcken, Wiederholung und Abschlusskontrolle. Die B1-Gliederung wurde dabei überarbeitet (mehr Alltagsnutzen, z. B. höfliche Bitten und Behördenbriefe).
+
+- Kapitel 1 *Geçmiş ve gelecek*: Präteritum (regelmäßig und unregelmäßig), *konnte/musste/wollte* + *sollen*, wann Perfekt und wann Präteritum, Futur mit *werden*
+- Kapitel 2 *Yan cümleler*: *da/deswegen/nämlich/wegen*, *obwohl/trotzdem/trotz*, *als* oder *wenn* (mit Lebenslauf), *bevor/nachdem* + Plusquamperfekt, *während/bis*, *um … zu* und *damit*, *zu* + Infinitiv, indirekte Fragen (*Wissen Sie, wo …?*, *ob*)
+- Kapitel 3 *Kibar rica ve dilekler*: Konjunktiv II – *würde gern*, *hätte/wäre* (*Wenn ich Zeit hätte, …*, *Keşke*), *Könnten Sie …?*, *Du solltest …*, *An deiner Stelle …*
+- Kapitel 4 *İlgi cümleleri*: Relativsätze mit *der/die/das/den*, Dativ, Präposition und *wo*
+- Kapitel 5 *Sıfatlar ve karşılaştırma*: Adjektivendungen nach *der* und nach *ein* (mit „im Zweifel -en“), Komparativ/Superlativ, *als* und *so … wie*
+- Kapitel 6 *Edilgen yapı*: Passiv Präsens, Präteritum und mit Modalverb (*muss … eingereicht werden*) – mit Blick auf Behördenbriefe und Nachrichten
+- Kapitel 7 *Fiil ve edat*: *warten auf, denken an, sich freuen auf/über, sich kümmern um …*, *worauf?/darauf*
+- Kapitel 8 *Görüş bildirmek*: Meinung äußern, zustimmen und höflich widersprechen, Vor- und Nachteile, Entscheidungen begründen
+- Kapitel 9 *Yazılı iletişim*: formelle E-Mail, Beschwerde, Behördenbriefe verstehen (*Aktenzeichen, Bescheid, Widerspruch, Mahnung*), kurze Nachrichten
+- Kapitel 10 *Sağlık ve sigorta*: Arztbriefe und Befunde (*ohne Befund* = gute Nachricht), Versicherungen, Schaden melden
+- Kapitel 11 *İş ve resmî daireler*: Arbeitsvertrag, Lohnabrechnung (brutto/netto), Jobcenter und Ausländerbehörde
+- Kapitel 12 *Toplum ve medya*: Medien und Betrug im Internet/am Telefon (Link nicht anklicken, PIN nie weitergeben), Gesellschaft und Zusammenleben
+- Gesamt jetzt: 154 fertige Lektionen, 1 071 Wörter, rund 7 700 Übungen; B1+ und B2 (27 Lektionen) gegliedert
+- GitHub-Prüflauf repariert: Der Test „15–60 Übungen“ läuft jetzt je Lektion (vorher ein einziger Test über alle Lektionen, der auf dem langsameren GitHub-Rechner das Zeitlimit von 5 s überschritt)
+- Geprüft: alle 40 B1-Lektionen bei sehr großer Schrift vollständig durchgespielt, 959 Unit-Tests, 12 Browser-Tests
+
+## 2.3.0 – 2026-11-29
+
+**Schnellere Updates.** Jede Stufe (Başlangıç, A1, A2, B1 …) ist jetzt ein eigenes Paket.
+
+- Bei einem Update lädt das Handy nur noch die Teile neu, die sich geändert haben – kommt z. B. ein neues B1-Kapitel dazu, bleiben Başlangıç, A1 und A2 unverändert im Speicher
+- Die Startdatei ist dadurch deutlich kleiner (367 kB statt 920 kB, gepackt 109 kB statt 270 kB); alle Stufen werden beim Start gleichzeitig geladen, offline wie bisher aus dem Zwischenspeicher
+- Falls die Inhalte beim allerersten Start nicht geladen werden können (kein Internet), erscheint eine ruhige Meldung „Dersler yüklenemedi.“ mit dem Knopf „Tekrar dene“
+- Für Lernende ändert sich sonst nichts; der Lernstand bleibt erhalten
+- Geprüft: 606 Unit-Tests, 12 Browser-Tests (neu: Ladefehler und „Tekrar dene“)
+
 ## 2.2.0 – 2026-11-29
 
 **A2 ist vollständig.** 40 neue Lektionen in 11 Kapiteln – wie bisher mit türkischen Erklärungen, Beispielen vor Regeln, Übungsblöcken, Wiederholung und Abschlusskontrolle.

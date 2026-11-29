@@ -159,12 +159,16 @@ describe('Lektionsablauf', () => {
     expect(PASS_RATIO).toBe(0.75);
   });
 
-  it('jede Lektion hat 15–60 Übungen', () => {
+  // Ein Test pro Lektion: Alle Lektionen in einem einzigen Test überschritten auf dem
+  // langsameren GitHub-Rechner das Zeitlimit von 5 s (seit B1 sind es über 140 Lektionen).
+  describe('jede Lektion hat 15–60 Übungen', () => {
     for (const l of readyLessons) {
-      const p = buildLessonPlan(l, 99);
-      const n = p.steps.reduce((sum, s) => sum + (s.t === 'block' ? s.ex.length : 0), 0);
-      expect(n, l.id).toBeGreaterThanOrEqual(15);
-      expect(n, l.id).toBeLessThanOrEqual(60);
+      it(l.id, () => {
+        const p = buildLessonPlan(l, 99);
+        const n = p.steps.reduce((sum, s) => sum + (s.t === 'block' ? s.ex.length : 0), 0);
+        expect(n, l.id).toBeGreaterThanOrEqual(15);
+        expect(n, l.id).toBeLessThanOrEqual(60);
+      });
     }
   });
 });

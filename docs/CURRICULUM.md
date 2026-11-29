@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
 
-**Stand:** 114 fertige Lektionen (Başlangıç, A1 und A2 komplett), 807 eingeführte Wörter, rund 5 700 Übungen (je Durchgang neu zusammengestellt), 58 weitere Lektionen gegliedert.
+**Stand:** 154 fertige Lektionen (Başlangıç, A1, A2 und B1 komplett), 1 071 eingeführte Wörter, rund 7 700 Übungen (je Durchgang neu zusammengestellt), 27 weitere Lektionen (B1+ und B2) gegliedert.
 
 ## Didaktische Grundsätze
 
@@ -98,7 +98,7 @@ Stand: 49 von 49 Lektionen fertig.
 
 **Bölüm 6: Zaman** – Saat, haftanın günleri, aylar ve mevsimler, randevular (um, am, im).
 
-- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~49 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
+- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~48 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
 
 **Bölüm 7: Günlük hayat** – Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.
 
@@ -168,7 +168,7 @@ Stand: 40 von 40 Lektionen fertig.
 
 **Bölüm 9: Ev ve kira** – Ev ilanları, kira ve yan giderler, evdeki sorunlar.
 
-- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~52 alıştırma) · Evde sorun var ✅ (9 kelime, ~53 alıştırma)
+- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~53 alıştırma) · Evde sorun var ✅ (9 kelime, ~53 alıştırma)
 
 **Bölüm 10: İletişim** – Telefon konuşmalarını anlamak (yazılı), kısa mesajlar ve e-posta.
 
@@ -181,49 +181,62 @@ Stand: 40 von 40 Lektionen fertig.
 
 ### Seviye 3 · B1 – B1 – Bağımsız iletişim
 
-Deneyimleri anlatmak, fikir söylemek, resmî yazıları ve haberleri anlamak. Bütün zamanlar, yan cümleler, edilgen.
+Deneyimleri anlatmak, kibar rica etmek, fikir söylemek, resmî yazıları ve haberleri anlamak. Yan cümleler, ilgi cümleleri, edilgen yapı.
 
-Stand: 0 von 31 Lektionen fertig.
+Stand: 40 von 40 Lektionen fertig.
 
-**Bölüm 1: Zamanlar** – Geçmiş, şimdi ve gelecek – sistemli olarak.
+**Bölüm 1: Geçmiş ve gelecek** – Yazı dilindeki geçmiş zaman (Präteritum), konnte / musste ve gelecek zaman (werden).
 
-- Konu 1.1 Zamanlar: Präteritum 📝 · Perfekt mi, Präteritum mu? 📝 · Gelecek zaman (werden) 📝 · Plusquamperfekt 📝
+- Konu 1.1 Präteritum: Präteritum: machte, wohnte ✅ (7 kelime, ~52 alıştırma) · Düzensiz fiiller: ging, kam, gab ✅ (8 kelime, ~53 alıştırma) · konnte, musste, wollte ✅ (7 kelime, ~52 alıştırma) · Perfekt mi, Präteritum mu? ✅ (6 kelime, ~49 alıştırma)
+- Konu 1.2 Gelecek: Gelecek zaman: werden ✅ (7 kelime, ~52 alıştırma)
 
-**Bölüm 2: Yan cümleler** – weil, obwohl, als, wenn, damit, ob …
+**Bölüm 2: Yan cümleler** – weil, da, obwohl, als, wenn, nachdem, damit, ob … – cümleleri bağlamak.
 
-- Konu 2.1 Yan cümleler: weil ve da 📝 · obwohl: -e rağmen 📝 · als ve wenn 📝 · damit ve um … zu 📝 · Dolaylı sorular 📝
+- Konu 2.1 Sebep, zıtlık ve zaman: weil, da, deswegen: sebep ve sonuç ✅ (6 kelime, ~48 alıştırma) · obwohl ve trotzdem: -e rağmen ✅ (6 kelime, ~49 alıştırma) · als ve wenn: -dığında ✅ (7 kelime, ~51 alıştırma) · bevor, nachdem, während, bis ✅ (6 kelime, ~49 alıştırma)
+- Konu 2.2 Amaç ve dolaylı sorular: um … zu ve damit: … için ✅ (7 kelime, ~52 alıştırma) · zu + fiil: -meyi, -mek ✅ (6 kelime, ~49 alıştırma) · Dolaylı sorular: Wissen Sie, …? ✅ (6 kelime, ~47 alıştırma)
 
-**Bölüm 3: İlgi cümleleri** – der Mann, der … – Kelimeleri açıklayan cümleler.
+**Bölüm 3: Kibar rica ve dilekler** – würde, hätte, wäre, könnte, sollte: kibar konuşmak, dilek ve tavsiye.
 
-- Konu 3.1 Relativsätze: Relativsätze 📝 · Edatlı ilgi cümleleri 📝
+- Konu 3.1 Konjunktiv II: würde gern: dilekler ✅ (7 kelime, ~54 alıştırma) · hätte, wäre: … olsa ✅ (6 kelime, ~49 alıştırma) · Könnten Sie …? Du solltest … ✅ (7 kelime, ~54 alıştırma)
 
-**Bölüm 4: Sıfatlar ve karşılaştırma** – Sıfat çekimi, daha büyük, en büyük.
+**Bölüm 4: İlgi cümleleri** – der Mann, der … – kişileri ve şeyleri açıklayan cümleler.
 
-- Konu 4.1 Sıfatlar: Sıfat çekimi 📝 · Komparativ ve Superlativ 📝 · so … wie, als 📝
+- Konu 4.1 Relativsätze: İlgi cümleleri: der, die, das ✅ (5 kelime, ~47 alıştırma) · mit dem, in der: edatlı ilgi cümleleri ✅ (6 kelime, ~49 alıştırma)
 
-**Bölüm 5: Edilgen yapı (Passiv)** – Resmî yazılarda çok kullanılan yapı.
+**Bölüm 5: Sıfatlar ve karşılaştırma** – der neue Tisch, ein neuer Tisch, größer, am größten, als ve so … wie.
 
-- Konu 5.1 Passiv: Passiv Präsens 📝 · Passiv Präteritum 📝 · Modal fiille Passiv 📝
+- Konu 5.1 Sıfat çekimi: Sıfat çekimi: der neue Tisch ✅ (6 kelime, ~49 alıştırma) · Sıfat çekimi: ein neuer Tisch ✅ (6 kelime, ~49 alıştırma)
+- Konu 5.2 Karşılaştırma: größer, am größten ✅ (6 kelime, ~50 alıştırma) · so … wie, … als ✅ (6 kelime, ~49 alıştırma)
 
-**Bölüm 6: Görüş bildirmek** – Fikir, avantaj–dezavantaj, sebepler.
+**Bölüm 6: Edilgen yapı (Passiv)** – wird gemacht, wurde gemacht, muss gemacht werden – resmî yazılarda çok kullanılan yapı.
 
-- Konu 6.1 Görüş: Fikrini söylemek 📝 · Avantaj ve dezavantaj 📝 · Sebep açıklamak 📝
+- Konu 6.1 Passiv: Passiv: wird gemacht ✅ (7 kelime, ~54 alıştırma) · Passiv: wurde gemacht ✅ (6 kelime, ~48 alıştırma) · muss gemacht werden ✅ (6 kelime, ~49 alıştırma)
 
-**Bölüm 7: Yazılı iletişim** – E-posta, şikâyet, resmî yazılar, haberler.
+**Bölüm 7: Fiil ve edat** – warten auf, denken an, sich freuen über … – edatla kullanılan fiiller ve worauf? / darauf.
 
-- Konu 7.1 Yazmak ve okumak: Resmî e-posta 📝 · Şikâyet yazmak 📝 · Resmî yazıları anlamak 📝 · Haberleri okumak 📝
+- Konu 7.1 Edatlı fiiller: Edatlı fiiller ✅ (6 kelime, ~49 alıştırma) · worauf? – darauf ✅ (7 kelime, ~52 alıştırma)
 
-**Bölüm 8: Sağlık ve sigorta** – Doktor raporları, sigorta yazışmaları.
+**Bölüm 8: Görüş bildirmek** – Fikir söylemek, avantaj ve dezavantaj, karar ve sebepler.
 
-- Konu 8.1 Sağlık: Doktor yazılarını anlamak 📝 · Sigorta 📝
+- Konu 8.1 Görüş: Fikrini söylemek ✅ (7 kelime, ~52 alıştırma) · Avantaj ve dezavantaj ✅ (7 kelime, ~52 alıştırma) · Karar ve sebep ✅ (7 kelime, ~52 alıştırma)
 
-**Bölüm 9: İş ve resmî daireler** – Sözleşme, maaş bordrosu, Jobcenter.
+**Bölüm 9: Yazılı iletişim** – Resmî e-posta, şikâyet, resmî yazıları anlamak ve haberler.
 
-- Konu 9.1 İş ve daireler: İş sözleşmesi 📝 · Maaş bordrosu 📝 · Jobcenter ve göç dairesi 📝
+- Konu 9.1 Yazmak: Resmî e-posta yazmak ✅ (7 kelime, ~53 alıştırma) · Şikâyet yazmak ✅ (7 kelime, ~53 alıştırma)
+- Konu 9.2 Okumak: Resmî yazıları anlamak ✅ (7 kelime, ~54 alıştırma) · Haberleri okumak ✅ (7 kelime, ~52 alıştırma)
 
-**Bölüm 10: Toplum ve medya** – Gazete, internet, toplumsal konular.
+**Bölüm 10: Sağlık ve sigorta** – Doktor yazıları, tahlil sonuçları ve sigortalar.
 
-- Konu 10.1 Toplum: Gazete ve internet 📝 · Toplumsal konular 📝
+- Konu 10.1 Sağlık ve sigorta: Doktor yazılarını anlamak ✅ (7 kelime, ~54 alıştırma) · Sigorta ✅ (7 kelime, ~52 alıştırma)
+
+**Bölüm 11: İş ve resmî daireler** – İş sözleşmesi, maaş bordrosu, Jobcenter ve yabancılar dairesi.
+
+- Konu 11.1 İş: İş sözleşmesi ✅ (7 kelime, ~54 alıştırma) · Maaş bordrosu ✅ (7 kelime, ~52 alıştırma)
+- Konu 11.2 Resmî daireler: Jobcenter ve yabancılar dairesi ✅ (7 kelime, ~54 alıştırma)
+
+**Bölüm 12: Toplum ve medya** – Gazete ve internet, dolandırıcılığa dikkat, toplumsal konular.
+
+- Konu 12.1 Toplum ve medya: Gazete ve internet ✅ (7 kelime, ~53 alıştırma) · Toplumsal konular ✅ (7 kelime, ~53 alıştırma)
 
 
 ### Seviye 4 · B1+ – B1’i pekiştirmek
