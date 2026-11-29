@@ -29,6 +29,7 @@ function subscribe(f: () => void) {
 export const NO_GERMAN_VOICE = 'Bu cihazda Almanca ses bulunamadı. Ayarlar’daki “Sesli okunuş” bölümünde ne yapabileceğini görebilirsin.';
 export const NOT_SUPPORTED = 'Bu tarayıcı sesli okumayı desteklemiyor. iPhone’da uygulamayı Safari ile aç.';
 export const SPEAK_FAILED = 'Ses çalınamadı. Telefonun sesi açık mı? Sessiz modu kapatıp tekrar dene.';
+export const NO_START = 'Ses gelmiyor mu? Telefonun sessiz modunu kapat ve sesi aç, sonra tekrar dokun. Olmazsa: Ayarlar → Sesli okunuş → Sesi dene.';
 
 /** Hinweisleiste unten auf dem Bildschirm (verschwindet von selbst oder beim Antippen). */
 export function SpeechNotice() {
@@ -69,6 +70,10 @@ export function SpeakButton({ text, variant = 'icon', testId = 'speak', classNam
       onError: () => {
         stop();
         showSpeechNotice(SPEAK_FAILED);
+      },
+      onNoStart: () => {
+        stop();
+        showSpeechNotice(NO_START);
       },
     });
     if (r === 'ok') {

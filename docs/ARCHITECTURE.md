@@ -83,7 +83,9 @@ Als „bearbeitet“ gilt eine Lektion, die abgeschlossen ist oder in der die Ü
 - `speechText()` bildet den Vorlesetext: Artikel + Wort (`der Tisch`), ohne Platzhalter „…“/„___“, ohne Klammerzusätze („(KI)“, „(z. B.)“), „/“ wird zur Pause („Liebe, Lieber“). `tests/speech.test.ts` prüft das für alle Wörter und Beispielsätze.
 - `pickGermanVoice()` wählt nur **deutsche** Stimmen (`de-*`): bevorzugt `de-DE`, verbesserte Stimmen (Premium/Enhanced/Erweitert), bekannte gute Stimmen (z. B. Anna) und lokale Stimmen; Spaßstimmen (Eddy, Grandma …) nur als letzte Wahl. Hat das Gerät Stimmen, aber keine deutsche, wird **nichts** vorgelesen (eine falsche Aussprache wäre schlimmer) und ein türkischer Hinweis erscheint. Meldet der Browser (noch) keine Stimmen, wird mit `lang = de-DE` vorgelesen.
 - `speak()` wird direkt im Tipp-Ereignis aufgerufen (iOS spielt sonst nichts ab), bricht eine laufende Ausgabe ab und nutzt das Tempo aus den Einstellungen (normal 0,9 / langsam 0,6).
-- Knöpfe: Wortkarte (Wort und Beispielsatz), Wortübersicht, Zusammenfassung („Kelimelerin durumu“), Wortliste. **Nicht** in Übungen: Es gibt keine Hör-Aufgaben, und der Knopf soll keine Lösung verraten.
+- iPhone-Stummschalter: Vor dem Vorlesen stellt `prepareAudio()` die Audio-Sitzung auf „playback“ (`navigator.audioSession`, Safari ab iOS 16.4) und spielt 0,1 s Stille über ein `<audio>`-Element ab.
+- Wächter: Beginnt die Ausgabe nicht innerhalb von 1,8 s, folgt ein zweiter Versuch mit der Standardstimme (`lang = de-DE`, ohne feste Stimme); beginnt auch er nicht, meldet `onNoStart` einen türkischen Hinweis. „Sesi dene“ in den Ayarlar zeigt die deutschen Stimmen des Geräts und das Ergebnis.
+- Knöpfe: Wortkarte (Wort und Beispielsatz), Wortübersicht, Zusammenfassung („Kelimelerin durumu“), Wortliste, Beispielsätze und Buchstabenkarten in den Erklärungen. **Nicht** in Übungen: Es gibt keine Hör-Aufgaben, und der Knopf soll keine Lösung verraten.
 - Einstellungen: `ses` (an/aus, Standard an) und `sesHizi` (`normal`/`yavas`). Ältere gespeicherte Stände und Sicherungen bekommen die Standardwerte automatisch.
 
 ## Lernstand (`store/`)
