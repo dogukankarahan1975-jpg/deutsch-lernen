@@ -236,9 +236,142 @@ const tahmin2 = vocab({
   ],
 });
 
+// ================================================================ Kapitel 4: Arbeitswelt
+const calisma1 = vocab({
+  id: 'b2-k-calisma1',
+  title: 'Çalışma hayatı (B2-1)',
+  about: 'iş piyasası, eleman açığı, maaş zammı, terfi, tazminat, vardiya, yönetici',
+  words: [
+    N('der', 'Arbeitsmarkt', 'Arbeitsmärkte', 'iş piyasası', 'arbaytsmarkt', ['Die Lage auf dem {Arbeitsmarkt} ist gut.', 'İş piyasasındaki durum iyi.']),
+    N('der', 'Fachkräftemangel', '-', 'nitelikli eleman açığı', 'fahkreftemangıl', ['In der Pflege gibt es einen {Fachkräftemangel}.', 'Bakım sektöründe nitelikli eleman açığı var.']),
+    N('die', 'Gehaltserhöhung', 'Gehaltserhöhungen', 'maaş zammı', 'gehaltserhööung', ['Ich bitte meinen Chef um eine {Gehaltserhöhung}.', 'Şefimden maaş zammı istiyorum.']),
+    N('die', 'Beförderung', 'Beförderungen', 'terfi', 'befördırung', ['Sie hat eine {Beförderung} bekommen.', 'Terfi aldı.']),
+    V('befördern', 'befördert', 'hat befördert', 'terfi ettirmek', 'befördırn', ['Mein Mann wurde {befördert}.', 'Kocam terfi etti.']),
+    N('die', 'Abfindung', 'Abfindungen', 'kıdem tazminatı', 'apfindung', ['Nach der Kündigung hat er eine {Abfindung} bekommen.', 'İşten çıkarıldıktan sonra tazminat aldı.']),
+    N('der', 'Tarifvertrag', 'Tarifverträge', 'toplu iş sözleşmesi', 'tariiffertraak', ['Im {Tarifvertrag} steht der Lohn.', 'Ücret toplu sözleşmede yazıyor.']),
+    N('die', 'Gleitzeit', '-', 'esnek çalışma saati', 'glayttsayt', ['Wir haben {Gleitzeit}. Ich beginne zwischen sieben und neun.', 'Esnek çalışma saatimiz var. Yedi ile dokuz arası başlıyorum.']),
+    N('die', 'Schichtarbeit', '-', 'vardiyalı çalışma', 'şihtarbayt', ['{Schichtarbeit} ist schwer für die Familie.', 'Vardiyalı çalışma aile için zor.']),
+    N('der', 'Minijob', 'Minijobs', 'az saatli iş (minijob)', 'minicop', ['Meine Tochter hat einen {Minijob}.', 'Kızımın az saatli bir işi var.']),
+    N('die', 'Leiharbeit', '-', 'geçici işçilik', 'laytarbayt', ['Er arbeitet in {Leiharbeit}.', 'Geçici işçi olarak çalışıyor.']),
+    N('die', 'Führungskraft', 'Führungskräfte', 'yönetici', 'füürungskraft', ['Sie ist eine gute {Führungskraft}.', 'O iyi bir yönetici.'], { cat: 'meslek' }),
+  ],
+});
+
+const calisma2 = vocab({
+  id: 'b2-k-calisma2',
+  title: 'Çalışma hayatı (B2-2)',
+  about: 'iş göremezlik, hastalık parası, ebeveyn izni, çocuk parası, ekip çalışması, iş kurmak',
+  words: [
+    N('die', 'Arbeitsunfähigkeit', '-', 'iş göremezlik', 'arbaytsunfeehihkayt', ['Der Arzt bestätigt die {Arbeitsunfähigkeit}.', 'Doktor iş göremezliği onaylıyor.']),
+    N('das', 'Krankengeld', '-', 'hastalık parası', 'krankıngelt', ['Nach sechs Wochen bekommt man {Krankengeld}.', 'Altı haftadan sonra hastalık parası alınır.']),
+    N('die', 'Elternzeit', '-', 'ebeveyn izni', 'eltırntsayt', ['Mein Mann nimmt zwei Monate {Elternzeit}.', 'Kocam iki ay ebeveyn izni alıyor.']),
+    N('der', 'Mutterschutz', '-', 'doğum izni (anne)', 'mutırşuts', ['Im {Mutterschutz} darf die Frau nicht arbeiten.', 'Doğum izninde kadın çalışamaz.']),
+    N('das', 'Kindergeld', '-', 'çocuk parası', 'kindırgelt', ['Wir bekommen {Kindergeld} für zwei Kinder.', 'İki çocuk için çocuk parası alıyoruz.']),
+    N('die', 'Lohnerhöhung', 'Lohnerhöhungen', 'ücret artışı', 'loonerhööung', ['Die Gewerkschaft fordert eine {Lohnerhöhung}.', 'Sendika ücret artışı talep ediyor.']),
+    N('die', 'Kollegialität', '-', 'meslektaş dayanışması', 'kolegialiteet', ['Bei uns ist {Kollegialität} wichtig.', 'Bizde meslektaş dayanışması önemli.']),
+    N('die', 'Teamarbeit', '-', 'ekip çalışması', 'tiimarbayt', ['Ich mag {Teamarbeit}.', 'Ekip çalışmasını severim.']),
+    N('die', 'Selbstständigkeit', '-', 'serbest çalışma; bağımsızlık', 'zelpstştendihkayt', ['Die {Selbstständigkeit} ist ein Risiko.', 'Serbest çalışmak bir risktir.']),
+    N('die', 'Existenzgründung', 'Existenzgründungen', 'iş kurma', 'eksistentsgründung', ['Für die {Existenzgründung} braucht man einen Plan.', 'İş kurmak için bir plan gerekir.']),
+    N('der', 'Unternehmer', 'Unternehmer', 'girişimci, işveren', 'untırneemır', ['Mein Bruder ist {Unternehmer}.', 'Erkek kardeşim girişimci.'], { cat: 'meslek' }),
+  ],
+});
+
+const ekonomi1 = vocab({
+  id: 'b2-k-ekonomi1',
+  title: 'Ekonomi (1)',
+  about: 'holding, sektör, rekabet, ciro, yatırım, tedarikçi, ihracat, ithalat',
+  words: [
+    N('der', 'Konzern', 'Konzerne', 'holding, büyük şirket', 'kontsern', ['Er arbeitet bei einem großen {Konzern}.', 'Büyük bir holdingde çalışıyor.']),
+    N('die', 'Branche', 'Branchen', 'sektör', 'braanşe', ['In welcher {Branche} arbeiten Sie?', 'Hangi sektörde çalışıyorsunuz?']),
+    N('der', 'Wettbewerb', 'Wettbewerbe', 'rekabet; yarışma', 'vetbeverp', ['Der {Wettbewerb} ist hart.', 'Rekabet sert.']),
+    N('die', 'Konkurrenz', '-', 'rakipler, rekabet', 'konkurents', ['Die {Konkurrenz} ist billiger.', 'Rakipler daha ucuz.']),
+    N('der', 'Umsatz', 'Umsätze', 'ciro', 'umzats', ['Der {Umsatz} ist dieses Jahr hoch.', 'Bu yıl ciro yüksek.']),
+    N('die', 'Investition', 'Investitionen', 'yatırım', 'investitsyoon', ['Das Haus ist eine gute {Investition}.', 'Ev iyi bir yatırım.']),
+    V('investieren', 'investiert', 'hat investiert', 'yatırım yapmak', 'investiirın', ['Die Firma {investiert} in neue Maschinen.', 'Firma yeni makinelere yatırım yapıyor.']),
+    N('der', 'Lieferant', 'Lieferanten', 'tedarikçi', 'liiferant', ['Der {Lieferant} kommt jeden Montag.', 'Tedarikçi her pazartesi geliyor.']),
+    N('der', 'Vertrieb', '-', 'satış bölümü', 'fertriip', ['Ich arbeite im {Vertrieb}.', 'Satış bölümünde çalışıyorum.']),
+    N('das', 'Marketing', '-', 'pazarlama', 'markıting', ['Das {Marketing} ist sehr wichtig.', 'Pazarlama çok önemli.']),
+    N('der', 'Export', 'Exporte', 'ihracat', 'eksport', ['Deutschland lebt vom {Export}.', 'Almanya ihracatla yaşıyor.']),
+    N('der', 'Import', 'Importe', 'ithalat', 'import', ['Der {Import} von Obst ist teuer.', 'Meyve ithalatı pahalı.']),
+  ],
+});
+
+const ekonomi2 = vocab({
+  id: 'b2-k-ekonomi2',
+  title: 'Ekonomi (2)',
+  about: 'ticaret, büyüme, fiyat artışı, hisse senedi, borsa, iflas, kriz',
+  words: [
+    N('der', 'Handel', '-', 'ticaret', 'handıl', ['Der {Handel} mit der Türkei wächst.', 'Türkiye ile ticaret büyüyor.']),
+    N('das', 'Wachstum', '-', 'büyüme', 'vakstuum', ['Die Wirtschaft braucht {Wachstum}.', 'Ekonominin büyümeye ihtiyacı var.']),
+    N('der', 'Preisanstieg', 'Preisanstiege', 'fiyat artışı', 'praysanştiik', ['Der {Preisanstieg} ist ein Problem.', 'Fiyat artışı bir sorun.']),
+    N('die', 'Aktie', 'Aktien', 'hisse senedi', 'aktsiye', ['Er kauft {Aktien}.', 'Hisse senedi alıyor.']),
+    N('die', 'Börse', 'Börsen', 'borsa', 'börze', ['Die {Börse} ist heute ruhig.', 'Borsa bugün sakin.']),
+    N('die', 'Insolvenz', 'Insolvenzen', 'iflas', 'inzolvents', ['Die Firma hat {Insolvenz} angemeldet.', 'Firma iflas başvurusu yaptı.']),
+    A('pleite', 'iflas etmiş, meteliksiz', 'playte', ['Die Firma ist {pleite}.', 'Firma iflas etti.']),
+    N('die', 'Krise', 'Krisen', 'kriz', 'kriize', ['Die Wirtschaft ist in einer {Krise}.', 'Ekonomi krizde.']),
+    N('der', 'Aufschwung', 'Aufschwünge', 'canlanma, yükseliş', 'aufşvung', ['Nach der Krise kommt der {Aufschwung}.', 'Krizden sonra canlanma gelir.']),
+    N('die', 'Unternehmerin', 'Unternehmerinnen', 'girişimci (kadın)', 'untırneemırin', ['Meine Tochter ist {Unternehmerin}.', 'Kızım girişimci.'], { cat: 'meslek' }),
+  ],
+});
+
+const basvuru1 = vocab({
+  id: 'b2-k-basvuru1',
+  title: 'İş başvurusu (B2-1)',
+  about: 'başvuru belgeleri, referans, iş ilanı, istenen nitelikler, yetenek, maaş beklentisi',
+  words: [
+    N('die', 'Bewerbungsunterlagen', '-', 'başvuru belgeleri (hep çoğul)', 'beverbungsuntırlaagın', ['Ich schicke meine {Bewerbungsunterlagen}.', 'Başvuru belgelerimi gönderiyorum.']),
+    N('die', 'Referenz', 'Referenzen', 'referans', 'referents', ['Haben Sie {Referenzen}?', 'Referanslarınız var mı?']),
+    N('die', 'Stellenausschreibung', 'Stellenausschreibungen', 'iş ilanı', 'ştelınausşraybung', ['Ich habe die {Stellenausschreibung} im Internet gelesen.', 'İş ilanını internette okudum.']),
+    N('die', 'Anforderung', 'Anforderungen', 'istenen nitelik', 'anfordırung', ['Die {Anforderungen} sind hoch.', 'İstenen nitelikler yüksek.']),
+    N('die', 'Fähigkeit', 'Fähigkeiten', 'yetenek', 'feehihkayt', ['Welche {Fähigkeiten} haben Sie?', 'Hangi yeteneklere sahipsiniz?']),
+    N('die', 'Kompetenz', 'Kompetenzen', 'yetkinlik', 'kompetents', ['Sie hat viel {Kompetenz}.', 'Çok yetkin biri.']),
+    N('die', 'Teamfähigkeit', '-', 'ekip çalışmasına yatkınlık', 'tiimfeehihkayt', ['{Teamfähigkeit} ist sehr wichtig.', 'Ekip çalışmasına yatkınlık çok önemli.']),
+    N('die', 'Belastbarkeit', '-', 'strese dayanıklılık', 'belastbaarkayt', ['Für die Stelle braucht man {Belastbarkeit}.', 'Bu iş için strese dayanıklılık gerekir.']),
+    N('die', 'Zuverlässigkeit', '-', 'güvenilirlik', 'tsuuferlesihkayt', ['Ihre {Zuverlässigkeit} ist sehr wichtig.', 'Güvenilirliğiniz çok önemli.']),
+    N('die', 'Gehaltsvorstellung', 'Gehaltsvorstellungen', 'maaş beklentisi', 'gehaltsfoorştelung', ['Was ist Ihre {Gehaltsvorstellung}?', 'Maaş beklentiniz nedir?']),
+    N('der', 'Eintrittstermin', 'Eintrittstermine', 'işe başlama tarihi', 'ayntritstermiin', ['Der {Eintrittstermin} ist der 1. März.', 'İşe başlama tarihi 1 Mart.']),
+    N('die', 'Bewerbungsfrist', 'Bewerbungsfristen', 'başvuru süresi', 'beverbungsfrist', ['Die {Bewerbungsfrist} ist bis Freitag.', 'Başvuru süresi cumaya kadar.']),
+  ],
+});
+
+const basvuru2 = vocab({
+  id: 'b2-k-basvuru2',
+  title: 'Eğitim ve meslek (B2)',
+  about: 'işe alışmak, yeniden eğitim, yüksekokul, çıraklık, usta, stajyer, motivasyon',
+  words: [
+    N('die', 'Einarbeitung', '-', 'işe alışma süreci', 'aynarbaytung', ['Die {Einarbeitung} dauert zwei Wochen.', 'İşe alışma süreci iki hafta sürüyor.']),
+    V('sich einarbeiten', 'arbeitet sich ein', 'hat sich eingearbeitet', 'işe alışmak', 'zih aynarbaytın', ['Ich muss mich noch {einarbeiten}.', 'Daha işe alışmam gerekiyor.']),
+    N('die', 'Umschulung', 'Umschulungen', 'yeni meslek eğitimi', 'umşuulung', ['Er macht eine {Umschulung} zum Krankenpfleger.', 'Hemşirelik için yeniden eğitim alıyor.']),
+    N('die', 'Hochschule', 'Hochschulen', 'yüksekokul, üniversite', 'hoohşuule', ['Meine Tochter studiert an einer {Hochschule}.', 'Kızım bir yüksekokulda okuyor.']),
+    N('die', 'Fachhochschule', 'Fachhochschulen', 'uygulamalı bilimler üniversitesi', 'fahhoohşuule', ['Er studiert Technik an der {Fachhochschule}.', 'Uygulamalı bilimler üniversitesinde teknik okuyor.']),
+    N('der', 'Ausbildungsplatz', 'Ausbildungsplätze', 'meslek eğitimi yeri', 'ausbildungsplats', ['Mein Sohn sucht einen {Ausbildungsplatz}.', 'Oğlum bir meslek eğitimi yeri arıyor.']),
+    N('die', 'Lehre', 'Lehren', 'çıraklık', 'leere', ['Er macht eine {Lehre} als Bäcker.', 'Fırıncı çıraklığı yapıyor.']),
+    N('der', 'Meister', 'Meister', 'usta (ustalık belgeli)', 'maystır', ['Mein Mann ist {Meister} in einer Werkstatt.', 'Kocam bir atölyede usta.'], { cat: 'meslek' }),
+    N('der', 'Praktikant', 'Praktikanten', 'stajyer', 'praktikant', ['Der {Praktikant} lernt schnell.', 'Stajyer çabuk öğreniyor.'], { cat: 'kisi' }),
+    N('die', 'Praktikantin', 'Praktikantinnen', 'stajyer (kadın)', 'praktikantin', ['Die neue {Praktikantin} heißt Lisa.', 'Yeni stajyerin adı Lisa.'], { cat: 'kisi' }),
+    N('das', 'Arbeitszeugnis', 'Arbeitszeugnisse', 'iş referans belgesi', 'arbaytstsoyknis', ['Mein {Arbeitszeugnis} ist sehr gut.', 'İş referans belgem çok iyi.']),
+    N('die', 'Motivation', 'Motivationen', 'motivasyon', 'motivatsyoon', ['Ihre {Motivation} ist sehr hoch.', 'Motivasyonunuz çok yüksek.']),
+  ],
+});
+
+const basvuru3 = vocab({
+  id: 'b2-k-basvuru3',
+  title: 'Güçlü ve zayıf yönler',
+  about: 'istekli, strese dayanıklı, iletişimi güçlü, ekip çalışmasına yatkın, güçlü ve zayıf yön',
+  words: [
+    A('motiviert', 'istekli, motive', 'motiviirt', ['Ich bin sehr {motiviert}.', 'Çok istekliyim.']),
+    A('belastbar', 'strese dayanıklı', 'belastbaar', ['Ich bin {belastbar} und flexibel.', 'Strese dayanıklı ve esneğim.']),
+    A('kommunikativ', 'iletişimi güçlü', 'komunikatiif', ['Sie ist sehr {kommunikativ}.', 'İletişimi çok güçlü.']),
+    A('teamfähig', 'ekip çalışmasına yatkın', 'tiimfeehih', ['Wir suchen {teamfähige} Mitarbeiter.', 'Ekip çalışmasına yatkın çalışanlar arıyoruz.']),
+    N('die', 'Stärke', 'Stärken', 'güçlü yön', 'şterke', ['Was sind Ihre {Stärken}?', 'Güçlü yönleriniz neler?']),
+    N('die', 'Schwäche', 'Schwächen', 'zayıf yön', 'şvehe', ['Jeder hat {Schwächen}.', 'Herkesin zayıf yönleri vardır.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
   'b2-2': [resmi1, resmi2, edat, kalip1, kalip2],
   'b2-3': [tahmin1, tahmin2],
+  'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3],
 };
