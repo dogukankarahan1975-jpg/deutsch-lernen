@@ -13,7 +13,6 @@ const mixUmzug = lesson({
     'Yılmaz ailesi yeni bir eve taşınıyor. Onlara adım adım yardım et!',
   ],
   words: [
-    noun('umzug', 'der', 'Umzug', 'taşınma', { pl: 'Umzüge', ok: 'umtsuuk' }),
     noun('umzugskarton', 'der', 'Umzugskarton', 'taşınma kolisi', { pl: 'Umzugskartons', ok: 'umtsuukskarton' }),
     noun('schluesseluebergabe', 'die', 'Schlüsselübergabe', 'anahtar teslimi', { pl: 'Schlüsselübergaben', ok: 'şlüsılüübırgaabe' }),
     verb('sich-ummelden', 'sich ummelden', 'adres değişikliğini bildirmek', { ok: 'zih ummeldın', forms: ['melde mich um', 'umgemeldet', 'ummelden'] }),

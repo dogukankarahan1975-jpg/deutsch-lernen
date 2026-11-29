@@ -416,7 +416,6 @@ const perfektPraet = lesson({
     'Kural çok basit: **konuşurken Perfekt, yazarken Präteritum**. Birkaç istisnası var.',
   ],
   words: [
-    noun('zeitung', 'die', 'Zeitung', 'gazete', { pl: 'Zeitungen', ok: 'tsaytung', em: '🗞️' }),
     noun('bericht', 'der', 'Bericht', 'rapor, haber yazısı', { pl: 'Berichte', ok: 'beriht' }),
     noun('maerchen', 'das', 'Märchen', 'masal', { pl: 'Märchen', ok: 'meerhın', em: '🧚' }),
     phrase('es-war-einmal', 'Es war einmal …', 'Bir varmış, bir yokmuş …', { ok: 'es vaar aynmaal' }),

@@ -15,7 +15,6 @@ const nominalstil = lesson({
   words: [
     noun('erhalt', 'der', 'Erhalt', 'alma, teslim alma', { pl: '-', ok: 'erhalt' }),
     noun('zahlung', 'die', 'Zahlung', 'ödeme', { pl: 'Zahlungen', ok: 'tsaalung' }),
-    noun('pruefung', 'die', 'Prüfung', 'inceleme, kontrol; sınav', { pl: 'Prüfungen', ok: 'prüüfung' }),
     noun('kuendigung', 'die', 'Kündigung', 'fesih, iptal; işten çıkarma', { pl: 'Kündigungen', ok: 'kündigung' }),
     noun('betrag', 'der', 'Betrag', 'tutar (para)', { pl: 'Beträge', ok: 'betraak' }),
     adj('faellig', 'fällig', 'ödeme günü gelmiş, ödenmesi gereken', { ok: 'felih' }),
