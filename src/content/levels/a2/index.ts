@@ -2,6 +2,7 @@
 // Fertige Kapitel liegen in eigenen Dateien (ch1.ts …); die übrigen sind gegliedert und als "Hazırlanıyor" markiert.
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
+import { A2_CH8 } from './ch8';
 import { A2_CH7 } from './ch7';
 import { A2_CH6 } from './ch6';
 import { A2_CH5 } from './ch5';
@@ -28,13 +29,7 @@ export const A2: LevelDef = {
     A2_CH5,
     A2_CH6,
     A2_CH7,
-    ch('a2-8', 'İş hayatı', 'İş aramak, iş arkadaşları, vardiya.', [
-      ['a2-8-1', 'İş', [
-        P('a2-job', 'İş aramak', 'İş ilanlarını anlamayı öğreneceksin.'),
-        P('a2-kollegen', 'İş arkadaşlarıyla', 'İşte kısa konuşmaları anlamayı öğreneceksin.'),
-        P('a2-schicht', 'Vardiya ve çalışma saatleri', 'Çalışma planını okumayı öğreneceksin.'),
-      ]],
-    ]),
+    A2_CH8,
     ch('a2-9', 'Ev ve kira', 'Ev aramak, kira, evde sorunlar.', [
       ['a2-9-1', 'Ev', [
         P('a2-wohnungssuche', 'Ev ilanlarını anlamak', 'Kısaltmalarla dolu ev ilanlarını okumayı öğreneceksin.'),
