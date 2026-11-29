@@ -7,6 +7,8 @@ import { B2_CH2 } from './ch2';
 import { B2_CH3 } from './ch3';
 import { B2_CH4 } from './ch4';
 import { B2_CH5 } from './ch5';
+import { B2_CH6 } from './ch6';
+import { B2_CH7 } from './ch7';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -24,18 +26,8 @@ export const B2: LevelDef = {
     B2_CH3,
     B2_CH4,
     B2_CH5,
-    ch('b2-6', 'Teknoloji ve çevre', 'Dijital hayat, verilerin korunması, çevre ve enerji.', [
-      ['b2-6-1', 'Teknoloji ve çevre', [
-        P('b2-technik', 'Dijital hayat ve veri koruma', 'Uygulamalar, kişisel veriler ve yapay zekâ hakkındaki metinleri anlamayı öğreneceksin.'),
-        P('b2-umwelt', 'Çevre ve iklim', 'Çevre, iklim ve enerji tasarrufu hakkındaki metinleri anlamayı öğreneceksin.'),
-      ]],
-    ]),
-    ch('b2-7', 'Medya ve siyaset dili', 'Haber dilini ve siyasi kelimeleri tarafsız olarak anlamak.', [
-      ['b2-7-1', 'Medya ve siyaset', [
-        P('b2-nachrichtensprache', 'Haber dili', 'Haber başlıklarını ve haber metinlerinin tipik yapılarını anlamayı öğreneceksin.'),
-        P('b2-politik', 'Siyasetin dili', 'Seçim, meclis ve kanun gibi kelimeleri tarafsız bir şekilde öğreneceksin.'),
-      ]],
-    ]),
+    B2_CH6,
+    B2_CH7,
     ch('b2-8', 'Tartışma ve özet', 'Yazılı olarak görüş savunmak, tartışmak ve özetlemek.', [
       ['b2-8-1', 'Yazılı tartışma', [
         P('b2-argument', 'Argüman kurmak', 'Bir görüşü gerekçeleri ve örnekleriyle yazmayı öğreneceksin.'),
