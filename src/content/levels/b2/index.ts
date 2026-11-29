@@ -5,6 +5,7 @@ import { planned as P } from '../../build';
 import { B2_CH1 } from './ch1';
 import { B2_CH2 } from './ch2';
 import { B2_CH3 } from './ch3';
+import { B2_CH4 } from './ch4';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -20,13 +21,7 @@ export const B2: LevelDef = {
     B2_CH1,
     B2_CH2,
     B2_CH3,
-    ch('b2-4', 'Çalışma hayatı ve ekonomi', 'İş dünyası, iş başvurusu ve ekonomi haberleri.', [
-      ['b2-4-1', 'İş ve ekonomi', [
-        P('b2-arbeitswelt', 'Çalışma dünyası', 'Çalışma koşulları ve mesleki eğitimle ilgili metinleri anlamayı öğreneceksin.'),
-        P('b2-bewerbung', 'İş başvurusu yazmak', 'Bir iş başvurusu yazısının bölümlerini ve kalıplarını öğreneceksin.'),
-        P('b2-wirtschaft', 'Ekonomi dili', 'Ekonomi haberlerindeki önemli kelimeleri öğreneceksin.'),
-      ]],
-    ]),
+    B2_CH4,
     ch('b2-5', 'İnsanlar ve toplum', 'İlişkiler, sağlıklı yaşam ve birlikte yaşamak.', [
       ['b2-5-1', 'İnsanlar', [
         P('b2-beziehungen', 'İlişkiler', 'Aile, arkadaşlık ve güven hakkında konuşmayı öğreneceksin.'),
