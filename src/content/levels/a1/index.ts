@@ -5,21 +5,13 @@ import { A1_CH2 } from './ch2';
 import { A1_CH3 } from './ch3';
 import { A1_CH4 } from './ch4';
 import { A1_CH5 } from './ch5';
+import { A1_CH6 } from './ch6';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 6 ve sonrası: plan (hazırlanıyor).
-const A1_CH6 = ch('a1-6', 'Zaman', 'Saat, günler, aylar ve randevular.', [
-  ['a1-6-1', 'Saat ve tarih', [
-    P('a1-uhrzeit', 'Saat kaç?', 'Saati okumayı ve söylemeyi öğreneceksin.'),
-    P('a1-tage', 'Haftanın günleri', 'Günlerin adlarını ve `am Montag` gibi ifadeleri öğreneceksin.'),
-    P('a1-monate', 'Aylar ve mevsimler', 'Ayların ve mevsimlerin adlarını öğreneceksin.'),
-    P('a1-termin', 'Randevu', '`um 10 Uhr`, `am Freitag` gibi zaman ifadeleriyle randevu anlamayı öğreneceksin.'),
-  ]],
-]);
-
+// Bölüm 7 ve sonrası: plan (hazırlanıyor).
 const A1_CH7 = ch('a1-7', 'Günlük hayat', 'Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.', [
   ['a1-7-1', 'Günüm', [
     P('a1-tagesablauf', 'Bir günüm', 'Günlük işlerini anlatmayı öğreneceksin.'),
