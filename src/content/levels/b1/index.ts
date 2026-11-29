@@ -7,6 +7,7 @@ import { B1_CH2 } from './ch2';
 import { B1_CH3 } from './ch3';
 import { B1_CH4 } from './ch4';
 import { B1_CH5 } from './ch5';
+import { B1_CH6 } from './ch6';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -24,13 +25,7 @@ export const B1: LevelDef = {
     B1_CH3,
     B1_CH4,
     B1_CH5,
-    ch('b1-6', 'Edilgen yapı (Passiv)', 'Resmî yazılarda çok kullanılan yapı.', [
-      ['b1-6-1', 'Passiv', [
-        P('b1-passiv', 'Passiv: wird gemacht', '`wird gemacht` yapısını öğreneceksin.'),
-        P('b1-passiv-praet', 'Passiv: wurde gemacht', '`wurde gemacht` yapısını öğreneceksin.'),
-        P('b1-passiv-modal', 'muss gemacht werden', 'Modal fiille edilgen yapıyı öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH6,
     ch('b1-7', 'Fiil ve edat', 'warten auf, sich freuen über … – edatla kullanılan fiiller.', [
       ['b1-7-1', 'Edatlı fiiller', [
         P('b1-verb-praep', 'Edatlı fiiller', '`warten auf`, `denken an` gibi fiilleri öğreneceksin.'),
