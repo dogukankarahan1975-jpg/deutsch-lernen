@@ -92,7 +92,7 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
       await page.waitForSelector('[data-testid=continue-card]');
     }
     // Geplante Lektion und unbekannte Adresse
-    await go(page, '/ders/b1-praeteritum');
+    await go(page, '/ders/b1p-kasus');
     await page.waitForSelector('text=Bu ders hazırlanıyor');
     await go(page, '/bu-sayfa-yok');
     await page.waitForSelector('text=Bu sayfa bulunamadı');
