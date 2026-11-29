@@ -3,6 +3,7 @@
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { B1P_CH1 } from './ch1';
+import { B1P_CH2 } from './ch2';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -16,13 +17,7 @@ export const B1P: LevelDef = {
   optionCount: 4,
   chapters: [
     B1P_CH1,
-    ch('b1p-2', 'Dilbilgisi tekrarı', 'Önemli kuralları bir arada tekrar etmek.', [
-      ['b1p-2-1', 'Tekrar', [
-        P('b1p-kasus', 'Hâller bir arada', 'Akkusativ, Dativ ve edatları karışık cümlelerde kullanacaksın.'),
-        P('b1p-zeiten', 'Zamanlar bir arada', 'Bütün zamanları bir metin içinde tanıyacaksın.'),
-        P('b1p-satz', 'Karmaşık cümleler', 'Birden fazla yan cümleli metinleri anlayacaksın.'),
-      ]],
-    ]),
+    B1P_CH2,
     ch('b1p-3', 'Uzun metinler', 'Uzun metinleri anlamanın yolları.', [
       ['b1p-3-1', 'Okuma', [
         P('b1p-strategie', 'Okuma stratejisi', 'Uzun bir metne nasıl yaklaşacağını öğreneceksin.'),
