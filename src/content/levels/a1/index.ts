@@ -8,21 +8,13 @@ import { A1_CH5 } from './ch5';
 import { A1_CH6 } from './ch6';
 import { A1_CH7 } from './ch7';
 import { A1_CH8 } from './ch8';
+import { A1_CH9 } from './ch9';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 9 ve sonrası: plan (hazırlanıyor).
-const A1_CH9 = ch('a1-9', 'Vücut ve sağlık', 'Vücudumuz, doktorda, eczanede.', [
-  ['a1-9-1', 'Sağlık', [
-    P('a1-koerper', 'Vücudumuz', 'Vücut bölümlerinin adlarını öğreneceksin.'),
-    P('a1-arzt', 'Doktorda', 'Doktordaki kısa konuşmaları anlamayı öğreneceksin.'),
-    P('a1-schmerzen', 'Ağrı ve hastalık', '`Ich habe Kopfschmerzen.` gibi cümleleri öğreneceksin.'),
-    P('a1-apotheke', 'Eczanede', 'Eczanede ilaç istemeyi öğreneceksin.'),
-  ]],
-]);
-
+// Bölüm 10 ve sonrası: plan (hazırlanıyor).
 const A1_CH10 = ch('a1-10', 'Giyim', 'Kıyafetler, renkler ve beden.', [
   ['a1-10-1', 'Kıyafetler', [
     P('a1-kleidung', 'Kıyafetler', 'Kıyafet kelimelerini öğreneceksin.'),
