@@ -9,6 +9,7 @@ import { B2_CH4 } from './ch4';
 import { B2_CH5 } from './ch5';
 import { B2_CH6 } from './ch6';
 import { B2_CH7 } from './ch7';
+import { B2_CH8 } from './ch8';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -28,13 +29,7 @@ export const B2: LevelDef = {
     B2_CH5,
     B2_CH6,
     B2_CH7,
-    ch('b2-8', 'Tartışma ve özet', 'Yazılı olarak görüş savunmak, tartışmak ve özetlemek.', [
-      ['b2-8-1', 'Yazılı tartışma', [
-        P('b2-argument', 'Argüman kurmak', 'Bir görüşü gerekçeleri ve örnekleriyle yazmayı öğreneceksin.'),
-        P('b2-diskussion', 'Yazılı tartışma', 'Başkalarının görüşlerine kibarca katılmayı ve itiraz etmeyi öğreneceksin.'),
-        P('b2-zusammenfassung', 'Özet yazmak', 'Bir metni kısaca özetlemeyi öğreneceksin.'),
-      ]],
-    ]),
+    B2_CH8,
     ch('b2-9', 'Dilin incelikleri ve bağımsız okuma', 'Deyimler, küçük ama önemli kelimeler ve uzun metinleri kendi başına okumak.', [
       ['b2-9-1', 'İncelikler', [
         P('b2-redewendungen', 'Deyimler', 'Sık kullanılan Almanca deyimleri ve anlamlarını öğreneceksin.'),
