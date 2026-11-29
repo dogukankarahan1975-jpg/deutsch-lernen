@@ -38,6 +38,8 @@ const koennen = lesson({
       title: 'İkinci fiil en sonda',
       text: ['`können` 2. yerde çekimlenir. Asıl fiil **en sona** gider ve hiç değişmez.'],
       table: {
+        layout: 'slots',
+        hl: [1, 3],
         head: ['1', '2 (können)', 'ortada', 'en sonda'],
         rows: [
           ['Ich', 'kann', 'gut', 'kochen.'],
@@ -430,6 +432,8 @@ const satzklammer = lesson({
       title: 'Cümle köprüsü',
       text: ['Modal fiil **2. yerde**, asıl fiil **en sonda**. Diğer kelimeler ikisinin arasına girer – bir köprü gibi.'],
       table: {
+        layout: 'slots',
+        hl: [1, 3],
         head: ['1', '2 (modal)', 'ortada', 'en sonda'],
         rows: [
           ['Ich', 'kann', 'heute nicht', 'kommen.'],

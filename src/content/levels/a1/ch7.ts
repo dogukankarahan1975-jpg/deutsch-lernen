@@ -385,6 +385,8 @@ const satzbau = lesson({
         'Almancada fiil **2. yerdedir**. 1. yerde bir kelime ya da bir kelime grubu olabilir.',
       ],
       table: {
+        layout: 'slots',
+        hl: [1],
         head: ['1', '2 (fiil)', 'devamı'],
         rows: [
           ['Ich', 'arbeite', 'heute.'],

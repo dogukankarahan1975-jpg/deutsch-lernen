@@ -258,6 +258,33 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     await page.waitForSelector('[data-testid=backup-error]');
   });
 
+  test('Sehr große Schrift: ganze Lektion ohne Überbreite, breite Tabellen als Karten', async () => {
+    const { page, errors } = ctx;
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=font-xlarge]');
+    await go(page, '/ders/a1-tagesablauf');
+    await page.waitForSelector('[data-testid=lesson], [data-testid=gate-continue]');
+    if (await page.locator('[data-testid=gate-continue]').count()) await page.click('[data-testid=gate-continue]');
+    await page.waitForSelector('[data-testid=lesson]');
+    const layouts = new Set();
+    let done = false;
+    for (let i = 0; i < 400 && !done; i++) {
+      await noHorizontalScroll(page);
+      for (const l of await page.locator('[data-testid=explain-table]').evaluateAll((els) => els.map((e) => e.getAttribute('data-layout')))) layouts.add(l);
+      if (await page.locator('[data-testid=summary]').count()) done = true;
+      else if (await page.locator('[data-testid=final-passed]').count()) await page.click('[data-testid=to-summary]');
+      else if (await page.locator('[data-testid=block-done]').count()) await page.click('[data-testid=block-next]');
+      else if (await page.locator('[data-testid=exercise]').count()) await answer(page, true);
+      else if (await page.locator('[data-testid=step-next]').count()) await page.click('[data-testid=step-next]');
+      else await page.waitForTimeout(100);
+    }
+    assert.ok(done, 'Zusammenfassung nicht erreicht');
+    assert.ok(layouts.has('cards'), 'breite Tabelle wurde nicht als Karten gezeigt: ' + [...layouts].join(','));
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=font-normal]');
+    assert.deepEqual(errors, []);
+  });
+
   test('Offline: nach dem ersten Laden funktioniert die App ohne Internet', async () => {
     const { page, context } = ctx;
     await go(page, '/');

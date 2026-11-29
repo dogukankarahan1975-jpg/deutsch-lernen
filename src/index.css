@@ -51,6 +51,27 @@ html[data-font='xlarge'] {
   font-size: 137.5%; /* 22px */
 }
 
+/* Untere Leiste der Lektion: Bei großer Schrift zeigt „Geri“ nur den Pfeil,
+   damit der Weiter-Knopf (z. B. „Alıştırmalara başla“) ganz auf den Bildschirm passt. */
+.nav-back {
+  flex: 1 1 0%;
+}
+html[data-font='large'] .nav-back,
+html[data-font='xlarge'] .nav-back {
+  flex: 0 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+html[data-font='large'] .nav-back .btn-label,
+html[data-font='xlarge'] .nav-back .btn-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 html,
 body {
   background: var(--color-bg);

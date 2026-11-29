@@ -19,7 +19,7 @@ Technik: React 19, TypeScript (strict), Vite 8, Tailwind CSS 4, zustand 5, vite-
 
 - `words`: neue Wörter (Deutsch, Artikel, Mehrzahl, Türkisch, Okunuş, Bild/Farbe, Beispiel, Hinweis, Formen, Kategorie, Synonymgruppe)
 - `skills`: die Fähigkeiten der Lektion (Typ `grammar`, `vocab`, `letters`, `reading`, `communication`)
-- `explain`: Erklärkarten (Text, Beispiele, TR↔DE-Paare, Buchstabenkarten, Tabellen, Tipp, typischer Fehler)
+- `explain`: Erklärkarten (Text, Beispiele, TR↔DE-Paare, Buchstabenkarten, Tabellen, Tipp, typischer Fehler). Tabellen zeigt `src/components/ExplainTable.tsx`: Passt eine Tabelle nicht in die Bildschirmbreite (z. B. bei sehr großer Schrift), erscheinen ihre Zeilen als Karten untereinander; Satzbau-Tabellen (`layout: 'slots'`) erscheinen als Satz aus beschrifteten Bausteinen.
 - `practice`, `review`, `test`: geschriebene Aufgaben für Übung, Wiederholung und Abschlusskontrolle/Tests
 - `summary`, `reuse` (frühere Wörter, die wieder geübt werden), `known` (zusätzlich eingeführte Formen), `gen` (Optionen für automatische Übungen)
 

@@ -1,5 +1,22 @@
 # Änderungen
 
+## 2.1.0 – 2026-11-29
+
+**A1 ist vollständig.** 31 neue Lektionen (A1-Kapitel 5–12), alle mit Erklärungen auf Türkisch, Übungsblöcken, Wiederholung und Abschlusskontrolle.
+
+- Kapitel 5 *Yemek ve alışveriş*: *möchte*, Akkusativ (*einen/den/keinen*), Preise, Mengen, Einkaufen im Supermarkt und in der Bäckerei
+- Kapitel 6 *Zaman*: Uhrzeit (mit der Falle *halb neun* = 8:30), Wochentage, Monate und Jahreszeiten, Termine mit *um/am/im*
+- Kapitel 7 *Günlük hayat*: Tagesablauf, *gern* und *mögen*, Freizeit, Verb an zweiter Stelle (*Heute arbeite ich.*)
+- Kapitel 8 *Şehirde ve yolda*: Orte und *es gibt*, nach dem Weg fragen, Bus/Bahn mit *fahren*, *nehmen*, *mit dem …*, *in/auf/neben/unter/hinter/zwischen*
+- Kapitel 9 *Vücut ve sağlık*: Körperteile, Schmerzen (*Ich habe Kopfschmerzen.*, *… tut weh*), beim Arzt, in der Apotheke (*dreimal am Tag*, *nach dem Essen*)
+- Kapitel 10 *Giyim*: Kleidung, *tragen*, Größe und Farbe, *zu groß / zu klein*, *Das gefällt mir.*
+- Kapitel 11 *Modal fiiller*: *können, müssen, wollen/möchten, dürfen*, *nicht müssen* ↔ *nicht dürfen*, Verb am Satzende
+- Kapitel 12 *İş ve meslek*: Berufe (weibliche Form auf *-in*, kein Artikel), Arbeit, *Feierabend*, A1-Gesamtwiederholung
+- Gesamt jetzt: 74 fertige Lektionen, 496 Wörter, rund 3 600 Übungen; 98 weitere Lektionen (A2–B2) gegliedert
+- Alle neuen Inhalte automatisch geprüft (nur bereits eingeführte Wörter, gültige Aufgaben, 15–60 Übungen je Lektion)
+- Darstellung: Erklärtabellen passen sich der Bildschirmbreite an (Karten statt abgeschnittener Spalten), Satzbau-Tabellen als Bausteine mit hervorgehobenem Verb; bei großer Schrift passt die untere Leiste jetzt immer auf den Bildschirm
+- Neuer Browser-Test: ganze Lektion bei sehr großer Schrift ohne Überbreite
+
 ## 2.0.0 – 2026-11-28
 
 Kompletter Neuaufbau als **„Almanca Öğreniyorum“** – für eine Lernerin, die praktisch bei null beginnt.

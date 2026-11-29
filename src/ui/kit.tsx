@@ -42,7 +42,7 @@ interface BtnProps {
 
 export function Button({ children, variant = 'primary', size = 'lg', icon, iconRight, full = true, disabled, onClick, to, className, testId, type = 'button' }: BtnProps) {
   const cls = cx(
-    'inline-flex items-center justify-center gap-2 rounded-2xl font-semibold transition-colors select-none text-center',
+    'inline-flex min-w-0 items-center justify-center gap-2 rounded-2xl font-semibold transition-colors select-none text-center',
     size === 'lg' && 'min-h-14 px-5 text-lg',
     size === 'md' && 'min-h-12 px-4 text-base',
     size === 'sm' && 'min-h-10 px-3 text-sm',
@@ -53,7 +53,7 @@ export function Button({ children, variant = 'primary', size = 'lg', icon, iconR
   const content = (
     <>
       {icon && <Icon name={icon} size={size === 'sm' ? 18 : 22} />}
-      <span>{children}</span>
+      <span className="btn-label min-w-0 [overflow-wrap:anywhere]">{children}</span>
       {iconRight && <Icon name={iconRight} size={size === 'sm' ? 18 : 22} />}
     </>
   );
