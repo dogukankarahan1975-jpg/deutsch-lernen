@@ -6,6 +6,7 @@ import { B1P_CH1 } from './ch1';
 import { B1P_CH2 } from './ch2';
 import { B1P_CH3 } from './ch3';
 import { B1P_CH4 } from './ch4';
+import { B1P_CH5 } from './ch5';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -22,13 +23,7 @@ export const B1P: LevelDef = {
     B1P_CH2,
     B1P_CH3,
     B1P_CH4,
-    ch('b1p-5', 'Hata analizi', 'Türkçe konuşanların sık yaptığı hatalar.', [
-      ['b1p-5-1', 'Hatalar', [
-        P('b1p-fehler-artikel', 'Sık hatalar: artikel', 'Artikel hatalarını bulup düzeltmeyi öğreneceksin.'),
-        P('b1p-fehler-wortstellung', 'Sık hatalar: kelime sırası', 'Fiilin yeri ile ilgili hataları düzeltmeyi öğreneceksin.'),
-        P('b1p-fehler-praep', 'Sık hatalar: edatlar', 'Edat hatalarını düzeltmeyi öğreneceksin.'),
-      ]],
-    ]),
+    B1P_CH5,
     ch('b1p-6', 'Çok parçalı görevler', 'Birkaç kuralı ve beceriyi aynı anda kullanmak.', [
       ['b1p-6-1', 'Karma görevler', [
         P('b1p-mix1', 'Karma görev: taşınma', 'Ev ilanı, e-posta ve kira sözleşmesiyle ilgili görevleri bir arada çözeceksin.'),
