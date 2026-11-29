@@ -77,6 +77,15 @@ Als „bearbeitet“ gilt eine Lektion, die abgeschlossen ist oder in der die Ü
 - **Test yap:** `all`, `level`, `chapter`, `topic`, `vocab`, `grammar`, `mistakes`, `random`. Gleichmäßige Verteilung auf die Lektionen (Round-Robin), etwa halb geschriebene Aufgaben (bevorzugt aus dem Testpool) und halb Wortaufgaben. Keine langen Folgen derselben Aufgabenart. Jeder Test wird neu zusammengestellt.
 - **Ergebnis:** richtig/falsch, Prozent, Auswertung je Lektion und Bereich (Kelimeler, Dilbilgisi, Harfler ve okuma, Okuma ve anlama, Günlük konuşma), Vergleich mit dem letzten Test derselben Art, Empfehlungen.
 
+## Aussprache anhören (`ui/speech.ts`, `ui/Speak.tsx`)
+
+- Vorgelesen wird mit der **eingebauten Sprachausgabe des Geräts** (Web Speech API, `speechSynthesis`): kein Server, kein Schlüssel, keine Kosten. Auf dem iPhone spricht eine deutsche iOS-Stimme, die auf dem Gerät läuft (auch offline). Es gibt kein Mikrofon und keine Aufnahme.
+- `speechText()` bildet den Vorlesetext: Artikel + Wort (`der Tisch`), ohne Platzhalter „…“/„___“, ohne Klammerzusätze („(KI)“, „(z. B.)“), „/“ wird zur Pause („Liebe, Lieber“). `tests/speech.test.ts` prüft das für alle Wörter und Beispielsätze.
+- `pickGermanVoice()` wählt nur **deutsche** Stimmen (`de-*`): bevorzugt `de-DE`, verbesserte Stimmen (Premium/Enhanced/Erweitert), bekannte gute Stimmen (z. B. Anna) und lokale Stimmen; Spaßstimmen (Eddy, Grandma …) nur als letzte Wahl. Hat das Gerät Stimmen, aber keine deutsche, wird **nichts** vorgelesen (eine falsche Aussprache wäre schlimmer) und ein türkischer Hinweis erscheint. Meldet der Browser (noch) keine Stimmen, wird mit `lang = de-DE` vorgelesen.
+- `speak()` wird direkt im Tipp-Ereignis aufgerufen (iOS spielt sonst nichts ab), bricht eine laufende Ausgabe ab und nutzt das Tempo aus den Einstellungen (normal 0,9 / langsam 0,6).
+- Knöpfe: Wortkarte (Wort und Beispielsatz), Wortübersicht, Zusammenfassung („Kelimelerin durumu“), Wortliste. **Nicht** in Übungen: Es gibt keine Hör-Aufgaben, und der Knopf soll keine Lösung verraten.
+- Einstellungen: `ses` (an/aus, Standard an) und `sesHizi` (`normal`/`yavas`). Ältere gespeicherte Stände und Sicherungen bekommen die Standardwerte automatisch.
+
 ## Lernstand (`store/`)
 
 `useProgress` (zustand + `persist`) speichert unter dem Schlüssel `almanca-ogreniyorum` in `localStorage`:
@@ -95,6 +104,7 @@ Jede Antwort wird **sofort** gespeichert. Ist der Speicher nicht verfügbar (z. 
 ## Qualitätssicherung
 
 - `tests/content.test.ts`: Struktur, eindeutige IDs, gültige Aufgaben, **nur bekannte deutsche Wörter je Lektion**, türkische Aufgabenstellungen, Artikel und Okunuş, genug Übungen je Lektion.
+- `tests/speech.test.ts`: Vorlesetexte aller Wörter und Beispielsätze, Wahl der deutschen Stimme.
 - `tests/engine.test.ts`: Wiederholungssystem, Text-Hilfen, Generatoren, Lektionsablauf, Wiederholung/Test nur aus bearbeiteten Inhalten, Speicherlogik, Sicherung.
 - `e2e/app.test.cjs`: Browser-Tests (Chromium mit iPhone-13-Emulation) gegen den E2E-Build (`--mode e2e`), in dem richtige Antworten als `data-correct` markiert sind, damit Lektionen automatisch gelöst werden können. Der Produktions-Build enthält diese Markierungen nicht.
 
@@ -102,6 +112,7 @@ Jede Antwort wird **sofort** gespeichert. Ist der Speicher nicht verfügbar (z. 
 
 - Getestet wurde in Chromium mit iPhone-Emulation, nicht in echtem Safari/WebKit. Auf echten iPhones bitte einmal durchklicken.
 - Okunuş ist eine **ungefähre** Lesehilfe in türkischen Buchstaben, keine exakte Lautschrift.
+- Klang und Qualität der Vorlesestimme hängen vom Gerät ab (iPhone: deutsche iOS-Stimme). Im Test-Chromium gibt es keine Stimmen; die Browser-Tests bilden die Sprachausgabe nach. Ob der Ton bei eingeschaltetem Stummschalter zu hören ist, entscheidet das Gerät.
 - Bilder sind Emojis; ihr Aussehen hängt vom Betriebssystem ab (auf dem iPhone: Apple-Emojis).
 - iOS kann Daten von Websites, die lange nicht geöffnet wurden, löschen. Als Home-Bildschirm-App ist das deutlich seltener. Regelmäßige Sicherung wird empfohlen.
 - Satzbausteine prüfen die Reihenfolge des Hauptsatzes; alternative Wortstellungen werden nur akzeptiert, wenn sie in der Aufgabe hinterlegt sind.

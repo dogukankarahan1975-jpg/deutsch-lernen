@@ -10,6 +10,8 @@ import { LearnedPage, WordsPage } from './pages/LearnedPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { HelpPage } from './pages/HelpPage';
 import { NotFound } from './pages/NotFound';
+import { SpeechNotice } from './ui/Speak';
+import { initSpeech } from './ui/speech';
 
 export default function App() {
   const route = useRoute();
@@ -18,6 +20,11 @@ export default function App() {
   useEffect(() => {
     document.documentElement.dataset.font = font;
   }, [font]);
+
+  // Deutsche Stimme des Geräts früh laden (für den Lautsprecher-Knopf).
+  useEffect(() => {
+    initSpeech();
+  }, []);
 
   // Bei jedem Seitenwechsel nach oben scrollen.
   useEffect(() => {
@@ -42,5 +49,10 @@ export default function App() {
   else if (a === 'yardim') page = <HelpPage />;
   else page = <NotFound />;
 
-  return <div className="min-h-dvh bg-bg">{page}</div>;
+  return (
+    <div className="min-h-dvh bg-bg">
+      {page}
+      <SpeechNotice />
+    </div>
+  );
 }

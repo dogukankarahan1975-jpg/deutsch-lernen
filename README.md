@@ -3,11 +3,12 @@
 Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut null an** Schritt für Schritt durch die deutsche Sprache führt – von einem Vor-A1-Kurs über A1, A2, B1 und B1+ bis zur B2-Orientierung.
 
 - **Oberfläche komplett auf Türkisch**, Deutsch ist nur die Lernsprache.
-- **Keine Sprachfunktionen:** kein Mikrofon, keine Audio-Aufgaben, keine Aussprachetests. Gelernt wird durch Lesen, Sehen, Auswählen, Zuordnen und Bauen.
+- **Kein Mikrofon, keine Hör- oder Sprechaufgaben, keine Aussprachetests.** Gelernt wird durch Lesen, Sehen, Auswählen, Zuordnen und Bauen.
+- **Freiwillig Aussprache anhören:** Bei jedem neuen Wort gibt es einen Lautsprecher-Knopf („Dinle“). Vorgelesen wird mit der deutschen Stimme des Geräts – kostenlos, ohne Konto, auf dem iPhone auch offline. Abschaltbar.
 - **Kein Konto, kein Server, keine KI-Dienste, keine Kosten.** Alle Inhalte sind lokal in der App, der Lernstand bleibt auf dem Gerät.
 - Funktioniert **offline** und lässt sich auf dem iPhone wie eine App installieren.
 
-> 🇹🇷 **Kısaca:** Türkçe açıklamalarla sıfırdan Almanca öğrenme uygulaması. Reklam yok, hesap yok, ses yok. İlerleme telefonda kalır.
+> 🇹🇷 **Kısaca:** Türkçe açıklamalarla sıfırdan Almanca öğrenme uygulaması. Reklam yok, hesap yok, mikrofon yok. İstersen yeni kelimelerin Almanca okunuşunu dinleyebilirsin. İlerleme telefonda kalır.
 
 **App öffnen (nach der Veröffentlichung):** <https://dogukankarahan1975-jpg.github.io/deutsch-lernen/>
 
@@ -24,7 +25,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 | **Tekrar et** | Tageswiederholung, nur Fehler, nur Wörter, nur Grammatik, zufällig, je Kapitel/Unterkapitel/Stufe |
 | **Test yap** | 8 Testarten (Genel, Bölüm, Konu, Seviye, Kelime, Dilbilgisi, Hatalarımdan, Karışık), 10/15/20 Fragen, Auswertung je Thema, Vergleich mit dem letzten Test |
 | **Öğrendiklerim** | Status aller Wörter und Themen, „Tekrar etmen gerekenler“, Wortliste mit Suche, Aktivität der letzten 7 Tage |
-| **Ayarlar** | Schriftgröße (3 Stufen), Lesehilfe „okunuş“ an/aus, Sicherung als Datei oder Text, Wiederherstellung, Zurücksetzen |
+| **Ayarlar** | Schriftgröße (3 Stufen), Lesehilfe „okunuş“ an/aus, Aussprache anhören an/aus mit Tempo (normal/langsam) und „Sesi dene“, Sicherung als Datei oder Text, Wiederherstellung, Zurücksetzen |
 
 ### Lernsystem
 - **Wiederholungssystem (Leitner):** Status *Yeni → Öğreniliyor → Tekrar edilmeli → Öğrenildi → Pekiştirildi*. Ein Inhalt gilt erst nach richtigen Antworten an **mindestens drei verschiedenen Tagen** als „Öğrenildi“, nach einer langen Pause als „Pekiştirildi“. Mehrere richtige Antworten am selben Tag zählen nur einmal.
@@ -32,6 +33,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 - **Abschlusskontrolle:** 8 Fragen, ab 75 % gilt die Lektion als abgeschlossen. Sonst: neuer Versuch mit anderen Fragen, Erklärung erneut lesen oder Übungen wiederholen.
 - **Tests und Wiederholungen** verwenden **nur Inhalte aus bereits bearbeiteten Lektionen**, auch die falschen Antwortoptionen.
 - **Okunuş:** ungefähre Aussprache in türkischen Buchstaben als reine Lesehilfe (z. B. *Wasser [vasır]*), abschaltbar.
+- **Aussprache anhören:** Lautsprecher-Knopf auf jeder Wortkarte (Wort mit Artikel und Beispielsatz), in der Wortübersicht, in der Zusammenfassung und in der Wortliste. Es wird nur mit einer **deutschen** Stimme vorgelesen; hat ein Gerät keine, erscheint ein türkischer Hinweis statt einer falschen Aussprache. In Übungen gibt es keinen Knopf – das Hören ist nie Voraussetzung.
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 

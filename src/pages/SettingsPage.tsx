@@ -1,10 +1,50 @@
-// Ayarlar: Schriftgröße, Okunuş, Sichern/Wiederherstellen, Zurücksetzen.
+// Ayarlar: Schriftgröße, Okunuş, Sesli okunuş (Aussprache anhören), Sichern/Wiederherstellen, Zurücksetzen.
 import { useRef, useState, useSyncExternalStore } from 'react';
 import { backupFileName, describeBackup, makeBackup, parseBackup } from '../store/backup';
 import { isStorageOk, onStorageStatus, snapshot, useProgress } from '../store/progress';
-import type { FontSize, PersistedData } from '../store/types';
+import type { FontSize, PersistedData, SpeechSpeed } from '../store/types';
 import { paths } from '../router';
 import { Button, Card, Dialog, InfoBox, Page, TopBar, cx } from '../ui/kit';
+import { Icon } from '../ui/Icon';
+import { SPEECH_RATE, germanVoice, speak, speechSupported } from '../ui/speech';
+
+const SPEEDS: { id: SpeechSpeed; label: string }[] = [
+  { id: 'normal', label: 'Normal' },
+  { id: 'yavas', label: 'Yavaş' },
+];
+
+/** „Sesi dene“: liest einen kurzen Satz vor und zeigt, welche Stimme benutzt wird – oder was fehlt. */
+function SpeechTest({ speed }: { speed: SpeechSpeed }) {
+  const [info, setInfo] = useState<{ ok: boolean; text: string } | null>(null);
+  return (
+    <div>
+      <Button
+        variant="secondary"
+        icon="speaker"
+        onClick={() => {
+          const r = speak('Guten Tag! Ich lerne Deutsch.', { rate: SPEECH_RATE[speed] });
+          if (r === 'ok') {
+            const v = germanVoice();
+            setInfo({ ok: true, text: v ? `Kullanılan ses: ${v.name} (${v.lang})` : 'Ses, cihazın Almanca sesiyle okunuyor.' });
+          } else if (r === 'no-german-voice') {
+            setInfo({
+              ok: false,
+              text: 'Bu cihazda Almanca ses bulunamadı. iPhone’da: Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → Almanca. Android’de: “Metin okuma” ayarlarından Almanca ses indirilebilir.',
+            });
+          } else setInfo({ ok: false, text: 'Bu tarayıcı sesli okumayı desteklemiyor. iPhone’da uygulamayı Safari ile aç.' });
+        }}
+        testId="speech-test"
+      >
+        Sesi dene
+      </Button>
+      {info && (
+        <p className={cx('mt-3 rounded-xl p-3', info.ok ? 'bg-good-soft text-good' : 'bg-bad-soft text-bad')} data-testid="speech-info">
+          {info.text}
+        </p>
+      )}
+    </div>
+  );
+}
 
 const FONTS: { id: FontSize; label: string; px: string }[] = [
   { id: 'normal', label: 'Normal', px: 'text-lg' },
@@ -110,6 +150,57 @@ export function SettingsPage() {
               <span className="sr-only">{settings.okunus ? 'Açık' : 'Kapalı'}</span>
             </button>
           </div>
+        </Card>
+
+        <Card className="mb-4">
+          <div className="flex items-center justify-between gap-4">
+            <div>
+              <h2 className="text-lg font-bold">Sesli okunuş</h2>
+              <p className="text-ink-soft">
+                Yeni kelimelerin yanında <Icon name="speaker" size={18} className="inline align-text-bottom text-petrol" /> <strong>Dinle</strong> düğmesi çıkar. Dokununca kelimenin Almanca okunuşunu duyarsın.
+              </p>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={settings.ses}
+              onClick={() => setSettings({ ses: !settings.ses })}
+              className={cx('relative h-9 w-16 shrink-0 rounded-full transition-colors', settings.ses ? 'bg-petrol' : 'bg-line')}
+              data-testid="toggle-ses"
+            >
+              <span className={cx('absolute top-1 h-7 w-7 rounded-full bg-white shadow transition-[left]', settings.ses ? 'left-8' : 'left-1')} />
+              <span className="sr-only">{settings.ses ? 'Açık' : 'Kapalı'}</span>
+            </button>
+          </div>
+          {settings.ses && speechSupported() && (
+            <div className="mt-4 flex flex-col gap-3">
+              <div>
+                <div className="mb-2 font-semibold">Konuşma hızı</div>
+                <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Konuşma hızı">
+                  {SPEEDS.map((sp) => (
+                    <button
+                      key={sp.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={settings.sesHizi === sp.id}
+                      onClick={() => setSettings({ sesHizi: sp.id })}
+                      className={cx('min-h-12 rounded-2xl border-2 font-semibold', settings.sesHizi === sp.id ? 'border-petrol bg-petrol-soft text-petrol-dark' : 'border-line bg-surface')}
+                      data-testid={`speed-${sp.id}`}
+                    >
+                      {sp.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <SpeechTest speed={settings.sesHizi} />
+              <p className="text-sm text-ink-soft">
+                Kelimeler telefonun kendi Almanca sesiyle okunur: ücretsizdir, iPhone’da internet gerekmez. Ses gelmiyorsa telefonun sesini aç ve sessiz modu kapat. Mikrofon kullanılmaz – uygulama seni dinlemez.
+              </p>
+            </div>
+          )}
+          {settings.ses && !speechSupported() && (
+            <p className="mt-3 rounded-xl bg-bad-soft p-3 text-bad">Bu tarayıcı sesli okumayı desteklemiyor. iPhone’da uygulamayı Safari ile aç.</p>
+          )}
         </Card>
 
         <Card className="mb-4">
