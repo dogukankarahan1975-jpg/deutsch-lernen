@@ -3,6 +3,7 @@
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { B2_CH1 } from './ch1';
+import { B2_CH2 } from './ch2';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -16,17 +17,7 @@ export const B2: LevelDef = {
   optionCount: 4,
   chapters: [
     B2_CH1,
-    ch('b2-2', 'Resmî dil', 'Resmî yazılardaki isim ağırlıklı üslup ve tipik yapılar.', [
-      ['b2-2-1', 'İsimlerle anlatım', [
-        P('b2-nominalstil', 'İsim ağırlıklı üslup', 'Resmî metinlerdeki isim ağırlıklı yapıları anlamayı öğreneceksin.'),
-        P('b2-nomen-verb', 'Kalıp ifadeler: einen Antrag stellen', 'Resmî yazılarda sık geçen isim + fiil kalıplarını öğreneceksin.'),
-        P('b2-praep-genitiv', 'aufgrund, außerhalb, statt', 'Resmî yazılarda sık geçen Genitiv edatlarını öğreneceksin.'),
-      ]],
-      ['b2-2-2', 'Resmî yazılarda fiiller', [
-        P('b2-passiv-ersatz', 'ist zu tun, lässt sich, -bar', '“Yapılmalı” ve “yapılabilir” anlamındaki resmî yapıları öğreneceksin.'),
-        P('b2-partizip', 'Sıfat gibi fiiller: die geschlossene Tür', 'Sıfat gibi kullanılan fiilleri ve uzun isim gruplarını anlamayı öğreneceksin.'),
-      ]],
-    ]),
+    B2_CH2,
     ch('b2-3', 'Konjunktiv ve tahmin', 'Geçmişe dair pişmanlık, aktarılan sözler ve tahminler.', [
       ['b2-3-1', 'Konjunktiv', [
         P('b2-konj2-vergangenheit', 'Keşke yapsaydım: hätte gemacht', 'Geçmişle ilgili dilekleri ve pişmanlıkları anlatmayı öğreneceksin.'),
