@@ -8,6 +8,7 @@ import { B1_CH3 } from './ch3';
 import { B1_CH4 } from './ch4';
 import { B1_CH5 } from './ch5';
 import { B1_CH6 } from './ch6';
+import { B1_CH7 } from './ch7';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -26,12 +27,7 @@ export const B1: LevelDef = {
     B1_CH4,
     B1_CH5,
     B1_CH6,
-    ch('b1-7', 'Fiil ve edat', 'warten auf, sich freuen über … – edatla kullanılan fiiller.', [
-      ['b1-7-1', 'Edatlı fiiller', [
-        P('b1-verb-praep', 'Edatlı fiiller', '`warten auf`, `denken an` gibi fiilleri öğreneceksin.'),
-        P('b1-wo-da', 'worauf? – darauf', 'Bu fiillerle soru sormayı ve cevap vermeyi öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH7,
     ch('b1-8', 'Görüş bildirmek', 'Fikir, avantaj–dezavantaj, sebepler.', [
       ['b1-8-1', 'Görüş', [
         P('b1-meinung', 'Fikrini söylemek', 'Kendi fikrini yazılı olarak ifade etmeyi öğreneceksin.'),
