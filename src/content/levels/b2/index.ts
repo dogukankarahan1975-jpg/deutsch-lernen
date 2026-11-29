@@ -6,6 +6,7 @@ import { B2_CH1 } from './ch1';
 import { B2_CH2 } from './ch2';
 import { B2_CH3 } from './ch3';
 import { B2_CH4 } from './ch4';
+import { B2_CH5 } from './ch5';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -22,13 +23,7 @@ export const B2: LevelDef = {
     B2_CH2,
     B2_CH3,
     B2_CH4,
-    ch('b2-5', 'İnsanlar ve toplum', 'İlişkiler, sağlıklı yaşam ve birlikte yaşamak.', [
-      ['b2-5-1', 'İnsanlar', [
-        P('b2-beziehungen', 'İlişkiler', 'Aile, arkadaşlık ve güven hakkında konuşmayı öğreneceksin.'),
-        P('b2-gesundheit', 'Sağlıklı yaşam', 'Beslenme, hareket, stres ve önleyici muayeneler hakkındaki metinleri anlamayı öğreneceksin.'),
-        P('b2-zusammenleben', 'Çeşitlilik ve eşitlik', 'Ön yargı, ayrımcılık ve eşitlik gibi toplumsal kavramları öğreneceksin.'),
-      ]],
-    ]),
+    B2_CH5,
     ch('b2-6', 'Teknoloji ve çevre', 'Dijital hayat, verilerin korunması, çevre ve enerji.', [
       ['b2-6-1', 'Teknoloji ve çevre', [
         P('b2-technik', 'Dijital hayat ve veri koruma', 'Uygulamalar, kişisel veriler ve yapay zekâ hakkındaki metinleri anlamayı öğreneceksin.'),
