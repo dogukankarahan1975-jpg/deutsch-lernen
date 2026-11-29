@@ -9,19 +9,13 @@ import { A1_CH6 } from './ch6';
 import { A1_CH7 } from './ch7';
 import { A1_CH8 } from './ch8';
 import { A1_CH9 } from './ch9';
+import { A1_CH10 } from './ch10';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 10 ve sonrası: plan (hazırlanıyor).
-const A1_CH10 = ch('a1-10', 'Giyim', 'Kıyafetler, renkler ve beden.', [
-  ['a1-10-1', 'Kıyafetler', [
-    P('a1-kleidung', 'Kıyafetler', 'Kıyafet kelimelerini öğreneceksin.'),
-    P('a1-kleidung-kaufen', 'Kıyafet almak', '`zu groß`, `zu klein` gibi ifadeleri öğreneceksin.'),
-  ]],
-]);
-
+// Bölüm 11 ve sonrası: plan (hazırlanıyor).
 const A1_CH11 = ch('a1-11', 'Modal fiiller', 'yapabilmek, zorunda olmak, istemek, izinli olmak.', [
   ['a1-11-1', 'Modal fiiller', [
     P('a1-koennen', 'können – yapabilmek', '`Ich kann …` demeyi öğreneceksin.'),
