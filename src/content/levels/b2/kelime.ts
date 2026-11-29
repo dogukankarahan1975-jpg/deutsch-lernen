@@ -464,6 +464,128 @@ const birlikte2 = vocab({
   ],
 });
 
+// ================================================================ Kapitel 6: Technik und Umwelt
+const bilim = vocab({
+  id: 'b2-k-bilim',
+  title: 'Bilim ve ilerleme',
+  about: 'dijitalleşme, teknoloji, ilerleme, yenilik, icat, araştırma, bilim, deney',
+  known: ['wichtige'],
+  words: [
+    N('die', 'Digitalisierung', '-', 'dijitalleşme', 'digitaliziirung', ['Die {Digitalisierung} verändert die Arbeit.', 'Dijitalleşme işi değiştiriyor.']),
+    N('die', 'Technologie', 'Technologien', 'teknoloji', 'tehnoloogii', ['Die {Technologie} entwickelt sich schnell.', 'Teknoloji hızla gelişiyor.']),
+    N('der', 'Fortschritt', 'Fortschritte', 'ilerleme', 'fortşrit', ['Sie macht große {Fortschritte} in Deutsch.', 'Almancada büyük ilerleme kaydediyor.']),
+    N('die', 'Innovation', 'Innovationen', 'yenilik', 'inovatsyoon', ['Die Firma lebt von {Innovationen}.', 'Firma yeniliklerle ayakta duruyor.']),
+    N('die', 'Erfindung', 'Erfindungen', 'icat', 'erfindung', ['Das Telefon ist eine wichtige {Erfindung}.', 'Telefon önemli bir icat.']),
+    N('die', 'Forschung', 'Forschungen', 'araştırma', 'forşung', ['Die {Forschung} braucht viel Geld.', 'Araştırma çok para gerektirir.']),
+    V('forschen', 'forscht', 'hat geforscht', 'araştırma yapmak', 'forşın', ['Sie {forscht} an der Universität.', 'Üniversitede araştırma yapıyor.']),
+    N('die', 'Wissenschaft', 'Wissenschaften', 'bilim', 'visınşaft', ['Ich interessiere mich für {Wissenschaft}.', 'Bilimle ilgileniyorum.']),
+    N('der', 'Wissenschaftler', 'Wissenschaftler', 'bilim insanı', 'visınşaftlır', ['Der {Wissenschaftler} macht ein Experiment.', 'Bilim insanı bir deney yapıyor.'], { cat: 'meslek' }),
+    N('die', 'Wissenschaftlerin', 'Wissenschaftlerinnen', 'bilim insanı (kadın)', 'visınşaftlırin', ['Die {Wissenschaftlerin} forscht an einem Medikament.', 'Bilim insanı bir ilaç üzerinde araştırma yapıyor.'], { cat: 'meslek' }),
+    N('das', 'Experiment', 'Experimente', 'deney', 'eksperiment', ['Das {Experiment} ist gelungen.', 'Deney başarılı oldu.']),
+    N('die', 'Privatsphäre', '-', 'mahremiyet, özel hayat', 'privaatsfeere', ['Jeder braucht seine {Privatsphäre}.', 'Herkesin mahremiyete ihtiyacı var.']),
+  ],
+});
+
+const dijital1 = vocab({
+  id: 'b2-k-dijital1',
+  title: 'Dijital dünya (1)',
+  about: 'bilgisayar korsanı, robot, otomasyon, algoritma, ağ, platform, kullanıcı, güncelleme',
+  words: [
+    N('der', 'Hacker', 'Hacker', 'bilgisayar korsanı', 'hekır', ['Die Polizei sucht den {Hacker}.', 'Polis bilgisayar korsanını arıyor.']),
+    N('der', 'Roboter', 'Roboter', 'robot', 'robotır', ['Der {Roboter} arbeitet in der Fabrik.', 'Robot fabrikada çalışıyor.'], { em: '🤖' }),
+    N('die', 'Automatisierung', '-', 'otomasyon', 'automatiziirung', ['Die {Automatisierung} verändert die Fabriken.', 'Otomasyon fabrikaları değiştiriyor.']),
+    N('der', 'Algorithmus', 'Algorithmen', 'algoritma', 'algoritmus', ['Der {Algorithmus} entscheidet, was ich sehe.', 'Ne göreceğime algoritma karar veriyor.']),
+    N('das', 'Netzwerk', 'Netzwerke', 'ağ', 'netsverk', ['Das {Netzwerk} ist langsam.', 'Ağ yavaş.']),
+    N('die', 'Plattform', 'Plattformen', 'platform (internet)', 'platform', ['Auf der {Plattform} kann man Kleidung verkaufen.', 'Platformda kıyafet satılabiliyor.']),
+    N('der', 'Nutzer', 'Nutzer', 'kullanıcı', 'nutsır', ['Die App hat viele {Nutzer}.', 'Uygulamanın çok kullanıcısı var.'], { cat: 'kisi' }),
+    N('die', 'Nutzerin', 'Nutzerinnen', 'kullanıcı (kadın)', 'nutsırin', ['Die {Nutzerin} hat ihr Passwort vergessen.', 'Kullanıcı şifresini unuttu.'], { cat: 'kisi' }),
+    N('die', 'Anwendung', 'Anwendungen', 'kullanım; uygulama', 'anvendung', ['Die {Anwendung} ist einfach.', 'Kullanımı basit.']),
+    N('der', 'Speicher', 'Speicher', 'bellek (cihaz)', 'şpayhır', ['Der {Speicher} von meinem Handy ist voll.', 'Telefonumun belleği dolu.']),
+    V('streamen', 'streamt', 'hat gestreamt', 'internetten izlemek/dinlemek', 'ştriimın', ['Wir {streamen} heute einen Film.', 'Bugün internetten bir film izliyoruz.']),
+    N('das', 'Update', 'Updates', 'güncelleme', 'apdeyt', ['Das Handy braucht ein {Update}.', 'Telefonun güncellemeye ihtiyacı var.']),
+  ],
+});
+
+const dijital2 = vocab({
+  id: 'b2-k-dijital2',
+  title: 'Dijital dünya (2)',
+  about: 'sanal, çevrimdışı, yalan haber, donanım, şifrelemek, podcast, sosyal medya fenomeni',
+  words: [
+    A('virtuell', 'sanal', 'virtuel', ['Wir treffen uns {virtuell}.', 'Sanal olarak buluşuyoruz.']),
+    D('offline', 'çevrimdışı', 'oflayn', ['Mein Handy ist {offline}.', 'Telefonum çevrimdışı.']),
+    N('die', 'Falschmeldung', 'Falschmeldungen', 'yalan haber', 'falşmeldung', ['Das ist eine {Falschmeldung}!', 'Bu bir yalan haber!']),
+    N('die', 'Hardware', '-', 'donanım', 'haardveer', ['Die {Hardware} ist alt.', 'Donanım eski.']),
+    V('aktualisieren', 'aktualisiert', 'hat aktualisiert', 'güncellemek', 'aktualiziirın', ['Bitte {aktualisieren} Sie die App.', 'Lütfen uygulamayı güncelleyin.']),
+    V('verschlüsseln', 'verschlüsselt', 'hat verschlüsselt', 'şifrelemek', 'ferşlüsıln', ['Die Daten sind {verschlüsselt}.', 'Veriler şifreli.']),
+    A('elektronisch', 'elektronik', 'elektrooniş', ['Ich bekomme die Rechnung {elektronisch}.', 'Faturayı elektronik olarak alıyorum.']),
+    N('der', 'Podcast', 'Podcasts', 'podcast', 'podkast', ['Ich höre jeden Tag einen {Podcast}.', 'Her gün bir podcast dinlerim.']),
+    N('der', 'Blog', 'Blogs', 'blog', 'blog', ['Meine Tochter schreibt einen {Blog}.', 'Kızım bir blog yazıyor.']),
+    N('der', 'Influencer', 'Influencer', 'sosyal medya fenomeni', 'influensır', ['Der {Influencer} macht Werbung.', 'Sosyal medya fenomeni reklam yapıyor.']),
+    N('das', 'Interview', 'Interviews', 'röportaj', 'intırvyuu', ['Der Minister gibt ein {Interview}.', 'Bakan bir röportaj veriyor.']),
+    N('die', 'Bildschirmzeit', '-', 'ekran süresi', 'biltşirmtsayt', ['Die {Bildschirmzeit} der Kinder ist zu lang.', 'Çocukların ekran süresi çok uzun.']),
+  ],
+});
+
+const cevre1 = vocab({
+  id: 'b2-k-cevre1',
+  title: 'Kirlilik ve enerji',
+  about: 'çevre kirliliği, sera etkisi, küresel ısınma, egzoz, yenilenebilir enerji, santral',
+  words: [
+    N('die', 'Umweltverschmutzung', '-', 'çevre kirliliği', 'umveltferşmutsung', ['Die {Umweltverschmutzung} ist ein Problem.', 'Çevre kirliliği bir sorun.']),
+    N('der', 'Treibhauseffekt', '-', 'sera etkisi', 'traybhausefekt', ['Der {Treibhauseffekt} verändert das Klima.', 'Sera etkisi iklimi değiştiriyor.']),
+    N('die', 'Erderwärmung', '-', 'küresel ısınma', 'eerdervermung', ['Die {Erderwärmung} ist eine große Gefahr.', 'Küresel ısınma büyük bir tehlike.']),
+    N('die', 'Emission', 'Emissionen', 'emisyon, salım', 'emisyoon', ['Die {Emissionen} sind zu hoch.', 'Emisyonlar çok yüksek.']),
+    N('die', 'Abgase', '-', 'egzoz gazları (hep çoğul)', 'apgaaze', ['Die Luft ist voll von {Abgasen}.', 'Hava egzoz gazlarıyla dolu.'], { forms: ['Abgasen'] }),
+    N('die', 'Luftverschmutzung', '-', 'hava kirliliği', 'luftferşmutsung', ['In der Stadt gibt es viel {Luftverschmutzung}.', 'Şehirde çok hava kirliliği var.']),
+    N('der', 'Feinstaub', '-', 'ince toz (partikül)', 'faynştaup', ['{Feinstaub} ist schlecht für die Lunge.', 'İnce toz akciğer için kötüdür.']),
+    P('erneuerbare Energien', 'yenilenebilir enerjiler', 'ernoyırbaare energiyın', ['Wir brauchen mehr {erneuerbare Energien}.', 'Daha fazla yenilenebilir enerjiye ihtiyacımız var.']),
+    N('die', 'Solarenergie', '-', 'güneş enerjisi', 'zolaarenergii', ['Die {Solarenergie} kommt von der Sonne.', 'Güneş enerjisi güneşten gelir.']),
+    N('die', 'Windkraft', '-', 'rüzgâr enerjisi', 'vintkraft', ['Am Meer gibt es viel {Windkraft}.', 'Deniz kenarında çok rüzgâr enerjisi var.']),
+    N('die', 'Atomkraft', '-', 'nükleer enerji', 'atoomkraft', ['Viele Leute sind gegen {Atomkraft}.', 'Birçok insan nükleer enerjiye karşı.']),
+    N('das', 'Kraftwerk', 'Kraftwerke', 'enerji santrali', 'kraftverk', ['Das {Kraftwerk} produziert Strom.', 'Santral elektrik üretiyor.']),
+  ],
+});
+
+const cevre2 = vocab({
+  id: 'b2-k-cevre2',
+  title: 'Kaynaklar ve doğa koruma',
+  about: 'kömür, petrol, kaynak, ham madde, sürdürülebilirlik, çevre dostu, doğa koruma, zehirli',
+  words: [
+    N('die', 'Kohle', 'Kohlen', 'kömür', 'koole', ['{Kohle} ist schlecht für das Klima.', 'Kömür iklim için kötüdür.']),
+    N('das', 'Erdöl', '-', 'petrol', 'eertööl', ['Benzin wird aus {Erdöl} gemacht.', 'Benzin petrolden yapılır.']),
+    N('die', 'Ressource', 'Ressourcen', 'kaynak', 'resurse', ['Wasser ist eine wichtige {Ressource}.', 'Su önemli bir kaynak.']),
+    N('der', 'Rohstoff', 'Rohstoffe', 'ham madde', 'rooştof', ['Holz ist ein {Rohstoff}.', 'Tahta bir ham maddedir.']),
+    N('die', 'Nachhaltigkeit', '-', 'sürdürülebilirlik', 'naahhaltihkayt', ['{Nachhaltigkeit} ist der Firma wichtig.', 'Sürdürülebilirlik firma için önemli.']),
+    A('umweltfreundlich', 'çevre dostu', 'umveltfroyntlih', ['Das Fahrrad ist {umweltfreundlich}.', 'Bisiklet çevre dostudur.']),
+    A('umweltschädlich', 'çevreye zararlı', 'umveltşeedlih', ['Plastik ist {umweltschädlich}.', 'Plastik çevreye zararlıdır.']),
+    N('das', 'Artensterben', '-', 'türlerin yok olması', 'aartınşterbın', ['Das {Artensterben} ist ein Problem.', 'Türlerin yok olması bir sorun.']),
+    N('der', 'Tierschutz', '-', 'hayvanları koruma', 'tiirşuts', ['Ich engagiere mich für den {Tierschutz}.', 'Hayvanları koruma için gönüllü çalışıyorum.']),
+    N('der', 'Naturschutz', '-', 'doğa koruma', 'natuurşuts', ['Der Wald steht unter {Naturschutz}.', 'Orman koruma altında.']),
+    A('schädlich', 'zararlı', 'şeedlih', ['Rauchen ist {schädlich}.', 'Sigara zararlıdır.']),
+    A('giftig', 'zehirli', 'giftih', ['Dieser Pilz ist {giftig}.', 'Bu mantar zehirli.']),
+  ],
+});
+
+const cevre3 = vocab({
+  id: 'b2-k-cevre3',
+  title: 'Afetler ve tüketim',
+  about: 'sel, kuraklık, orman yangını, deprem, atığı azaltma, israf, tüketim',
+  words: [
+    N('die', 'Überschwemmung', 'Überschwemmungen', 'su baskını, sel', 'üübırşvemung', ['Nach dem Regen gab es eine {Überschwemmung}.', 'Yağmurdan sonra su baskını oldu.']),
+    N('das', 'Hochwasser', 'Hochwasser', 'taşkın (nehir)', 'hoohvasır', ['Der Fluss hat {Hochwasser}.', 'Nehir taştı.']),
+    N('die', 'Dürre', 'Dürren', 'kuraklık', 'düre', ['Im Sommer gab es eine {Dürre}.', 'Yazın kuraklık oldu.']),
+    N('der', 'Waldbrand', 'Waldbrände', 'orman yangını', 'valtbrant', ['In der Türkei gab es viele {Waldbrände}.', 'Türkiye’de birçok orman yangını oldu.']),
+    N('die', 'Naturkatastrophe', 'Naturkatastrophen', 'doğal afet', 'natuurkatastroofe', ['Ein Erdbeben ist eine {Naturkatastrophe}.', 'Deprem bir doğal afettir.']),
+    N('das', 'Erdbeben', 'Erdbeben', 'deprem', 'eertbeebın', ['In Izmir gab es ein {Erdbeben}.', 'İzmir’de bir deprem oldu.']),
+    N('die', 'Müllvermeidung', '-', 'atığı azaltma', 'mülfermaydung', ['{Müllvermeidung} beginnt beim Einkaufen.', 'Atığı azaltmak alışverişte başlar.']),
+    N('die', 'Mehrwegflasche', 'Mehrwegflaschen', 'tekrar kullanılan şişe', 'meerveekflaşe', ['Ich kaufe Wasser in {Mehrwegflaschen}.', 'Suyu tekrar kullanılan şişelerde alıyorum.']),
+    N('die', 'Einwegflasche', 'Einwegflaschen', 'tek kullanımlık şişe', 'aynveekflaşe', ['{Einwegflaschen} sind schlecht für die Umwelt.', 'Tek kullanımlık şişeler çevre için kötüdür.']),
+    N('die', 'Verschwendung', '-', 'israf', 'ferşvendung', ['Das ist eine {Verschwendung} von Wasser.', 'Bu bir su israfı.']),
+    V('verschwenden', 'verschwendet', 'hat verschwendet', 'israf etmek', 'ferşvendın', ['Bitte {verschwenden} Sie kein Essen.', 'Lütfen yemek israf etmeyin.']),
+    N('der', 'Konsum', '-', 'tüketim', 'konzuum', ['Unser {Konsum} ist zu hoch.', 'Tüketimimiz çok yüksek.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
@@ -471,4 +593,5 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-3': [tahmin1, tahmin2],
   'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3],
   'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2],
+  'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3],
 };
