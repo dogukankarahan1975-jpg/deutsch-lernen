@@ -1,5 +1,4 @@
-import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
-import { planned as P } from '../../build';
+import type { LevelDef } from '../../types';
 import { A1_CH1 } from './ch1';
 import { A1_CH2 } from './ch2';
 import { A1_CH3 } from './ch3';
@@ -11,19 +10,7 @@ import { A1_CH8 } from './ch8';
 import { A1_CH9 } from './ch9';
 import { A1_CH10 } from './ch10';
 import { A1_CH11 } from './ch11';
-
-function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
-  return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
-}
-
-// Bölüm 12: plan (hazırlanıyor).
-const A1_CH12 = ch('a1-12', 'İş ve meslek', 'Meslekler, işim, A1 genel tekrar.', [
-  ['a1-12-1', 'İş', [
-    P('a1-berufe', 'Meslekler', 'Meslek adlarını öğreneceksin.'),
-    P('a1-arbeit', 'İşim', 'Çalışma saatlerini ve iş yerini anlatmayı öğreneceksin.'),
-    P('a1-tekrar', 'A1 genel tekrar', 'A1’in en önemli konularını karışık alıştırmalarla tekrar edeceksin.'),
-  ]],
-]);
+import { A1_CH12 } from './ch12';
 
 export const A1: LevelDef = {
   id: 'a1',
