@@ -3,6 +3,7 @@
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
 import { B1_CH1 } from './ch1';
+import { B1_CH2 } from './ch2';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -16,19 +17,7 @@ export const B1: LevelDef = {
   optionCount: 4,
   chapters: [
     B1_CH1,
-    ch('b1-2', 'Yan cümleler', 'weil, obwohl, als, wenn, nachdem, damit, ob …', [
-      ['b1-2-1', 'Sebep ve zaman', [
-        P('b1-weil-da', 'weil, da ve deshalb', 'Sebep ve sonuç bildiren cümleleri derinleştireceksin.'),
-        P('b1-obwohl', 'obwohl ve trotzdem', 'Zıtlık bildiren cümleler kurmayı öğreneceksin: -e rağmen.'),
-        P('b1-als-wenn', 'als ve wenn', '“-dığında” için iki kelimenin farkını öğreneceksin.'),
-        P('b1-nachdem', 'bevor ve nachdem', 'Olayların sırasını anlatmayı öğreneceksin: -den önce, -den sonra.'),
-      ]],
-      ['b1-2-2', 'Amaç ve sorular', [
-        P('b1-damit', 'damit ve um … zu', 'Amaç bildirmeyi öğreneceksin: … için.'),
-        P('b1-zu-inf', 'zu + fiil', '`Es ist wichtig, … zu …` gibi cümleleri öğreneceksin.'),
-        P('b1-indirekt', 'Dolaylı sorular', '`Wissen Sie, wo …?` gibi kibar soruları öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH2,
     ch('b1-3', 'Kibar rica ve dilekler', 'würde, hätte, wäre, könnte: kibar konuşmak ve dilek bildirmek.', [
       ['b1-3-1', 'Konjunktiv II', [
         P('b1-wuerde', 'würde gern: dilekler', 'Dileklerini ve hayallerini anlatmayı öğreneceksin.'),
