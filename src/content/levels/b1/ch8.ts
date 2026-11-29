@@ -233,7 +233,6 @@ const gruende = lesson({
     verb('sich-entscheiden', 'sich entscheiden', 'karar vermek', { ok: 'zih entşaydın', forms: ['entscheide', 'entscheidest', 'entscheidet', 'entschieden'] }),
     noun('entscheidung', 'die', 'Entscheidung', 'karar', { pl: 'Entscheidungen', ok: 'entşaydung' }),
     phrase('der-grund-dafuer', 'Der Grund dafür ist, …', 'Bunun sebebi …', { ok: 'deer grunt daafüür ist' }),
-    phrase('zum-beispiel', 'zum Beispiel (z. B.)', 'örneğin', { ok: 'tsum bayşpiil' }),
     phrase('vor-allem', 'vor allem', 'özellikle, her şeyden önce', { ok: 'foor alım' }),
     adv('ausserdem', 'außerdem', 'ayrıca, üstelik', { ok: 'ausırdeem' }),
     other('also', 'also', 'yani, demek ki', { ok: 'alzo' }),

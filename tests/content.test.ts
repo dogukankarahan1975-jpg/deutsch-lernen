@@ -288,4 +288,11 @@ describe('Wörter', () => {
   it('Wort-IDs sind eindeutig über alle Lektionen', () => {
     expect(wordById.size).toBe(readyLessons.reduce((n, l) => n + l.words.length, 0));
   });
+
+  it('jedes Bild (Emoji) gehört zu genau einem Wort', () => {
+    const byEm = new Map<string, string[]>();
+    for (const l of readyLessons) for (const w of l.words) if (w.em) byEm.set(w.em, [...(byEm.get(w.em) ?? []), w.id]);
+    const dups = [...byEm.entries()].filter(([, ids]) => ids.length > 1).map(([em, ids]) => `${em} ${ids.join(', ')}`);
+    expect(dups).toEqual([]);
+  });
 });

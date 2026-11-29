@@ -218,7 +218,7 @@ const arzt = lesson({
   words: [
     noun('arzt', 'der', 'Arzt', 'doktor (erkek)', { ok: 'artst', em: '👨‍⚕️', pl: 'Ärzte' }),
     noun('wartezimmer', 'das', 'Wartezimmer', 'bekleme odası', { ok: 'vartetsimır', pl: 'Wartezimmer' }),
-    noun('versichertenkarte', 'die', 'Versichertenkarte', 'sağlık sigortası kartı', { ok: 'ferzihırtınkarte', em: '💳', pl: 'Versichertenkarten' }),
+    noun('versichertenkarte', 'die', 'Versichertenkarte', 'sağlık sigortası kartı', { ok: 'ferzihırtınkarte', pl: 'Versichertenkarten' }),
     phrase('was-fehlt-ihnen', 'Was fehlt Ihnen?', 'Neyiniz var? / Şikâyetiniz ne?', { ok: 'vas feelt iinın' }),
     phrase('seit-wann', 'Seit wann?', 'Ne zamandan beri?', { ok: 'zayt van' }),
     adv('gestern', 'gestern', 'dün', { ok: 'gestırn' }),

@@ -15,7 +15,6 @@ const relativ = lesson({
   words: [
     noun('mensch', 'der', 'Mensch', 'insan', { pl: 'Menschen', ok: 'menş' }),
     adj('freundlich', 'freundlich', 'güler yüzlü, nazik', { ok: 'froyntlih' }),
-    noun('geschaeft', 'das', 'Geschäft', 'dükkân, mağaza', { pl: 'Geschäfte', ok: 'geşeft', em: '🏪' }),
     verb('kennen', 'kennen', 'tanımak', { ok: 'kenın', forms: ['kenne', 'kennst', 'kennt', 'gekannt'] }),
     verb('empfehlen', 'empfehlen', 'tavsiye etmek', { ok: 'empfeelın', forms: ['empfehle', 'empfiehlst', 'empfiehlt', 'empfohlen'] }),
   ],

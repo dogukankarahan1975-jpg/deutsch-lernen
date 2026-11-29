@@ -212,7 +212,6 @@ const problemeWohnung = lesson({
     noun('wasserhahn', 'der', 'Wasserhahn', 'musluk', { ok: 'vasırhaan', pl: 'Wasserhähne' }),
     noun('warmwasser', 'das', 'Warmwasser', 'sıcak su', { ok: 'varmvasır' }),
     noun('schimmel', 'der', 'Schimmel', 'küf', { ok: 'şimıl' }),
-    adj('laut', 'laut', 'gürültülü / yüksek sesli', { ok: 'laut' }),
     noun('muell', 'der', 'Müll', 'çöp', { ok: 'mül' }),
   ],
   known: ['tropft'],

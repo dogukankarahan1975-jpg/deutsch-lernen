@@ -143,7 +143,6 @@ const adjektivEin = lesson({
   ],
   words: [
     adj('gebraucht', 'gebraucht', 'kullanılmış, ikinci el', { ok: 'gebrauht', forms: ['gebrauchte', 'gebrauchten', 'gebrauchtes', 'gebrauchter'] }),
-    adj('frisch', 'frisch', 'taze', { ok: 'friş', forms: ['frische', 'frischen', 'frisches', 'frischer'] }),
     adj('lecker', 'lecker', 'lezzetli', { ok: 'lekır', forms: ['leckere', 'leckeren', 'leckeres', 'leckerer'] }),
     adj('guenstig', 'günstig', 'uygun (fiyat)', { ok: 'günstih', forms: ['günstige', 'günstigen', 'günstiges'] }),
   ],
