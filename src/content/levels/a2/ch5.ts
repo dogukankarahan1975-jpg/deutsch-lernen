@@ -72,8 +72,8 @@ const denn = lesson({
     gap('Er kommt nicht heute, ___ morgen.', ['sondern', 'aber', 'denn'], 0, 'O bugün değil, yarın geliyor.'),
     meaning('Ich gehe nicht spazieren, denn das Wetter ist schlecht.', ['Yürüyüşe çıkmıyorum, çünkü hava kötü.', 'Hava kötü ama yürüyüşe çıkıyorum.', 'Yürüyüşe çıkıyorum, çünkü hava güzel.'], 0),
     meaning('Es regnet.', ['Yağmur yağıyor.', 'Hava güzel.', 'Hava çok sıcak.'], 0),
-    compare(['Es regnet, deshalb bleiben wir zu Hause.', 'Es regnet, deshalb wir bleiben zu Hause.'], 0, { why: '`deshalb`tan sonra hemen fiil: `deshalb bleiben wir`.' }),
-    compare(['Ich bin müde, denn ich habe viel gearbeitet.', 'Ich bin müde, denn habe ich viel gearbeitet.'], 0, { why: '`denn`den sonra normal sıra: `denn ich habe …`.' }),
+    compare(['Es regnet, deshalb bleiben wir zu Hause.', 'Es regnet, deshalb wir bleiben zu Hause.'], 0, { why: '`deshalb` kelimesinden sonra hemen fiil gelir: `deshalb bleiben wir`.' }),
+    compare(['Ich bin müde, denn ich habe viel gearbeitet.', 'Ich bin müde, denn habe ich viel gearbeitet.'], 0, { why: '`denn` kelimesinden sonra normal sıra gelir: `denn ich habe …`.' }),
     translate('Gelmek istiyorum ama vaktim yok.', ['Ich möchte kommen, aber ich habe keine Zeit.', 'Ich möchte kommen, aber habe ich keine Zeit.', 'Ich möchte kommen, denn ich habe keine Zeit.'], 0),
     order('Wir bleiben zu Hause, denn es regnet.', 'Evde kalıyoruz, çünkü yağmur yağıyor.'),
     match('Eşleştir.', [

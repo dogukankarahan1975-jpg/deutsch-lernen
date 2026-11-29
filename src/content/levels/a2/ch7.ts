@@ -27,7 +27,7 @@ const amt = lesson({
       title: 'Adres kaydı',
       text: [
         'Almanya’da yeni bir eve taşınınca **iki hafta içinde** adresini kaydettirmen gerekir. Buna `die Anmeldung` denir.',
-        'Bunun için `das Bürgeramt`a gidersin. Genelde önceden randevu almak gerekir.',
+        'Bunun için vatandaş hizmetleri bürosuna (`das Bürgeramt`) gidersin. Genelde önceden randevu almak gerekir.',
       ],
       tip: 'Yanına al: `der Ausweis` veya `der Reisepass` ve ev sahibinden aldığın kâğıt (Wohnungsgeberbestätigung).',
     },

@@ -35,7 +35,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 74 fertige Lektionen (Vor-A1 und A1 komplett), 496 eingeführte Wörter, rund 3 600 Übungen; 98 weitere Lektionen bis B2 gegliedert.
+**Umfang heute:** 114 fertige Lektionen (Vor-A1, A1 und A2 komplett), 807 eingeführte Wörter, rund 5 700 Übungen; 58 weitere Lektionen (B1 bis B2) gegliedert.
 
 ### Stand der Inhalte (ehrlich)
 
@@ -43,7 +43,8 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICU
 |---|---|
 | **Başlangıç (Vor-A1)** | ✅ 25 fertige Lektionen in 4 Kapiteln: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze |
 | **A1** | ✅ 49 fertige Lektionen in 12 Kapiteln: Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie, Wohnung, Plural · *möchte*, Akkusativ (*einen/den*), Preise, Mengen, Einkaufen · Uhrzeit, Wochentage, Monate, Termine (*um/am/im*) · Tagesablauf, *gern*/*mögen*, Freizeit, Verb an Position 2 · Orte, Weg, Verkehr, *in/auf/neben/unter* · Körper, Schmerzen, Arzt, Apotheke · Kleidung · Modalverben (*können, müssen, wollen, dürfen*) mit Verb am Satzende · Berufe, Arbeit · A1-Gesamtwiederholung |
-| **A2, B1, B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
+| **A2** | ✅ 40 fertige Lektionen in 11 Kapiteln: Perfekt mit *haben*/*sein*, *war*/*hatte* · trennbare und reflexive Verben, Tagesablauf · Akkusativ, Dativ, Pronomen (*mich/mir*), Possessivartikel · Präpositionen (Dativ, Akkusativ, *Wo?/Wohin?*, Zeit) · *und/aber/denn/deshalb*, *weil*, *dass*, *wenn* (mit Notrufnummern) · Arzttermin, Beschwerden, Beipackzettel, Krankmeldung · Bürgeramt, Bank, Briefe vom Amt, Verträge · Stellensuche, Kollegen, Schichtarbeit · Wohnungsanzeigen, Miete, Probleme in der Wohnung · Telefonate (als Lesetexte), Kurznachrichten, E-Mail · Hobbys, Gefühle, Reisen, Reklamationen |
+| **B1, B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
 
 Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
 
@@ -108,7 +109,8 @@ src/
     helpers.ts        Kurze Schreibhilfen für Wörter und Übungen
     levels/basla/     Başlangıç (Vor-A1), 4 Kapitel
     levels/a1/        A1, 12 Kapitel (komplett)
-    levels/planned.ts Gliederung A2, B1, B1+, B2
+    levels/a2/        A2, 11 Kapitel (komplett)
+    levels/planned.ts Gliederung B1, B1+, B2
     index.ts          Registry (Nachschlagen von Lektionen, Wörtern, Übungen)
   engine/             Lernlogik ohne Oberfläche
     lessonPlan.ts     Ablauf einer Lektion (deterministisch per Startwert)

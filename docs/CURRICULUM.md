@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
 
-**Stand:** 74 fertige Lektionen (Başlangıç und A1 komplett), 496 eingeführte Wörter, rund 3 600 Übungen (je Durchgang neu zusammengestellt), 98 weitere Lektionen gegliedert.
+**Stand:** 114 fertige Lektionen (Başlangıç, A1 und A2 komplett), 807 eingeführte Wörter, rund 5 700 Übungen (je Durchgang neu zusammengestellt), 58 weitere Lektionen gegliedert.
 
 ## Didaktische Grundsätze
 
@@ -132,51 +132,51 @@ Stand: 49 von 49 Lektionen fertig.
 
 Geçmişi anlatmak, doktor, resmî daireler, banka, iş ve ev. Akkusativ, Dativ, edatlar ve yan cümleler.
 
-Stand: 0 von 40 Lektionen fertig.
+Stand: 40 von 40 Lektionen fertig.
 
-**Bölüm 1: Geçmişi anlatmak** – Dün ne yaptın? Perfekt ile geçmişi anlatmak.
+**Bölüm 1: Geçmişi anlatmak** – Dün ne yaptın? Perfekt ile geçmişi anlatmak, war ve hatte.
 
-- Konu 1.1 Perfekt: Perfekt: haben + fiil 📝 · Partizip: gemacht, gegessen 📝 · Perfekt: sein + fiil 📝 · war ve hatte 📝
+- Konu 1.1 Perfekt: Perfekt: haben + fiil ✅ (7 kelime, ~51 alıştırma) · Partizip: gemacht, gegessen ✅ (10 kelime, ~55 alıştırma) · Perfekt: sein + fiil ✅ (8 kelime, ~52 alıştırma) · war ve hatte ✅ (5 kelime, ~45 alıştırma)
 
-**Bölüm 2: Ayrılabilen ve dönüşlü fiiller** – Günlük rutini anlatmak için önemli fiiller.
+**Bölüm 2: Ayrılabilen ve dönüşlü fiiller** – aufstehen, einkaufen, sich waschen, sich freuen – ve bir günü anlatmak.
 
-- Konu 2.1 Fiil türleri: Ayrılabilen fiiller 📝 · Dönüşlü fiiller 📝 · Günümü anlatıyorum 📝
+- Konu 2.1 Fiil türleri: Ayrılabilen fiiller ✅ (8 kelime, ~55 alıştırma) · Dönüşlü fiiller ✅ (8 kelime, ~51 alıştırma) · Günümü anlatıyorum ✅ (7 kelime, ~57 alıştırma)
 
-**Bölüm 3: Akkusativ ve Dativ** – Almancanın hâlleri: kime, neyi?
+**Bölüm 3: Akkusativ ve Dativ** – Almancanın hâlleri: neyi? kime? – zamirler ve iyelik kelimeleri.
 
-- Konu 3.1 Hâller: Akkusativ: den, einen 📝 · Dativ: dem, der, einem 📝 · mich, mir, dich, dir 📝 · meinen, meinem … 📝
+- Konu 3.1 Hâller: Akkusativ: den, einen ✅ (8 kelime, ~57 alıştırma) · Dativ: dem, der, einem ✅ (8 kelime, ~52 alıştırma) · mich, mir, dich, dir ✅ (7 kelime, ~50 alıştırma) · meinen, meinem … ✅ (7 kelime, ~55 alıştırma)
 
 **Bölüm 4: Edatlar** – mit, bei, für, in, auf … Nerede? Nereye? Ne zaman?
 
-- Konu 4.1 Edatlar: mit, bei, nach, von, zu 📝 · für, ohne, durch, gegen 📝 · in, an, auf: Wo? Wohin? 📝 · am, um, im, seit, vor 📝
+- Konu 4.1 Edatlar: mit, bei, nach, von, zu ✅ (5 kelime, ~45 alıştırma) · für, ohne, durch, gegen ✅ (5 kelime, ~46 alıştırma) · in, an, auf: Wo? Wohin? ✅ (6 kelime, ~51 alıştırma) · am, um, im, seit, vor ✅ (8 kelime, ~52 alıştırma)
 
-**Bölüm 5: Cümleleri bağlamak** – çünkü, -dığını, eğer … Daha uzun cümleler.
+**Bölüm 5: Cümleleri bağlamak** – ve, ama, çünkü, -dığını, eğer … Daha uzun cümleler.
 
-- Konu 5.1 Bağlaçlar: und, aber, oder, denn 📝 · weil: çünkü 📝 · dass: -dığını 📝 · wenn: -ırsa / -dığında 📝
+- Konu 5.1 Bağlaçlar: und, aber, oder, denn ✅ (6 kelime, ~48 alıştırma) · weil: çünkü ✅ (6 kelime, ~45 alıştırma) · dass: -dığını ✅ (7 kelime, ~50 alıştırma) · wenn: -ırsa / -dığında ✅ (5 kelime, ~46 alıştırma)
 
-**Bölüm 6: Doktor ve sağlık** – Randevu, şikâyetler, eczane, hastalık bildirimi.
+**Bölüm 6: Doktor ve sağlık** – Randevu, şikâyetler, ilaç bilgileri, işe hastalık bildirmek.
 
-- Konu 6.1 Sağlık: Doktordan randevu almak 📝 · Şikâyetlerini anlatmak 📝 · İlaç ve prospektüs 📝 · İşe hastalık bildirmek 📝
+- Konu 6.1 Sağlık: Doktordan randevu almak ✅ (8 kelime, ~50 alıştırma) · Şikâyetlerini anlatmak ✅ (9 kelime, ~53 alıştırma) · İlaç ve prospektüs ✅ (8 kelime, ~51 alıştırma) · İşe hastalık bildirmek ✅ (7 kelime, ~48 alıştırma)
 
-**Bölüm 7: Resmî işler ve banka** – Belediye, banka, resmî mektuplar, sözleşmeler.
+**Bölüm 7: Resmî işler ve banka** – Bürgeramt, banka, resmî mektuplar ve sözleşmeler.
 
-- Konu 7.1 Resmî işler: Belediyede (Anmeldung) 📝 · Bankada 📝 · Resmî mektubu anlamak 📝 · Basit sözleşmeler 📝
+- Konu 7.1 Resmî işler: Belediyede (Anmeldung) ✅ (9 kelime, ~53 alıştırma) · Bankada ✅ (8 kelime, ~50 alıştırma) · Resmî mektubu anlamak ✅ (8 kelime, ~48 alıştırma) · Basit sözleşmeler ✅ (8 kelime, ~50 alıştırma)
 
-**Bölüm 8: İş hayatı** – İş aramak, iş arkadaşları, vardiya.
+**Bölüm 8: İş hayatı** – İş aramak, iş arkadaşları, vardiya ve çalışma planı.
 
-- Konu 8.1 İş: İş aramak 📝 · İş arkadaşlarıyla 📝 · Vardiya ve çalışma saatleri 📝
+- Konu 8.1 İş: İş aramak ✅ (9 kelime, ~53 alıştırma) · İş arkadaşlarıyla ✅ (8 kelime, ~50 alıştırma) · Vardiya ve çalışma saatleri ✅ (8 kelime, ~50 alıştırma)
 
-**Bölüm 9: Ev ve kira** – Ev aramak, kira, evde sorunlar.
+**Bölüm 9: Ev ve kira** – Ev ilanları, kira ve yan giderler, evdeki sorunlar.
 
-- Konu 9.1 Ev: Ev ilanlarını anlamak 📝 · Kira ve aidat 📝 · Evde sorun var 📝
+- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~52 alıştırma) · Evde sorun var ✅ (9 kelime, ~53 alıştırma)
 
-**Bölüm 10: İletişim** – Telefon, mesaj, e-posta.
+**Bölüm 10: İletişim** – Telefon konuşmalarını anlamak (yazılı), kısa mesajlar ve e-posta.
 
-- Konu 10.1 İletişim: Telefonda 📝 · Mesajlar ve WhatsApp 📝 · Kısa e-posta 📝
+- Konu 10.1 İletişim: Telefonda ✅ (10 kelime, ~54 alıştırma) · Mesajlar ve WhatsApp ✅ (8 kelime, ~49 alıştırma) · Kısa e-posta ✅ (8 kelime, ~52 alıştırma)
 
-**Bölüm 11: Boş zaman ve duygular** – Hobiler, duygular, seyahat, sorunlar.
+**Bölüm 11: Boş zaman ve duygular** – Hobiler, duygular, seyahat ve sorunları anlatmak.
 
-- Konu 11.1 Hayat: Hobiler 📝 · Duygular 📝 · Seyahat 📝 · Sorunları anlatmak 📝
+- Konu 11.1 Hayat: Hobiler ✅ (9 kelime, ~54 alıştırma) · Duygular ✅ (10 kelime, ~55 alıştırma) · Seyahat ✅ (9 kelime, ~52 alıştırma) · Sorunları anlatmak ✅ (8 kelime, ~51 alıştırma)
 
 
 ### Seviye 3 · B1 – B1 – Bağımsız iletişim

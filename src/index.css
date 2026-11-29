@@ -51,13 +51,14 @@ html[data-font='xlarge'] {
   font-size: 137.5%; /* 22px */
 }
 
-/* Lange deutsche Wörter (z. B. „Staatsangehörigkeit“) dürfen bei großer Schrift nie über den
-   Bildschirmrand ragen: notfalls wird das Wort umbrochen. */
-[lang='de'] {
+/* Sehr lange Wörter (z. B. „Staatsangehörigkeit“ oder ein langes deutsches Wort mitten im türkischen Text)
+   dürfen bei großer Schrift nie über den Bildschirmrand ragen: notfalls wird das Wort umbrochen. */
+body {
   overflow-wrap: anywhere;
 }
 /* Ausnahme Tabellen: Eine zu breite Tabelle wird als Karten gezeigt, statt Wörter zu zerschneiden. */
-.fit-table [lang='de'] {
+.fit-table,
+.fit-table * {
   overflow-wrap: normal;
 }
 

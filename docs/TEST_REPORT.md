@@ -1,6 +1,6 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.1.0
+**Datum:** 29.11.2026 · **Version:** 2.2.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
@@ -8,13 +8,13 @@
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
 | Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, Service Worker mit 16 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 406 / 406 |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 606 / 606 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 11 / 11 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
 ### Inhaltsprüfung (`tests/content.test.ts`)
-Für **jede** der 74 fertigen Lektionen:
+Für **jede** der 114 fertigen Lektionen:
 - vollständiger Aufbau (Titel, Ziel, Einführung, Fähigkeit, Erklärung, Zusammenfassung, Wiederholungs- und Testpool)
 - gültige Aufgaben (Lösungsindex, keine doppelten Optionen, Satzbausteine, Fehlerindex, Tipp-Antworten)
 - **nur bereits eingeführte deutsche Wörter** – in Wortbeispielen, Erklärungen, Aufgaben, Antwortoptionen, Lesetexten und Dialogen
@@ -51,6 +51,8 @@ Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabell
 Korrigiert wurden dabei u. a.: abgeschnittener Titel in der Lektionsleiste, uneinheitliche Bild-Zuordnung bei Begrüßungen, Abstand eines Hinweiskastens.
 
 Zusätzlich (2.1.0): Alle 48 Lektionen mit Erklärtabellen wurden automatisch im iPhone-Format bei normaler und bei sehr großer Schrift bis zum Ende der Erklärungen durchlaufen und jede Tabellenansicht auf Überbreite geprüft. Gefunden und behoben: abgeschnittene Tabellenspalten und – nur bei sehr großer Schrift – ein Weiter-Knopf („Alıştırmalara başla“), der rechts aus dem Bildschirm ragte.
+Für 2.2.0 wurden zusätzlich **alle 40 A2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung). Gefunden und behoben: ein sehr langes deutsches Wort mitten im türkischen Hinweistext (Bürgeramt-Lektion) ragte über den Rand → lange Wörter werden jetzt überall notfalls umbrochen (außer in Tabellen, die dann als Karten erscheinen). Außerdem wurden vier Stellen umformuliert, an denen eine türkische Endung direkt an einem hervorgehobenen deutschen Wort hing (z. B. „das Bürgeramt a gidersin“).
+
 Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe, Arzt, Verkehr, Orte, Zahlen bis 100) bei sehr großer Schrift **vollständig** durchgespielt – jede Übung und jede Rückmeldung – sowie alle Hauptseiten bei normaler und sehr großer Schrift geprüft: nichts ragt mehr über den Bildschirmrand, keine Fehler in der Konsole.
 
 ## Bei der Prüfung gefundene und behobene Fehler

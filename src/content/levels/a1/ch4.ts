@@ -230,7 +230,7 @@ const wohnung = lesson({
   explain: [
     {
       title: 'Ev mi, daire mi?',
-      text: ['`das Haus` = ev (bina, müstakil ev). Bir apartmandaki ev ise `die Wohnung` (daire).', 'Almanya’da çoğu insan bir `Wohnung`da oturur.'],
+      text: ['`das Haus` = ev (bina, müstakil ev). Bir apartmandaki ev ise `die Wohnung` (daire).', 'Almanya’da çoğu insan bir dairede (`Wohnung`) oturur.'],
     },
     {
       title: 'Odalar',
