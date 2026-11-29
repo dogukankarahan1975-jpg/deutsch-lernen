@@ -85,7 +85,7 @@ function FitTable({ table }: { table: TableData }) {
         </div>
       ) : (
         <div ref={box} className="overflow-x-auto rounded-2xl border border-line bg-surface shadow-card">
-          <table className="w-full text-left text-lg">
+          <table className="fit-table w-full text-left text-lg">
             <thead className="bg-sand text-sm text-muted">
               <tr>
                 {table.head.map((h, i) => (

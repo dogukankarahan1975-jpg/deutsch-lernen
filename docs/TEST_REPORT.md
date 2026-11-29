@@ -43,7 +43,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 7. Test yap: Genel test (10 Fragen) → Ergebnis; zweiter Test → Vergleich mit dem vorherigen; Liste der Tests; vorzeitig beenden → Ergebnis
 8. Öğrendiklerim und Wortliste mit Suche
 9. Ayarlar: Schriftgröße (kein horizontaler Scroll bei „Çok büyük“), Okunuş aus/an, Sicherung als Text → alles löschen → wiederherstellen; fehlerhafte Sicherung wird abgelehnt
-10. Breite Erklärtabellen bei „Çok büyük“: werden als Karten untereinander gezeigt statt abgeschnitten, kein horizontaler Scroll
+10. Sehr große Schrift („Çok büyük“): ganze Lektion ohne Überbreite in jedem Schritt, breite Erklärtabellen als Karten, Wortkarte „Staatsangehörigkeit“ passt
 11. Offline: nach dem ersten Laden ohne Netz neu laden und navigieren
 
 ### Sichtprüfung
@@ -51,8 +51,10 @@ Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabell
 Korrigiert wurden dabei u. a.: abgeschnittener Titel in der Lektionsleiste, uneinheitliche Bild-Zuordnung bei Begrüßungen, Abstand eines Hinweiskastens.
 
 Zusätzlich (2.1.0): Alle 48 Lektionen mit Erklärtabellen wurden automatisch im iPhone-Format bei normaler und bei sehr großer Schrift bis zum Ende der Erklärungen durchlaufen und jede Tabellenansicht auf Überbreite geprüft. Gefunden und behoben: abgeschnittene Tabellenspalten und – nur bei sehr großer Schrift – ein Weiter-Knopf („Alıştırmalara başla“), der rechts aus dem Bildschirm ragte.
+Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe, Arzt, Verkehr, Orte, Zahlen bis 100) bei sehr großer Schrift **vollständig** durchgespielt – jede Übung und jede Rückmeldung – sowie alle Hauptseiten bei normaler und sehr großer Schrift geprüft: nichts ragt mehr über den Bildschirmrand, keine Fehler in der Konsole.
 
 ## Bei der Prüfung gefundene und behobene Fehler
+- **Lange Wörter** wie „Staatsangehörigkeit“ oder „Krankenschwester“ waren auf der Wortkarte bei sehr großer Schrift breiter als der Bildschirm, die ganze Seite verrutschte seitlich → die Wortgröße richtet sich nach der Wortlänge, deutsche Wörter werden notfalls umbrochen (auf dem iPhone mit Silbentrennung)
 - **Untere Leiste der Lektion** ragte bei sehr großer Schrift rechts aus dem Bildschirm (langer Knopf „Alıştırmalara başla“) → „Geri“ zeigt bei großer Schrift nur den Pfeil, Knopftexte dürfen umbrechen
 - **Breite Erklärtabellen** (3 und mehr Spalten, lange deutsche Wörter) wurden auf dem iPhone rechts abgeschnitten (z. B. „am Nachmitta…“), bei sehr großer Schrift auch schmalere Tabellen → Tabellen messen jetzt selbst, ob sie passen, und zeigen ihre Zeilen sonst als Karten untereinander; Satzbau-Tabellen erscheinen als Satz aus beschrifteten Bausteinen mit hervorgehobenem Verb
 - Zwei neue Lektionen hatten mehr als 60 Übungen (Bir günüm: 64, Şehirdeki yerler: 63) → gekürzt

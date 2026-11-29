@@ -15,6 +15,7 @@
 - Gesamt jetzt: 74 fertige Lektionen, 496 Wörter, rund 3 600 Übungen; 98 weitere Lektionen (A2–B2) gegliedert
 - Alle neuen Inhalte automatisch geprüft (nur bereits eingeführte Wörter, gültige Aufgaben, 15–60 Übungen je Lektion)
 - Darstellung: Erklärtabellen passen sich der Bildschirmbreite an (Karten statt abgeschnittener Spalten), Satzbau-Tabellen als Bausteine mit hervorgehobenem Verb; bei großer Schrift passt die untere Leiste jetzt immer auf den Bildschirm
+- Lange Wörter (z. B. „Staatsangehörigkeit“) passen auf Wortkarten und in Aufgaben auch bei sehr großer Schrift
 - Neuer Browser-Test: ganze Lektion bei sehr großer Schrift ohne Überbreite
 
 ## 2.0.0 – 2026-11-28

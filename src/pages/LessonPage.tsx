@@ -293,6 +293,12 @@ function IntroStep({ lesson, plan, run }: { lesson: Lesson; plan: LessonPlan; ru
   );
 }
 
+/** Lange Wörter (z. B. „Staatsangehörigkeit“) etwas kleiner, damit sie auch bei großer Schrift passen. */
+function headSize(de: string): string {
+  const longest = Math.max(...de.split(/\s+/).map((t) => t.length));
+  return longest > 14 ? 'text-2xl' : longest > 10 ? 'text-3xl' : 'text-4xl';
+}
+
 function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<Step, { t: 'word' }>; levelIndex: number }) {
   const w = step.word;
   return (
@@ -300,7 +306,7 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
       <p className="mb-3 text-center font-semibold text-muted">
         Yeni kelime {step.i + 1} / {step.n}
       </p>
-      <Card className="text-center">
+      <Card className="text-center [overflow-wrap:anywhere]">
         <div className="flex flex-col items-center gap-2 py-2">
           {w.em && (
             <span className="text-7xl leading-none" role="img" aria-label="resim">
@@ -308,7 +314,7 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
             </span>
           )}
           {w.sw && <ColorSwatch color={w.sw} />}
-          <div className="mt-2 text-4xl font-bold leading-tight">
+          <div className={cx('mt-2 max-w-full font-bold leading-tight hyphens-auto', headSize(w.de))}>
             <WordDe de={w.de} art={w.art} />
           </div>
           <Okunus text={w.ok} className="text-lg" />

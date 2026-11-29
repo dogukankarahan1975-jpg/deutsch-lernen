@@ -51,6 +51,16 @@ html[data-font='xlarge'] {
   font-size: 137.5%; /* 22px */
 }
 
+/* Lange deutsche Wörter (z. B. „Staatsangehörigkeit“) dürfen bei großer Schrift nie über den
+   Bildschirmrand ragen: notfalls wird das Wort umbrochen. */
+[lang='de'] {
+  overflow-wrap: anywhere;
+}
+/* Ausnahme Tabellen: Eine zu breite Tabelle wird als Karten gezeigt, statt Wörter zu zerschneiden. */
+.fit-table [lang='de'] {
+  overflow-wrap: normal;
+}
+
 /* Untere Leiste der Lektion: Bei großer Schrift zeigt „Geri“ nur den Pfeil,
    damit der Weiter-Knopf (z. B. „Alıştırmalara başla“) ganz auf den Bildschirm passt. */
 .nav-back {

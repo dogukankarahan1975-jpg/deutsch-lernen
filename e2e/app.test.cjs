@@ -280,6 +280,18 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     }
     assert.ok(done, 'Zusammenfassung nicht erreicht');
     assert.ok(layouts.has('cards'), 'breite Tabelle wurde nicht als Karten gezeigt: ' + [...layouts].join(','));
+    // Wortkarten mit sehr langen Wörtern („Staatsangehörigkeit“) passen ebenfalls
+    await go(page, '/ders/a1-formular');
+    await page.waitForSelector('[data-testid=lesson], [data-testid=gate-continue]');
+    if (await page.locator('[data-testid=gate-continue]').count()) await page.click('[data-testid=gate-continue]');
+    await page.waitForSelector('[data-testid=lesson]');
+    let longWordSeen = false;
+    for (let i = 0; i < 30 && !(await page.locator('[data-testid=exercise]').count()); i++) {
+      await noHorizontalScroll(page);
+      if ((await page.textContent('[data-testid=lesson]')).includes('Staatsangehörigkeit')) longWordSeen = true;
+      await page.click('[data-testid=step-next]');
+    }
+    assert.ok(longWordSeen, 'Wortkarte „Staatsangehörigkeit“ nicht gesehen');
     await go(page, '/ayarlar');
     await page.click('[data-testid=font-normal]');
     assert.deepEqual(errors, []);
