@@ -126,7 +126,6 @@ const vorNachteile = lesson({
     noun('nachteil', 'der', 'Nachteil', 'dezavantaj, kötü yanı', { pl: 'Nachteile', ok: 'naahtayl' }),
     phrase('einerseits-andererseits', 'einerseits …, andererseits …', 'bir yandan …, öte yandan …', { ok: 'aynırzayts … andırırzayts' }),
     adv('allerdings', 'allerdings', 'ancak, yalnız', { ok: 'alırdings' }),
-    noun('land', 'das', 'Land', 'kırsal, köy; ülke', { pl: 'Länder', ok: 'lant' }),
     noun('verkehr', 'der', 'Verkehr', 'trafik', { pl: '-', ok: 'ferkeer' }),
     adj('gefaehrlich', 'gefährlich', 'tehlikeli', { ok: 'gefeerlih' }),
   ],

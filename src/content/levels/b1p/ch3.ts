@@ -1,6 +1,6 @@
 // B1+ – Bölüm 3: Uzun metinler (Lesestrategie, Hauptaussage, Details finden)
 import type { ChapterDef } from '../../types';
-import { adj, compare, err, ex, gap, match, meaning, noun, order, phrase, pick, read, tf, translate, typeIn, verb } from '../../helpers';
+import { adj, compare, err, ex, gap, match, meaning, noun, order, pick, read, tf, translate, typeIn, verb } from '../../helpers';
 import { lesson } from '../../build';
 
 // ---------------------------------------------------------------------------
@@ -126,7 +126,6 @@ const hauptaussage = lesson({
   words: [
     noun('thema', 'das', 'Thema', 'konu', { pl: 'Themen', ok: 'teema' }),
     noun('inhalt', 'der', 'Inhalt', 'içerik', { pl: 'Inhalte', ok: 'inhalt' }),
-    phrase('es-geht-um', 'Es geht um …', 'Konu … hakkında.', { ok: 'es geet um' }),
     verb('zusammenfassen', 'zusammenfassen', 'özetlemek', { ok: 'tsuzamınfasın', forms: ['fasse zusammen', 'fasst zusammen', 'zusammengefasst'] }),
     noun('meldung', 'die', 'Meldung', 'kısa haber, bildirim', { pl: 'Meldungen', ok: 'meldung' }),
     adj('allgemein', 'allgemein', 'genel', { ok: 'algımayn' }),

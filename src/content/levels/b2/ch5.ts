@@ -15,7 +15,6 @@ const beziehungen = lesson({
   words: [
     noun('beziehung', 'die', 'Beziehung', 'ilişki', { pl: 'Beziehungen', ok: 'betsiiung' }),
     noun('freundschaft', 'die', 'Freundschaft', 'arkadaşlık, dostluk', { pl: 'Freundschaften', ok: 'froyntşaft' }),
-    verb('sich-verlassen', 'sich verlassen auf', '… -e güvenmek', { ok: 'zih ferlasın auf', forms: ['verlasse', 'verlässt', 'verlassen'] }),
     noun('respekt', 'der', 'Respekt', 'saygı', { pl: '-', ok: 'respekt' }),
     verb('unterstuetzen', 'unterstützen', 'desteklemek', { ok: 'untırştütsın', forms: ['unterstütze', 'unterstützt'] }),
     verb('sich-versoehnen', 'sich versöhnen', 'barışmak', { ok: 'zih ferzöönın', forms: ['versöhnt'] }),

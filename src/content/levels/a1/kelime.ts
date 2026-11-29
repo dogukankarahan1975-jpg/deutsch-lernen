@@ -38,6 +38,7 @@ const tanisma = vocab({
     N('der', 'Ausweis', 'Ausweise', 'kimlik kartı', 'ausvays', ['Hier ist mein {Ausweis}.', 'İşte kimlik kartım.']),
     N('der', 'Pass', 'Pässe', 'pasaport', 'pas', ['Mein {Pass} ist neu.', 'Pasaportum yeni.']),
     N('die', 'Nummer', 'Nummern', 'numara', 'numır', ['Meine {Nummer} ist 0176 123456.', 'Numaram 0176 123456.']),
+    N('das', 'Land', 'Länder', 'ülke; kırsal (auf dem Land)', 'lant', ['Mein {Land} ist die Türkei.', 'Ülkem Türkiye.']),
     V('buchstabieren', 'buchstabiert', '', 'harf harf söylemek', 'buuhştabiirın', ['Bitte {buchstabieren} Sie!', 'Lütfen harf harf söyleyin!']),
   ],
 });

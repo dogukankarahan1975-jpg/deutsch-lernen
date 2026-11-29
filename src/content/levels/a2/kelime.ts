@@ -512,6 +512,7 @@ const bilgisayar = vocab({
     V('senden', 'sendet', 'hat gesendet', 'göndermek', 'zendın', ['Ich {sende} dir eine E-Mail.', 'Sana bir e-posta gönderiyorum.']),
     N('die', 'Mailbox', 'Mailboxen', 'sesli mesaj kutusu', 'meylboks', ['Ich spreche auf die {Mailbox}.', 'Sesli mesaj bırakıyorum.']),
     N('die', 'Verbindung', 'Verbindungen', 'bağlantı', 'ferbindung', ['Die {Verbindung} ist schlecht.', 'Bağlantı kötü.']),
+    N('die', 'App', 'Apps', 'uygulama (telefonda)', 'ep', ['Ich habe eine neue {App} auf dem Handy.', 'Telefonumda yeni bir uygulama var.']),
   ],
 });
 

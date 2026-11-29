@@ -13,7 +13,6 @@ const technik = lesson({
     'Bu derste dijital hayatla ilgili önemli kelimeleri ve verilerini nasıl koruyacağını öğreneceksin. B1’deki dolandırıcılık dersini hatırla!',
   ],
   words: [
-    noun('app', 'die', 'App', 'uygulama (telefonda)', { pl: 'Apps', ok: 'ep' }),
     verb('herunterladen', 'herunterladen', 'indirmek (internetten)', { ok: 'heruntırlaadın', forms: ['lade herunter', 'lädt herunter', 'heruntergeladen'] }),
     adj('online', 'online', 'internetten, çevrim içi', { ok: 'onlayn' }),
     noun('daten', 'die', 'Daten', 'veriler, bilgiler', { pl: '-', ok: 'daatın' }),
@@ -124,7 +123,6 @@ const umwelt = lesson({
     'Bu derste önemli kelimeleri ve günlük hayatta çevreyi korumanın pratik yollarını öğreneceksin: çöp ayırmak ve enerji tasarrufu.',
   ],
   words: [
-    noun('umwelt', 'die', 'Umwelt', 'çevre', { pl: '-', ok: 'umvelt' }),
     noun('klimawandel', 'der', 'Klimawandel', 'iklim değişikliği', { pl: '-', ok: 'kliimavandıl' }),
     verb('trennen', 'trennen', 'ayırmak', { ok: 'trenın', forms: ['trenne', 'trennt', 'getrennt'] }),
     noun('verpackung', 'die', 'Verpackung', 'ambalaj', { pl: 'Verpackungen', ok: 'ferpakung' }),

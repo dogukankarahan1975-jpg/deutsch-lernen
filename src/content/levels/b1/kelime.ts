@@ -1,7 +1,7 @@
 // B1 – Wortschatz-Lektionen („Kelime hazinesi“), je Kapitel am Ende angehängt.
 // Ziel: der B1-Wortschatz der Goethe/telc-Wortlisten (zusammen mit B1+ rund 2 400 Wörter bis Ende B1).
 import type { Lesson } from '../../types';
-import { A, D, N, O, V, vocab } from '../../vocab';
+import { A, D, N, O, P, V, vocab } from '../../vocab';
 
 // ================================================================ Kapitel 1: Geçmiş ve gelecek
 const zaman = vocab({
@@ -224,10 +224,273 @@ const konut = vocab({
   ],
 });
 
+// ================================================================ Kapitel 5: Sıfatlar ve karşılaştırma
+const malzeme = vocab({
+  id: 'b1-k-malzeme',
+  title: 'Malzemeler',
+  about: 'tahta, metal, plastik, kumaş, deri, yün, altın, gümüş',
+  words: [
+    N('das', 'Holz', 'Hölzer', 'tahta, odun', 'holts', ['Der Tisch ist aus {Holz}.', 'Masa tahtadan.'], { em: '🪵' }),
+    N('das', 'Metall', 'Metalle', 'metal', 'metal', ['Die Tür ist aus {Metall}.', 'Kapı metalden.']),
+    N('das', 'Plastik', '-', 'plastik', 'plastik', ['Die Flasche ist aus {Plastik}.', 'Şişe plastikten.']),
+    N('der', 'Stoff', 'Stoffe', 'kumaş', 'ştof', ['Der {Stoff} ist sehr weich.', 'Kumaş çok yumuşak.']),
+    N('das', 'Leder', '-', 'deri', 'leedır', ['Die Tasche ist aus {Leder}.', 'Çanta deriden.']),
+    N('die', 'Wolle', '-', 'yün', 'vole', ['Der Pullover ist aus {Wolle}.', 'Kazak yünden.'], { em: '🧶' }),
+    N('die', 'Baumwolle', '-', 'pamuk', 'baumvole', ['Das T-Shirt ist aus {Baumwolle}.', 'Tişört pamuktan.']),
+    N('das', 'Gold', '-', 'altın', 'golt', ['Der Ring ist aus {Gold}.', 'Yüzük altından.']),
+    N('das', 'Silber', '-', 'gümüş', 'zilbır', ['Die Kette ist aus {Silber}.', 'Kolye gümüşten.']),
+    A('weich', 'yumuşak', 'vayh', ['Das Kissen ist sehr {weich}.', 'Yastık çok yumuşak.']),
+    A('hart', 'sert', 'hart', ['Das Brot ist {hart}.', 'Ekmek sert.']),
+  ],
+  notes: [
+    {
+      title: 'Neyden yapılmış? → aus',
+      text: ['Bir şeyin neyden yapıldığını söylemek için **aus** kullanılır.'],
+      examples: [
+        { de: 'Der Tisch ist {aus} Holz.', tr: 'Masa tahtadan.' },
+        { de: 'Der Ring ist {aus} Gold.', tr: 'Yüzük altından.' },
+      ],
+    },
+  ],
+});
+
+const sekil = vocab({
+  id: 'b1-k-sekil',
+  title: 'Şekil ve ölçü',
+  about: 'şekil, uzunluk, genişlik, yuvarlak, köşeli, derin, alçak',
+  words: [
+    N('die', 'Form', 'Formen', 'şekil, biçim', 'form', ['Der Tisch hat eine runde {Form}.', 'Masanın şekli yuvarlak.']),
+    N('die', 'Länge', 'Längen', 'uzunluk, boy', 'lenge', ['Welche {Länge} hat die Hose?', 'Pantolonun boyu ne kadar?']),
+    N('die', 'Breite', 'Breiten', 'genişlik, en', 'brayte', ['Die {Breite} und die Länge sind gleich.', 'Eni ve boyu aynı.']),
+    N('die', 'Höhe', 'Höhen', 'yükseklik', 'hööe', ['In der {Höhe} ist es kalt.', 'Yüksekte hava soğuktur.']),
+    A('rund', 'yuvarlak', 'runt', ['Der Tisch ist {rund}.', 'Masa yuvarlak.']),
+    A('eckig', 'köşeli', 'ekih', ['Der Teller ist {eckig}.', 'Tabak köşeli.']),
+    A('flach', 'düz, yassı', 'flah', ['Das Land ist hier sehr {flach}.', 'Arazi burada çok düz.']),
+    A('spitz', 'sivri', 'şpits', ['Das Messer ist sehr {spitz}.', 'Bıçak çok sivri.']),
+    A('breit', 'geniş', 'brayt', ['Die Straße ist sehr {breit}.', 'Cadde çok geniş.']),
+    A('schmal', 'dar, ince', 'şmaal', ['Der Weg ist sehr {schmal}.', 'Yol çok dar.']),
+    A('tief', 'derin', 'tiif', ['Der See ist sehr {tief}.', 'Göl çok derin.']),
+    A('niedrig', 'alçak, düşük', 'niidrih', ['Die Decke ist sehr {niedrig}.', 'Tavan çok alçak.']),
+  ],
+});
+
+// ================================================================ Kapitel 6: Edilgen yapı (Herstellung und Umwelt)
+const uretim = vocab({
+  id: 'b1-k-uretim',
+  title: 'Üretim ve teknik',
+  about: 'üretmek, ürün, makine, malzeme, sanayi, fabrika, motor',
+  words: [
+    V('herstellen', 'stellt her', 'hat hergestellt', 'üretmek, imal etmek', 'heerştelın', ['Hier werden Autos {hergestellt}.', 'Burada arabalar üretiliyor.']),
+    N('die', 'Herstellung', '-', 'imalat, üretim', 'heerştelung', ['Die {Herstellung} dauert drei Tage.', 'Üretim üç gün sürüyor.']),
+    V('produzieren', 'produziert', 'hat produziert', 'üretmek', 'produtsiirın', ['Die Firma {produziert} Möbel.', 'Firma mobilya üretiyor.']),
+    N('das', 'Produkt', 'Produkte', 'ürün', 'produkt', ['Das {Produkt} ist sehr gut.', 'Ürün çok iyi.']),
+    N('die', 'Produktion', 'Produktionen', 'üretim', 'produktsyoon', ['Ich arbeite in der {Produktion}.', 'Üretimde çalışıyorum.']),
+    N('die', 'Maschine', 'Maschinen', 'makine', 'maşiine', ['Die {Maschine} ist kaputt.', 'Makine bozuk.']),
+    N('das', 'Material', 'Materialien', 'malzeme', 'materiyaal', ['Das {Material} ist sehr gut.', 'Malzeme çok iyi.']),
+    N('die', 'Industrie', 'Industrien', 'sanayi', 'industrii', ['In der Stadt gibt es viel {Industrie}.', 'Şehirde çok sanayi var.']),
+    N('das', 'Werk', 'Werke', 'fabrika, tesis', 'verk', ['Mein Mann arbeitet im {Werk}.', 'Kocam fabrikada çalışıyor.'], { cat: 'yer' }),
+    N('die', 'Technik', 'Techniken', 'teknik, teknoloji', 'tehnik', ['Mein Sohn interessiert sich für {Technik}.', 'Oğlum teknolojiyle ilgileniyor.']),
+    A('technisch', 'teknik', 'tehniş', ['Wir haben ein {technisches} Problem.', 'Teknik bir sorunumuz var.']),
+    N('der', 'Motor', 'Motoren', 'motor', 'mootor', ['Der {Motor} ist laut.', 'Motor gürültülü.']),
+  ],
+});
+
+const cevre = vocab({
+  id: 'b1-k-cevre',
+  title: 'Çevre ve geri dönüşüm',
+  about: 'çevre koruma, enerji, tüketim, atık, depozito, iklim, geri dönüşüm',
+  words: [
+    N('der', 'Umweltschutz', '-', 'çevre koruma', 'umveltşuts', ['{Umweltschutz} ist wichtig.', 'Çevre koruma önemli.']),
+    N('die', 'Energie', 'Energien', 'enerji', 'energii', ['Wir müssen {Energie} sparen.', 'Enerji tasarrufu yapmalıyız.']),
+    N('der', 'Verbrauch', '-', 'tüketim', 'ferbrauh', ['Der {Verbrauch} von Wasser ist hoch.', 'Su tüketimi yüksek.']),
+    N('der', 'Abfall', 'Abfälle', 'atık, çöp', 'apfal', ['Bitte werfen Sie den {Abfall} in die Mülltonne.', 'Lütfen atığı çöp bidonuna atın.']),
+    N('das', 'Altglas', '-', 'atık cam', 'altglaas', ['Die Flaschen bringe ich zum {Altglas}.', 'Şişeleri cam atık kutusuna götürüyorum.']),
+    N('der', 'Biomüll', '-', 'organik çöp', 'bioomül', ['Obst und Gemüse kommen in den {Biomüll}.', 'Meyve ve sebze artıkları organik çöpe gider.']),
+    N('das', 'Pfand', '-', 'depozito (şişe)', 'pfant', ['Auf die Flasche gibt es 25 Cent {Pfand}.', 'Şişenin 25 sent depozitosu var.']),
+    N('das', 'Klima', '-', 'iklim', 'kliima', ['Das {Klima} verändert sich.', 'İklim değişiyor.']),
+    N('die', 'Umwelt', '-', 'çevre (doğa)', 'umvelt', ['Die {Umwelt} ist mir wichtig.', 'Çevre benim için önemli.']),
+    V('recyceln', 'recycelt', 'hat recycelt', 'geri dönüştürmek', 'risaykıln', ['Papier kann man {recyceln}.', 'Kâğıt geri dönüştürülebilir.']),
+    N('das', 'Recycling', '-', 'geri dönüşüm', 'risayklink', ['{Recycling} ist gut für die Umwelt.', 'Geri dönüşüm çevre için iyidir.']),
+    V('verpacken', 'verpackt', 'hat verpackt', 'paketlemek', 'ferpakın', ['Das Geschenk ist schön {verpackt}.', 'Hediye güzel paketlenmiş.']),
+  ],
+});
+
+const cihaz = vocab({
+  id: 'b1-k-cihaz',
+  title: 'Cihazlar ve internet',
+  about: 'batarya, şarj aleti, kullanım kılavuzu, yazılım, giriş yapmak, priz',
+  words: [
+    N('der', 'Akku', 'Akkus', 'batarya (şarjlı)', 'aku', ['Der {Akku} ist leer.', 'Batarya bitti.']),
+    N('das', 'Ladegerät', 'Ladegeräte', 'şarj aleti', 'laadegereet', ['Wo ist mein {Ladegerät}?', 'Şarj aletim nerede?']),
+    V('aufladen', 'lädt auf', 'hat aufgeladen', 'şarj etmek', 'auflaadın', ['Ich lade mein Handy {auf}.', 'Telefonumu şarj ediyorum.']),
+    N('die', 'Bedienungsanleitung', 'Bedienungsanleitungen', 'kullanım kılavuzu', 'bediinungsanlaytung', ['Lesen Sie die {Bedienungsanleitung}!', 'Kullanım kılavuzunu okuyun!']),
+    V('installieren', 'installiert', 'hat installiert', 'kurmak (program)', 'instaliirın', ['Ich {installiere} eine neue App.', 'Yeni bir uygulama kuruyorum.']),
+    N('die', 'Software', 'Softwares', 'yazılım', 'softveer', ['Die {Software} ist neu.', 'Yazılım yeni.']),
+    A('digital', 'dijital', 'digitaal', ['Das Formular gibt es auch {digital}.', 'Form dijital olarak da var.']),
+    N('der', 'Benutzername', 'Benutzernamen', 'kullanıcı adı', 'benutsırnaame', ['Wie ist Ihr {Benutzername}?', 'Kullanıcı adınız nedir?']),
+    V('sich einloggen', 'loggt sich ein', 'hat sich eingeloggt', 'giriş yapmak (internette)', 'zih aynlogın', ['Ich logge mich {ein}.', 'Giriş yapıyorum.']),
+    N('die', 'Webseite', 'Webseiten', 'internet sitesi', 'vepzayte', ['Die {Webseite} ist sehr gut.', 'İnternet sitesi çok iyi.']),
+    N('die', 'Steckdose', 'Steckdosen', 'priz', 'ştekdooze', ['Wo ist hier eine {Steckdose}?', 'Burada priz nerede?'], { em: '🔌' }),
+    N('das', 'Kabel', 'Kabel', 'kablo', 'kaabıl', ['Das {Kabel} ist zu kurz.', 'Kablo çok kısa.']),
+  ],
+});
+
+// ================================================================ Kapitel 7: Fiil ve edat
+const edatli = vocab({
+  id: 'b1-k-edatli',
+  title: 'Edatlı fiiller',
+  about: 'alışmak, güvenmek, bağlı olmak, hazırlanmak, uğraşmak, endişelenmek',
+  words: [
+    V('sich gewöhnen', 'gewöhnt sich', 'hat sich gewöhnt', 'alışmak (an)', 'zih gevöönın', ['Ich habe mich an das Wetter {gewöhnt}.', 'Havaya alıştım.']),
+    V('sich verlassen', 'verlässt sich', 'hat sich verlassen', 'güvenmek (auf)', 'zih ferlasın', ['Auf meine Kinder kann ich mich {verlassen}.', 'Çocuklarıma güvenebilirim.']),
+    V('abhängen', 'hängt ab', 'hat abgehangen', 'bağlı olmak (von)', 'aphengın', ['Das hängt vom Wetter {ab}.', 'Bu havaya bağlı.']),
+    V('achten', 'achtet', 'hat geachtet', 'dikkat etmek (auf)', 'ahtın', ['Bitte {achten} Sie auf Ihre Tasche.', 'Lütfen çantanıza dikkat edin.']),
+    V('sich vorbereiten', 'bereitet sich vor', 'hat sich vorbereitet', 'hazırlanmak (auf)', 'zih foorberaytın', ['Ich bereite mich auf die Prüfung {vor}.', 'Sınava hazırlanıyorum.']),
+    V('sich konzentrieren', 'konzentriert sich', 'hat sich konzentriert', 'konsantre olmak (auf)', 'zih kontsentriirın', ['Ich kann mich nicht {konzentrieren}.', 'Konsantre olamıyorum.']),
+    V('sich beschäftigen', 'beschäftigt sich', 'hat sich beschäftigt', 'uğraşmak (mit)', 'zih beşeftigın', ['Ich {beschäftige} mich gern mit Blumen.', 'Çiçeklerle uğraşmayı severim.']),
+    V('sich informieren', 'informiert sich', 'hat sich informiert', 'bilgi almak (über)', 'zih informiirın', ['Ich {informiere} mich über den Kurs.', 'Kurs hakkında bilgi alıyorum.']),
+    V('sich erkundigen', 'erkundigt sich', 'hat sich erkundigt', 'sorup öğrenmek (nach)', 'zih erkundigın', ['Ich {erkundige} mich nach dem Weg.', 'Yolu soruyorum.']),
+    V('sich wundern', 'wundert sich', 'hat sich gewundert', 'şaşırmak (über)', 'zih vundırn', ['Ich {wundere} mich über das Wetter.', 'Havaya şaşırıyorum.']),
+    V('sich sorgen', 'sorgt sich', 'hat sich gesorgt', 'endişelenmek (um)', 'zih zorgın', ['Ich {sorge} mich um meinen Vater.', 'Babam için endişeleniyorum.']),
+    V('sich bemühen', 'bemüht sich', 'hat sich bemüht', 'çaba göstermek (um)', 'zih bemüüın', ['Ich {bemühe} mich um eine Wohnung.', 'Bir ev bulmak için çabalıyorum.']),
+  ],
+  notes: [
+    {
+      title: 'Hangi edat?',
+      text: ['Bu fiiller hep aynı edatla kullanılır. Fiili edatıyla birlikte öğren.'],
+      examples: [
+        { de: 'sich gewöhnen {an}', tr: '…-e alışmak' },
+        { de: 'sich verlassen {auf}', tr: '…-e güvenmek' },
+        { de: 'abhängen {von}', tr: '…-e bağlı olmak' },
+        { de: 'sich vorbereiten {auf}', tr: '…-e hazırlanmak' },
+        { de: 'sich beschäftigen {mit}', tr: '… ile uğraşmak' },
+        { de: 'sich sorgen {um}', tr: '… için endişelenmek' },
+      ],
+    },
+  ],
+});
+
+const fiil = vocab({
+  id: 'b1-k-fiil',
+  title: 'Önemli fiiller (B1)',
+  about: 'geliştirmek, tarif etmek, talep etmek, önlemek, vazgeçmek, değmek',
+  words: [
+    V('gelingen', 'gelingt', 'ist gelungen', 'iyi olmak, başarılı olmak', 'gelingın', ['Der Kuchen ist gut {gelungen}.', 'Kek çok güzel oldu.'], { ich: '–' }),
+    V('verbessern', 'verbessert', 'hat verbessert', 'geliştirmek, düzeltmek', 'ferbesırn', ['Ich möchte mein Deutsch {verbessern}.', 'Almancamı geliştirmek istiyorum.']),
+    V('beschreiben', 'beschreibt', 'hat beschrieben', 'tarif etmek, anlatmak', 'beşraybın', ['Können Sie den Mann {beschreiben}?', 'Adamı tarif edebilir misiniz?']),
+    V('verlangen', 'verlangt', 'hat verlangt', 'istemek, talep etmek', 'ferlangın', ['Der Vermieter {verlangt} mehr Geld.', 'Ev sahibi daha fazla para istiyor.']),
+    V('fordern', 'fordert', 'hat gefordert', 'talep etmek', 'fordırn', ['Die Arbeitnehmer {fordern} mehr Lohn.', 'Çalışanlar daha fazla ücret talep ediyor.']),
+    V('verhindern', 'verhindert', 'hat verhindert', 'önlemek, engellemek', 'ferhindırn', ['Wir wollen einen Unfall {verhindern}.', 'Bir kazayı önlemek istiyoruz.']),
+    V('zweifeln', 'zweifelt', 'hat gezweifelt', 'şüphe etmek (an)', 'tsvayfıln', ['Ich {zweifle} daran.', 'Bundan şüpheliyim.']),
+    V('verzichten', 'verzichtet', 'hat verzichtet', 'vazgeçmek (auf)', 'fertsihtın', ['Ich {verzichte} auf Zucker.', 'Şekerden vazgeçiyorum.']),
+    V('sich beteiligen', 'beteiligt sich', 'hat sich beteiligt', 'katılmak (an)', 'zih betayligın', ['Viele Eltern {beteiligen} sich am Fest.', 'Birçok veli şenliğe katılıyor.']),
+    N('die', 'Lust', '-', 'istek, heves', 'lust', ['Ich habe keine {Lust} auf Sport.', 'Spor yapmaya hevesim yok.']),
+    V('sich lohnen', 'lohnt sich', 'hat sich gelohnt', 'değmek', 'zih loonın', ['Die Reise hat sich {gelohnt}.', 'Yolculuğa değdi.'], { ich: '–' }),
+    V('sich leisten', 'leistet sich', 'hat sich geleistet', 'parası yetmek', 'zih laystın', ['Ein neues Auto kann ich mir nicht {leisten}.', 'Yeni bir arabaya param yetmez.']),
+  ],
+});
+
+const gonullu = vocab({
+  id: 'b1-k-gonullu',
+  title: 'Gönüllülük ve dernekler',
+  about: 'gönüllü çalışmak, üyelik, bağış, kuruluş, katılım, proje, destek',
+  words: [
+    A('ehrenamtlich', 'gönüllü (karşılıksız)', 'eerınamtlih', ['Ich arbeite {ehrenamtlich} in einem Verein.', 'Bir dernekte gönüllü çalışıyorum.']),
+    A('freiwillig', 'isteğe bağlı, gönüllü', 'frayvilih', ['Die Teilnahme ist {freiwillig}.', 'Katılım isteğe bağlı.']),
+    N('die', 'Mitgliedschaft', 'Mitgliedschaften', 'üyelik', 'mitgliitşaft', ['Die {Mitgliedschaft} kostet 20 Euro im Jahr.', 'Üyelik yılda 20 euro.']),
+    N('die', 'Spende', 'Spenden', 'bağış', 'şpende', ['Danke für Ihre {Spende}!', 'Bağışınız için teşekkürler!']),
+    V('spenden', 'spendet', 'hat gespendet', 'bağışlamak', 'şpendın', ['Wir {spenden} Kleidung für Kinder.', 'Çocuklar için kıyafet bağışlıyoruz.']),
+    N('die', 'Organisation', 'Organisationen', 'kuruluş', 'organizatsyoon', ['Die {Organisation} hilft Kindern.', 'Kuruluş çocuklara yardım ediyor.']),
+    N('die', 'Teilnahme', '-', 'katılım', 'taylnaame', ['Danke für Ihre {Teilnahme}!', 'Katılımınız için teşekkürler!']),
+    N('der', 'Teilnehmer', 'Teilnehmer', 'katılımcı', 'taylneemır', ['Der Kurs hat zehn {Teilnehmer}.', 'Kursun on katılımcısı var.'], { cat: 'kisi' }),
+    N('die', 'Gemeinschaft', 'Gemeinschaften', 'topluluk, beraberlik', 'gemaynşaft', ['In der {Gemeinschaft} ist man nicht allein.', 'Toplulukta insan yalnız değildir.']),
+    N('das', 'Projekt', 'Projekte', 'proje', 'proyekt', ['Wir haben ein neues {Projekt}.', 'Yeni bir projemiz var.']),
+    N('die', 'Unterstützung', 'Unterstützungen', 'destek', 'untırştütsung', ['Danke für deine {Unterstützung}!', 'Desteğin için teşekkürler!']),
+  ],
+});
+
+// ================================================================ Kapitel 8: Görüş bildirmek
+const tartisma = vocab({
+  id: 'b1-k-tartisma',
+  title: 'Tartışmak',
+  about: 'görüş, bakış açısı, gerçek, eleştiri, iddia, haklı olmak, bir yandan … öte yandan',
+  words: [
+    N('die', 'Ansicht', 'Ansichten', 'görüş', 'anziht', ['Das ist meine {Ansicht}.', 'Bu benim görüşüm.']),
+    N('der', 'Standpunkt', 'Standpunkte', 'bakış açısı', 'ştantpunkt', ['Ich verstehe Ihren {Standpunkt}.', 'Bakış açınızı anlıyorum.']),
+    N('die', 'Tatsache', 'Tatsachen', 'gerçek, olgu', 'taatzahe', ['Das ist eine {Tatsache}.', 'Bu bir gerçek.']),
+    N('die', 'Kritik', 'Kritiken', 'eleştiri', 'kritiik', ['Danke für die {Kritik}.', 'Eleştiri için teşekkürler.']),
+    V('kritisieren', 'kritisiert', 'hat kritisiert', 'eleştirmek', 'kritiziirın', ['Mein Chef {kritisiert} mich oft.', 'Şefim beni sık sık eleştirir.']),
+    V('diskutieren', 'diskutiert', 'hat diskutiert', 'tartışmak', 'diskutiirın', ['Wir {diskutieren} über das Problem.', 'Sorun hakkında tartışıyoruz.']),
+    N('die', 'Diskussion', 'Diskussionen', 'tartışma', 'diskusyoon', ['Die {Diskussion} war sehr interessant.', 'Tartışma çok ilginçti.']),
+    N('die', 'Behauptung', 'Behauptungen', 'iddia', 'behauptung', ['Das ist nur eine {Behauptung}.', 'Bu sadece bir iddia.']),
+    V('vermuten', 'vermutet', 'hat vermutet', 'tahmin etmek, sanmak', 'fermuutın', ['Ich {vermute}, er kommt nicht.', 'Sanırım gelmiyor.']),
+    P('recht haben', 'haklı olmak', 'reht haabın', ['Du hast {recht}!', 'Haklısın!']),
+    D('einerseits', 'bir yandan', 'aynırzayts', ['Die Wohnung ist {einerseits} schön, andererseits teuer.', 'Daire bir yandan güzel, öte yandan pahalı.']),
+    D('andererseits', 'öte yandan', 'andırırzayts', ['Das Auto ist schnell, {andererseits} braucht es viel Benzin.', 'Araba hızlı, öte yandan çok benzin yakıyor.']),
+  ],
+});
+
+const degerlendirme = vocab({
+  id: 'b1-k-degerlendirme',
+  title: 'Değerlendirmek',
+  about: 'mantıklı, gerekli, imkânsız, olumlu, olumsuz, kesinlikle, asla',
+  words: [
+    A('sinnvoll', 'anlamlı, mantıklı', 'zinfol', ['Das ist sehr {sinnvoll}.', 'Bu çok mantıklı.'], { syn: 'sinnvoll' }),
+    A('nötig', 'gerekli', 'nöötih', ['Das ist nicht {nötig}.', 'Buna gerek yok.']),
+    A('unmöglich', 'imkânsız', 'unmööklih', ['Das ist {unmöglich}!', 'Bu imkânsız!']),
+    A('eindeutig', 'açık, kesin', 'ayndoytih', ['Die Antwort ist {eindeutig}.', 'Cevap kesin.']),
+    A('logisch', 'mantıklı', 'loogiş', ['Das ist doch {logisch}!', 'Bu çok mantıklı!'], { syn: 'sinnvoll' }),
+    A('positiv', 'olumlu', 'pozitiif', ['Ich denke {positiv}.', 'Olumlu düşünürüm.']),
+    A('negativ', 'olumsuz', 'negatiif', ['Das hat {negative} Folgen.', 'Bunun olumsuz sonuçları var.']),
+    A('unwichtig', 'önemsiz', 'unvihtih', ['Das ist {unwichtig}.', 'Bu önemsiz.']),
+    P('im Gegenteil', 'tam tersine', 'im geegıntayl', ['Das ist nicht schlecht, {im Gegenteil}!', 'Bu kötü değil, tam tersine!']),
+    P('auf jeden Fall', 'kesinlikle', 'auf yeedın fal', ['Ich komme {auf jeden Fall}.', 'Kesinlikle geleceğim.']),
+    P('auf keinen Fall', 'asla, kesinlikle hayır', 'auf kaynın fal', ['Das mache ich {auf keinen Fall}!', 'Bunu asla yapmam!']),
+    V('entscheiden', 'entscheidet', 'hat entschieden', 'karar vermek', 'entşaydın', ['Ich kann mich nicht {entscheiden}.', 'Karar veremiyorum.']),
+  ],
+});
+
+const durum = vocab({
+  id: 'b1-k-durum',
+  title: 'Durum ve sonuç',
+  about: 'başarı, sonuç, anlam, durum, rol',
+  words: [
+    N('der', 'Erfolg', 'Erfolge', 'başarı', 'erfolk', ['Viel {Erfolg}!', 'Başarılar!']),
+    A('erfolgreich', 'başarılı', 'erfolkrayh', ['Meine Tochter ist sehr {erfolgreich}.', 'Kızım çok başarılı.']),
+    N('das', 'Ergebnis', 'Ergebnisse', 'sonuç', 'ergeepnis', ['Das {Ergebnis} der Prüfung ist gut.', 'Sınav sonucu iyi.']),
+    N('die', 'Bedeutung', 'Bedeutungen', 'anlam; önem', 'bedoytung', ['Ich kenne die {Bedeutung} nicht.', 'Anlamını bilmiyorum.']),
+    N('die', 'Situation', 'Situationen', 'durum', 'zituatsyoon', ['Die {Situation} ist schwierig.', 'Durum zor.']),
+    N('der', 'Zustand', 'Zustände', 'durum, hâl', 'tsuuştant', ['Das Auto ist in einem guten {Zustand}.', 'Araba iyi durumda.']),
+    N('der', 'Fall', 'Fälle', 'durum, vaka', 'fal', ['Das ist ein schwieriger {Fall}.', 'Bu zor bir durum.']),
+    N('die', 'Rolle', 'Rollen', 'rol', 'role', ['Das spielt keine {Rolle}.', 'Bunun önemi yok.']),
+  ],
+});
+
+const kalip = vocab({
+  id: 'b1-k-kalip',
+  title: 'Kalıp ifadeler',
+  about: 'duruma bağlı, konu şu, hiç bilmiyorum, önemli değil, açıkçası, neyse ki',
+  words: [
+    P('Es kommt darauf an.', 'Duruma bağlı.', 'es komt daarauf an', ['Kommst du mit? – {Es kommt darauf an}.', 'Geliyor musun? – Duruma bağlı.']),
+    P('Es geht um …', 'Konu … (ile ilgili)', 'es geet um', ['Im Brief {geht es um} die Miete.', 'Mektupta konu kira.']),
+    P('keine Ahnung', 'hiç bilmiyorum', 'kayne aanung', ['Wo ist Ali? – {Keine Ahnung}.', 'Ali nerede? – Hiç bilmiyorum.']),
+    P('Das macht nichts.', 'Önemli değil.', 'das maht nihts', ['Entschuldigung! – {Das macht nichts}.', 'Özür dilerim! – Önemli değil.']),
+    P('na ja', 'eh işte, şey', 'naa yaa', ['Wie war der Film? – {Na ja}, nicht so gut.', 'Film nasıldı? – Eh işte, pek iyi değil.']),
+    P('im Prinzip', 'aslında, prensipte', 'im printsiip', ['{Im Prinzip} hast du recht.', 'Aslında haklısın.']),
+    P('ehrlich gesagt', 'açıkçası', 'eerlih gezaakt', ['{Ehrlich gesagt} habe ich keine Lust.', 'Açıkçası hevesim yok.']),
+    P('zum Glück', 'neyse ki', 'tsum glük', ['{Zum Glück} ist nichts passiert.', 'Neyse ki bir şey olmadı.']),
+    A('einverstanden', 'kabul, tamam', 'aynferştandın', ['Sind Sie {einverstanden}?', 'Kabul ediyor musunuz?']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-1': [zaman, plan, hayvan],
   'b1-2': [sebep, baglac],
   'b1-3': [rica, duygu],
   'b1-4': [karakter1, karakter2, gorunus, konut],
+  'b1-5': [malzeme, sekil],
+  'b1-6': [uretim, cevre, cihaz],
+  'b1-7': [edatli, fiil, gonullu],
+  'b1-8': [tartisma, degerlendirme, durum, kalip],
 };
