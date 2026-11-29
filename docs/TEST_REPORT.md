@@ -1,20 +1,20 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.4.0
+**Datum:** 29.11.2026 · **Version:** 2.5.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
 
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
-| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 22 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 959 / 959 |
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 24 vorab gespeicherten Dateien |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 061 / 1 061 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 12 / 12 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
 ### Inhaltsprüfung (`tests/content.test.ts`)
-Für **jede** der 154 fertigen Lektionen:
+Für **jede** der 171 fertigen Lektionen:
 - vollständiger Aufbau (Titel, Ziel, Einführung, Fähigkeit, Erklärung, Zusammenfassung, Wiederholungs- und Testpool)
 - gültige Aufgaben (Lösungsindex, keine doppelten Optionen, Satzbausteine, Fehlerindex, Tipp-Antworten)
 - **nur bereits eingeführte deutsche Wörter** – in Wortbeispielen, Erklärungen, Aufgaben, Antwortoptionen, Lesetexten und Dialogen
@@ -52,13 +52,16 @@ Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabell
 Korrigiert wurden dabei u. a.: abgeschnittener Titel in der Lektionsleiste, uneinheitliche Bild-Zuordnung bei Begrüßungen, Abstand eines Hinweiskastens.
 
 Zusätzlich (2.1.0): Alle 48 Lektionen mit Erklärtabellen wurden automatisch im iPhone-Format bei normaler und bei sehr großer Schrift bis zum Ende der Erklärungen durchlaufen und jede Tabellenansicht auf Überbreite geprüft. Gefunden und behoben: abgeschnittene Tabellenspalten und – nur bei sehr großer Schrift – ein Weiter-Knopf („Alıştırmalara başla“), der rechts aus dem Bildschirm ragte.
-Für 2.2.0 wurden zusätzlich **alle 40 A2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung). Gefunden und behoben: ein sehr langes deutsches Wort mitten im türkischen Hinweistext (Bürgeramt-Lektion) ragte über den Rand → lange Wörter werden jetzt überall notfalls umbrochen (außer in Tabellen, die dann als Karten erscheinen). Außerdem wurden vier Stellen umformuliert, an denen eine türkische Endung direkt an einem hervorgehobenen deutschen Wort hing (z. B. „das Bürgeramt a gidersin“).
 
-Für 2.4.0 wurden **alle 40 B1-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung): keine Überbreite, keine Fehler. Breite Tabellen (z. B. die Übersicht der Adjektivendungen) erscheinen als Karten, das längste neue Wort „Haftpflichtversicherung“ wird auf der Wortkarte sauber getrennt.
+Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe, Arzt, Verkehr, Orte, Zahlen bis 100) bei sehr großer Schrift **vollständig** durchgespielt – jede Übung und jede Rückmeldung – sowie alle Hauptseiten bei normaler und sehr großer Schrift geprüft: nichts ragt mehr über den Bildschirmrand, keine Fehler in der Konsole.
+
+Für 2.2.0 wurden zusätzlich **alle 40 A2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung). Gefunden und behoben: ein sehr langes deutsches Wort mitten im türkischen Hinweistext (Bürgeramt-Lektion) ragte über den Rand → lange Wörter werden jetzt überall notfalls umbrochen (außer in Tabellen, die dann als Karten erscheinen). Außerdem wurden vier Stellen umformuliert, an denen eine türkische Endung direkt an einem hervorgehobenen deutschen Wort hing (z. B. „das Bürgeramt a gidersin“).
 
 Für 2.3.0 (Stufen-Pakete) wurde zusätzlich mit zwei Probe-Builds geprüft, dass eine reine Oberflächen-Änderung keine Stufen-Datei verändert und eine Änderung nur in A2 nur die A2-Datei (und die kleine Startdatei) verändert.
 
-Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe, Arzt, Verkehr, Orte, Zahlen bis 100) bei sehr großer Schrift **vollständig** durchgespielt – jede Übung und jede Rückmeldung – sowie alle Hauptseiten bei normaler und sehr großer Schrift geprüft: nichts ragt mehr über den Bildschirmrand, keine Fehler in der Konsole.
+Für 2.4.0 wurden **alle 40 B1-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung): keine Überbreite, keine Fehler. Breite Tabellen (z. B. die Übersicht der Adjektivendungen) erscheinen als Karten, das längste neue Wort „Haftpflichtversicherung“ wird auf der Wortkarte sauber getrennt.
+
+Für 2.5.0 wurden **alle 17 B1+-Lektionen** ebenso bei sehr großer Schrift vollständig durchgespielt: keine Überbreite, keine Fehler.
 
 ## Bei der Prüfung gefundene und behobene Fehler
 - **GitHub-Prüflauf (2.4.0):** Der Test „jede Lektion hat 15–60 Übungen“ prüfte alle Lektionen in einem einzigen Test; mit über 140 Lektionen dauerte das lokal 4,1 s und auf GitHub länger als das Zeitlimit von 5 s → jetzt ein Test pro Lektion (lokal höchstens 85 ms)
@@ -74,5 +77,5 @@ Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe
 
 ## Nicht getestet / Einschränkungen
 - **Echtes Safari/WebKit auf dem iPhone** (in dieser Umgebung nur Chromium verfügbar). Empfehlung: nach der Veröffentlichung einmal auf dem iPhone durchklicken und „Zum Home-Bildschirm“ testen.
-- Die eigentliche Veröffentlichung auf GitHub Pages (erfordert die einmalige Einstellung „Source: GitHub Actions“ und einen Merge nach `main`).
+- Die Veröffentlichung von 2.5.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).

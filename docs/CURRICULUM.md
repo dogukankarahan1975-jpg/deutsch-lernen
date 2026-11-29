@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
 
-**Stand:** 154 fertige Lektionen (Başlangıç, A1, A2 und B1 komplett), 1 071 eingeführte Wörter, rund 7 700 Übungen (je Durchgang neu zusammengestellt), 27 weitere Lektionen (B1+ und B2) gegliedert.
+**Stand:** 171 fertige Lektionen (Başlangıç, A1, A2, B1 und B1+ komplett), 1 171 eingeführte Wörter, rund 8 600 Übungen (je Durchgang neu zusammengestellt), 13 weitere Lektionen (B2) gegliedert.
 
 ## Didaktische Grundsätze
 
@@ -241,29 +241,33 @@ Stand: 40 von 40 Lektionen fertig.
 
 ### Seviye 4 · B1+ – B1’i pekiştirmek
 
-Yeni konu değil: B1 bilgilerini farklı durumlarda kullanmak, uzun metinler, hata analizi ve karma görevler.
+Eksik dilbilgisi parçaları, tekrar, uzun metinler, zor günlük durumlar, hata analizi ve karma görevler.
 
-Stand: 0 von 14 Lektionen fertig.
+Stand: 17 von 17 Lektionen fertig.
 
-**Bölüm 1: Dilbilgisi tekrarı** – Önemli kuralları bir arada tekrar etmek.
+**Bölüm 1: B1 dilbilgisini tamamlamak** – Genitiv (des / der), lassen (yaptırmak) ve iki parçalı bağlaçlar.
 
-- Konu 1.1 Tekrar: Hâller bir arada 📝 · Zamanlar bir arada 📝 · Karmaşık cümleler 📝
+- Konu 1.1 Eksik parçalar: Genitiv: des Mannes, der Frau ✅ (6 kelime, ~51 alıştırma) · lassen: yaptırmak ✅ (7 kelime, ~53 alıştırma) · entweder … oder, weder … noch ✅ (6 kelime, ~48 alıştırma)
 
-**Bölüm 2: Uzun metinler** – Uzun metinleri anlamanın yolları.
+**Bölüm 2: Dilbilgisi tekrarı** – Hâller, zamanlar ve uzun cümleler bir arada.
 
-- Konu 2.1 Okuma: Okuma stratejisi 📝 · Ana fikri bulmak 📝 · Detayları bulmak 📝
+- Konu 2.1 Tekrar: Hâller bir arada ✅ (6 kelime, ~51 alıştırma) · Zamanlar bir arada ✅ (5 kelime, ~48 alıştırma) · Karmaşık cümleler ✅ (6 kelime, ~48 alıştırma)
 
-**Bölüm 3: Karmaşık günlük durumlar** – İade, okul, işte anlaşmazlık.
+**Bölüm 3: Uzun metinler** – Uzun metinleri adım adım okumak, ana fikri ve detayları bulmak.
 
-- Konu 3.1 Durumlar: İade ve şikâyet 📝 · Okul ve veli toplantısı 📝 · İşte anlaşmazlık 📝
+- Konu 3.1 Okuma: Okuma stratejisi ✅ (7 kelime, ~52 alıştırma) · Ana fikri bulmak ✅ (6 kelime, ~47 alıştırma) · Detayları bulmak ✅ (6 kelime, ~47 alıştırma)
 
-**Bölüm 4: Hata analizi** – Türkçe konuşanların sık yaptığı hatalar.
+**Bölüm 4: Zor günlük durumlar** – İnternetten alışveriş ve iade, okul yazıları, anlaşmazlıkları çözmek.
 
-- Konu 4.1 Hatalar: Sık hatalar: artikel 📝 · Sık hatalar: kelime sırası 📝 · Sık hatalar: edatlar 📝
+- Konu 4.1 Durumlar: Online alışveriş ve iade ✅ (6 kelime, ~50 alıştırma) · Okul ve veli toplantısı ✅ (6 kelime, ~51 alıştırma) · Anlaşmazlıkları çözmek ✅ (7 kelime, ~53 alıştırma)
 
-**Bölüm 5: Çok parçalı görevler** – Birkaç kuralı aynı anda kullanmak.
+**Bölüm 5: Hata analizi** – Türkçe konuşanların sık yaptığı hatalar: artikel, kelime sırası, edatlar.
 
-- Konu 5.1 Karma görevler: Karma görev 1 📝 · Karma görev 2 📝
+- Konu 5.1 Hatalar: Sık hatalar: artikel ✅ (6 kelime, ~49 alıştırma) · Sık hatalar: kelime sırası ✅ (6 kelime, ~48 alıştırma) · Sık hatalar: edatlar ✅ (4 kelime, ~46 alıştırma)
+
+**Bölüm 6: Çok parçalı görevler** – Taşınma ve doktor–sigorta senaryoları: birçok beceriyi aynı anda kullanmak.
+
+- Konu 6.1 Karma görevler: Karma görev: taşınma ✅ (5 kelime, ~48 alıştırma) · Karma görev: doktor ve sigorta ✅ (5 kelime, ~49 alıştırma)
 
 
 ### Seviye 5 · B2 – B2’ye doğru

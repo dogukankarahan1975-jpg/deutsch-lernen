@@ -35,7 +35,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 154 fertige Lektionen (Vor-A1, A1, A2 und B1 komplett), 1 071 eingeführte Wörter, rund 7 700 Übungen; 27 weitere Lektionen (B1+ und B2) gegliedert.
+**Umfang heute:** 171 fertige Lektionen (Vor-A1, A1, A2, B1 und B1+ komplett), 1 171 eingeführte Wörter, rund 8 600 Übungen; 13 weitere Lektionen (B2) gegliedert.
 
 ### Stand der Inhalte (ehrlich)
 
@@ -45,7 +45,8 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICU
 | **A1** | ✅ 49 fertige Lektionen in 12 Kapiteln: Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie, Wohnung, Plural · *möchte*, Akkusativ (*einen/den*), Preise, Mengen, Einkaufen · Uhrzeit, Wochentage, Monate, Termine (*um/am/im*) · Tagesablauf, *gern*/*mögen*, Freizeit, Verb an Position 2 · Orte, Weg, Verkehr, *in/auf/neben/unter* · Körper, Schmerzen, Arzt, Apotheke · Kleidung · Modalverben (*können, müssen, wollen, dürfen*) mit Verb am Satzende · Berufe, Arbeit · A1-Gesamtwiederholung |
 | **A2** | ✅ 40 fertige Lektionen in 11 Kapiteln: Perfekt mit *haben*/*sein*, *war*/*hatte* · trennbare und reflexive Verben, Tagesablauf · Akkusativ, Dativ, Pronomen (*mich/mir*), Possessivartikel · Präpositionen (Dativ, Akkusativ, *Wo?/Wohin?*, Zeit) · *und/aber/denn/deshalb*, *weil*, *dass*, *wenn* (mit Notrufnummern) · Arzttermin, Beschwerden, Beipackzettel, Krankmeldung · Bürgeramt, Bank, Briefe vom Amt, Verträge · Stellensuche, Kollegen, Schichtarbeit · Wohnungsanzeigen, Miete, Probleme in der Wohnung · Telefonate (als Lesetexte), Kurznachrichten, E-Mail · Hobbys, Gefühle, Reisen, Reklamationen |
 | **B1** | ✅ 40 fertige Lektionen in 12 Kapiteln: Präteritum (regelmäßig, unregelmäßig, Modalverben), Perfekt oder Präteritum, Futur mit *werden* · Nebensätze (*da, obwohl/trotzdem, als/wenn, bevor/nachdem* + Plusquamperfekt, *damit/um … zu*, *zu* + Infinitiv, indirekte Fragen mit *ob*) · Konjunktiv II (*würde, hätte, wäre, könnte, sollte*) · Relativsätze · Adjektivendungen, Komparativ, *als / so … wie* · Passiv (Präsens, Präteritum, mit Modalverb) · Verben mit Präpositionen, *worauf/darauf* · Meinung, Vor- und Nachteile, Begründungen · formelle E-Mail, Beschwerde, Behördenbriefe (*Bescheid, Widerspruch, Frist*), Nachrichten · Arztbriefe, Versicherungen · Arbeitsvertrag, Lohnabrechnung, Jobcenter/Ausländerbehörde · Medien und Betrug im Internet, Gesellschaft |
-| **B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
+| **B1+** | ✅ 17 fertige Lektionen in 6 Kapiteln: Genitiv, *lassen*, *entweder … oder / weder … noch* · Wiederholung aller Fälle, aller Zeiten und langer Sätze · Lesestrategien (Überschrift, Hauptaussage, Details, Fahrplan) · Online-Kauf und Rückgabe (Widerrufsrecht), Schule und Elternabend, Konflikte mit Nachbarn und Kollegen · typische Fehler türkischsprachiger Lernender (Artikel, Wortstellung, Präpositionen) · Mischaufgaben Umzug und Arzt/Versicherung |
+| **B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
 
 Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
 
@@ -112,7 +113,8 @@ src/
     levels/a1/        A1, 12 Kapitel (komplett)
     levels/a2/        A2, 11 Kapitel (komplett)
     levels/b1/        B1, 12 Kapitel (komplett)
-    levels/planned.ts Gliederung B1+, B2
+    levels/b1p/       B1+, 6 Kapitel (komplett)
+    levels/planned.ts Gliederung B2
     levels/index.ts   Liste der Stufen-Pakete (jede Stufe = eigene Datei im Build)
     index.ts          Registry: lädt die Stufen beim Start, Nachschlagen von Lektionen, Wörtern, Übungen
   engine/             Lernlogik ohne Oberfläche
