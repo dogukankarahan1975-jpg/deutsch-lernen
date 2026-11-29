@@ -19,7 +19,6 @@ const praeteritum = lesson({
     other('sagte', 'sagte', 'dedi (sagen)', { ok: 'zaakte' }),
     adv('damals', 'damals', 'o zamanlar', { ok: 'daamals' }),
     verb('erzaehlen', 'erzählen', 'anlatmak', { ok: 'ertseelın', forms: ['erzähle', 'erzählst', 'erzählt', 'erzählte', 'erzählten'] }),
-    noun('geschichte', 'die', 'Geschichte', 'hikâye', { pl: 'Geschichten', ok: 'geşihte', em: '📖' }),
   ],
   known: [
     'machtest', 'machten', 'machtet', 'wohntest', 'wohnten', 'wohntet', 'arbeitetest', 'arbeiteten', 'sagten',

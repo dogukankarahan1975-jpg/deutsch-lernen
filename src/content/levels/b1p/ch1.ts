@@ -259,7 +259,6 @@ const konnektoren = lesson({
     phrase('sowohl-als-auch', 'sowohl … als auch', 'hem … hem (de)', { ok: 'zoovool … als auh' }),
     phrase('weder-noch', 'weder … noch', 'ne … ne (de)', { ok: 'veedır … noh' }),
     phrase('nicht-nur-sondern-auch', 'nicht nur …, sondern auch', 'sadece … değil, … de', { ok: 'niht nuur … zondırn auh' }),
-    other('nur', 'nur', 'sadece', { ok: 'nuur' }),
     phrase('zwar-aber', 'zwar …, aber …', 'gerçi … ama', { ok: 'tsvaar … aabır' }),
   ],
   reuse: ['sondern', 'oder'],

@@ -246,7 +246,6 @@ const alsWenn = lesson({
   words: [
     other('als-zaman', 'als', '-dığında (geçmişte bir kere)', { ok: 'als' }),
     phrase('als-kind', 'als Kind', 'çocukken', { ok: 'als kint' }),
-    noun('kindheit', 'die', 'Kindheit', 'çocukluk', { pl: '-', ok: 'kinthayt' }),
     phrase('jedes-mal', 'jedes Mal', 'her seferinde', { ok: 'yeedıs maal' }),
     verb('ankommen', 'ankommen', 'varmak, ulaşmak', { ok: 'ankomın', forms: ['komme an', 'kommt an', 'angekommen', 'kam an', 'ankam', 'ankamen'] }),
     verb('umziehen', 'umziehen', 'taşınmak (ev)', { ok: 'umtsiiın', forms: ['ziehe um', 'zieht um', 'umgezogen'] }),

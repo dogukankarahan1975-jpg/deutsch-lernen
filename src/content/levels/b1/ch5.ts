@@ -265,7 +265,6 @@ const komparativ = lesson({
   words: [
     other('besser', 'besser', 'daha iyi', { ok: 'besır' }),
     phrase('am-besten', 'am besten', 'en iyi', { ok: 'am bestın' }),
-    other('mehr', 'mehr', 'daha çok', { ok: 'meer' }),
     phrase('am-meisten', 'am meisten', 'en çok', { ok: 'am maystın' }),
     adj('hoch', 'hoch', 'yüksek', { ok: 'hooh', forms: ['höher', 'am höchsten'] }),
     adj('nah', 'nah', 'yakın', { ok: 'naa', forms: ['näher', 'am nächsten'] }),

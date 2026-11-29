@@ -268,7 +268,6 @@ const koennteSollte = lesson({
   words: [
     other('koennte', 'könnte', '-ebilirdi; -ebilir mi (kibar)', { ok: 'könte', forms: ['könntest', 'könnten', 'könntet'] }),
     other('sollte-rat', 'sollte', '-meli, -malı (tavsiye)', { ok: 'zolte', forms: ['solltest', 'solltet'] }),
-    verb('bekommen', 'bekommen', 'almak, elde etmek', { ok: 'bekomın', forms: ['bekomme', 'bekommst', 'bekommt', 'bekam'] }),
     noun('rat', 'der', 'Rat', 'tavsiye, öğüt', { pl: '-', ok: 'raat' }),
     phrase('an-deiner-stelle', 'An deiner Stelle würde ich …', 'Senin yerinde olsam …', { ok: 'an dayner ştele' }),
     verb('sich-ausruhen', 'sich ausruhen', 'dinlenmek', { ok: 'zih ausruuın', forms: ['ruhe mich aus', 'ruh dich aus', 'ausgeruht'] }),

@@ -12,6 +12,8 @@ import { A2_CH8 } from './ch8';
 import { A2_CH9 } from './ch9';
 import { A2_CH10 } from './ch10';
 import { A2_CH11 } from './ch11';
+import { A2_KELIME } from './kelime';
+import { withVocab } from '../../vocab';
 
 export const A2: LevelDef = {
   id: 'a2',
@@ -31,5 +33,5 @@ export const A2: LevelDef = {
     A2_CH9,
     A2_CH10,
     A2_CH11,
-  ],
+  ].map((ch) => withVocab(ch, A2_KELIME)),
 };

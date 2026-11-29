@@ -116,7 +116,6 @@ const gefuehle = lesson({
     adj('traurig', 'traurig', 'üzgün', { ok: 'trauriih' }),
     adj('nervoes', 'nervös', 'gergin / heyecanlı', { ok: 'nervöös' }),
     adj('stolz', 'stolz', 'gururlu', { ok: 'ştolts' }),
-    adj('allein', 'allein', 'yalnız', { ok: 'alayn' }),
     phrase('angst-haben', 'Angst haben', 'korkmak', { ok: 'angst haabın' }),
     verb('sich-aergern', 'sich ärgern', 'kızmak / sinirlenmek', { ok: 'zih ergırn', forms: ['ärgere', 'ärgert'] }),
     phrase('heimweh-haben', 'Heimweh haben', 'memleket özlemi çekmek', { ok: 'haymvee haabın' }),

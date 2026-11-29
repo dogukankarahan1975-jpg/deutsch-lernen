@@ -131,7 +131,6 @@ const zeiten = lesson({
   ],
   words: [
     noun('erinnerung', 'die', 'Erinnerung', 'anı, hatıra', { pl: 'Erinnerungen', ok: 'erinırung' }),
-    verb('sich-erinnern', 'sich erinnern an', 'hatırlamak', { ok: 'zih erinırn an', forms: ['erinnere', 'erinnerst', 'erinnert'] }),
     adv('inzwischen', 'inzwischen', 'bu arada, artık', { ok: 'intsvişın' }),
     adv('seitdem', 'seitdem', 'o zamandan beri', { ok: 'zaytdeem' }),
     phrase('in-rente-gehen', 'in Rente gehen', 'emekli olmak', { ok: 'in rente geeın' }),

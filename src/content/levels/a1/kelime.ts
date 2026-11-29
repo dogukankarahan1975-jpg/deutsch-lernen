@@ -37,6 +37,7 @@ const tanisma = vocab({
     O('Englisch', 'İngilizce (dil)', 'engliş', ['Sprechen Sie {Englisch}?', 'İngilizce konuşuyor musunuz?'], { cat: 'dil' }),
     N('der', 'Ausweis', 'Ausweise', 'kimlik kartı', 'ausvays', ['Hier ist mein {Ausweis}.', 'İşte kimlik kartım.'], { em: '🪪' }),
     N('der', 'Pass', 'Pässe', 'pasaport', 'pas', ['Mein {Pass} ist neu.', 'Pasaportum yeni.']),
+    N('die', 'Nummer', 'Nummern', 'numara', 'numır', ['Meine {Nummer} ist 0176 123456.', 'Numaram 0176 123456.']),
     V('buchstabieren', 'buchstabiert', '', 'harf harf söylemek', 'buuhştabiirın', ['Bitte {buchstabieren} Sie!', 'Lütfen harf harf söyleyin!']),
   ],
 });
@@ -57,6 +58,8 @@ const kucuk1 = vocab({
     O('jemand', 'biri, birisi', 'yeemant', ['Ist {jemand} zu Hause?', 'Evde biri var mı?']),
     O('niemand', 'hiç kimse', 'niimant', ['Hier wohnt {niemand}.', 'Burada kimse oturmuyor.']),
     O('doch', 'tabii ki (olumsuz soruya olumlu cevap)', 'doh', ['Kommst du nicht? – {Doch}, ich komme!', 'Gelmiyor musun? – Gelirim tabii!']),
+    D('nur', 'sadece', 'nuur', ['Ich trinke {nur} Wasser.', 'Sadece su içerim.']),
+    D('mehr', 'daha çok, daha fazla', 'meer', ['Ich brauche {mehr} Zeit.', 'Daha fazla zamana ihtiyacım var.']),
   ],
   notes: [
     {
@@ -408,6 +411,7 @@ const insan = vocab({
     V('treffen', 'trifft', '', 'buluşmak, görüşmek', 'trefın', ['Ich {treffe} heute meine Freundin.', 'Bugün kız arkadaşımla buluşuyorum.']),
     V('heiraten', 'heiratet', '', 'evlenmek', 'hayraatın', ['Meine Tochter {heiratet} im Sommer.', 'Kızım yazın evleniyor.']),
     V('grüßen', 'grüßt', '', 'selam vermek, selamlamak', 'grüüsın', ['Bitte {grüßen} Sie Ihre Familie!', 'Lütfen ailenize selam söyleyin!']),
+    A('allein', 'yalnız, tek başına', 'alayn', ['Mein Opa wohnt {allein}.', 'Dedem yalnız yaşıyor.']),
   ],
 });
 
@@ -588,6 +592,7 @@ const saglik = vocab({
     N('das', 'Pflaster', 'Pflaster', 'yara bandı', 'pflastır', ['Ich brauche ein {Pflaster}.', 'Bir yara bandına ihtiyacım var.'], { em: '🩹' }),
     A('schwach', 'güçsüz, halsiz', 'şvah', ['Ich bin krank und {schwach}.', 'Hastayım ve halsizim.']),
     N('der', 'Unfall', 'Unfälle', 'kaza', 'unfal', ['An der Kreuzung ist ein {Unfall}.', 'Kavşakta bir kaza var.']),
+    V('bekommen', 'bekommt', '', 'almak (verilen bir şeyi)', 'bekomın', ['Ich {bekomme} ein Rezept.', 'Reçete alıyorum.'], { forms: ['bekommen'] }),
   ],
 });
 
