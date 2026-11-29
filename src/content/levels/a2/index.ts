@@ -2,6 +2,7 @@
 // Fertige Kapitel liegen in eigenen Dateien (ch1.ts …); die übrigen sind gegliedert und als "Hazırlanıyor" markiert.
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
+import { A2_CH4 } from './ch4';
 import { A2_CH3 } from './ch3';
 import { A2_CH2 } from './ch2';
 import { A2_CH1 } from './ch1';
@@ -20,14 +21,7 @@ export const A2: LevelDef = {
     A2_CH1,
     A2_CH2,
     A2_CH3,
-    ch('a2-4', 'Edatlar', 'mit, bei, für, in, auf … Nerede? Nereye? Ne zaman?', [
-      ['a2-4-1', 'Edatlar', [
-        P('a2-dativ-praep', 'mit, bei, nach, von, zu', 'Dativ ile kullanılan edatları öğreneceksin.', ['`mit dem Bus` = otobüsle']),
-        P('a2-akk-praep', 'für, ohne, durch, gegen', 'Akkusativ ile kullanılan edatları öğreneceksin.'),
-        P('a2-wechsel', 'in, an, auf: Wo? Wohin?', 'Yer bildiren edatları öğreneceksin.'),
-        P('a2-zeit-praep', 'am, um, im, seit, vor', 'Zaman bildiren edatları öğreneceksin.'),
-      ]],
-    ]),
+    A2_CH4,
     ch('a2-5', 'Cümleleri bağlamak', 'çünkü, -dığını, eğer … Daha uzun cümleler.', [
       ['a2-5-1', 'Bağlaçlar', [
         P('a2-denn', 'und, aber, oder, denn', 'İki cümleyi bağlamayı öğreneceksin.'),
