@@ -1,5 +1,16 @@
 # Änderungen
 
+## 2.7.0 – 2026-11-29
+
+**Aussprache anhören:** Jedes neue Wort hat jetzt einen Lautsprecher-Knopf („Dinle“). Bewusst freiwillig: ohne Mikrofon, ohne Hör-Aufgaben, abschaltbar.
+
+- Vorgelesen wird mit der eingebauten deutschen Stimme des Geräts (Web Speech API): kostenlos, ohne Konto, ohne Schlüssel; auf dem iPhone läuft die Stimme auf dem Gerät, also auch offline
+- Knöpfe auf der Wortkarte (Wort mit Artikel und Beispielsatz), in der Wortübersicht, in der Zusammenfassung und in der Wortliste – nicht in Übungen
+- Saubere Vorlesetexte für alle 1 335 Wörter (ohne „…“, Klammern, Schrägstriche), automatisch geprüft
+- Es wird nur mit einer deutschen Stimme vorgelesen (beste verfügbare, z. B. „Anna“); fehlt sie, erscheint ein türkischer Hinweis statt einer falschen Aussprache
+- Ayarlar: „Sesli okunuş“ an/aus, Tempo normal/langsam, „Sesi dene“ mit Anzeige der Stimme und Hilfe; Yardım erklärt die Funktion
+- Wortübersicht und Zusammenfassung: Bedeutung und Status stehen jetzt unter dem deutschen Wort (mehr Platz für lange Wörter)
+
 ## 2.6.0 – 2026-11-29
 
 **B2 ist vollständig – damit sind alle sechs Stufen fertig.** 27 neue Lektionen in 9 Kapiteln. Die Gliederung wurde an die ursprünglichen Vorgaben angepasst (vorher 13 Lektionen in 5 Kapiteln): Es fehlten u. a. Gesundheit, Beziehungen, komplexe Satzstrukturen und selbstständiges Textverständnis.

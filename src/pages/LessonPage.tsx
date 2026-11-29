@@ -32,6 +32,8 @@ import {
   percent,
 } from '../ui/kit';
 import { Icon } from '../ui/Icon';
+import { SpeakButton } from '../ui/Speak';
+import { speechText } from '../ui/speech';
 import { NotFound } from './NotFound';
 
 export function LessonPage({ lessonId }: { lessonId: string }) {
@@ -317,6 +319,7 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
           <div className={cx('mt-2 max-w-full font-bold leading-tight hyphens-auto', headSize(w.de))}>
             <WordDe de={w.de} art={w.art} />
           </div>
+          <SpeakButton text={speechText(w.de, w.art)} variant="pill" className="mt-1" />
           <Okunus text={w.ok} className="text-lg" />
           <div className="my-3 h-px w-24 bg-line" />
           <div className="text-sm font-semibold text-muted">Türkçesi</div>
@@ -329,11 +332,16 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
         </div>
         {w.ex && (
           <div className="mt-4 rounded-2xl bg-sand p-4 text-left">
-            <div className="text-sm font-semibold text-muted">Örnek</div>
-            <div className="text-xl font-semibold">
-              <De>{w.ex.de}</De>
+            <div className="flex items-start gap-3">
+              <div className="min-w-0 flex-1">
+                <div className="text-sm font-semibold text-muted">Örnek</div>
+                <div className="text-xl font-semibold">
+                  <De>{w.ex.de}</De>
+                </div>
+                <div className="text-ink-soft">{w.ex.tr}</div>
+              </div>
+              <SpeakButton text={speechText(w.ex.de)} testId="speak-example" />
             </div>
-            <div className="text-ink-soft">{w.ex.tr}</div>
           </div>
         )}
       </Card>
@@ -361,14 +369,15 @@ function WordsOverview({ lesson, onAgain }: { lesson: Lesson; onAgain: () => voi
       <div className="flex flex-col gap-2">
         {lesson.words.map((w) => (
           <div key={w.id} className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3">
-            <span className="flex w-12 justify-center text-3xl">{w.sw ? <ColorSwatch color={w.sw} size="sm" /> : w.em}</span>
+            {(w.sw || w.em) && <span className="flex w-12 shrink-0 justify-center text-3xl">{w.sw ? <ColorSwatch color={w.sw} size="sm" /> : w.em}</span>}
             <div className="min-w-0 flex-1">
-              <div className="text-xl font-bold">
+              <div className="text-xl font-bold hyphens-auto">
                 <WordDe de={w.de} art={w.art} />
               </div>
               <Okunus text={w.ok} className="text-sm" />
+              <div className="text-lg font-semibold text-petrol-dark">{w.tr}</div>
             </div>
-            <div className="text-right text-lg font-semibold text-petrol-dark">{w.tr}</div>
+            <SpeakButton text={speechText(w.de, w.art)} />
           </div>
         ))}
       </div>
@@ -687,13 +696,14 @@ function SummaryStep({ lesson, loc, plan, run, go }: { lesson: Lesson; loc: Less
           <div className="mb-3 flex flex-col gap-2">
             {lesson.words.map((w) => (
               <div key={w.id} className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-3 py-2">
-                <div className="min-w-0">
-                  <div className="text-lg font-semibold">
+                <div className="min-w-0 flex-1">
+                  <div className="text-lg font-semibold hyphens-auto">
                     <WordDe de={w.de} art={w.art} />
                   </div>
                   <div className="text-sm text-ink-soft">{w.tr}</div>
+                  <StatusPill status={statusOf(items[`w:${w.id}`], now)} className="mt-1" />
                 </div>
-                <StatusPill status={statusOf(items[`w:${w.id}`], now)} />
+                <SpeakButton text={speechText(w.de, w.art)} />
               </div>
             ))}
           </div>

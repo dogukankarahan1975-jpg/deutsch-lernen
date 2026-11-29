@@ -1,6 +1,6 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.6.0
+**Datum:** 29.11.2026 · **Version:** 2.7.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
@@ -8,8 +8,8 @@
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
 | Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 23 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 223 / 1 223 |
-| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 12 / 12 |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 242 / 1 242 |
+| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 13 / 13 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
@@ -33,6 +33,10 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 - Speicher: Wiederholung falscher Antworten (genau einmal), Abschlusskontrolle wertet erste Versuche, nicht bestanden → neuer Versuch, Testauswertung je Lektion
 - Sicherung: Export/Import ergibt denselben Stand; fremde/kaputte Dateien werden mit türkischer Meldung abgelehnt
 
+### Aussprache (`tests/speech.test.ts`)
+- Vorlesetext für **alle 1 335 Wörter und alle Beispielsätze**: nicht leer, mit Artikel, ohne „…“, Klammern, Schrägstriche oder doppelte Leerzeichen; Sonderfälle wie „Liebe … / Lieber …“ → „Liebe, Lieber“, „zum Beispiel (z. B.)“ → „zum Beispiel“
+- Stimmenwahl: nie eine nicht-deutsche Stimme; „Anna“ (de-DE) vor Spaßstimmen; verbesserte Stimmen und de-DE bevorzugt
+
 ### Browser-Tests (`e2e/app.test.cjs`, iPhone 13)
 1. Startseite: `lang="tr"`, Begrüßung, alle Hauptmenüs, kein horizontaler Scroll, keine Fehler
 2. Navigation: Derslerim → Stufe → Kapitel → Lektion → Zurück → Ana sayfa; alle Bereiche mit Zurück; auch die letzte Lektion des Kurses (B2) ist fertig, nirgends mehr „Bu ders hazırlanıyor“; unbekannte Adresse mit Weg zurück
@@ -46,6 +50,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 10. Sehr große Schrift („Çok büyük“): ganze Lektion ohne Überbreite in jedem Schritt, breite Erklärtabellen als Karten, Wortkarte „Staatsangehörigkeit“ passt
 11. Offline: nach dem ersten Laden ohne Netz neu laden und navigieren
 12. Ladefehler: Stufen-Paket nicht erreichbar → türkische Meldung „Dersler yüklenemedi.“ ohne Überbreite → „Tekrar dene“ lädt die App
+13. Aussprache (Sprachausgabe nachgebildet, weil das Test-Chromium keine Stimmen hat): „Dinle“ auf der Wortkarte liest das Wort vor – Sprache de-DE, Stimme „Anna“ statt englischer oder Spaßstimme, Tempo 0,9; in den Ayarlar Tempo „Yavaş“ (0,6) und „Sesi dene“ mit Anzeige der Stimme; Gerät ohne deutsche Stimme → nichts vorgelesen, türkischer Hinweis; ausgeschaltet → kein Knopf; bei sehr großer Schrift keine Überbreite; keine Fehler
 
 ### Sichtprüfung
 Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabelle, allen Übungsarten, Rückmeldung (richtig/falsch), Blockende, Zusammenfassung, Kursübersicht, Kapitel, Einstellungen wurden geprüft.
@@ -63,9 +68,12 @@ Für 2.4.0 wurden **alle 40 B1-Lektionen** bei sehr großer Schrift im iPhone-Fo
 
 Für 2.5.0 wurden **alle 17 B1+-Lektionen** ebenso bei sehr großer Schrift vollständig durchgespielt: keine Überbreite, keine Fehler.
 
+Für 2.7.0 (Aussprache anhören) wurden Wortkarte, Wortübersicht, Zusammenfassung, Wortliste und Einstellungen bei normaler und sehr großer Schrift auf Bildschirmfotos geprüft und zwölf Lektionen aus allen Stufen bei sehr großer Schrift vollständig durchgespielt: keine Überbreite, keine Fehler. Dabei gefunden und behoben: siehe unten (Wortübersicht).
+
 Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung, Zusammenfassung): keine Überbreite, alle Lektionen bis zum Ende, keine Fehler in der Konsole. Auch sehr lange neue Wörter wie „Vorsorgeuntersuchung“, „Gleichberechtigung“ oder „Mehrgenerationenhaus“ ragen nicht über den Bildschirmrand.
 
 ## Bei der Prüfung gefundene und behobene Fehler
+- **Wortübersicht mit Lautsprecher-Knopf (2.7.0):** Der zusätzliche Knopf machte die Spalte mit dem deutschen Wort so schmal, dass lange Wörter Buchstabe für Buchstabe untereinander standen („verwitwet“ schon bei normaler Schrift) – die Überbreiten-Prüfung meldet das nicht, gefunden auf den Bildschirmfotos → die türkische Bedeutung (und in der Zusammenfassung der Status) steht jetzt unter dem deutschen Wort, der Knopf rechts daneben
 - **GitHub-Prüflauf (2.4.0):** Der Test „jede Lektion hat 15–60 Übungen“ prüfte alle Lektionen in einem einzigen Test; mit über 140 Lektionen dauerte das lokal 4,1 s und auf GitHub länger als das Zeitlimit von 5 s → jetzt ein Test pro Lektion (lokal höchstens 85 ms)
 - **Lange Wörter** wie „Staatsangehörigkeit“ oder „Krankenschwester“ waren auf der Wortkarte bei sehr großer Schrift breiter als der Bildschirm, die ganze Seite verrutschte seitlich → die Wortgröße richtet sich nach der Wortlänge, deutsche Wörter werden notfalls umbrochen (auf dem iPhone mit Silbentrennung)
 - **Untere Leiste der Lektion** ragte bei sehr großer Schrift rechts aus dem Bildschirm (langer Knopf „Alıştırmalara başla“) → „Geri“ zeigt bei großer Schrift nur den Pfeil, Knopftexte dürfen umbrechen
@@ -79,5 +87,6 @@ Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Fo
 
 ## Nicht getestet / Einschränkungen
 - **Echtes Safari/WebKit auf dem iPhone** (in dieser Umgebung nur Chromium verfügbar). Empfehlung: nach der Veröffentlichung einmal auf dem iPhone durchklicken und „Zum Home-Bildschirm“ testen.
-- Die Veröffentlichung von 2.6.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
+- **Echte Sprachausgabe:** Klang der deutschen Stimme auf dem iPhone, Lautstärke und Stummschalter (hier gibt es keine Stimmen, die Ausgabe wurde im Test nachgebildet). Empfehlung: auf dem iPhone einmal „Ayarlar → Sesli okunuş → Sesi dene“ antippen.
+- Die Veröffentlichung von 2.7.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).

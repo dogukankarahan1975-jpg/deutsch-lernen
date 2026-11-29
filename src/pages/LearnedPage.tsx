@@ -7,6 +7,8 @@ import { useProgress } from '../store/progress';
 import { navigate, paths } from '../router';
 import { startReview } from '../components/sessionStart';
 import { Button, Card, ColorSwatch, Dialog, InfoBox, Okunus, Page, ProgressBar, StatusPill, TopBar, WordDe, cx } from '../ui/kit';
+import { SpeakButton } from '../ui/Speak';
+import { speechText } from '../ui/speech';
 
 const STATUS_HELP: Record<ItemStatus, string> = {
   new: 'Gördün ama henüz alıştırma yapmadın.',
@@ -224,15 +226,16 @@ export function WordsPage() {
         <div className="flex flex-col gap-2" data-testid="word-list">
           {shown.map(({ w, st }) => (
             <div key={w.id} className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3">
-              <span className="flex w-10 shrink-0 justify-center text-2xl">{w.sw ? <ColorSwatch color={w.sw} size="sm" /> : w.em}</span>
+              {(w.sw || w.em) && <span className="flex w-10 shrink-0 justify-center text-2xl">{w.sw ? <ColorSwatch color={w.sw} size="sm" /> : w.em}</span>}
               <div className="min-w-0 flex-1">
-                <div className="text-lg font-semibold">
+                <div className="text-lg font-semibold hyphens-auto">
                   <WordDe de={w.de} art={w.art} />
                 </div>
                 <div className="text-ink-soft">{w.tr}</div>
                 <Okunus text={w.ok} className="text-xs" />
+                <StatusPill status={st} className="mt-1" />
               </div>
-              <StatusPill status={st} />
+              <SpeakButton text={speechText(w.de, w.art)} />
             </div>
           ))}
         </div>

@@ -41,6 +41,55 @@ after(async () => {
   server?.kill();
 });
 
+/**
+ * Nachgebildete Sprachausgabe (im Test-Chromium gibt es keine Stimmen):
+ * merkt sich jeden vorgelesenen Text samt Sprache, Stimme und Tempo in window.__spoken.
+ * window.__noGerman = true simuliert ein Gerät ohne deutsche Stimme.
+ */
+function fakeSpeech() {
+  window.__spoken = [];
+  const voices = [
+    { name: 'Samantha', lang: 'en-US', localService: true, default: true, voiceURI: 'Samantha' },
+    { name: 'Eddy (Deutsch (Deutschland))', lang: 'de-DE', localService: true, default: false, voiceURI: 'Eddy' },
+    { name: 'Anna', lang: 'de-DE', localService: true, default: false, voiceURI: 'Anna' },
+  ];
+  class FakeUtterance {
+    constructor(text) {
+      this.text = text;
+      this.lang = '';
+      this.voice = null;
+      this.rate = 1;
+      this.pitch = 1;
+    }
+  }
+  const synth = {
+    speaking: false,
+    pending: false,
+    paused: false,
+    getVoices: () => (window.__noGerman ? voices.filter((v) => !v.lang.startsWith('de')) : voices),
+    speak(u) {
+      window.__spoken.push({ text: u.text, lang: u.lang, voice: u.voice ? u.voice.name : null, rate: u.rate });
+      this.speaking = true;
+      setTimeout(() => {
+        if (u.onstart) u.onstart({});
+        setTimeout(() => {
+          this.speaking = false;
+          if (u.onend) u.onend({});
+        }, 30);
+      }, 10);
+    },
+    cancel() {
+      this.speaking = false;
+    },
+    resume() {},
+    pause() {},
+    addEventListener() {},
+    removeEventListener() {},
+  };
+  Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
+  window.SpeechSynthesisUtterance = FakeUtterance;
+}
+
 async function noHorizontalScroll(page) {
   const { sw, iw } = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
   assert.ok(sw <= iw + 1, `horizontaler Scroll: ${sw} > ${iw}`);
@@ -315,6 +364,66 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
       await page.waitForSelector('[data-testid=level-basla]');
     } finally {
       await context.setOffline(false);
+    }
+  });
+
+  test('Aussprache: Lautsprecher-Knopf liest mit deutscher Stimme vor, Tempo und Ausschalten in den Ayarlar', async () => {
+    const context = await ctx.browser.newContext({ ...devices['iPhone 13'] });
+    await context.addInitScript(fakeSpeech);
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    const spoken = () => page.evaluate(() => window.__spoken);
+    try {
+      // Erste Wortkarte der ersten Lektion
+      await go(page, '/');
+      await page.click('[data-testid=continue-btn]');
+      await page.waitForSelector('[data-testid=intro]');
+      await page.click('[data-testid=step-next]');
+      await page.waitForSelector('[data-testid=word-card]');
+      const btn = page.locator('[data-testid=word-card] [data-testid=speak]');
+      assert.equal(await btn.count(), 1);
+      const text = await btn.getAttribute('data-speak');
+      await btn.click();
+      let s = await spoken();
+      assert.equal(s.length, 1);
+      assert.equal(s[0].text, text);
+      assert.equal(s[0].lang, 'de-DE');
+      assert.equal(s[0].voice, 'Anna', 'deutsche Standardstimme statt Spaß- oder englischer Stimme');
+      assert.ok(Math.abs(s[0].rate - 0.9) < 0.001);
+      // Sehr große Schrift: Knopf passt auf die Wortkarte
+      await go(page, '/ayarlar');
+      await page.click('[data-testid=font-xlarge]');
+      // Tempo „Yavaş“ und „Sesi dene“
+      await page.click('[data-testid=speed-yavas]');
+      await page.click('[data-testid=speech-test]');
+      s = await spoken();
+      assert.equal(s[1].text, 'Guten Tag! Ich lerne Deutsch.');
+      assert.ok(Math.abs(s[1].rate - 0.6) < 0.001);
+      assert.match(await page.textContent('[data-testid=speech-info]'), /Kullanılan ses: Anna \(de-DE\)/);
+      await noHorizontalScroll(page);
+      await go(page, '/');
+      await page.click('[data-testid=continue-btn]');
+      await page.waitForSelector('[data-testid=word-card]');
+      await noHorizontalScroll(page);
+      // Gerät ohne deutsche Stimme: nichts vorlesen (keine falsche Aussprache), verständlicher Hinweis
+      await page.evaluate(() => {
+        window.__noGerman = true;
+      });
+      await page.click('[data-testid=word-card] [data-testid=speak]');
+      assert.match(await page.textContent('[data-testid=speech-notice]'), /Almanca ses bulunamadı/);
+      assert.equal((await spoken()).length, 2);
+      await noHorizontalScroll(page);
+      // Ausschalten: kein Lautsprecher-Knopf mehr
+      await go(page, '/ayarlar');
+      await page.click('[data-testid=toggle-ses]');
+      await go(page, '/');
+      await page.click('[data-testid=continue-btn]');
+      await page.waitForSelector('[data-testid=word-card]');
+      assert.equal(await page.locator('[data-testid=speak]').count(), 0);
+      assert.deepEqual(errors, []);
+    } finally {
+      await context.close();
     }
   });
 

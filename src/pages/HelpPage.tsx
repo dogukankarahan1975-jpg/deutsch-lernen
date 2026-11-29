@@ -2,6 +2,7 @@
 import type { ReactNode } from 'react';
 import { paths } from '../router';
 import { Card, InfoBox, Page, StatusPill, TopBar } from '../ui/kit';
+import { Icon } from '../ui/Icon';
 
 function Q({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -69,8 +70,12 @@ export function HelpPage() {
         <Q title="Telefonumu değiştirirsem?">
           <p>Ayarlar’da <strong>“Yedek al”</strong> düğmesiyle ilerlemeni bir dosyaya kaydet. Yeni telefonda Ayarlar’dan <strong>“Yedeği geri yükle”</strong>yi seç.</p>
         </Q>
-        <Q title="Neden ses yok?">
-          <p>Bu uygulamada bilerek ses ve mikrofon yok. Almancayı okuyarak, görerek, seçerek ve eşleştirerek öğrenirsin.</p>
+        <Q title="Kelimelerin okunuşunu dinleyebilir miyim?">
+          <p>
+            Evet. Yeni kelimelerin yanında <Icon name="speaker" size={18} className="inline align-text-bottom text-petrol" /> <strong>Dinle</strong> düğmesi var. Dokununca kelime Almanca okunur.
+          </p>
+          <p>Ses, telefonun kendi Almanca sesidir: ücretsizdir ve iPhone’da internet gerekmez. Ses gelmiyorsa telefonun sesini aç ve sessiz modu kapat.</p>
+          <p>Mikrofon yok: Uygulama seni dinlemez, konuşman da gerekmez. Dinlemek isteğe bağlıdır; Ayarlar’dan hızını değiştirebilir veya kapatabilirsin.</p>
         </Q>
         <InfoBox tone="petrol" icon="star">
           Her gün biraz çalışmak, bir günde çok çalışmaktan daha iyidir. Günde 10–15 dakika yeter!

@@ -12,7 +12,7 @@ Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion). 
 3. **Beispiel vor Regel.** Jede Grammatik folgt dem Muster: Was bedeutet das? → Wozu brauchen wir es? → Beispiele (Ich arbeite / Du arbeitest) → Beobachtung („ben → arbeite, sen → arbeitest“) → Regel → weitere Person → typischer Fehler → erst dann Übungen.
 4. **Türkisch als Brücke.** Parallelen werden genutzt (Fiil-Endungen wie im Türkischen, *sen/siz* = *du/Sie*, ö/ü wie im Türkischen), Unterschiede werden benannt (er/sie statt „o“, Artikel, Verbposition, Zahlen „bir ve yirmi“).
 5. **Kleine Portionen.** 4–8 neue Wörter pro Lektion (bei geschlossenen Wortfeldern wie Zahlen, Wochentagen, Monaten oder Körperteilen mehr, höchstens 12), Übungsblöcke à 5 Aufgaben, kurze Erklärkarten.
-6. **Lesen statt Hören.** Keine Audio- oder Sprechaufgaben. Lesehilfe *okunuş* in türkischen Buchstaben (abschaltbar), Buchstaben-Lektionen für das Entziffern deutscher Schreibung.
+6. **Lesen statt Hören.** Keine Hör- oder Sprechaufgaben. Lesehilfe *okunuş* in türkischen Buchstaben (abschaltbar), dazu freiwillig die Aussprache jedes neuen Wortes per Lautsprecher-Knopf (Stimme des Geräts), Buchstaben-Lektionen für das Entziffern deutscher Schreibung.
 7. **Nur Bekanntes verwenden.** Jede Aufgabe enthält nur deutsche Wörter, die bis dahin eingeführt wurden. Das wird automatisch geprüft (`tests/content.test.ts`).
 8. **Alltagsnah.** Begrüßung beim Arzt, Anrede mit *Frau/Herr*, Formulare (Vorname, Nachname, Geburtsdatum, Unterschrift), „Ich verstehe nicht“, „Bitte langsam!“.
 9. **Ehrliche Fortschrittsanzeige.** „Öğrenildi“ erst nach richtigen Antworten an mindestens drei verschiedenen Tagen; Tests nur aus bearbeiteten Inhalten.

@@ -4,10 +4,16 @@ import type { ItemStat } from '../engine/srs';
 
 export type FontSize = 'normal' | 'large' | 'xlarge';
 
+export type SpeechSpeed = 'normal' | 'yavas';
+
 export interface Settings {
   font: FontSize;
   /** Okunuş (Aussprache in türkischen Buchstaben) anzeigen. */
   okunus: boolean;
+  /** Lautsprecher-Knopf zum Anhören der deutschen Aussprache anzeigen. */
+  ses: boolean;
+  /** Vorlesetempo. */
+  sesHizi: SpeechSpeed;
 }
 
 export interface BlockState {
