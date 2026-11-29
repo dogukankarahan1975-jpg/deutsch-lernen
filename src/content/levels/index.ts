@@ -10,6 +10,6 @@ export const LEVEL_LOADERS: (() => Promise<LevelDef>)[] = [
   () => import('./a1').then((m) => m.A1),
   () => import('./a2').then((m) => m.A2),
   () => import('./b1').then((m) => m.B1),
-  () => import('./planned').then((m) => m.B1P),
+  () => import('./b1p').then((m) => m.B1P),
   () => import('./planned').then((m) => m.B2),
 ];
