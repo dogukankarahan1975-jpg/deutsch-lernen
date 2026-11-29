@@ -111,7 +111,8 @@ src/
     levels/a1/        A1, 12 Kapitel (komplett)
     levels/a2/        A2, 11 Kapitel (komplett)
     levels/planned.ts Gliederung B1, B1+, B2
-    index.ts          Registry (Nachschlagen von Lektionen, Wörtern, Übungen)
+    levels/index.ts   Liste der Stufen-Pakete (jede Stufe = eigene Datei im Build)
+    index.ts          Registry: lädt die Stufen beim Start, Nachschlagen von Lektionen, Wörtern, Übungen
   engine/             Lernlogik ohne Oberfläche
     lessonPlan.ts     Ablauf einer Lektion (deterministisch per Startwert)
     generate.ts       Automatische Wortübungen mit sinnvollen Ablenkern

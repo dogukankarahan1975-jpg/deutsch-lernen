@@ -1,15 +1,15 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.2.0
+**Datum:** 29.11.2026 · **Version:** 2.3.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
 
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
-| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, Service Worker mit 16 vorab gespeicherten Dateien |
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 22 vorab gespeicherten Dateien |
 | Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 606 / 606 |
-| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 11 / 11 |
+| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 12 / 12 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
@@ -45,6 +45,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 9. Ayarlar: Schriftgröße (kein horizontaler Scroll bei „Çok büyük“), Okunuş aus/an, Sicherung als Text → alles löschen → wiederherstellen; fehlerhafte Sicherung wird abgelehnt
 10. Sehr große Schrift („Çok büyük“): ganze Lektion ohne Überbreite in jedem Schritt, breite Erklärtabellen als Karten, Wortkarte „Staatsangehörigkeit“ passt
 11. Offline: nach dem ersten Laden ohne Netz neu laden und navigieren
+12. Ladefehler: Stufen-Paket nicht erreichbar → türkische Meldung „Dersler yüklenemedi.“ ohne Überbreite → „Tekrar dene“ lädt die App
 
 ### Sichtprüfung
 Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabelle, allen Übungsarten, Rückmeldung (richtig/falsch), Blockende, Zusammenfassung, Kursübersicht, Kapitel, Einstellungen wurden geprüft.
@@ -52,6 +53,8 @@ Korrigiert wurden dabei u. a.: abgeschnittener Titel in der Lektionsleiste, unei
 
 Zusätzlich (2.1.0): Alle 48 Lektionen mit Erklärtabellen wurden automatisch im iPhone-Format bei normaler und bei sehr großer Schrift bis zum Ende der Erklärungen durchlaufen und jede Tabellenansicht auf Überbreite geprüft. Gefunden und behoben: abgeschnittene Tabellenspalten und – nur bei sehr großer Schrift – ein Weiter-Knopf („Alıştırmalara başla“), der rechts aus dem Bildschirm ragte.
 Für 2.2.0 wurden zusätzlich **alle 40 A2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung). Gefunden und behoben: ein sehr langes deutsches Wort mitten im türkischen Hinweistext (Bürgeramt-Lektion) ragte über den Rand → lange Wörter werden jetzt überall notfalls umbrochen (außer in Tabellen, die dann als Karten erscheinen). Außerdem wurden vier Stellen umformuliert, an denen eine türkische Endung direkt an einem hervorgehobenen deutschen Wort hing (z. B. „das Bürgeramt a gidersin“).
+
+Für 2.3.0 (Stufen-Pakete) wurde zusätzlich mit zwei Probe-Builds geprüft, dass eine reine Oberflächen-Änderung keine Stufen-Datei verändert und eine Änderung nur in A2 nur die A2-Datei (und die kleine Startdatei) verändert.
 
 Danach wurden 16 Lektionen mit besonders langen Wörtern (u. a. Formular, Berufe, Arzt, Verkehr, Orte, Zahlen bis 100) bei sehr großer Schrift **vollständig** durchgespielt – jede Übung und jede Rückmeldung – sowie alle Hauptseiten bei normaler und sehr großer Schrift geprüft: nichts ragt mehr über den Bildschirmrand, keine Fehler in der Konsole.
 

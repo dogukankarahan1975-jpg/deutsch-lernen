@@ -1,5 +1,15 @@
 # Änderungen
 
+## 2.3.0 – 2026-11-29
+
+**Schnellere Updates.** Jede Stufe (Başlangıç, A1, A2, B1 …) ist jetzt ein eigenes Paket.
+
+- Bei einem Update lädt das Handy nur noch die Teile neu, die sich geändert haben – kommt z. B. ein neues B1-Kapitel dazu, bleiben Başlangıç, A1 und A2 unverändert im Speicher
+- Die Startdatei ist dadurch deutlich kleiner (367 kB statt 920 kB, gepackt 109 kB statt 270 kB); alle Stufen werden beim Start gleichzeitig geladen, offline wie bisher aus dem Zwischenspeicher
+- Falls die Inhalte beim allerersten Start nicht geladen werden können (kein Internet), erscheint eine ruhige Meldung „Dersler yüklenemedi.“ mit dem Knopf „Tekrar dene“
+- Für Lernende ändert sich sonst nichts; der Lernstand bleibt erhalten
+- Geprüft: 606 Unit-Tests, 12 Browser-Tests (neu: Ladefehler und „Tekrar dene“)
+
 ## 2.2.0 – 2026-11-29
 
 **A2 ist vollständig.** 40 neue Lektionen in 11 Kapiteln – wie bisher mit türkischen Erklärungen, Beispielen vor Regeln, Übungsblöcken, Wiederholung und Abschlusskontrolle.

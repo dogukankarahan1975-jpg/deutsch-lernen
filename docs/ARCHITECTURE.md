@@ -27,6 +27,15 @@ Geplante Lektionen (`PlannedLesson`) haben nur Titel, Ziel und Stichpunkte. Sie 
 
 Schreibhilfen (`src/content/helpers.ts`): `noun`, `verb`, `adj`, `phrase` … für Wörter; `gap`, `meaning`, `translate`, `situation`, `compare`, `fix`, `pick`, `order`, `err`, `tf`, `match`, `spell`, `typeIn`, `read` für Aufgaben.
 
+### Stufen-Pakete und Laden beim Start
+
+Jede Stufe ist ein eigenes Paket: `src/content/levels/index.ts` listet sie als `import()`-Aufrufe (`LEVEL_LOADERS`), Vite baut daraus je Stufe eine eigene Datei (`basla-….js`, `a1-….js`, `a2-….js`, …). Die Stufen-Dateien hängen nur von den kleinen Schreibhilfen (`build.ts`, `helpers.ts`) ab, nicht vom übrigen App-Code.
+
+- `main.tsx` ruft beim Start `loadContent()` auf: alle Stufen-Pakete werden **gleichzeitig** geladen, danach baut `registerLevels()` die Registry auf, und erst dann erscheint die App. Bis dahin bleibt „Yükleniyor…“ aus `index.html` stehen. Deshalb bleiben alle Nachschlage-Funktionen (`lessonById`, `wordsUpTo` …) synchron – Seiten und Lern-Engine merken vom Laden nichts.
+- Schlägt das Laden fehl (erster Start ohne Internet, Verbindung bricht ab), erscheint auf Türkisch „Dersler yüklenemedi.“ mit dem Knopf „Tekrar dene“. Der Lernstand ist davon nicht betroffen.
+- Vorteil bei Updates: Ändert sich nur der Inhalt einer Stufe, bekommen nur deren Datei und die kleine Startdatei einen neuen Namen; der Service Worker lädt nur diese neu. Ändert sich nur die Oberfläche, bleiben alle Stufen-Dateien unverändert (geprüft durch zwei Probe-Builds).
+- Die Unit-Tests laden die Inhalte genauso (`tests/setup.ts`).
+
 ### Übungsarten
 
 | Art (`kind`) | Darstellung |

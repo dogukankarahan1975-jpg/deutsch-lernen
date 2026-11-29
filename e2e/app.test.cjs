@@ -4,6 +4,7 @@ const { test, before, after, describe } = require('node:test');
 const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
 const path = require('node:path');
+const { devices } = require('playwright');
 const { launch, go, answer, playLesson, BASE } = require('./helpers.cjs');
 
 let server;
@@ -312,6 +313,24 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
       await page.waitForSelector('[data-testid=level-basla]');
     } finally {
       await context.setOffline(false);
+    }
+  });
+
+  test('Ladefehler: verständliche Meldung, „Tekrar dene“ lädt die App', async () => {
+    // Eigener Browser-Kontext ohne Service Worker, damit das Stufen-Paket wirklich fehlen kann.
+    const context = await ctx.browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
+    const page = await context.newPage();
+    try {
+      let block = true;
+      await context.route(/\/assets\/a2-[^/]*\.js$/, (route) => (block ? route.abort() : route.continue()));
+      await page.goto(BASE);
+      await page.getByText('Dersler yüklenemedi.').waitFor({ timeout: 10000 });
+      await noHorizontalScroll(page);
+      block = false;
+      await page.getByRole('button', { name: 'Tekrar dene' }).click();
+      await page.waitForSelector('[data-testid=continue-card]', { timeout: 10000 });
+    } finally {
+      await context.close();
     }
   });
 });
