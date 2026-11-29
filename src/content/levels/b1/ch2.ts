@@ -479,7 +479,6 @@ const damit = lesson({
     noun('ziel', 'das', 'Ziel', 'hedef, amaç', { pl: 'Ziele', ok: 'tsiil', em: '🎯' }),
     verb('verdienen', 'verdienen', '(para) kazanmak', { ok: 'ferdiinın', forms: ['verdiene', 'verdienst', 'verdient'] }),
     verb('sparen', 'sparen', 'para biriktirmek', { ok: 'şpaarın', forms: ['spare', 'sparst', 'spart', 'gespart'] }),
-    noun('ausbildung', 'die', 'Ausbildung', 'meslek eğitimi', { pl: 'Ausbildungen', ok: 'ausbildung' }),
   ],
   known: ['anzukommen', 'einzukaufen', 'Briefe'],
   reuse: ['verstehen', 'eroeffnen', 'einkaufen'],

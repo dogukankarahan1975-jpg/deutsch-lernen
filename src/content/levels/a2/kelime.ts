@@ -369,6 +369,7 @@ const saglikli = vocab({
     V('schwitzen', 'schwitzt', 'hat geschwitzt', 'terlemek', 'şvitsın', ['Beim Sport {schwitze} ich viel.', 'Spor yaparken çok terlerim.']),
     V('frieren', 'friert', 'hat gefroren', 'üşümek', 'friirın', ['Im Winter {friere} ich oft.', 'Kışın sık sık üşürüm.']),
     N('die', 'Kontaktlinse', 'Kontaktlinsen', 'kontakt lens', 'kontaktlinze', ['Ich trage {Kontaktlinsen}.', 'Kontakt lens takıyorum.']),
+    N('die', 'Gesundheit', '-', 'sağlık', 'gezunthayt', ['Sport ist gut für die {Gesundheit}.', 'Spor sağlık için iyidir.']),
   ],
 });
 
@@ -427,6 +428,7 @@ const isyeri = vocab({
     N('der', 'Auftrag', 'Aufträge', 'sipariş; görev', 'auftraak', ['Wir haben einen neuen {Auftrag}.', 'Yeni bir siparişimiz var.']),
     V('organisieren', 'organisiert', 'hat organisiert', 'düzenlemek, organize etmek', 'organiziirın', ['Wer {organisiert} die Party?', 'Partiyi kim düzenliyor?']),
     N('die', 'Sitzung', 'Sitzungen', 'toplantı', 'zitsung', ['Die {Sitzung} beginnt um zehn Uhr.', 'Toplantı saat onda başlıyor.']),
+    N('die', 'Ausbildung', 'Ausbildungen', 'meslek eğitimi', 'ausbildung', ['Mein Sohn macht eine {Ausbildung} als Koch.', 'Oğlum aşçılık eğitimi alıyor.']),
   ],
 });
 

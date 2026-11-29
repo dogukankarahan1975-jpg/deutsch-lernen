@@ -351,6 +351,7 @@ const zarf = vocab({
     D('montags', 'pazartesileri', 'moontaaks', ['Ich habe {montags} frei.', 'Pazartesileri izinliyim.']),
     D('selten', 'nadiren', 'zeltın', ['Ich trinke {selten} Kaffee.', 'Nadiren kahve içerim.']),
     D('gleich', 'hemen, birazdan', 'glayh', ['Ich komme {gleich}.', 'Hemen geliyorum.']),
+    D('fast', 'neredeyse', 'fast', ['Es ist {fast} acht Uhr.', 'Saat neredeyse sekiz.']),
     V('beginnen', 'beginnt', '', 'başlamak', 'beginın', ['Die Arbeit {beginnt} um acht Uhr.', 'İş saat sekizde başlar.'], { forms: ['begonnen'] }),
     V('dauern', 'dauert', '', 'sürmek (zaman)', 'dauırn', ['Das {dauert} zehn Minuten.', 'Bu on dakika sürer.'], { ich: '–' }),
   ],
@@ -414,6 +415,7 @@ const insan = vocab({
     V('heiraten', 'heiratet', '', 'evlenmek', 'hayraatın', ['Meine Tochter {heiratet} im Sommer.', 'Kızım yazın evleniyor.']),
     V('grüßen', 'grüßt', '', 'selam vermek, selamlamak', 'grüüsın', ['Bitte {grüßen} Sie Ihre Familie!', 'Lütfen ailenize selam söyleyin!']),
     A('allein', 'yalnız, tek başına', 'alayn', ['Mein Opa wohnt {allein}.', 'Dedem yalnız yaşıyor.']),
+    N('die', 'Einladung', 'Einladungen', 'davet', 'aynlaadung', ['Danke für die {Einladung}!', 'Davet için teşekkürler!']),
   ],
 });
 
@@ -642,7 +644,7 @@ const renk = vocab({
 const kurs = vocab({
   id: 'a1-k-kurs',
   title: 'Kursta',
-  about: 'ders, defter, kalem, sayfa, alıştırma, ödev',
+  about: 'ders, defter, kalem, sayfa, alıştırma, ödev, hata',
   cat: 'okul',
   words: [
     N('der', 'Unterricht', '-', 'ders (okulda, kursta)', 'untırriht', ['Der {Unterricht} beginnt um neun Uhr.', 'Ders saat dokuzda başlıyor.']),
@@ -655,7 +657,7 @@ const kurs = vocab({
     N('die', 'Seite', 'Seiten', 'sayfa; taraf', 'zayte', ['Bitte lesen Sie {Seite} zehn.', 'Lütfen on numaralı sayfayı okuyun.']),
     N('die', 'Übung', 'Übungen', 'alıştırma', 'üübung', ['Die {Übung} ist auf Seite zwölf.', 'Alıştırma on iki numaralı sayfada.']),
     N('die', 'Hausaufgabe', 'Hausaufgaben', 'ev ödevi', 'hausaufgaabe', ['Ich mache meine {Hausaufgaben}.', 'Ödevlerimi yapıyorum.']),
-    N('die', 'Tafel', 'Tafeln', 'yazı tahtası', 'taafıl', ['Wir schreiben an die {Tafel}.', 'Tahtaya yazıyoruz.']),
+    N('der', 'Fehler', 'Fehler', 'hata', 'feelır', ['Das ist ein {Fehler}.', 'Bu bir hata.']),
     N('das', 'Wörterbuch', 'Wörterbücher', 'sözlük', 'vörtırbuuh', ['Mein {Wörterbuch} ist sehr gut.', 'Sözlüğüm çok iyi.']),
     N('der', 'Buchstabe', 'Buchstaben', 'harf', 'buuhştaabe', ['Das Alphabet hat 26 {Buchstaben}.', 'Alfabede 26 harf var.']),
     N('das', 'Beispiel', 'Beispiele', 'örnek', 'bayşpiil', ['Hier ist ein {Beispiel}.', 'İşte bir örnek.']),

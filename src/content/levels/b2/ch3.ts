@@ -15,7 +15,6 @@ const konj2Vergangenheit = lesson({
   words: [
     phrase('haette-gemacht', 'hätte … gemacht', 'yapsaydı, yapardı (geçmiş)', { ok: 'hete … gemaht' }),
     phrase('waere-gekommen', 'wäre … gekommen', 'gelseydi, gelirdi (geçmiş)', { ok: 'veere … gekomın' }),
-    adv('fast', 'fast', 'neredeyse, az kalsın', { ok: 'fast' }),
     noun('glueck', 'das', 'Glück', 'şans; mutluluk', { pl: '-', ok: 'glük' }),
     noun('pech', 'das', 'Pech', 'şanssızlık', { pl: '-', ok: 'peh' }),
     verb('bereuen', 'bereuen', 'pişman olmak', { ok: 'beroyın', forms: ['bereue', 'bereut'] }),

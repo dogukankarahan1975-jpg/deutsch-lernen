@@ -13,9 +13,7 @@ const fehlerArtikel = lesson({
     'Bu derste en sık hataları göreceksin ve onları düzeltmek için ipuçları öğreneceksin.',
   ],
   words: [
-    noun('fehler', 'der', 'Fehler', 'hata', { pl: 'Fehler', ok: 'feelır' }),
     noun('regel', 'die', 'Regel', 'kural', { pl: 'Regeln', ok: 'reegıl' }),
-    noun('gesundheit', 'die', 'Gesundheit', 'sağlık', { pl: '-', ok: 'gezunthayt' }),
     noun('moeglichkeit', 'die', 'Möglichkeit', 'imkân, olasılık', { pl: 'Möglichkeiten', ok: 'möölihkayt' }),
     noun('information', 'die', 'Information', 'bilgi', { pl: 'Informationen', ok: 'informatsyoon' }),
     noun('freiheit', 'die', 'Freiheit', 'özgürlük', { pl: '-', ok: 'fraythayt' }),
