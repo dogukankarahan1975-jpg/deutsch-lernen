@@ -4,24 +4,13 @@ import { A1_CH1 } from './ch1';
 import { A1_CH2 } from './ch2';
 import { A1_CH3 } from './ch3';
 import { A1_CH4 } from './ch4';
+import { A1_CH5 } from './ch5';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 5 ve sonrası: plan (hazırlanıyor).
-const A1_CH5 = ch('a1-5', 'Yemek ve alışveriş', 'İstemek, fiyat sormak, markette ve fırında.', [
-  ['a1-5-1', 'İstemek', [
-    P('a1-moechte', 'Ich möchte …', 'Kibarca bir şey istemeyi öğreneceksin.'),
-    P('a1-akkusativ', 'einen, eine, ein', 'Bir şeyi isterken artikelin nasıl değiştiğini öğreneceksin (Akkusativ’e ilk bakış).'),
-  ]],
-  ['a1-5-2', 'Alışveriş', [
-    P('a1-preise', 'Was kostet …? – Fiyatlar', 'Fiyat sormayı ve Euro/Cent okumayı öğreneceksin.'),
-    P('a1-mengen', 'Kilo, Liter, Packung', 'Miktarları söylemeyi öğreneceksin.'),
-    P('a1-einkaufen', 'Markette ve fırında', 'Alışverişteki kısa konuşmaları öğreneceksin.'),
-  ]],
-]);
-
+// Bölüm 6 ve sonrası: plan (hazırlanıyor).
 const A1_CH6 = ch('a1-6', 'Zaman', 'Saat, günler, aylar ve randevular.', [
   ['a1-6-1', 'Saat ve tarih', [
     P('a1-uhrzeit', 'Saat kaç?', 'Saati okumayı ve söylemeyi öğreneceksin.'),
