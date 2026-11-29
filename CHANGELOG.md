@@ -1,5 +1,18 @@
 # Änderungen
 
+## 2.5.0 – 2026-11-29
+
+**B1+ ist vollständig.** 17 neue Lektionen in 6 Kapiteln. Die Gliederung wurde um ein Kapitel ergänzt, damit die B1-Grammatik vollständig ist.
+
+- Kapitel 1 *B1 dilbilgisini tamamlamak*: Genitiv (*am Ende des Monats, wegen des Wetters, Ayşes Sohn*), *lassen* (*Ich lasse mein Auto reparieren.*, *Lass uns …!*), *entweder … oder, sowohl … als auch, weder … noch, nicht nur … sondern auch, zwar … aber*
+- Kapitel 2 *Dilbilgisi tekrarı*: alle Fälle mit *Wer/Wen/Wem/Wessen*, Verben mit Dativ, alle Zeiten in einer Lebensgeschichte, lange Sätze in Teile zerlegen
+- Kapitel 3 *Uzun metinler*: Lesestrategie, unbekannte Wörter aus Teilen erschließen, Hauptaussage (*Es geht um …*), Details finden (Aushang, Fahrplan, Öffnungszeiten)
+- Kapitel 4 *Zor günlük durumlar*: Online-Kauf und Rückgabe (14 Tage Widerrufsrecht), Schule (Elternabend, Klassenfahrt, Entschuldigung), Konflikte mit Nachbarn und Kollegen ruhig lösen
+- Kapitel 5 *Hata analizi*: typische Fehler türkischsprachiger Lernender – Artikel (mit Endungsregeln), Wortstellung, Präpositionen (*nach/zu/in, seit/vor, bei/mit*)
+- Kapitel 6 *Çok parçalı görevler*: Mischaufgaben Umzug (Anzeige, Anfrage, Kaution, Ummeldung) und Arzt/Versicherung (Termin, Fragebogen, Facharzt, Zuzahlung, Notaufnahme)
+- Gesamt jetzt: 171 fertige Lektionen, 1 171 Wörter, rund 8 600 Übungen; B2 (13 Lektionen) gegliedert
+- Geprüft: alle 17 B1+-Lektionen bei sehr großer Schrift vollständig durchgespielt, 1 061 Unit-Tests, 12 Browser-Tests
+
 ## 2.4.0 – 2026-11-29
 
 **B1 ist vollständig.** 40 neue Lektionen in 12 Kapiteln – wie bisher mit türkischen Erklärungen, Beispielen vor Regeln, Übungsblöcken, Wiederholung und Abschlusskontrolle. Die B1-Gliederung wurde dabei überarbeitet (mehr Alltagsnutzen, z. B. höfliche Bitten und Behördenbriefe).
