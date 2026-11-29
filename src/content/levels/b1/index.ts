@@ -5,6 +5,7 @@ import { planned as P } from '../../build';
 import { B1_CH1 } from './ch1';
 import { B1_CH2 } from './ch2';
 import { B1_CH3 } from './ch3';
+import { B1_CH4 } from './ch4';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -20,12 +21,7 @@ export const B1: LevelDef = {
     B1_CH1,
     B1_CH2,
     B1_CH3,
-    ch('b1-4', 'İlgi cümleleri', 'der Mann, der … – kelimeleri açıklayan cümleler.', [
-      ['b1-4-1', 'Relativsätze', [
-        P('b1-relativ', 'Relativsätze: der, die, das', '`Das ist die Frau, die …` gibi cümleleri öğreneceksin.'),
-        P('b1-relativ-praep', 'mit dem, in der: edatlı ilgi cümleleri', '`die Stadt, in der ich wohne` gibi yapıları öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH4,
     ch('b1-5', 'Sıfatlar ve karşılaştırma', 'der neue Tisch, ein neuer Tisch, größer, am größten.', [
       ['b1-5-1', 'Sıfatlar', [
         P('b1-adjektiv', 'Sıfat çekimi: der neue Tisch', 'İsimden önce gelen sıfatların sonlarını öğreneceksin.'),
