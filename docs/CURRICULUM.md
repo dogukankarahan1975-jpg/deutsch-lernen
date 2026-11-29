@@ -1,9 +1,9 @@
 # Lehrplan · Müfredat
 
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
-Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
+Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion). Alle sechs Stufen sind fertig.
 
-**Stand:** 171 fertige Lektionen (Başlangıç, A1, A2, B1 und B1+ komplett), 1 171 eingeführte Wörter, rund 8 600 Übungen (je Durchgang neu zusammengestellt), 13 weitere Lektionen (B2) gegliedert.
+**Stand:** 198 fertige Lektionen (alle Stufen von Başlangıç bis B2 komplett), 1 335 eingeführte Wörter, rund 10 000 Übungen (je Durchgang neu zusammengestellt). B2 bleibt ein langfristiges Ziel: Die Lektionen führen in Richtung B2, sie ersetzen keine B2-Prüfung.
 
 ## Didaktische Grundsätze
 
@@ -98,7 +98,7 @@ Stand: 49 von 49 Lektionen fertig.
 
 **Bölüm 6: Zaman** – Saat, haftanın günleri, aylar ve mevsimler, randevular (um, am, im).
 
-- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~48 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
+- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~49 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
 
 **Bölüm 7: Günlük hayat** – Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.
 
@@ -168,7 +168,7 @@ Stand: 40 von 40 Lektionen fertig.
 
 **Bölüm 9: Ev ve kira** – Ev ilanları, kira ve yan giderler, evdeki sorunlar.
 
-- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~53 alıştırma) · Evde sorun var ✅ (9 kelime, ~53 alıştırma)
+- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~52 alıştırma) · Evde sorun var ✅ (9 kelime, ~53 alıştırma)
 
 **Bölüm 10: İletişim** – Telefon konuşmalarını anlamak (yazılı), kısa mesajlar ve e-posta.
 
@@ -218,7 +218,7 @@ Stand: 40 von 40 Lektionen fertig.
 
 **Bölüm 8: Görüş bildirmek** – Fikir söylemek, avantaj ve dezavantaj, karar ve sebepler.
 
-- Konu 8.1 Görüş: Fikrini söylemek ✅ (7 kelime, ~52 alıştırma) · Avantaj ve dezavantaj ✅ (7 kelime, ~52 alıştırma) · Karar ve sebep ✅ (7 kelime, ~52 alıştırma)
+- Konu 8.1 Görüş: Fikrini söylemek ✅ (7 kelime, ~53 alıştırma) · Avantaj ve dezavantaj ✅ (7 kelime, ~52 alıştırma) · Karar ve sebep ✅ (7 kelime, ~52 alıştırma)
 
 **Bölüm 9: Yazılı iletişim** – Resmî e-posta, şikâyet, resmî yazıları anlamak ve haberler.
 
@@ -247,7 +247,7 @@ Stand: 17 von 17 Lektionen fertig.
 
 **Bölüm 1: B1 dilbilgisini tamamlamak** – Genitiv (des / der), lassen (yaptırmak) ve iki parçalı bağlaçlar.
 
-- Konu 1.1 Eksik parçalar: Genitiv: des Mannes, der Frau ✅ (6 kelime, ~51 alıştırma) · lassen: yaptırmak ✅ (7 kelime, ~53 alıştırma) · entweder … oder, weder … noch ✅ (6 kelime, ~48 alıştırma)
+- Konu 1.1 Eksik parçalar: Genitiv: des Mannes, der Frau ✅ (6 kelime, ~51 alıştırma) · lassen: yaptırmak ✅ (7 kelime, ~52 alıştırma) · entweder … oder, weder … noch ✅ (6 kelime, ~48 alıştırma)
 
 **Bölüm 2: Dilbilgisi tekrarı** – Hâller, zamanlar ve uzun cümleler bir arada.
 
@@ -255,7 +255,7 @@ Stand: 17 von 17 Lektionen fertig.
 
 **Bölüm 3: Uzun metinler** – Uzun metinleri adım adım okumak, ana fikri ve detayları bulmak.
 
-- Konu 3.1 Okuma: Okuma stratejisi ✅ (7 kelime, ~52 alıştırma) · Ana fikri bulmak ✅ (6 kelime, ~47 alıştırma) · Detayları bulmak ✅ (6 kelime, ~47 alıştırma)
+- Konu 3.1 Okuma: Okuma stratejisi ✅ (7 kelime, ~51 alıştırma) · Ana fikri bulmak ✅ (6 kelime, ~47 alıştırma) · Detayları bulmak ✅ (6 kelime, ~47 alıştırma)
 
 **Bölüm 4: Zor günlük durumlar** – İnternetten alışveriş ve iade, okul yazıları, anlaşmazlıkları çözmek.
 
@@ -272,26 +272,43 @@ Stand: 17 von 17 Lektionen fertig.
 
 ### Seviye 5 · B2 – B2’ye doğru
 
-Uzun vadeli hedef: karmaşık metinler, toplumsal konular, argümanlar, özetler ve dilin incelikleri.
+Uzun vadeli hedef: karmaşık cümleler, resmî dil, toplumsal konular, haberler, argümanlar, özetler ve dilin incelikleri.
 
-Stand: 0 von 13 Lektionen fertig.
+Stand: 27 von 27 Lektionen fertig.
 
-**Bölüm 1: Toplum ve çalışma hayatı** – İş dünyası ve ekonomi dili.
+**Bölüm 1: Karmaşık cümleler** – Şart, yol, sonuç, karşılaştırma ve karşıtlık bildiren bağlaçlar.
 
-- Konu 1.1 Toplum: Çalışma dünyası 📝 · Ekonomi dili 📝
+- Konu 1.1 Bağlaçlar: falls, sofern, indem ✅ (6 kelime, ~53 alıştırma) · sodass, ohne … zu, statt … zu ✅ (6 kelime, ~50 alıştırma) · je … desto, während ✅ (6 kelime, ~50 alıştırma)
 
-**Bölüm 2: Bilim, teknoloji ve çevre** – Teknoloji ve çevre konuları.
+**Bölüm 2: Resmî dil** – Resmî yazılardaki isim ağırlıklı üslup, kalıp ifadeler ve tipik yapılar.
 
-- Konu 2.1 Bilim: Teknoloji 📝 · Çevre ve iklim 📝
+- Konu 2.1 İsimlerle anlatım: İsim ağırlıklı üslup ✅ (6 kelime, ~52 alıştırma) · Kalıp ifadeler: einen Antrag stellen ✅ (6 kelime, ~52 alıştırma) · aufgrund, außerhalb, statt ✅ (5 kelime, ~50 alıştırma)
+- Konu 2.2 Resmî yazılarda fiiller: ist zu tun, lässt sich, -bar ✅ (5 kelime, ~50 alıştırma) · Sıfat gibi fiiller: die geschlossene Tür ✅ (5 kelime, ~49 alıştırma)
 
-**Bölüm 3: Medya ve siyaset dili** – Haber ve siyaset dilini tarafsız olarak anlamak.
+**Bölüm 3: Konjunktiv ve tahmin** – Geçmişe dair pişmanlık, haberlerde aktarılan sözler ve tahminler.
 
-- Konu 3.1 Medya: Haber dili 📝 · Siyasetin dili 📝
+- Konu 3.1 Konjunktiv: Keşke yapsaydım: hätte gemacht ✅ (6 kelime, ~52 alıştırma) · Aktarılan söz: Konjunktiv I ✅ (6 kelime, ~51 alıştırma) · Tahmin etmek: wird wohl, dürfte ✅ (6 kelime, ~52 alıştırma)
 
-**Bölüm 4: Tartışma ve argüman** – Yazılı tartışma, özet.
+**Bölüm 4: Çalışma hayatı ve ekonomi** – Çalışma koşulları, iş başvurusu ve ekonomi haberleri.
 
-- Konu 4.1 Argüman: Argüman kurmak 📝 · Özet yazmak 📝 · Yazılı tartışma 📝
+- Konu 4.1 İş ve ekonomi: Çalışma dünyası ✅ (6 kelime, ~51 alıştırma) · İş başvurusu yazmak ✅ (6 kelime, ~52 alıştırma) · Ekonomi dili ✅ (7 kelime, ~55 alıştırma)
 
-**Bölüm 5: Dilin incelikleri** – Üslup, Konjunktiv, deyimler, bağlaçlar.
+**Bölüm 5: İnsanlar ve toplum** – İlişkiler, sağlıklı yaşam, çeşitlilik ve eşitlik.
 
-- Konu 5.1 İncelikler: İsim ağırlıklı üslup 📝 · Konjunktiv II ve I 📝 · Deyimler 📝 · Geçiş ifadeleri 📝
+- Konu 5.1 İnsanlar: İlişkiler ✅ (7 kelime, ~54 alıştırma) · Sağlıklı yaşam ✅ (6 kelime, ~52 alıştırma) · Çeşitlilik ve eşitlik ✅ (6 kelime, ~52 alıştırma)
+
+**Bölüm 6: Teknoloji ve çevre** – Dijital hayat, verilerin korunması, çevre ve enerji tasarrufu.
+
+- Konu 6.1 Teknoloji ve çevre: Dijital hayat ve veri koruma ✅ (7 kelime, ~54 alıştırma) · Çevre ve iklim ✅ (6 kelime, ~52 alıştırma)
+
+**Bölüm 7: Medya ve siyaset dili** – Haber dilini ve siyasi kelimeleri tarafsız olarak anlamak.
+
+- Konu 7.1 Medya ve siyaset: Haber dili ✅ (6 kelime, ~52 alıştırma) · Siyasetin dili ✅ (7 kelime, ~55 alıştırma)
+
+**Bölüm 8: Tartışma ve özet** – Yazılı olarak görüş savunmak, tartışmak ve özetlemek.
+
+- Konu 8.1 Yazılı tartışma: Argüman kurmak ✅ (6 kelime, ~52 alıştırma) · Yazılı tartışma ✅ (6 kelime, ~51 alıştırma) · Özet yazmak ✅ (6 kelime, ~51 alıştırma)
+
+**Bölüm 9: Dilin incelikleri ve bağımsız okuma** – Deyimler, cümleye duygu katan küçük kelimeler ve uzun metinleri kendi başına okumak.
+
+- Konu 9.1 İncelikler: Deyimler ✅ (7 kelime, ~55 alıştırma) · Küçük kelimeler: doch, mal, ja ✅ (6 kelime, ~50 alıştırma) · Kendi başına okumak ✅ (6 kelime, ~53 alıştırma)
