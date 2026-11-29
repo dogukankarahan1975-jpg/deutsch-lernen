@@ -17,7 +17,6 @@ const genitiv = lesson({
     other('eines', 'eines', 'bir …-in (eril / nötr)', { ok: 'aynıs' }),
     noun('ende', 'das', 'Ende', 'son', { pl: '-', ok: 'ende' }),
     noun('anfang', 'der', 'Anfang', 'başlangıç', { pl: 'Anfänge', ok: 'anfang' }),
-    noun('mitte', 'die', 'Mitte', 'orta', { pl: '-', ok: 'mite' }),
     phrase('am-ende-des-monats', 'am Ende des Monats', 'ayın sonunda', { ok: 'am ende des moonats' }),
   ],
   known: [

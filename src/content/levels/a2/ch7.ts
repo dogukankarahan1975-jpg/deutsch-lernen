@@ -13,7 +13,6 @@ const amt = lesson({
     noun('buergeramt', 'das', 'Bürgeramt', 'vatandaş hizmetleri bürosu (belediye)', { ok: 'bürgıramt', pl: 'Bürgerämter', cat: 'yer' }),
     noun('anmeldung', 'die', 'Anmeldung', 'adres kaydı / kayıt', { ok: 'anmeldung', pl: 'Anmeldungen' }),
     verb('sich-anmelden', 'sich anmelden', 'kayıt yaptırmak', { ok: 'zih anmeldın', forms: ['melde', 'meldet', 'angemeldet'] }),
-    noun('ausweis', 'der', 'Ausweis', 'kimlik kartı', { ok: 'ausvays', em: '🪪', pl: 'Ausweise' }),
     noun('reisepass', 'der', 'Reisepass', 'pasaport', { ok: 'rayzepas', pl: 'Reisepässe' }),
     noun('antrag', 'der', 'Antrag', 'başvuru (formu)', { ok: 'antraak', pl: 'Anträge' }),
     verb('ausfuellen', 'ausfüllen', '(form) doldurmak', { ok: 'ausfülın', forms: ['füllen', 'fülle', 'füllt', 'ausgefüllt'] }),
@@ -198,7 +197,6 @@ const briefAmt = lesson({
   goal: 'Resmî bir mektupta en önemli bilgileri bulmayı öğreneceksin: kimden, ne hakkında, ne zamana kadar.',
   intro: ['Resmî mektuplar uzun ve zor görünür. Ama her mektupta önce birkaç şeye bakmak yeter.', 'Bu derste bir mektubun önemli bölümlerini tanıyacaksın.'],
   words: [
-    noun('absender', 'der', 'Absender', 'gönderen', { ok: 'apzendır', pl: 'Absender' }),
     noun('betreff', 'der', 'Betreff', 'konu (mektupta)', { ok: 'betref' }),
     noun('frist', 'die', 'Frist', 'süre / son tarih', { ok: 'frist', pl: 'Fristen' }),
     adv('spaetestens', 'spätestens', 'en geç', { ok: 'şpeetıstıns' }),

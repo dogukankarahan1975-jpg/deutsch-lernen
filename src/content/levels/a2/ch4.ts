@@ -1,6 +1,6 @@
 // A2 – Bölüm 4: Edatlar (Präpositionen mit Dativ, mit Akkusativ, Wechselpräpositionen, Zeit)
 import type { ChapterDef } from '../../types';
-import { adj, compare, err, ex, gap, match, meaning, noun, order, other, phrase, pick, read, situation, tf, translate, typeIn, verb } from '../../helpers';
+import { compare, err, ex, gap, match, meaning, noun, order, other, phrase, pick, read, situation, tf, translate, typeIn } from '../../helpers';
 import { lesson } from '../../build';
 
 // ---------------------------------------------------------------------------
@@ -118,10 +118,8 @@ const akkPraep = lesson({
   goal: 'Akkusativ ile kullanılan edatları öğreneceksin: `für meinen Sohn`, `ohne Zucker`.',
   intro: ['Annem için çiçek, şekersiz kahve, parkın içinden yürümek…', 'Bu derste Akkusativ ile kullanılan dört küçük kelimeyi öğreneceksin.'],
   words: [
-    other('fuer', 'für', 'için', { ok: 'füür' }),
     other('ohne', 'ohne', 'olmadan / …sız', { ok: 'oone' }),
     other('durch', 'durch', 'içinden (geçerek)', { ok: 'durh' }),
-    noun('blume', 'die', 'Blume', 'çiçek', { ok: 'bluume', em: '💐', pl: 'Blumen' }),
     other('pro', 'pro', 'başına (her … için)', { ok: 'proo' }),
   ],
   reuse: ['gegen', 'zucker', 'milch'],
@@ -213,8 +211,6 @@ const wechsel = lesson({
   goal: '“Nerede?” ve “nereye?” sorularının farkını öğreneceksin: `im Park` – `in den Park`.',
   intro: ['Parktayım – parka gidiyorum. Süt buzdolabında – sütü buzdolabına koyuyorum.', 'Almancada bu iki durum farklı söylenir. Bu derste farkı öğreneceksin.'],
   words: [
-    verb('liegen', 'liegen', '(yatay) durmak / yatmak', { ok: 'liigın', forms: ['liege', 'liegst', 'liegt', 'gelegen'] }),
-    verb('legen', 'legen', '(yatırarak) koymak', { ok: 'leegın', forms: ['lege', 'legst', 'legt', 'gelegt'] }),
     other('an', 'an', '…de (kenarında, duvarda)', { ok: 'an' }),
     noun('wand', 'die', 'Wand', 'duvar', { ok: 'vant', pl: 'Wände' }),
     noun('kuehlschrank', 'der', 'Kühlschrank', 'buzdolabı', { ok: 'küülşrank', pl: 'Kühlschränke' }),
@@ -330,8 +326,6 @@ const zeitPraep = lesson({
     phrase('in-zwei-wochen', 'in zwei Wochen', 'iki hafta sonra', { ok: 'in tsvay vohın' }),
     noun('monat', 'der', 'Monat', 'ay (süre)', { ok: 'moonat', pl: 'Monate' }),
     phrase('jeden-tag', 'jeden Tag', 'her gün', { ok: 'yeedın taak' }),
-    adj('geoeffnet', 'geöffnet', 'açık (dükkân, muayenehane)', { ok: 'geöfnıt' }),
-    adj('geschlossen', 'geschlossen', 'kapalı', { ok: 'geşlosın' }),
   ],
   known: ['Jahren'],
   reuse: ['um', 'am', 'seit-wann', 'von-bis'],

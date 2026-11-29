@@ -14,8 +14,6 @@ const freizeit = lesson({
     verb('naehen', 'nähen', 'dikiş dikmek', { ok: 'neeın', forms: ['nähe', 'näht', 'genäht'] }),
     verb('wandern', 'wandern', 'doğa yürüyüşü yapmak', { ok: 'vandırn', forms: ['wandere', 'wandert', 'gewandert'] }),
     phrase('rad-fahren', 'Rad fahren', 'bisiklete binmek', { ok: 'raat faarın' }),
-    noun('kino', 'das', 'Kino', 'sinema', { ok: 'kiino', em: '🎬', pl: 'Kinos', cat: 'yer' }),
-    noun('ausflug', 'der', 'Ausflug', 'gezi', { ok: 'ausfluuk', pl: 'Ausflüge' }),
     noun('verein', 'der', 'Verein', 'dernek / kulüp', { ok: 'fereyn', pl: 'Vereine' }),
     phrase('am-liebsten', 'am liebsten', 'en çok (severek)', { ok: 'am liipstın' }),
     verb('sich-interessieren', 'sich interessieren für', '…e ilgi duymak', { ok: 'zih interesiirın füür', forms: ['interessiere', 'interessierst', 'interessiert'] }),

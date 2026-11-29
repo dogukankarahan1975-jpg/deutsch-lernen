@@ -421,7 +421,6 @@ const perfektPraet = lesson({
     noun('bericht', 'der', 'Bericht', 'rapor, haber yazısı', { pl: 'Berichte', ok: 'beriht' }),
     noun('maerchen', 'das', 'Märchen', 'masal', { pl: 'Märchen', ok: 'meerhın', em: '🧚' }),
     phrase('es-war-einmal', 'Es war einmal …', 'Bir varmış, bir yokmuş …', { ok: 'es vaar aynmaal' }),
-    noun('unfall', 'der', 'Unfall', 'kaza', { pl: 'Unfälle', ok: 'unfal' }),
     adv('meistens', 'meistens', 'çoğu zaman', { ok: 'maystıns' }),
   ],
   known: ['gewesen'],

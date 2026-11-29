@@ -588,10 +588,7 @@ const zuInf = lesson({
   ],
   words: [
     verb('versuchen', 'versuchen', 'denemek, -meye çalışmak', { ok: 'ferzuuhın', forms: ['versuche', 'versuchst', 'versucht'] }),
-    verb('beginnen', 'beginnen', 'başlamak', { ok: 'beginın', forms: ['beginne', 'beginnst', 'beginnt', 'begonnen'] }),
     verb('aufhoeren', 'aufhören', 'bırakmak, son vermek', { ok: 'aufhöörın', forms: ['höre auf', 'hört auf', 'aufgehört'] }),
-    adj('schwer', 'schwer', 'zor; ağır', { ok: 'şveer' }),
-    adj('leicht', 'leicht', 'kolay; hafif', { ok: 'layht' }),
     phrase('lust-haben', 'Lust haben', 'canı istemek', { ok: 'lust haabın' }),
   ],
   known: ['anzurufen', 'aufzustehen', 'aufzuräumen'],

@@ -1,6 +1,6 @@
 // A2 – Bölüm 8: İş hayatı (Stellensuche, Kollegen, Schichtarbeit)
 import type { ChapterDef } from '../../types';
-import { adj, err, ex, gap, match, meaning, noun, order, phrase, pick, read, situation, tf, translate, typeIn, verb } from '../../helpers';
+import { err, ex, gap, match, meaning, noun, order, phrase, pick, read, situation, tf, translate, typeIn, verb } from '../../helpers';
 import { lesson } from '../../build';
 
 // ---------------------------------------------------------------------------
@@ -130,7 +130,6 @@ const kollegen = lesson({
     noun('besprechung', 'die', 'Besprechung', 'toplantı', { ok: 'beşprehung', pl: 'Besprechungen' }),
     noun('aufgabe', 'die', 'Aufgabe', 'görev / iş', { ok: 'aufgaabe', pl: 'Aufgaben' }),
     verb('erklaeren', 'erklären', 'açıklamak', { ok: 'erkleerın', forms: ['erkläre', 'erklärt'] }),
-    adj('nett', 'nett', 'nazik / iyi', { ok: 'net' }),
   ],
   reuse: ['kollege', 'chef', 'pause', 'zusammen'],
   skills: [{ id: 'kollegen', title: 'İş arkadaşlarıyla konuşmak', type: 'communication' }],

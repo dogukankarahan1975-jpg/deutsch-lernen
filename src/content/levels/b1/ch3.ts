@@ -16,7 +16,6 @@ const wuerde = lesson({
     other('wuerde', 'würde', '-erdi, -ardı (dilek, hayal)', { ok: 'vürde', forms: ['würdest', 'würden', 'würdet'] }),
     phrase('wuerde-gern', 'Ich würde gern …', '… isterdim', { ok: 'ih vürde gern' }),
     noun('traum', 'der', 'Traum', 'rüya; hayal', { pl: 'Träume', ok: 'traum', em: '💭' }),
-    noun('meer', 'das', 'Meer', 'deniz', { pl: 'Meere', ok: 'meer', em: '🌊' }),
     adv('irgendwann', 'irgendwann', 'bir gün, günün birinde', { ok: 'irgıntvan' }),
     adj('reich', 'reich', 'zengin', { ok: 'rayh' }),
     verb('gewinnen', 'gewinnen', 'kazanmak (oyunda, piyangoda)', { ok: 'gevinın', forms: ['gewinne', 'gewinnst', 'gewinnt', 'gewonnen'] }),

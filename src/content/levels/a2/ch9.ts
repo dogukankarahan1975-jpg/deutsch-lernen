@@ -206,7 +206,6 @@ const problemeWohnung = lesson({
   goal: 'Evdeki bir sorunu kapıcıya veya ev sahibine bildirmeyi öğreneceksin.',
   intro: ['Kalorifer çalışmıyor, musluk damlıyor, banyoda küf var… Kime, nasıl söylersin?', 'Bu derste evdeki sorunları anlatmayı ve komşuluk kurallarını öğreneceksin.'],
   words: [
-    adj('kaputt', 'kaputt', 'bozuk', { ok: 'kaput' }),
     verb('funktionieren', 'funktionieren', 'çalışmak (makine, alet)', { ok: 'funktsyoniirın', forms: ['funktioniert'] }),
     verb('reparieren', 'reparieren', 'tamir etmek', { ok: 'repariirın', forms: ['repariere', 'repariert'] }),
     noun('hausmeister', 'der', 'Hausmeister', 'kapıcı / bina görevlisi', { ok: 'hausmaystır', pl: 'Hausmeister' }),

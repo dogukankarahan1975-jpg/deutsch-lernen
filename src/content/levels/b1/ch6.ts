@@ -13,7 +13,6 @@ const passiv = lesson({
     'Almancada bunun için `werden` + **geçmiş hâli (Partizip)** kullanılır. Resmî yazılarda ve duyurularda çok sık görürsün.',
   ],
   words: [
-    noun('paket', 'das', 'Paket', 'paket', { pl: 'Pakete', ok: 'pakeet', em: '📦' }),
     verb('liefern', 'liefern', 'teslim etmek, getirmek', { ok: 'liifırn', forms: ['liefert', 'geliefert'] }),
     verb('bauen', 'bauen', 'inşa etmek, yapmak', { ok: 'bauın', forms: ['baut', 'gebaut'] }),
     verb('verkaufen', 'verkaufen', 'satmak', { ok: 'ferkaufın', forms: ['verkaufe', 'verkauft'] }),
