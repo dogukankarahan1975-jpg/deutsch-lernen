@@ -1,5 +1,24 @@
 # Änderungen
 
+## 2.2.0 – 2026-11-29
+
+**A2 ist vollständig.** 40 neue Lektionen in 11 Kapiteln – wie bisher mit türkischen Erklärungen, Beispielen vor Regeln, Übungsblöcken, Wiederholung und Abschlusskontrolle.
+
+- Kapitel 1 *Geçmişi anlatmak*: Perfekt mit *haben* und *sein*, regelmäßige und unregelmäßige Partizipien, *war* und *hatte*
+- Kapitel 2 *Ayrılabilen ve dönüşlü fiiller*: trennbare Verben (*aufstehen, einkaufen, anrufen …*), reflexive Verben (*sich waschen, sich freuen …*), Tagesablauf in Gegenwart und Vergangenheit
+- Kapitel 3 *Akkusativ ve Dativ*: Fälle über die türkischen Kasus erklärt (*ev → evi → eve*), Pronomen *mich/mir, dich/dir …*, Possessivartikel
+- Kapitel 4 *Edatlar*: Präpositionen mit Dativ und Akkusativ, *Wo? / Wohin?*, Zeitangaben (*seit, vor, ab, in*), Öffnungszeiten
+- Kapitel 5 *Cümleleri bağlamak*: *und, aber, oder, denn, deshalb, sondern*, Nebensätze mit *weil, dass, wenn* (Verb am Ende, wie im Türkischen), Notrufnummern 110/112/116 117
+- Kapitel 6 *Doktor ve sağlık*: Termine vereinbaren/verschieben/absagen, Hausarzt und Überweisung, Beschwerden, Beipackzettel, Krankmeldung beim Arbeitgeber
+- Kapitel 7 *Resmî işler ve banka*: Anmeldung im Bürgeramt, Bank und Geldautomat (PIN nie weitergeben), Briefe vom Amt (Frist!), Verträge und Kündigung (Vorsicht an der Haustür)
+- Kapitel 8 *İş hayatı*: Stellenanzeigen und Bewerbung, Kollegen (*du/Sie*), Schichten und Dienstplan
+- Kapitel 9 *Ev ve kira*: Wohnungsanzeigen und Abkürzungen, Kalt-/Warmmiete, Nebenkosten, Kaution, Probleme in der Wohnung, Nachtruhe
+- Kapitel 10 *İletişim*: Telefonate als geschriebene Beispiele (keine Sprachfunktion), Kurznachrichten, formelle und informelle E-Mails
+- Kapitel 11 *Boş zaman ve duygular*: Hobbys (*gern – lieber – am liebsten*), Gefühle und Heimweh, Reisen, Reklamationen und Umtausch
+- Gesamt jetzt: 114 fertige Lektionen, 807 Wörter, rund 5 700 Übungen; B1–B2 (58 Lektionen) gegliedert
+- Darstellung: sehr lange Wörter werden überall notfalls umbrochen (auch mitten im türkischen Text); türkische Endungen hängen nicht mehr direkt an hervorgehobenen deutschen Wörtern
+- Geprüft: alle 40 A2-Lektionen bei sehr großer Schrift vollständig durchgespielt, 606 Unit-Tests, 11 Browser-Tests
+
 ## 2.1.0 – 2026-11-29
 
 **A1 ist vollständig.** 31 neue Lektionen (A1-Kapitel 5–12), alle mit Erklärungen auf Türkisch, Übungsblöcken, Wiederholung und Abschlusskontrolle.
