@@ -10,22 +10,13 @@ import { A1_CH7 } from './ch7';
 import { A1_CH8 } from './ch8';
 import { A1_CH9 } from './ch9';
 import { A1_CH10 } from './ch10';
+import { A1_CH11 } from './ch11';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
 }
 
-// Bölüm 11 ve sonrası: plan (hazırlanıyor).
-const A1_CH11 = ch('a1-11', 'Modal fiiller', 'yapabilmek, zorunda olmak, istemek, izinli olmak.', [
-  ['a1-11-1', 'Modal fiiller', [
-    P('a1-koennen', 'können – yapabilmek', '`Ich kann …` demeyi öğreneceksin.'),
-    P('a1-muessen', 'müssen – zorunda olmak', '`Ich muss …` demeyi öğreneceksin.'),
-    P('a1-wollen', 'wollen ve möchten', 'İstemek için iki fiili öğreneceksin.'),
-    P('a1-duerfen', 'dürfen – izinli olmak', 'İzin sormayı öğreneceksin.'),
-    P('a1-satzklammer', 'İkinci fiil sonda', '`Ich kann heute nicht kommen.` gibi cümlelerde fiilin yerini öğreneceksin.'),
-  ]],
-]);
-
+// Bölüm 12: plan (hazırlanıyor).
 const A1_CH12 = ch('a1-12', 'İş ve meslek', 'Meslekler, işim, A1 genel tekrar.', [
   ['a1-12-1', 'İş', [
     P('a1-berufe', 'Meslekler', 'Meslek adlarını öğreneceksin.'),
