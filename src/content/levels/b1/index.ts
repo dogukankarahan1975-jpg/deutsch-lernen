@@ -11,6 +11,7 @@ import { B1_CH6 } from './ch6';
 import { B1_CH7 } from './ch7';
 import { B1_CH8 } from './ch8';
 import { B1_CH9 } from './ch9';
+import { B1_CH10 } from './ch10';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
   return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
@@ -32,12 +33,7 @@ export const B1: LevelDef = {
     B1_CH7,
     B1_CH8,
     B1_CH9,
-    ch('b1-10', 'Sağlık ve sigorta', 'Doktor raporları, sigorta yazışmaları.', [
-      ['b1-10-1', 'Sağlık', [
-        P('b1-arztbrief', 'Doktor yazılarını anlamak', 'Basit doktor yazılarını ve tahlil sonuçlarını anlamayı öğreneceksin.'),
-        P('b1-versicherung', 'Sigorta', 'Sigorta mektuplarının önemli kısımlarını anlamayı öğreneceksin.'),
-      ]],
-    ]),
+    B1_CH10,
     ch('b1-11', 'İş ve resmî daireler', 'Sözleşme, maaş bordrosu, Jobcenter.', [
       ['b1-11-1', 'İş ve daireler', [
         P('b1-arbeitsvertrag', 'İş sözleşmesi', 'Bir iş sözleşmesinin önemli maddelerini anlamayı öğreneceksin.'),
