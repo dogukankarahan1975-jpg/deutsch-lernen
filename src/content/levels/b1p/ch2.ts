@@ -248,7 +248,6 @@ const satz = lesson({
     noun('komma', 'das', 'Komma', 'virgül', { pl: 'Kommas', ok: 'koma' }),
     noun('hauptsatz', 'der', 'Hauptsatz', 'ana cümle', { pl: 'Hauptsätze', ok: 'hauptzats' }),
     noun('nebensatz', 'der', 'Nebensatz', 'yan cümle', { pl: 'Nebensätze', ok: 'neebınzats' }),
-    verb('beantragen', 'beantragen', '(resmî olarak) başvurmak', { ok: 'beantraagın', forms: ['beantrage', 'beantragt'] }),
     noun('voraussetzung', 'die', 'Voraussetzung', 'şart, ön koşul', { pl: 'Voraussetzungen', ok: 'forausdzetsung' }),
   ],
   known: ['umzieht', 'Bestätigung'],

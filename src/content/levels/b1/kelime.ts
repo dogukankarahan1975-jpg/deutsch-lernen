@@ -463,6 +463,7 @@ const durum = vocab({
     N('der', 'Zustand', 'Zustände', 'durum, hâl', 'tsuuştant', ['Das Auto ist in einem guten {Zustand}.', 'Araba iyi durumda.']),
     N('der', 'Fall', 'Fälle', 'durum, vaka', 'fal', ['Das ist ein schwieriger {Fall}.', 'Bu zor bir durum.']),
     N('die', 'Rolle', 'Rollen', 'rol', 'role', ['Das spielt keine {Rolle}.', 'Bunun önemi yok.']),
+    N('das', 'Thema', 'Themen', 'konu', 'teema', ['Das {Thema} ist sehr interessant.', 'Konu çok ilginç.']),
   ],
 });
 
@@ -483,6 +484,238 @@ const kalip = vocab({
   ],
 });
 
+// ================================================================ Kapitel 9: Yazılı iletişim
+const yazisma = vocab({
+  id: 'b1-k-yazisma',
+  title: 'Mektup ve e-posta',
+  about: 'hitap, bildirim, cevaplamak, onay, bilgilendirmek, yazılı, sözlü',
+  words: [
+    N('die', 'Anrede', 'Anreden', 'hitap (mektupta)', 'anreede', ['Die {Anrede} in einem Brief ist wichtig.', 'Mektupta hitap önemlidir.']),
+    N('die', 'Mitteilung', 'Mitteilungen', 'bildirim, duyuru', 'mittaylung', ['Ich habe eine {Mitteilung} von der Schule bekommen.', 'Okuldan bir bildirim aldım.']),
+    V('beantworten', 'beantwortet', 'hat beantwortet', 'cevaplamak', 'beantvortın', ['Bitte {beantworten} Sie die E-Mail bis Freitag.', 'Lütfen e-postayı cumaya kadar cevaplayın.']),
+    V('anfragen', 'fragt an', 'hat angefragt', 'bilgi istemek (resmî)', 'anfraagın', ['Ich frage beim Hotel nach einem Zimmer {an}.', 'Otelden bir oda için bilgi istiyorum.']),
+    N('die', 'Bestätigung', 'Bestätigungen', 'onay', 'beşteetigung', ['Ich warte auf die {Bestätigung}.', 'Onayı bekliyorum.']),
+    V('bestätigen', 'bestätigt', 'hat bestätigt', 'onaylamak', 'beşteetigın', ['Bitte {bestätigen} Sie den Termin.', 'Lütfen randevuyu onaylayın.']),
+    N('der', 'Hinweis', 'Hinweise', 'uyarı, bilgi notu', 'hinvays', ['Danke für den {Hinweis}!', 'Bilgi için teşekkürler!']),
+    V('informieren', 'informiert', 'hat informiert', 'bilgilendirmek', 'informiirın', ['Bitte {informieren} Sie mich.', 'Lütfen beni bilgilendirin.']),
+    A('schriftlich', 'yazılı', 'şriftlih', ['Bitte antworten Sie {schriftlich}.', 'Lütfen yazılı olarak cevap verin.']),
+    A('mündlich', 'sözlü', 'müntlih', ['Die Prüfung ist {mündlich}.', 'Sınav sözlü.']),
+    V('erhalten', 'erhält', 'hat erhalten', 'almak (resmî)', 'erhaltın', ['Wir haben Ihren Brief {erhalten}.', 'Mektubunuzu aldık.']),
+    P('Sehr geehrte Damen und Herren', 'Sayın Yetkili', 'zeer geeerte daamın unt herın', ['{Sehr geehrte Damen und Herren}, ich habe eine Frage.', 'Sayın Yetkili, bir sorum var.']),
+  ],
+});
+
+const formular = vocab({
+  id: 'b1-k-formular',
+  title: 'Form doldurmak',
+  about: 'işaretlemek, forma yazmak, bilgi, geçersiz, eksiksiz, yetkili, resmî',
+  known: ['richtige'],
+  words: [
+    V('ankreuzen', 'kreuzt an', 'hat angekreuzt', 'çarpı ile işaretlemek', 'ankroytsın', ['Bitte kreuzen Sie die richtige Antwort {an}.', 'Lütfen doğru cevabı işaretleyin.']),
+    V('eintragen', 'trägt ein', 'hat eingetragen', 'forma yazmak', 'ayntraagın', ['Tragen Sie hier das Datum {ein}.', 'Tarihi buraya yazın.']),
+    N('die', 'Angabe', 'Angaben', 'bilgi (formdaki)', 'angaabe', ['Ihre {Angaben} sind nicht vollständig.', 'Bilgileriniz eksik.']),
+    A('ungültig', 'geçersiz', 'ungültih', ['Ihr Pass ist {ungültig}.', 'Pasaportunuz geçersiz.']),
+    A('vollständig', 'eksiksiz, tam', 'folştendih', ['Das Formular ist nicht {vollständig}.', 'Form eksik.']),
+    A('zuständig', 'yetkili, sorumlu', 'tsuuştendih', ['Wer ist hier {zuständig}?', 'Burada kim yetkili?']),
+    A('offiziell', 'resmî', 'ofitsyel', ['Das ist ein {offizielles} Dokument.', 'Bu resmî bir belge.']),
+    A('einzeln', 'tek tek', 'ayntsıln', ['Bitte kommen Sie {einzeln}.', 'Lütfen tek tek gelin.']),
+  ],
+});
+
+// ================================================================ Kapitel 10: Sağlık ve sigorta
+const hastane = vocab({
+  id: 'b1-k-hastane',
+  title: 'Hastanede',
+  about: 'acil çağrı, ambulans, servis, tedavi, belirti, ağrı kesici, sargı',
+  words: [
+    N('der', 'Notruf', 'Notrufe', 'acil çağrı (112)', 'nootruuf', ['Der {Notruf} ist 112.', 'Acil çağrı numarası 112.']),
+    N('der', 'Rettungswagen', 'Rettungswagen', 'ambulans', 'retungsvaagın', ['Der {Rettungswagen} kommt sofort.', 'Ambulans hemen geliyor.']),
+    N('die', 'Station', 'Stationen', 'servis (hastanede)', 'ştatsyoon', ['Meine Mutter liegt auf {Station} 4.', 'Annem 4 numaralı serviste yatıyor.']),
+    N('der', 'Krankenpfleger', 'Krankenpfleger', 'hemşire (erkek)', 'krankınpfleegır', ['Der {Krankenpfleger} ist sehr nett.', 'Erkek hemşire çok iyi.'], { cat: 'meslek' }),
+    N('die', 'Behandlung', 'Behandlungen', 'tedavi', 'behandlung', ['Die {Behandlung} dauert drei Wochen.', 'Tedavi üç hafta sürüyor.']),
+    V('behandeln', 'behandelt', 'hat behandelt', 'tedavi etmek', 'behandıln', ['Der Arzt {behandelt} den Patienten.', 'Doktor hastayı tedavi ediyor.']),
+    N('das', 'Symptom', 'Symptome', 'belirti', 'zümptoom', ['Welche {Symptome} haben Sie?', 'Hangi belirtileriniz var?']),
+    N('das', 'Schmerzmittel', 'Schmerzmittel', 'ağrı kesici', 'şmertsmitıl', ['Nehmen Sie ein {Schmerzmittel}.', 'Bir ağrı kesici alın.']),
+    N('die', 'Therapie', 'Therapien', 'terapi', 'terapii', ['Die {Therapie} hilft mir.', 'Terapi bana iyi geliyor.']),
+    V('heilen', 'heilt', 'ist geheilt', 'iyileşmek', 'haylın', ['Die Wunde {heilt} gut.', 'Yara iyi iyileşiyor.']),
+    N('der', 'Verband', 'Verbände', 'sargı, bandaj', 'ferbant', ['Die Krankenschwester macht einen {Verband}.', 'Hemşire sargı yapıyor.']),
+    N('das', 'Fieberthermometer', 'Fieberthermometer', 'ateş ölçer', 'fiibırtermomeetır', ['Wo ist das {Fieberthermometer}?', 'Ateş ölçer nerede?']),
+  ],
+});
+
+const sigorta = vocab({
+  id: 'b1-k-sigorta',
+  title: 'Sağlık ve sigorta',
+  about: 'sağlık sigortası, aşı, kontrol, beslenmek, hareket etmek, dinlenmek',
+  words: [
+    N('die', 'Krankenversicherung', 'Krankenversicherungen', 'sağlık sigortası', 'krankınferzihırung', ['Jeder braucht eine {Krankenversicherung}.', 'Herkesin sağlık sigortasına ihtiyacı var.']),
+    N('die', 'Unfallversicherung', 'Unfallversicherungen', 'kaza sigortası', 'unfalferzihırung', ['Die {Unfallversicherung} bezahlt die Behandlung.', 'Kaza sigortası tedaviyi ödüyor.']),
+    N('die', 'Leistung', 'Leistungen', 'hizmet (sigorta); başarı', 'laystung', ['Welche {Leistungen} bezahlt die Versicherung?', 'Sigorta hangi hizmetleri ödüyor?']),
+    N('die', 'Impfung', 'Impfungen', 'aşı', 'impfung', ['Mein Kind braucht eine {Impfung}.', 'Çocuğumun aşı olması gerekiyor.']),
+    V('impfen', 'impft', 'hat geimpft', 'aşılamak', 'impfın', ['Der Arzt {impft} das Baby.', 'Doktor bebeği aşılıyor.']),
+    N('die', 'Vorsorge', '-', 'koruyucu sağlık kontrolü', 'foorzorge', ['Die {Vorsorge} beim Zahnarzt ist wichtig.', 'Diş hekiminde düzenli kontrol önemlidir.']),
+    V('sich ernähren', 'ernährt sich', 'hat sich ernährt', 'beslenmek', 'zih erneerın', ['Ich {ernähre} mich gesund.', 'Sağlıklı besleniyorum.']),
+    V('sich bewegen', 'bewegt sich', 'hat sich bewegt', 'hareket etmek', 'zih beveegın', ['Sie müssen sich mehr {bewegen}.', 'Daha çok hareket etmeniz gerekiyor.']),
+    N('die', 'Entspannung', '-', 'rahatlama', 'entşpanung', ['Musik ist gut zur {Entspannung}.', 'Müzik rahatlamak için iyidir.']),
+    V('sich entspannen', 'entspannt sich', 'hat sich entspannt', 'rahatlamak, dinlenmek', 'zih entşpanın', ['Am Wochenende {entspanne} ich mich.', 'Hafta sonu dinlenirim.']),
+    N('das', 'Pflegeheim', 'Pflegeheime', 'bakımevi', 'pfleegehaym', ['Meine Oma lebt im {Pflegeheim}.', 'Anneannem bakımevinde yaşıyor.']),
+    N('das', 'Gesundheitsamt', 'Gesundheitsämter', 'sağlık müdürlüğü', 'gezunthaytsamt', ['Das {Gesundheitsamt} ist im Rathaus.', 'Sağlık müdürlüğü belediye binasında.']),
+  ],
+});
+
+const organ = vocab({
+  id: 'b1-k-organ',
+  title: 'Vücudun içi',
+  about: 'kemik, kas, eklem, akciğer, böbrek, beyin, nabız, nefes',
+  cat: 'vucut',
+  words: [
+    N('der', 'Knochen', 'Knochen', 'kemik', 'knohın', ['Der Hund bekommt einen {Knochen}.', 'Köpek bir kemik alıyor.'], { em: '🦴' }),
+    N('der', 'Muskel', 'Muskeln', 'kas', 'muskıl', ['Nach dem Sport tun meine {Muskeln} weh.', 'Spordan sonra kaslarım ağrıyor.']),
+    N('das', 'Gelenk', 'Gelenke', 'eklem', 'gelenk', ['Meine {Gelenke} tun weh.', 'Eklemlerim ağrıyor.']),
+    N('die', 'Lunge', 'Lungen', 'akciğer', 'lunge', ['Rauchen ist schlecht für die {Lunge}.', 'Sigara akciğer için kötüdür.'], { em: '🫁' }),
+    N('die', 'Niere', 'Nieren', 'böbrek', 'niire', ['Viel Wasser ist gut für die {Nieren}.', 'Çok su böbrekler için iyidir.']),
+    N('die', 'Leber', 'Lebern', 'karaciğer', 'leebır', ['Der Arzt untersucht meine {Leber}.', 'Doktor karaciğerimi muayene ediyor.']),
+    N('das', 'Gehirn', 'Gehirne', 'beyin', 'gehirn', ['Lernen ist gut für das {Gehirn}.', 'Öğrenmek beyin için iyidir.'], { em: '🧠' }),
+    N('der', 'Puls', 'Pulse', 'nabız', 'puls', ['Mein {Puls} ist hoch.', 'Nabzım yüksek.']),
+    N('der', 'Atem', '-', 'nefes', 'aatım', ['Halten Sie den {Atem} an.', 'Nefesinizi tutun.']),
+    V('atmen', 'atmet', 'hat geatmet', 'nefes almak', 'aatmın', ['Bitte tief {atmen}!', 'Lütfen derin nefes alın!']),
+    N('die', 'Brust', 'Brüste', 'göğüs', 'brust', ['Ich habe Schmerzen in der {Brust}.', 'Göğsümde ağrı var.']),
+    N('die', 'Zunge', 'Zungen', 'dil (organ)', 'tsunge', ['Zeigen Sie mir bitte Ihre {Zunge}.', 'Lütfen dilinizi gösterin.'], { em: '👅' }),
+  ],
+});
+
+// ================================================================ Kapitel 11: İş ve resmî daireler
+const meslekB1 = vocab({
+  id: 'b1-k-meslek',
+  title: 'İş hayatı (B1)',
+  about: 'amir, çalışan, sendika, kariyer, meslekî kurs, aday, işsizlik, hizmet',
+  words: [
+    N('der', 'Vorgesetzte', 'Vorgesetzten', 'amir, üst', 'foorgezetste', ['Mein {Vorgesetzter} ist sehr streng.', 'Amirim çok sert.'], { forms: ['Vorgesetzter'], cat: 'kisi' }),
+    N('der', 'Mitarbeiter', 'Mitarbeiter', 'çalışan, personel', 'mitarbaytır', ['Die Firma hat 100 {Mitarbeiter}.', 'Firmanın 100 çalışanı var.'], { cat: 'kisi' }),
+    N('die', 'Mitarbeiterin', 'Mitarbeiterinnen', 'çalışan (kadın)', 'mitarbaytırin', ['Die neue {Mitarbeiterin} heißt Elif.', 'Yeni kadın çalışanın adı Elif.'], { cat: 'kisi' }),
+    N('die', 'Gewerkschaft', 'Gewerkschaften', 'sendika', 'geverkşaft', ['Ich bin Mitglied in der {Gewerkschaft}.', 'Sendika üyesiyim.']),
+    N('die', 'Karriere', 'Karrieren', 'kariyer', 'kariyeere', ['Meine Tochter macht {Karriere}.', 'Kızım kariyer yapıyor.']),
+    N('die', 'Fortbildung', 'Fortbildungen', 'meslekî kurs, hizmet içi eğitim', 'fortbildung', ['Nächste Woche mache ich eine {Fortbildung}.', 'Gelecek hafta bir meslekî kursa katılıyorum.']),
+    N('die', 'Qualifikation', 'Qualifikationen', 'nitelik, yeterlilik', 'kvalifikatsyoon', ['Welche {Qualifikationen} haben Sie?', 'Hangi niteliklere sahipsiniz?']),
+    N('der', 'Bewerber', 'Bewerber', 'aday (iş)', 'beverbır', ['Es gibt viele {Bewerber} für die Stelle.', 'Bu iş için birçok aday var.'], { cat: 'kisi' }),
+    N('die', 'Arbeitslosigkeit', '-', 'işsizlik', 'arbaytsloozihkayt', ['Die {Arbeitslosigkeit} ist hoch.', 'İşsizlik yüksek.']),
+    N('der', 'Service', '-', 'servis, hizmet', 'zöörvis', ['Der {Service} im Hotel ist sehr gut.', 'Oteldeki hizmet çok iyi.']),
+    N('die', 'Dienstleistung', 'Dienstleistungen', 'hizmet (sektör)', 'diinstlaystung', ['Die Firma bietet viele {Dienstleistungen} an.', 'Firma birçok hizmet sunuyor.']),
+    N('die', 'Agentur', 'Agenturen', 'ajans, kurum', 'agentuur', ['Ich gehe zur {Agentur} für Arbeit.', 'İş ajansına gidiyorum.']),
+  ],
+});
+
+const para = vocab({
+  id: 'b1-k-para',
+  title: 'Para ve harcamalar',
+  about: 'borç, taksit, tarife, masraflar, birikim, gelir, harcamalar, nakit',
+  words: [
+    N('die', 'Schulden', '-', 'borç (hep çoğul)', 'şuldın', ['Wir haben keine {Schulden}.', 'Borcumuz yok.']),
+    N('die', 'Rate', 'Raten', 'taksit', 'raate', ['Ich bezahle das Auto in {Raten}.', 'Arabayı taksitle ödüyorum.']),
+    N('die', 'Ratenzahlung', 'Ratenzahlungen', 'taksitli ödeme', 'raatıntsaalung', ['Ist {Ratenzahlung} möglich?', 'Taksitle ödeme mümkün mü?']),
+    N('der', 'Tarif', 'Tarife', 'tarife', 'tariif', ['Der neue {Tarif} ist billiger.', 'Yeni tarife daha ucuz.']),
+    N('die', 'Kosten', '-', 'masraflar (hep çoğul)', 'kostın', ['Die {Kosten} für die Reise sind hoch.', 'Yolculuk masrafları yüksek.'], { id: 'kosten-n' }),
+    N('der', 'Handyvertrag', 'Handyverträge', 'cep telefonu sözleşmesi', 'hendifertraak', ['Mein {Handyvertrag} läuft zwei Jahre.', 'Telefon sözleşmem iki yıl sürüyor.']),
+    N('die', 'Ersparnisse', '-', 'birikim (hep çoğul)', 'erşpaarnise', ['Wir haben {Ersparnisse} für den Urlaub.', 'Tatil için birikimimiz var.']),
+    N('das', 'Einkommen', 'Einkommen', 'gelir', 'aynkomın', ['Unser {Einkommen} ist nicht hoch.', 'Gelirimiz yüksek değil.']),
+    N('die', 'Ausgaben', '-', 'harcamalar (hep çoğul)', 'ausgaabın', ['Ich schreibe alle {Ausgaben} auf.', 'Bütün harcamaları not ediyorum.']),
+    N('die', 'Einnahmen', '-', 'gelirler (hep çoğul)', 'aynnaamın', ['Die {Einnahmen} sind höher als die Ausgaben.', 'Gelirler giderlerden yüksek.']),
+    N('das', 'Bargeld', '-', 'nakit para', 'baargelt', ['Ich habe kein {Bargeld}.', 'Nakit param yok.']),
+    N('die', 'Lastschrift', 'Lastschriften', 'otomatik ödeme', 'lastşrift', ['Ich bezahle die Miete mit {Lastschrift}.', 'Kirayı otomatik ödemeyle ödüyorum.']),
+  ],
+});
+
+const resmi = vocab({
+  id: 'b1-k-resmi',
+  title: 'Resmî işler (B1)',
+  about: 'sosyal sigorta, emeklilik sigortası, işsizlik parası, oturma izni, vatandaşlık, belge',
+  words: [
+    N('die', 'Sozialversicherung', 'Sozialversicherungen', 'sosyal sigorta', 'zotsyaalferzihırung', ['Ich bezahle jeden Monat für die {Sozialversicherung}.', 'Her ay sosyal sigorta ödüyorum.']),
+    N('die', 'Rentenversicherung', 'Rentenversicherungen', 'emeklilik sigortası', 'rentınferzihırung', ['Die {Rentenversicherung} bezahlt später meine Rente.', 'Emeklilik sigortası ileride emekli maaşımı ödeyecek.']),
+    N('das', 'Arbeitslosengeld', '-', 'işsizlik parası', 'arbaytsloozıngelt', ['Er bekommt {Arbeitslosengeld}.', 'İşsizlik parası alıyor.']),
+    V('beantragen', 'beantragt', 'hat beantragt', 'başvurmak (resmî)', 'beantraagın', ['Ich {beantrage} einen neuen Pass.', 'Yeni bir pasaport için başvuruyorum.']),
+    V('genehmigen', 'genehmigt', 'hat genehmigt', 'onaylamak (resmî)', 'geneemigın', ['Der Antrag wurde {genehmigt}.', 'Başvuru onaylandı.']),
+    N('die', 'Genehmigung', 'Genehmigungen', 'izin belgesi, onay', 'geneemigung', ['Für das Haus brauchen wir eine {Genehmigung}.', 'Ev için bir izin belgesine ihtiyacımız var.']),
+    N('die', 'Aufenthaltserlaubnis', 'Aufenthaltserlaubnisse', 'oturma izni', 'aufınthaltserlaupnis', ['Meine {Aufenthaltserlaubnis} ist noch zwei Jahre gültig.', 'Oturma iznim iki yıl daha geçerli.']),
+    N('die', 'Einbürgerung', 'Einbürgerungen', 'vatandaşlığa geçiş', 'aynbürgırung', ['Ich möchte die {Einbürgerung} beantragen.', 'Vatandaşlığa geçiş için başvurmak istiyorum.']),
+    N('die', 'Bescheinigung', 'Bescheinigungen', 'resmî belge', 'beşaynigung', ['Ich brauche eine {Bescheinigung} vom Arbeitgeber.', 'İşverenden bir belgeye ihtiyacım var.']),
+    V('nachweisen', 'weist nach', 'hat nachgewiesen', 'belgelemek, kanıtlamak', 'naahvayzın', ['Sie müssen Ihr Einkommen {nachweisen}.', 'Gelirinizi belgelemeniz gerekiyor.']),
+  ],
+});
+
+// ================================================================ Kapitel 12: Toplum ve medya
+const toplum = vocab({
+  id: 'b1-k-toplum',
+  title: 'Toplum ve devlet',
+  about: 'siyaset, devlet, eyalet, hak, görev, çoğunluk, azınlık, nüfus, oy vermek',
+  words: [
+    N('die', 'Politik', '-', 'siyaset, politika', 'politiik', ['Ich interessiere mich für {Politik}.', 'Siyasetle ilgileniyorum.']),
+    N('der', 'Staat', 'Staaten', 'devlet', 'ştaat', ['Der {Staat} braucht Steuern.', 'Devletin vergilere ihtiyacı var.']),
+    N('das', 'Bundesland', 'Bundesländer', 'eyalet', 'bundıslant', ['Deutschland hat 16 {Bundesländer}.', 'Almanya’nın 16 eyaleti var.']),
+    N('das', 'Recht', 'Rechte', 'hak; hukuk', 'reht', ['Das ist mein {Recht}!', 'Bu benim hakkım!']),
+    N('die', 'Pflicht', 'Pflichten', 'görev, zorunluluk', 'pfliht', ['Schule ist in Deutschland {Pflicht}.', 'Almanya’da okul zorunludur.']),
+    N('die', 'Bürgerin', 'Bürgerinnen', 'vatandaş (kadın)', 'bürgırin', ['Sie ist {Bürgerin} von Köln.', 'O, Köln vatandaşı.'], { cat: 'kisi' }),
+    N('die', 'Mehrheit', 'Mehrheiten', 'çoğunluk', 'meerhayt', ['Die {Mehrheit} ist dafür.', 'Çoğunluk bundan yana.']),
+    N('die', 'Minderheit', 'Minderheiten', 'azınlık', 'mindırhayt', ['Die {Minderheit} ist dagegen.', 'Azınlık buna karşı.']),
+    N('die', 'Bevölkerung', 'Bevölkerungen', 'nüfus, halk', 'bevölkırung', ['Die {Bevölkerung} wächst.', 'Nüfus artıyor.']),
+    A('öffentlich', 'halka açık, kamu', 'öfıntlih', ['Das ist ein {öffentlicher} Park.', 'Bu halka açık bir park.']),
+    A('privat', 'özel', 'privaat', ['Das ist {privat}!', 'Bu özel!']),
+    V('wählen', 'wählt', 'hat gewählt', 'seçmek; oy vermek', 'veelın', ['Am Sonntag {wählen} wir.', 'Pazar günü oy veriyoruz.']),
+  ],
+});
+
+const medya = vocab({
+  id: 'b1-k-medya',
+  title: 'Medya',
+  about: 'yayın, haberler, reklam, gazeteci, televizyon, radyo, anket',
+  words: [
+    N('die', 'Medien', '-', 'medya (hep çoğul)', 'meediyın', ['Die {Medien} sind sehr wichtig.', 'Medya çok önemli.']),
+    N('die', 'Sendung', 'Sendungen', 'program (TV, radyo)', 'zendung', ['Die {Sendung} beginnt um 20 Uhr.', 'Program saat 20’de başlıyor.']),
+    N('die', 'Nachrichten', '-', 'haberler (TV, radyo)', 'naahrihtın', ['Um acht Uhr sehe ich die {Nachrichten}.', 'Saat sekizde haberleri izlerim.'], { id: 'nachrichten-tv' }),
+    N('die', 'Werbung', '-', 'reklam', 'verbung', ['Im Fernsehen gibt es viel {Werbung}.', 'Televizyonda çok reklam var.']),
+    N('der', 'Journalist', 'Journalisten', 'gazeteci', 'jurnalist', ['Der {Journalist} schreibt einen Artikel.', 'Gazeteci bir makale yazıyor.'], { cat: 'meslek' }),
+    N('die', 'Journalistin', 'Journalistinnen', 'gazeteci (kadın)', 'jurnalistin', ['Die {Journalistin} arbeitet für eine Zeitung.', 'Kadın gazeteci bir gazete için çalışıyor.'], { cat: 'meslek' }),
+    N('das', 'Fernsehen', '-', 'televizyon (yayın)', 'fernzeeın', ['Was kommt heute im {Fernsehen}?', 'Bugün televizyonda ne var?'], { id: 'fernsehen-n' }),
+    N('das', 'Radio', 'Radios', 'radyo', 'raadiyo', ['Ich höre gern {Radio}.', 'Radyo dinlemeyi severim.'], { em: '📻' }),
+    N('die', 'Umfrage', 'Umfragen', 'anket', 'umfraage', ['Die {Umfrage} ist sehr interessant.', 'Anket çok ilginç.']),
+    N('die', 'Statistik', 'Statistiken', 'istatistik', 'ştatistik', ['Die {Statistik} zeigt: Die Bevölkerung wächst.', 'İstatistik gösteriyor: Nüfus artıyor.']),
+    N('der', 'Sender', 'Sender', 'kanal (TV), istasyon', 'zendır', ['Der {Sender} zeigt heute einen Film.', 'Kanal bugün bir film gösteriyor.']),
+  ],
+});
+
+const gelenek = vocab({
+  id: 'b1-k-gelenek',
+  title: 'Bayramlar ve inanç',
+  about: 'din, gelenek, inanç, Noel, Paskalya, yılbaşı, Ramazan ve Kurban Bayramı',
+  words: [
+    N('die', 'Religion', 'Religionen', 'din', 'religyoon', ['In Deutschland gibt es viele {Religionen}.', 'Almanya’da birçok din var.']),
+    N('die', 'Tradition', 'Traditionen', 'gelenek', 'traditsyoon', ['Das ist eine alte {Tradition}.', 'Bu eski bir gelenek.']),
+    N('der', 'Glaube', '-', 'inanç', 'glaube', ['Der {Glaube} ist ihm sehr wichtig.', 'İnanç onun için çok önemli.']),
+    N('das', 'Weihnachten', '-', 'Noel', 'vaynahtın', ['{Weihnachten} ist im Dezember.', 'Noel aralıkta.'], { em: '🎄' }),
+    N('das', 'Ostern', '-', 'Paskalya', 'oostırn', ['{Ostern} ist im Frühling.', 'Paskalya ilkbaharda.']),
+    N('das', 'Silvester', '-', 'yılbaşı gecesi', 'zilvestır', ['An {Silvester} feiern wir mit der Familie.', 'Yılbaşı gecesini aileyle kutluyoruz.'], { em: '🎆' }),
+    N('der', 'Ramadan', '-', 'ramazan', 'ramadaan', ['Im {Ramadan} essen wir am Abend.', 'Ramazanda akşam yemek yeriz.']),
+    N('das', 'Zuckerfest', 'Zuckerfeste', 'Ramazan Bayramı', 'tsukırfest', ['Zum {Zuckerfest} besuchen wir die Familie.', 'Ramazan Bayramı’nda aileyi ziyaret ederiz.']),
+    N('das', 'Opferfest', 'Opferfeste', 'Kurban Bayramı', 'opfırfest', ['Das {Opferfest} dauert vier Tage.', 'Kurban Bayramı dört gün sürer.']),
+  ],
+});
+
+const goc = vocab({
+  id: 'b1-k-goc',
+  title: 'Göç ve sınır',
+  about: 'göç, mülteci, sığınma, sınır, gümrük, güvenlik, tehlike, köken',
+  words: [
+    N('die', 'Migration', '-', 'göç', 'migratsyoon', ['Viele Menschen kommen durch {Migration} nach Deutschland.', 'Birçok insan göç yoluyla Almanya’ya geliyor.']),
+    N('der', 'Flüchtling', 'Flüchtlinge', 'mülteci', 'flühtling', ['Viele {Flüchtlinge} lernen Deutsch.', 'Birçok mülteci Almanca öğreniyor.'], { cat: 'kisi' }),
+    N('das', 'Asyl', '-', 'sığınma', 'azüül', ['Er hat {Asyl} beantragt.', 'Sığınma başvurusu yaptı.']),
+    N('die', 'Grenze', 'Grenzen', 'sınır', 'grentse', ['Wir fahren über die {Grenze}.', 'Sınırı geçiyoruz.']),
+    N('der', 'Zoll', 'Zölle', 'gümrük', 'tsol', ['Beim {Zoll} müssen wir warten.', 'Gümrükte beklememiz gerekiyor.']),
+    N('die', 'Sicherheit', 'Sicherheiten', 'güvenlik', 'zihırhayt', ['Die {Sicherheit} der Kinder ist wichtig.', 'Çocukların güvenliği önemli.']),
+    N('die', 'Gefahr', 'Gefahren', 'tehlike', 'gefaar', ['Das ist eine große {Gefahr}.', 'Bu büyük bir tehlike.']),
+    N('die', 'Herkunft', '-', 'köken', 'heerkunft', ['Die {Herkunft} spielt keine Rolle.', 'Kökenin önemi yok.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-1': [zaman, plan, hayvan],
@@ -493,4 +726,8 @@ export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-6': [uretim, cevre, cihaz],
   'b1-7': [edatli, fiil, gonullu],
   'b1-8': [tartisma, degerlendirme, durum, kalip],
+  'b1-9': [yazisma, formular],
+  'b1-10': [hastane, sigorta, organ],
+  'b1-11': [meslekB1, para, resmi],
+  'b1-12': [toplum, medya, gelenek, goc],
 };
