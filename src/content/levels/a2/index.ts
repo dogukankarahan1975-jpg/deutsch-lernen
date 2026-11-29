@@ -2,6 +2,7 @@
 // Fertige Kapitel liegen in eigenen Dateien (ch1.ts …); die übrigen sind gegliedert und als "Hazırlanıyor" markiert.
 import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
 import { planned as P } from '../../build';
+import { A2_CH2 } from './ch2';
 import { A2_CH1 } from './ch1';
 
 function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
@@ -16,13 +17,7 @@ export const A2: LevelDef = {
   optionCount: 4,
   chapters: [
     A2_CH1,
-    ch('a2-2', 'Ayrılabilen ve dönüşlü fiiller', 'Günlük rutini anlatmak için önemli fiiller.', [
-      ['a2-2-1', 'Fiil türleri', [
-        P('a2-trennbar', 'Ayrılabilen fiiller', '`aufstehen`, `einkaufen` gibi iki parçalı fiilleri öğreneceksin.', ['`Ich stehe um 7 Uhr auf.`', 'Ön ek cümlenin sonuna gider.']),
-        P('a2-reflexiv', 'Dönüşlü fiiller', '`sich waschen`, `sich freuen` gibi fiilleri öğreneceksin.', ['`Ich wasche mich.` = Yıkanıyorum.']),
-        P('a2-tagesablauf', 'Günümü anlatıyorum', 'Bir günü baştan sona anlatmayı öğreneceksin.'),
-      ]],
-    ]),
+    A2_CH2,
     ch('a2-3', 'Akkusativ ve Dativ', 'Almancanın hâlleri: kime, neyi?', [
       ['a2-3-1', 'Hâller', [
         P('a2-akkusativ', 'Akkusativ: den, einen', 'Bir şeyi “-i hâli” ile kullanmayı öğreneceksin.', ['`Ich kaufe einen Apfel.`', 'Sadece der → den değişir.']),
