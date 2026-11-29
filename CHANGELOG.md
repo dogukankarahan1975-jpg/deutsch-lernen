@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2.7.1 – 2026-11-29
+
+**Sprachausgabe robuster** (Rückmeldung: auf dem Handy kam kein Ton).
+
+- iPhone: Beim Antippen wird die Audio-Sitzung der Seite auf „Wiedergabe“ gestellt und kurz Stille abgespielt – so ist die Sprachausgabe auch bei eingeschaltetem Stummschalter zu hören, soweit iOS das erlaubt
+- Beginnt die Ausgabe nicht, folgt automatisch ein zweiter Versuch mit der Standardstimme des Geräts; danach ein türkischer Hinweis, was zu tun ist (Stummschalter, Lautstärke, Kopfhörer, deutsche Stimme laden)
+- „Sesi dene“ zeigt die deutschen Stimmen des Geräts, ob die Ausgabe wirklich begonnen hat, und sonst eine Schritt-für-Schritt-Hilfe
+- Hörbeispiele jetzt auch in den Erklärungen: Beispielsätze und Buchstabenkarten (z. B. w → *Wasser*) haben einen Lautsprecher-Knopf
+
 ## 2.7.0 – 2026-11-29
 
 **Aussprache anhören:** Jedes neue Wort hat jetzt einen Lautsprecher-Knopf („Dinle“). Bewusst freiwillig: ohne Mikrofon, ohne Hör-Aufgaben, abschaltbar.

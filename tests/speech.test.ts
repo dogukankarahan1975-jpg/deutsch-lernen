@@ -19,6 +19,7 @@ describe('Aussprache: Vorlesetext', () => {
     ['die künstliche Intelligenz (KI)', undefined, 'die künstliche Intelligenz'],
     ['ist … zu …', undefined, 'ist zu'],
     ['je …, desto …', undefined, 'je, desto'],
+    ['Ich {lasse} mein Auto {reparieren}.', undefined, 'Ich lasse mein Auto reparieren.'],
   ];
   for (const [de, art, want] of cases) {
     it(`${art ? art + ' ' : ''}${de} → ${want}`, () => expect(speechText(de, art)).toBe(want));

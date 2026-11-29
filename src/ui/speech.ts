@@ -13,6 +13,7 @@ export const SPEECH_RATE = { normal: 0.9, yavas: 0.6 } as const;
  */
 export function speechText(de: string, art?: string): string {
   return (art ? `${art} ${de}` : de)
+    .replace(/[{}*`]/g, '')
     .replace(/\([^)]*\)/g, ' ')
     .replace(/…|\.{3}/g, ' ')
     .replace(/_{2,}/g, ' ')
@@ -65,6 +66,35 @@ export function pickGermanVoice<T extends VoiceLike>(voices: readonly T[]): T | 
 
 // ---------------- Browser ----------------
 
+/** 0,1 Sekunden Stille (WAV). */
+const SILENT_WAV = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+let silentAudio: HTMLAudioElement | null = null;
+
+/**
+ * iPhone: Die Sprachausgabe ist sonst bei eingeschaltetem Stummschalter oft nicht zu hören.
+ * Wir schalten die Audio-Sitzung der Seite auf „Wiedergabe“ (Safari ab iOS 16.4) und spielen
+ * im selben Tipp kurz Stille ab – beides sorgt dafür, dass der Ton wie bei einem Video kommt.
+ */
+function prepareAudio(): void {
+  try {
+    const nav = navigator as Navigator & { audioSession?: { type: string } };
+    if (nav.audioSession && nav.audioSession.type !== 'playback') nav.audioSession.type = 'playback';
+  } catch {
+    /* nicht unterstützt */
+  }
+  try {
+    if (!silentAudio) {
+      silentAudio = new Audio(SILENT_WAV);
+      silentAudio.setAttribute('playsinline', '');
+    }
+    silentAudio.currentTime = 0;
+    const p = silentAudio.play();
+    if (p && typeof p.catch === 'function') p.catch(() => undefined);
+  } catch {
+    /* ohne Audio-Element geht es auch */
+  }
+}
+
 let cachedVoices: SpeechSynthesisVoice[] = [];
 /** Laufende Äußerung festhalten (sonst bricht manchmal die Wiedergabe ab). */
 let current: SpeechSynthesisUtterance | null = null;
@@ -106,12 +136,23 @@ export function germanVoice(): SpeechSynthesisVoice | undefined {
   return s ? pickGermanVoice(loadVoices(s)) : undefined;
 }
 
+/** Alle Stimmen mit deutscher Sprache (für die Anzeige in den Einstellungen). */
+export function germanVoices(): SpeechSynthesisVoice[] {
+  const s = synth();
+  return s ? loadVoices(s).filter((v) => voiceScore(v) !== null) : [];
+}
+
 export interface SpeakOptions {
   rate?: number;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: () => void;
+  /** Die Ausgabe hat nach einigen Sekunden nicht begonnen (z. B. Stummschalter, keine Stimme geladen). */
+  onNoStart?: () => void;
 }
+
+/** So lange warten wir, bis die Ausgabe beginnen muss. */
+const START_TIMEOUT = 1800;
 
 /**
  * Liest `text` auf Deutsch vor. Direkt im Tipp-Ereignis aufrufen (das iPhone spielt sonst nichts ab).
@@ -124,19 +165,26 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakResult {
   const voices = loadVoices(s);
   const voice = pickGermanVoice(voices);
   if (!voice && voices.length > 0) return 'no-german-voice';
-  try {
-    if (s.speaking || s.pending) s.cancel();
+  prepareAudio();
+  let started = false;
+  const attempt = (useVoice: boolean): SpeechSynthesisUtterance => {
     const u = new window.SpeechSynthesisUtterance(text);
-    u.lang = voice?.lang || 'de-DE';
-    if (voice) u.voice = voice;
+    u.lang = (useVoice && voice?.lang) || 'de-DE';
+    if (useVoice && voice) u.voice = voice;
     u.rate = opts.rate ?? SPEECH_RATE.normal;
     u.pitch = 1;
-    u.onstart = () => opts.onStart?.();
+    u.volume = 1;
+    u.onstart = () => {
+      started = true;
+      opts.onStart?.();
+    };
     u.onend = () => {
+      started = true;
       if (current === u) current = null;
       opts.onEnd?.();
     };
     u.onerror = (e) => {
+      started = true;
       if (current === u) current = null;
       const err = (e as SpeechSynthesisErrorEvent).error;
       if (err === 'interrupted' || err === 'canceled') opts.onEnd?.();
@@ -145,6 +193,22 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakResult {
     current = u;
     s.speak(u);
     if (s.paused) s.resume();
+    return u;
+  };
+  try {
+    if (s.speaking || s.pending) s.cancel();
+    const first = attempt(Boolean(voice));
+    // Beginnt die Ausgabe nicht: einmal mit der Standardstimme des Geräts versuchen, sonst Hinweis.
+    window.setTimeout(() => {
+      if (started || current !== first || s.speaking) return;
+      if (voice) {
+        s.cancel();
+        const second = attempt(false);
+        window.setTimeout(() => {
+          if (!started && current === second && !s.speaking) opts.onNoStart?.();
+        }, START_TIMEOUT);
+      } else opts.onNoStart?.();
+    }, START_TIMEOUT);
     return 'ok';
   } catch {
     current = null;

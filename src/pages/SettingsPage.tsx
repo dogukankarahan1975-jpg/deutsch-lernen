@@ -6,41 +6,67 @@ import type { FontSize, PersistedData, SpeechSpeed } from '../store/types';
 import { paths } from '../router';
 import { Button, Card, Dialog, InfoBox, Page, TopBar, cx } from '../ui/kit';
 import { Icon } from '../ui/Icon';
-import { SPEECH_RATE, germanVoice, speak, speechSupported } from '../ui/speech';
+import { SPEECH_RATE, germanVoice, germanVoices, speak, speechSupported } from '../ui/speech';
 
 const SPEEDS: { id: SpeechSpeed; label: string }[] = [
   { id: 'normal', label: 'Normal' },
   { id: 'yavas', label: 'Yavaş' },
 ];
 
-/** „Sesi dene“: liest einen kurzen Satz vor und zeigt, welche Stimme benutzt wird – oder was fehlt. */
+/** „Sesi dene“: liest einen kurzen Satz vor und zeigt genau, was das Gerät meldet – oder was fehlt. */
 function SpeechTest({ speed }: { speed: SpeechSpeed }) {
-  const [info, setInfo] = useState<{ ok: boolean; text: string } | null>(null);
+  const [info, setInfo] = useState<{ tone: 'good' | 'bad' | 'sky'; lines: string[] } | null>(null);
+  const voices = germanVoices();
+  const NOTHING_HEARD = [
+    'Ses başlamadı. Şunları dene:',
+    '1. iPhone’un yanındaki sessiz mod düğmesini kapat (turuncu görünmesin).',
+    '2. Uygulama açıkken sesi yükselt.',
+    '3. Bluetooth kulaklık bağlıysa ses oradan gelir.',
+    '4. Uygulamayı tamamen kapatıp yeniden aç.',
+    '5. iPhone Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → Almanca: Bir ses (ör. Anna) indir.',
+  ];
   return (
     <div>
+      <p className="mb-2 text-sm text-ink-soft" data-testid="speech-voices">
+        {voices.length ? `Bu cihazdaki Almanca sesler: ${voices.map((v) => v.name).join(', ')}` : 'Cihaz henüz Almanca ses bildirmedi (deneme düğmesine dokun).'}
+      </p>
       <Button
         variant="secondary"
         icon="speaker"
         onClick={() => {
-          const r = speak('Guten Tag! Ich lerne Deutsch.', { rate: SPEECH_RATE[speed] });
-          if (r === 'ok') {
-            const v = germanVoice();
-            setInfo({ ok: true, text: v ? `Kullanılan ses: ${v.name} (${v.lang})` : 'Ses, cihazın Almanca sesiyle okunuyor.' });
-          } else if (r === 'no-german-voice') {
+          const v = germanVoice();
+          const r = speak('Guten Tag! Ich lerne Deutsch.', {
+            rate: SPEECH_RATE[speed],
+            onStart: () => setInfo({ tone: 'good', lines: [v ? `Ses çalışıyor ✓ (${v.name}, ${v.lang})` : 'Ses çalışıyor ✓'] }),
+            onError: () => setInfo({ tone: 'bad', lines: NOTHING_HEARD }),
+            onNoStart: () => setInfo({ tone: 'bad', lines: NOTHING_HEARD }),
+          });
+          if (r === 'ok') setInfo({ tone: 'sky', lines: [v ? `Okunuyor… (${v.name}, ${v.lang})` : 'Okunuyor… (cihazın Almanca sesi)'] });
+          else if (r === 'no-german-voice') {
             setInfo({
-              ok: false,
-              text: 'Bu cihazda Almanca ses bulunamadı. iPhone’da: Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → Almanca. Android’de: “Metin okuma” ayarlarından Almanca ses indirilebilir.',
+              tone: 'bad',
+              lines: [
+                'Bu cihazda Almanca ses bulunamadı.',
+                'iPhone: Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → Almanca → bir ses (ör. Anna) indir.',
+                'Android: “Metin okuma” ayarlarından Almanca ses indirilebilir.',
+              ],
             });
-          } else setInfo({ ok: false, text: 'Bu tarayıcı sesli okumayı desteklemiyor. iPhone’da uygulamayı Safari ile aç.' });
+          } else setInfo({ tone: 'bad', lines: ['Bu tarayıcı sesli okumayı desteklemiyor. iPhone’da uygulamayı Safari ile aç.'] });
         }}
         testId="speech-test"
       >
         Sesi dene
       </Button>
       {info && (
-        <p className={cx('mt-3 rounded-xl p-3', info.ok ? 'bg-good-soft text-good' : 'bg-bad-soft text-bad')} data-testid="speech-info">
-          {info.text}
-        </p>
+        <div
+          className={cx('mt-3 space-y-1 rounded-xl p-3', info.tone === 'good' ? 'bg-good-soft text-good' : info.tone === 'bad' ? 'bg-bad-soft text-bad' : 'bg-sky-soft text-sky')}
+          data-testid="speech-info"
+          role="status"
+        >
+          {info.lines.map((l, i) => (
+            <p key={i}>{l}</p>
+          ))}
+        </div>
       )}
     </div>
   );

@@ -1,6 +1,6 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.7.0
+**Datum:** 29.11.2026 · **Version:** 2.7.1
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
@@ -8,7 +8,7 @@
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
 | Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 23 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 242 / 1 242 |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 243 / 1 243 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 13 / 13 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |

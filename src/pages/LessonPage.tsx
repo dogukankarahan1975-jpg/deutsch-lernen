@@ -421,6 +421,7 @@ export function ExplainCard({ step, index, total }: { step: ExplainStep; index: 
                     {l.exOk && <span className="text-muted"> [{l.exOk}]</span>}
                   </div>
                 )}
+                {l.ex && <SpeakButton text={speechText(l.ex)} className="mt-2" testId="speak-letter" />}
               </div>
             ))}
           </div>
@@ -438,6 +439,7 @@ export function ExplainCard({ step, index, total }: { step: ExplainStep; index: 
                     {e.ok && <Okunus text={e.ok} className="text-sm" />}
                     <div className="text-ink-soft">{e.tr}</div>
                   </div>
+                  <SpeakButton text={speechText(e.de)} testId="speak-example" />
                 </div>
               </div>
             ))}

@@ -400,7 +400,9 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
       s = await spoken();
       assert.equal(s[1].text, 'Guten Tag! Ich lerne Deutsch.');
       assert.ok(Math.abs(s[1].rate - 0.6) < 0.001);
-      assert.match(await page.textContent('[data-testid=speech-info]'), /Kullanılan ses: Anna \(de-DE\)/);
+      await page.waitForFunction(() => /Ses çalışıyor/.test(document.querySelector('[data-testid=speech-info]')?.textContent || ''));
+      assert.match(await page.textContent('[data-testid=speech-info]'), /Ses çalışıyor ✓ \(Anna, de-DE\)/);
+      assert.match(await page.textContent('[data-testid=speech-voices]'), /Anna/);
       await noHorizontalScroll(page);
       await go(page, '/');
       await page.click('[data-testid=continue-btn]');
