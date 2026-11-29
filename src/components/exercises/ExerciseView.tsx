@@ -121,9 +121,9 @@ function ContextCard({ ctx, showTr }: { ctx: NonNullable<ChoiceEx['ctx']>; showT
 
 function PromptCard({ de, tr, em, sw, ok }: { de?: string; tr?: string; em?: string; sw?: string; ok?: string }) {
   if (!de && !tr && !em && !sw) return null;
-  const long = (de ?? '').length > 22;
+  const long = (de ?? '').length > 22 || (de ?? '').split(/\s+/).some((t) => t.length > 12);
   return (
-    <div className="mb-5 flex flex-col items-center gap-2 rounded-3xl border border-line bg-surface px-4 py-6 text-center shadow-card" data-testid="ex-prompt">
+    <div className="mb-5 flex flex-col items-center gap-2 rounded-3xl border border-line bg-surface px-4 py-6 text-center shadow-card [overflow-wrap:anywhere]" data-testid="ex-prompt">
       {em && (
         <span className="text-6xl leading-none" role="img" aria-label="resim">
           {em}

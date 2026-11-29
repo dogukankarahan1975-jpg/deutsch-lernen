@@ -81,11 +81,23 @@ export interface ExplainStep {
   /** Buchstaben-/Lautkarten: deutsche Schreibung → türkische Lesung. */
   letters?: { de: string; tr: string; ex?: string; exOk?: string }[];
   /** Kleine Tabelle; Spalten in `deCols` sind deutsch. */
-  table?: { head: string[]; rows: string[][]; deCols?: number[] };
+  table?: ExplainTable;
   /** Tipp (türkisch). */
   tip?: string;
   /** Typischer Fehler (türkisch). */
   warn?: string;
+}
+
+/** Tabelle in einer Erklärung. Passt sie auf dem Telefon nicht in die Breite, zeigt die App die Zeilen als Karten. */
+export interface ExplainTable {
+  head: string[];
+  rows: string[][];
+  /** Spalten mit deutschem Text. */
+  deCols?: number[];
+  /** `slots`: jede Zeile ist ein Satz, jede Spalte ein beschrifteter Baustein (für Satzbau-Tabellen). */
+  layout?: 'slots';
+  /** Hervorgehobene Spalten bei `slots` (z. B. die Verben). */
+  hl?: number[];
 }
 
 // ---------- Übungen ----------

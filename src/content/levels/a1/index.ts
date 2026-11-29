@@ -1,87 +1,16 @@
-import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
-import { planned as P } from '../../build';
+import type { LevelDef } from '../../types';
 import { A1_CH1 } from './ch1';
 import { A1_CH2 } from './ch2';
 import { A1_CH3 } from './ch3';
 import { A1_CH4 } from './ch4';
-
-function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
-  return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
-}
-
-// Bölüm 5 ve sonrası: plan (hazırlanıyor).
-const A1_CH5 = ch('a1-5', 'Yemek ve alışveriş', 'İstemek, fiyat sormak, markette ve fırında.', [
-  ['a1-5-1', 'İstemek', [
-    P('a1-moechte', 'Ich möchte …', 'Kibarca bir şey istemeyi öğreneceksin.'),
-    P('a1-akkusativ', 'einen, eine, ein', 'Bir şeyi isterken artikelin nasıl değiştiğini öğreneceksin (Akkusativ’e ilk bakış).'),
-  ]],
-  ['a1-5-2', 'Alışveriş', [
-    P('a1-preise', 'Was kostet …? – Fiyatlar', 'Fiyat sormayı ve Euro/Cent okumayı öğreneceksin.'),
-    P('a1-mengen', 'Kilo, Liter, Packung', 'Miktarları söylemeyi öğreneceksin.'),
-    P('a1-einkaufen', 'Markette ve fırında', 'Alışverişteki kısa konuşmaları öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH6 = ch('a1-6', 'Zaman', 'Saat, günler, aylar ve randevular.', [
-  ['a1-6-1', 'Saat ve tarih', [
-    P('a1-uhrzeit', 'Saat kaç?', 'Saati okumayı ve söylemeyi öğreneceksin.'),
-    P('a1-tage', 'Haftanın günleri', 'Günlerin adlarını ve `am Montag` gibi ifadeleri öğreneceksin.'),
-    P('a1-monate', 'Aylar ve mevsimler', 'Ayların ve mevsimlerin adlarını öğreneceksin.'),
-    P('a1-termin', 'Randevu', '`um 10 Uhr`, `am Freitag` gibi zaman ifadeleriyle randevu anlamayı öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH7 = ch('a1-7', 'Günlük hayat', 'Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.', [
-  ['a1-7-1', 'Günüm', [
-    P('a1-tagesablauf', 'Bir günüm', 'Günlük işlerini anlatmayı öğreneceksin.'),
-    P('a1-gern', 'gern: sevdiğim şeyler', 'Neyi sevdiğini söylemeyi öğreneceksin.'),
-    P('a1-freizeit', 'Boş zaman', 'Hobi ve boş zaman kelimelerini öğreneceksin.'),
-    P('a1-satzbau', 'Fiil ikinci sırada', '`Heute arbeite ich.` gibi cümlelerde fiilin yerini öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH8 = ch('a1-8', 'Şehirde ve yolda', 'Yerler, yol sormak, ulaşım.', [
-  ['a1-8-1', 'Şehirde', [
-    P('a1-orte', 'Şehirdeki yerler', 'Banka, eczane, istasyon gibi yerleri öğreneceksin.'),
-    P('a1-weg', 'Yol sormak', 'Yol sormayı ve tarifi anlamayı öğreneceksin.'),
-    P('a1-verkehr', 'Otobüs, tren, bilet', 'Ulaşım ve bilet kelimelerini öğreneceksin.'),
-    P('a1-praep', 'in, auf, neben, mit', 'İlk yer edatlarını öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH9 = ch('a1-9', 'Vücut ve sağlık', 'Vücudumuz, doktorda, eczanede.', [
-  ['a1-9-1', 'Sağlık', [
-    P('a1-koerper', 'Vücudumuz', 'Vücut bölümlerinin adlarını öğreneceksin.'),
-    P('a1-arzt', 'Doktorda', 'Doktordaki kısa konuşmaları anlamayı öğreneceksin.'),
-    P('a1-schmerzen', 'Ağrı ve hastalık', '`Ich habe Kopfschmerzen.` gibi cümleleri öğreneceksin.'),
-    P('a1-apotheke', 'Eczanede', 'Eczanede ilaç istemeyi öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH10 = ch('a1-10', 'Giyim', 'Kıyafetler, renkler ve beden.', [
-  ['a1-10-1', 'Kıyafetler', [
-    P('a1-kleidung', 'Kıyafetler', 'Kıyafet kelimelerini öğreneceksin.'),
-    P('a1-kleidung-kaufen', 'Kıyafet almak', '`zu groß`, `zu klein` gibi ifadeleri öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH11 = ch('a1-11', 'Modal fiiller', 'yapabilmek, zorunda olmak, istemek, izinli olmak.', [
-  ['a1-11-1', 'Modal fiiller', [
-    P('a1-koennen', 'können – yapabilmek', '`Ich kann …` demeyi öğreneceksin.'),
-    P('a1-muessen', 'müssen – zorunda olmak', '`Ich muss …` demeyi öğreneceksin.'),
-    P('a1-wollen', 'wollen ve möchten', 'İstemek için iki fiili öğreneceksin.'),
-    P('a1-duerfen', 'dürfen – izinli olmak', 'İzin sormayı öğreneceksin.'),
-    P('a1-satzklammer', 'İkinci fiil sonda', '`Ich kann heute nicht kommen.` gibi cümlelerde fiilin yerini öğreneceksin.'),
-  ]],
-]);
-
-const A1_CH12 = ch('a1-12', 'İş ve meslek', 'Meslekler, işim, A1 genel tekrar.', [
-  ['a1-12-1', 'İş', [
-    P('a1-berufe', 'Meslekler', 'Meslek adlarını öğreneceksin.'),
-    P('a1-arbeit', 'İşim', 'Çalışma saatlerini ve iş yerini anlatmayı öğreneceksin.'),
-    P('a1-tekrar', 'A1 genel tekrar', 'A1’in en önemli konularını karışık alıştırmalarla tekrar edeceksin.'),
-  ]],
-]);
+import { A1_CH5 } from './ch5';
+import { A1_CH6 } from './ch6';
+import { A1_CH7 } from './ch7';
+import { A1_CH8 } from './ch8';
+import { A1_CH9 } from './ch9';
+import { A1_CH10 } from './ch10';
+import { A1_CH11 } from './ch11';
+import { A1_CH12 } from './ch12';
 
 export const A1: LevelDef = {
   id: 'a1',

@@ -35,14 +35,14 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 43 fertige Lektionen, 266 eingeführte Wörter, rund 2 000 Übungen; 129 weitere Lektionen bis B2 gegliedert.
+**Umfang heute:** 74 fertige Lektionen (Vor-A1 und A1 komplett), 496 eingeführte Wörter, rund 3 600 Übungen; 98 weitere Lektionen bis B2 gegliedert.
 
 ### Stand der Inhalte (ehrlich)
 
 | Stufe | Stand |
 |---|---|
 | **Başlangıç (Vor-A1)** | ✅ 25 fertige Lektionen in 4 Kapiteln: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze |
-| **A1** | 🟡 Kapitel 1–4 fertig (18 Lektionen): Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie und Familienstand, Wohnung, Plural, *links/rechts/oben/unten*. Kapitel 5–12 sind gegliedert und als „Hazırlanıyor“ markiert |
+| **A1** | ✅ 49 fertige Lektionen in 12 Kapiteln: Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie, Wohnung, Plural · *möchte*, Akkusativ (*einen/den*), Preise, Mengen, Einkaufen · Uhrzeit, Wochentage, Monate, Termine (*um/am/im*) · Tagesablauf, *gern*/*mögen*, Freizeit, Verb an Position 2 · Orte, Weg, Verkehr, *in/auf/neben/unter* · Körper, Schmerzen, Arzt, Apotheke · Kleidung · Modalverben (*können, müssen, wollen, dürfen*) mit Verb am Satzende · Berufe, Arbeit · A1-Gesamtwiederholung |
 | **A2, B1, B1+, B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
 
 Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
@@ -107,7 +107,7 @@ src/
     types.ts          Datentypen: Stufe, Kapitel, Unterkapitel, Lektion, Wort, Übung …
     helpers.ts        Kurze Schreibhilfen für Wörter und Übungen
     levels/basla/     Başlangıç (Vor-A1), 4 Kapitel
-    levels/a1/        A1 (Kapitel 1–4 fertig, Rest gegliedert)
+    levels/a1/        A1, 12 Kapitel (komplett)
     levels/planned.ts Gliederung A2, B1, B1+, B2
     index.ts          Registry (Nachschlagen von Lektionen, Wörtern, Übungen)
   engine/             Lernlogik ohne Oberfläche
@@ -116,7 +116,7 @@ src/
     srs.ts            Wiederholungssystem und Status
     sessions.ts       Wiederholungen und Tests aus bearbeiteten Inhalten
   store/              Lernstand (zustand + localStorage), Export/Import
-  components/         Übungskomponenten
+  components/         Übungskomponenten, Erklärtabellen
   pages/              Seiten (Startseite, Kurs, Lektion, Tekrar, Test, …)
   ui/                 Designsystem (Buttons, Karten, Dialoge, Icons)
 tests/                Unit-Tests und Inhaltsprüfung

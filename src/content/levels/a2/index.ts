@@ -1,0 +1,56 @@
+// A2 – Günlük hayatta rahatlamak.
+// Fertige Kapitel liegen in eigenen Dateien (ch1.ts …); die übrigen sind gegliedert und als "Hazırlanıyor" markiert.
+import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
+import { planned as P } from '../../build';
+import { A2_CH8 } from './ch8';
+import { A2_CH7 } from './ch7';
+import { A2_CH6 } from './ch6';
+import { A2_CH5 } from './ch5';
+import { A2_CH4 } from './ch4';
+import { A2_CH3 } from './ch3';
+import { A2_CH2 } from './ch2';
+import { A2_CH1 } from './ch1';
+
+function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
+  return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
+}
+
+export const A2: LevelDef = {
+  id: 'a2',
+  code: 'A2',
+  title: 'A2 – Günlük hayatta rahatlamak',
+  description: 'Geçmişi anlatmak, doktor, resmî daireler, banka, iş ve ev. Akkusativ, Dativ, edatlar ve yan cümleler.',
+  optionCount: 4,
+  chapters: [
+    A2_CH1,
+    A2_CH2,
+    A2_CH3,
+    A2_CH4,
+    A2_CH5,
+    A2_CH6,
+    A2_CH7,
+    A2_CH8,
+    ch('a2-9', 'Ev ve kira', 'Ev aramak, kira, evde sorunlar.', [
+      ['a2-9-1', 'Ev', [
+        P('a2-wohnungssuche', 'Ev ilanlarını anlamak', 'Kısaltmalarla dolu ev ilanlarını okumayı öğreneceksin.'),
+        P('a2-miete', 'Kira ve aidat', 'Kira, Nebenkosten ve Kaution kelimelerini öğreneceksin.'),
+        P('a2-probleme-wohnung', 'Evde sorun var', 'Kapıcıya veya ev sahibine bir sorunu bildirmeyi öğreneceksin.'),
+      ]],
+    ]),
+    ch('a2-10', 'İletişim', 'Telefon, mesaj, e-posta.', [
+      ['a2-10-1', 'İletişim', [
+        P('a2-telefon', 'Telefonda', 'Telefon konuşmalarının yazılı örneklerini anlamayı öğreneceksin.'),
+        P('a2-whatsapp', 'Mesajlar ve WhatsApp', 'Kısa mesajları okumayı ve yazmayı öğreneceksin.'),
+        P('a2-email', 'Kısa e-posta', 'Kısa ve kibar bir e-posta yazmayı öğreneceksin.'),
+      ]],
+    ]),
+    ch('a2-11', 'Boş zaman ve duygular', 'Hobiler, duygular, seyahat, sorunlar.', [
+      ['a2-11-1', 'Hayat', [
+        P('a2-freizeit', 'Hobiler', 'Boş zamanını anlatmayı öğreneceksin.'),
+        P('a2-gefuehle', 'Duygular', 'Nasıl hissettiğini anlatmayı öğreneceksin.'),
+        P('a2-reisen', 'Seyahat', 'Yolculuk ve tatil kelimelerini öğreneceksin.'),
+        P('a2-probleme', 'Sorunları anlatmak', 'Bir sorunu açıklamayı ve yardım istemeyi öğreneceksin.'),
+      ]],
+    ]),
+  ],
+};

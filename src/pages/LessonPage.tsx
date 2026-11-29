@@ -10,6 +10,7 @@ import { useProgress } from '../store/progress';
 import type { LessonRun } from '../store/types';
 import { navigate, paths } from '../router';
 import { ExerciseView } from '../components/exercises/ExerciseView';
+import { ExplainTable } from '../components/ExplainTable';
 import { startReview } from '../components/sessionStart';
 import {
   BottomBar,
@@ -156,7 +157,7 @@ function LessonBody({ lesson, loc, run }: { lesson: Lesson; loc: LessonLoc; run:
   const navButtons = (nextLabel = 'İleri') => (
     <BottomBar>
       {stepIndex > 0 && (
-        <Button variant="secondary" full={false} className="flex-1" icon="back" onClick={back} testId="step-back">
+        <Button variant="secondary" full={false} className="nav-back relative" icon="back" onClick={back} testId="step-back">
           Geri
         </Button>
       )}
@@ -292,6 +293,12 @@ function IntroStep({ lesson, plan, run }: { lesson: Lesson; plan: LessonPlan; ru
   );
 }
 
+/** Lange Wörter (z. B. „Staatsangehörigkeit“) etwas kleiner, damit sie auch bei großer Schrift passen. */
+function headSize(de: string): string {
+  const longest = Math.max(...de.split(/\s+/).map((t) => t.length));
+  return longest > 14 ? 'text-2xl' : longest > 10 ? 'text-3xl' : 'text-4xl';
+}
+
 function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<Step, { t: 'word' }>; levelIndex: number }) {
   const w = step.word;
   return (
@@ -299,7 +306,7 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
       <p className="mb-3 text-center font-semibold text-muted">
         Yeni kelime {step.i + 1} / {step.n}
       </p>
-      <Card className="text-center">
+      <Card className="text-center [overflow-wrap:anywhere]">
         <div className="flex flex-col items-center gap-2 py-2">
           {w.em && (
             <span className="text-7xl leading-none" role="img" aria-label="resim">
@@ -307,7 +314,7 @@ function WordStep({ lesson, step, levelIndex }: { lesson: Lesson; step: Extract<
             </span>
           )}
           {w.sw && <ColorSwatch color={w.sw} />}
-          <div className="mt-2 text-4xl font-bold leading-tight">
+          <div className={cx('mt-2 max-w-full font-bold leading-tight hyphens-auto', headSize(w.de))}>
             <WordDe de={w.de} art={w.art} />
           </div>
           <Okunus text={w.ok} className="text-lg" />
@@ -443,32 +450,7 @@ export function ExplainCard({ step, index, total }: { step: ExplainStep; index: 
             ))}
           </div>
         )}
-        {step.table && (
-          <div className="overflow-x-auto rounded-2xl border border-line bg-surface shadow-card">
-            <table className="w-full text-left text-lg">
-              <thead className="bg-sand text-sm text-muted">
-                <tr>
-                  {step.table.head.map((h, i) => (
-                    <th key={i} className="px-3 py-2 font-bold">
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {step.table.rows.map((r, i) => (
-                  <tr key={i} className="border-t border-line">
-                    {r.map((c, j) => (
-                      <td key={j} className={cx('px-3 py-2', step.table!.deCols?.includes(j) && 'font-semibold')}>
-                        {step.table!.deCols?.includes(j) ? <De>{c}</De> : c}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        )}
+        {step.table && <ExplainTable table={step.table} />}
         {step.tip && (
           <InfoBox tone="sky" icon="bulb" title="İpucu">
             <Tr>{step.tip}</Tr>

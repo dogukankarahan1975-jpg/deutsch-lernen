@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, 📝 = geplant, in der App als „Hazırlanıyor“ markiert).
 
-**Stand:** 43 fertige Lektionen (Başlangıç komplett, A1 Kapitel 1–4), 266 eingeführte Wörter, rund 2 000 Übungen (je Durchgang neu zusammengestellt), 129 weitere Lektionen gegliedert.
+**Stand:** 74 fertige Lektionen (Başlangıç und A1 komplett), 496 eingeführte Wörter, rund 3 600 Übungen (je Durchgang neu zusammengestellt), 98 weitere Lektionen gegliedert.
 
 ## Didaktische Grundsätze
 
@@ -11,7 +11,7 @@ Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, �
 2. **Kein Fachbegriff ohne türkisches Beispiel.** Begriffe wie *isim*, *fiil*, *sıfat*, *artikel*, *kişi zamiri* werden erst an Beispielen erklärt („Bir kişinin ne yaptığını anlatan kelimeye fiil denir.“), dann benutzt.
 3. **Beispiel vor Regel.** Jede Grammatik folgt dem Muster: Was bedeutet das? → Wozu brauchen wir es? → Beispiele (Ich arbeite / Du arbeitest) → Beobachtung („ben → arbeite, sen → arbeitest“) → Regel → weitere Person → typischer Fehler → erst dann Übungen.
 4. **Türkisch als Brücke.** Parallelen werden genutzt (Fiil-Endungen wie im Türkischen, *sen/siz* = *du/Sie*, ö/ü wie im Türkischen), Unterschiede werden benannt (er/sie statt „o“, Artikel, Verbposition, Zahlen „bir ve yirmi“).
-5. **Kleine Portionen.** 4–8 neue Wörter pro Lektion (bei Zahlenmustern mehr), Übungsblöcke à 5 Aufgaben, kurze Erklärkarten.
+5. **Kleine Portionen.** 4–8 neue Wörter pro Lektion (bei geschlossenen Wortfeldern wie Zahlen, Wochentagen, Monaten oder Körperteilen mehr, höchstens 12), Übungsblöcke à 5 Aufgaben, kurze Erklärkarten.
 6. **Lesen statt Hören.** Keine Audio- oder Sprechaufgaben. Lesehilfe *okunuş* in türkischen Buchstaben (abschaltbar), Buchstaben-Lektionen für das Entziffern deutscher Schreibung.
 7. **Nur Bekanntes verwenden.** Jede Aufgabe enthält nur deutsche Wörter, die bis dahin eingeführt wurden. Das wird automatisch geprüft (`tests/content.test.ts`).
 8. **Alltagsnah.** Begrüßung beim Arzt, Anrede mit *Frau/Herr*, Formulare (Vorname, Nachname, Geburtsdatum, Unterschrift), „Ich verstehe nicht“, „Bitte langsam!“.
@@ -26,7 +26,7 @@ Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion, �
 | 2. Yeni kelimeler | Wortkarten: Deutsch mit farbigem Artikel, Okunuş, Türkisch, Bild/Farbe, Beispiel, Hinweis; danach Übersicht |
 | (kurze Wortübung) | Bei ≥ 3 neuen Wörtern direkt ein kleiner Block zum Wiedererkennen |
 | 3. Açıklama | Erklärkarten mit Beispielen, Gegenüberstellung TR↔DE, Tabellen, Tipp und typischem Fehler |
-| 4. Alıştırmalar | 15–50 Aufgaben in Blöcken à 5, vom Erkennen zum Bilden; falsche Antworten werden einmal wiederholt |
+| 4. Alıştırmalar | 15–60 Aufgaben in Blöcken à 5, vom Erkennen zum Bilden; falsche Antworten werden einmal wiederholt |
 | 5. Tekrar | Neue Beispiele, früher gelernte Wörter, Aufgaben aus den vorherigen Lektionen |
 | 6. Son kontrol | 8 Aufgaben, ab 75 % gilt die Lektion als abgeschlossen; sonst neuer Versuch mit anderen Fragen |
 | 7. Özet | Was gelernt wurde, schwierige Wörter/Themen, Status jedes Wortes, nächste Lektion |
@@ -69,7 +69,7 @@ Stand: 25 von 25 Lektionen fertig.
 
 Günlük hayatın temel cümleleri: tanışma, aile, ev, alışveriş, saat, günlük işler. Dilbilgisi adım adım.
 
-Stand: 18 von 49 Lektionen fertig.
+Stand: 49 von 49 Lektionen fertig.
 
 **Bölüm 1: Tanışma** – Adını, nereli olduğunu, hangi dilleri konuştuğunu ve kişisel bilgilerini söylemek. Basit formları anlamak.
 
@@ -91,38 +91,41 @@ Stand: 18 von 49 Lektionen fertig.
 - Konu 4.1 Ailem: benim, senin, onun: mein, dein, sein, ihr ✅ (6 kelime, ~47 alıştırma) · Ailemi anlatıyorum ✅ (7 kelime, ~50 alıştırma)
 - Konu 4.2 Evim: Evimdeki odalar ✅ (8 kelime, ~59 alıştırma) · Tekil ve çoğul ✅ (0 kelime, ~32 alıştırma) · Nerede? – hier, da, links, rechts ✅ (6 kelime, ~49 alıştırma)
 
-**Bölüm 5: Yemek ve alışveriş** – İstemek, fiyat sormak, markette ve fırında.
+**Bölüm 5: Yemek ve alışveriş** – Kibarca istemek, “einen/den”, fiyat sormak, miktarlar, markette ve fırında alışveriş.
 
-- Konu 5.1 İstemek: Ich möchte … 📝 · einen, eine, ein 📝
-- Konu 5.2 Alışveriş: Was kostet …? – Fiyatlar 📝 · Kilo, Liter, Packung 📝 · Markette ve fırında 📝
+- Konu 5.1 İstemek: Ich möchte … – kibarca istemek ✅ (8 kelime, ~55 alıştırma) · einen, den – istediğimiz şey ✅ (8 kelime, ~59 alıştırma)
+- Konu 5.2 Alışveriş: Was kostet …? – Fiyatlar ✅ (9 kelime, ~55 alıştırma) · Kilo, Liter, Packung – miktarlar ✅ (7 kelime, ~51 alıştırma) · Markette ve fırında ✅ (6 kelime, ~49 alıştırma)
 
-**Bölüm 6: Zaman** – Saat, günler, aylar ve randevular.
+**Bölüm 6: Zaman** – Saat, haftanın günleri, aylar ve mevsimler, randevular (um, am, im).
 
-- Konu 6.1 Saat ve tarih: Saat kaç? 📝 · Haftanın günleri 📝 · Aylar ve mevsimler 📝 · Randevu 📝
+- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~49 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
 
 **Bölüm 7: Günlük hayat** – Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.
 
-- Konu 7.1 Günüm: Bir günüm 📝 · gern: sevdiğim şeyler 📝 · Boş zaman 📝 · Fiil ikinci sırada 📝
+- Konu 7.1 Günüm: Bir günüm ✅ (9 kelime, ~59 alıştırma) · gern: sevdiğim şeyler ✅ (6 kelime, ~56 alıştırma) · Boş zaman ✅ (9 kelime, ~57 alıştırma) · Fiil ikinci sırada ✅ (6 kelime, ~48 alıştırma)
 
-**Bölüm 8: Şehirde ve yolda** – Yerler, yol sormak, ulaşım.
+**Bölüm 8: Şehirde ve yolda** – Şehirdeki yerler, yol sormak, ulaşım ve yer bildiren kelimeler.
 
-- Konu 8.1 Şehirde: Şehirdeki yerler 📝 · Yol sormak 📝 · Otobüs, tren, bilet 📝 · in, auf, neben, mit 📝
+- Konu 8.1 Şehirde: Şehirdeki yerler ✅ (10 kelime, ~59 alıştırma) · Yol sormak ✅ (8 kelime, ~50 alıştırma)
+- Konu 8.2 Yolda ve evde: Otobüs, tren, bilet ✅ (8 kelime, ~54 alıştırma) · in, auf, neben, unter ✅ (7 kelime, ~48 alıştırma)
 
-**Bölüm 9: Vücut ve sağlık** – Vücudumuz, doktorda, eczanede.
+**Bölüm 9: Vücut ve sağlık** – Vücudumuz, ağrı ve hastalıklar, doktorda, eczanede.
 
-- Konu 9.1 Sağlık: Vücudumuz 📝 · Doktorda 📝 · Ağrı ve hastalık 📝 · Eczanede 📝
+- Konu 9.1 Vücut ve ağrı: Vücudumuz ✅ (10 kelime, ~56 alıştırma) · Ağrı ve hastalık ✅ (8 kelime, ~50 alıştırma)
+- Konu 9.2 Doktorda ve eczanede: Doktorda ✅ (8 kelime, ~51 alıştırma) · Eczanede ✅ (7 kelime, ~49 alıştırma)
 
-**Bölüm 10: Giyim** – Kıyafetler, renkler ve beden.
+**Bölüm 10: Giyim** – Kıyafetler, renkler, beden ve kıyafet almak.
 
-- Konu 10.1 Kıyafetler: Kıyafetler 📝 · Kıyafet almak 📝
+- Konu 10.1 Kıyafetler: Kıyafetler ✅ (10 kelime, ~57 alıştırma) · Kıyafet almak ✅ (7 kelime, ~51 alıştırma)
 
-**Bölüm 11: Modal fiiller** – yapabilmek, zorunda olmak, istemek, izinli olmak.
+**Bölüm 11: Modal fiiller** – yapabilmek, zorunda olmak, istemek, izinli olmak – ve ikinci fiil sonda.
 
-- Konu 11.1 Modal fiiller: können – yapabilmek 📝 · müssen – zorunda olmak 📝 · wollen ve möchten 📝 · dürfen – izinli olmak 📝 · İkinci fiil sonda 📝
+- Konu 11.1 Modal fiiller: können – yapabilmek ✅ (6 kelime, ~48 alıştırma) · müssen – zorunda olmak ✅ (5 kelime, ~45 alıştırma) · wollen ve möchten ✅ (5 kelime, ~47 alıştırma) · dürfen – izinli olmak ✅ (6 kelime, ~48 alıştırma) · İkinci fiil sonda ✅ (3 kelime, ~40 alıştırma)
 
-**Bölüm 12: İş ve meslek** – Meslekler, işim, A1 genel tekrar.
+**Bölüm 12: İş ve meslek** – Meslekler, işim ve A1 genel tekrar.
 
-- Konu 12.1 İş: Meslekler 📝 · İşim 📝 · A1 genel tekrar 📝
+- Konu 12.1 İş: Meslekler ✅ (10 kelime, ~56 alıştırma) · İşim ✅ (7 kelime, ~49 alıştırma)
+- Konu 12.2 A1 genel tekrar: A1 genel tekrar ✅ (0 kelime, ~39 alıştırma)
 
 
 ### Seviye 2 · A2 – A2 – Günlük hayatta rahatlamak
