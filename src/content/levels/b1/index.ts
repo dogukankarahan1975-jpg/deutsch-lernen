@@ -1,7 +1,6 @@
 // B1 – Bağımsız iletişim.
-// Fertige Kapitel liegen in eigenen Dateien (ch1.ts …); die übrigen sind gegliedert und als "Hazırlanıyor" markiert.
-import type { ChapterDef, LevelDef, PlannedLesson } from '../../types';
-import { planned as P } from '../../build';
+// Jedes Kapitel liegt in einer eigenen Datei (ch1.ts … ch12.ts).
+import type { LevelDef } from '../../types';
 import { B1_CH1 } from './ch1';
 import { B1_CH2 } from './ch2';
 import { B1_CH3 } from './ch3';
@@ -13,10 +12,7 @@ import { B1_CH8 } from './ch8';
 import { B1_CH9 } from './ch9';
 import { B1_CH10 } from './ch10';
 import { B1_CH11 } from './ch11';
-
-function ch(id: string, title: string, description: string, topics: [string, string, PlannedLesson[]][]): ChapterDef {
-  return { id, title, description, topics: topics.map(([tid, ttitle, lessons]) => ({ id: tid, title: ttitle, lessons })) };
-}
+import { B1_CH12 } from './ch12';
 
 export const B1: LevelDef = {
   id: 'b1',
@@ -24,23 +20,5 @@ export const B1: LevelDef = {
   title: 'B1 – Bağımsız iletişim',
   description: 'Deneyimleri anlatmak, kibar rica etmek, fikir söylemek, resmî yazıları ve haberleri anlamak. Yan cümleler, ilgi cümleleri, edilgen yapı.',
   optionCount: 4,
-  chapters: [
-    B1_CH1,
-    B1_CH2,
-    B1_CH3,
-    B1_CH4,
-    B1_CH5,
-    B1_CH6,
-    B1_CH7,
-    B1_CH8,
-    B1_CH9,
-    B1_CH10,
-    B1_CH11,
-    ch('b1-12', 'Toplum ve medya', 'Gazete, internet, toplumsal konular.', [
-      ['b1-12-1', 'Toplum', [
-        P('b1-medien', 'Gazete ve internet', 'Gazete ve internet metinlerini anlamayı öğreneceksin.'),
-        P('b1-gesellschaft', 'Toplumsal konular', 'Aile, iş ve toplum hakkında metinleri anlamayı öğreneceksin.'),
-      ]],
-    ]),
-  ],
+  chapters: [B1_CH1, B1_CH2, B1_CH3, B1_CH4, B1_CH5, B1_CH6, B1_CH7, B1_CH8, B1_CH9, B1_CH10, B1_CH11, B1_CH12],
 };
