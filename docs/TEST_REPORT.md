@@ -1,20 +1,20 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.5.0
+**Datum:** 29.11.2026 · **Version:** 2.6.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
 
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
-| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 24 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 061 / 1 061 |
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 23 vorab gespeicherten Dateien |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 223 / 1 223 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 12 / 12 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
 ### Inhaltsprüfung (`tests/content.test.ts`)
-Für **jede** der 171 fertigen Lektionen:
+Für **jede** der 198 fertigen Lektionen:
 - vollständiger Aufbau (Titel, Ziel, Einführung, Fähigkeit, Erklärung, Zusammenfassung, Wiederholungs- und Testpool)
 - gültige Aufgaben (Lösungsindex, keine doppelten Optionen, Satzbausteine, Fehlerindex, Tipp-Antworten)
 - **nur bereits eingeführte deutsche Wörter** – in Wortbeispielen, Erklärungen, Aufgaben, Antwortoptionen, Lesetexten und Dialogen
@@ -35,7 +35,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 
 ### Browser-Tests (`e2e/app.test.cjs`, iPhone 13)
 1. Startseite: `lang="tr"`, Begrüßung, alle Hauptmenüs, kein horizontaler Scroll, keine Fehler
-2. Navigation: Derslerim → Stufe → Kapitel → Lektion → Zurück → Ana sayfa; alle Bereiche mit Zurück; geplante Lektion („Bu ders hazırlanıyor“); unbekannte Adresse mit Weg zurück
+2. Navigation: Derslerim → Stufe → Kapitel → Lektion → Zurück → Ana sayfa; alle Bereiche mit Zurück; auch die letzte Lektion des Kurses (B2) ist fertig, nirgends mehr „Bu ders hazırlanıyor“; unbekannte Adresse mit Weg zurück
 3. Lektion 1 komplett mit absichtlichen Fehlern: mind. 15 Übungen, ≥ 3 Übungsarten, Zusammenfassung mit „Zorlandığın yerler“, Status „abgeschlossen“, Startseite zeigt nächste Lektion und Tagesstatistik
 4. Neuladen mitten in einer Lektion: gleiche Stelle, gleicher Fortschritt; Fortsetzen über „Dersime devam et“
 5. Abschlusskontrolle absichtlich nicht bestanden → „Henüz tamam değil“, Lektion bleibt offen → neuer Versuch → abgeschlossen
@@ -63,6 +63,8 @@ Für 2.4.0 wurden **alle 40 B1-Lektionen** bei sehr großer Schrift im iPhone-Fo
 
 Für 2.5.0 wurden **alle 17 B1+-Lektionen** ebenso bei sehr großer Schrift vollständig durchgespielt: keine Überbreite, keine Fehler.
 
+Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung, Zusammenfassung): keine Überbreite, alle Lektionen bis zum Ende, keine Fehler in der Konsole. Auch sehr lange neue Wörter wie „Vorsorgeuntersuchung“, „Gleichberechtigung“ oder „Mehrgenerationenhaus“ ragen nicht über den Bildschirmrand.
+
 ## Bei der Prüfung gefundene und behobene Fehler
 - **GitHub-Prüflauf (2.4.0):** Der Test „jede Lektion hat 15–60 Übungen“ prüfte alle Lektionen in einem einzigen Test; mit über 140 Lektionen dauerte das lokal 4,1 s und auf GitHub länger als das Zeitlimit von 5 s → jetzt ein Test pro Lektion (lokal höchstens 85 ms)
 - **Lange Wörter** wie „Staatsangehörigkeit“ oder „Krankenschwester“ waren auf der Wortkarte bei sehr großer Schrift breiter als der Bildschirm, die ganze Seite verrutschte seitlich → die Wortgröße richtet sich nach der Wortlänge, deutsche Wörter werden notfalls umbrochen (auf dem iPhone mit Silbentrennung)
@@ -77,5 +79,5 @@ Für 2.5.0 wurden **alle 17 B1+-Lektionen** ebenso bei sehr großer Schrift voll
 
 ## Nicht getestet / Einschränkungen
 - **Echtes Safari/WebKit auf dem iPhone** (in dieser Umgebung nur Chromium verfügbar). Empfehlung: nach der Veröffentlichung einmal auf dem iPhone durchklicken und „Zum Home-Bildschirm“ testen.
-- Die Veröffentlichung von 2.5.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
+- Die Veröffentlichung von 2.6.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).

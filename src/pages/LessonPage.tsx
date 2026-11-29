@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Exercise, ExplainStep, Lesson, PlannedLesson } from '../content/types';
 import { isReady } from '../content/types';
-import { entryById, lessonLabel, nextReadyLesson, prevReadyLesson, skillById, wordById, type LessonLoc } from '../content';
+import { allEntries, entryById, lessonLabel, nextReadyLesson, prevReadyLesson, skillById, wordById, type LessonLoc } from '../content';
 import { buildLessonPlan, countExercises, FINAL_SIZE, PASS_RATIO, sectionLabel, type LessonPlan, type Step } from '../engine/lessonPlan';
 import { deriveSeed } from '../engine/rng';
 import { statusOf } from '../engine/srs';
@@ -706,9 +706,14 @@ function SummaryStep({ lesson, loc, plan, run, go }: { lesson: Lesson; loc: Less
           <Button to={paths.lesson(nextLesson.id)} iconRight="next" testId="next-lesson">
             Sonraki ders: {nextLesson.title}
           </Button>
-        ) : (
+        ) : allEntries.some((e) => !isReady(e.entry)) ? (
           <InfoBox tone="petrol" icon="star" title="Hazır olan tüm dersleri bitirdin!">
             Yeni dersler hazırlanıyor. Bu arada tekrar ve testlerle bilgini sağlamlaştırabilirsin.
+          </InfoBox>
+        ) : (
+          <InfoBox tone="petrol" icon="star" title="Kursun son dersini bitirdin – tebrikler!">
+            Bitirmediğin dersler varsa “Derslerim” bölümünden onlara dönebilirsin. Öğrendiklerini unutmamak için her gün biraz tekrar et, test yap ve
+            Almanca okumaya devam et.
           </InfoBox>
         )}
         <Button

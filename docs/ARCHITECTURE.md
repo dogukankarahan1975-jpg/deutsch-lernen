@@ -23,7 +23,7 @@ Technik: React 19, TypeScript (strict), Vite 8, Tailwind CSS 4, zustand 5, vite-
 - `practice`, `review`, `test`: geschriebene Aufgaben für Übung, Wiederholung und Abschlusskontrolle/Tests
 - `summary`, `reuse` (frühere Wörter, die wieder geübt werden), `known` (zusätzlich eingeführte Formen), `gen` (Optionen für automatische Übungen)
 
-Geplante Lektionen (`PlannedLesson`) haben nur Titel, Ziel und Stichpunkte. Sie werden angezeigt, aber nie als gelernt gezählt und nie in Tests verwendet.
+Geplante Lektionen (`PlannedLesson`) haben nur Titel, Ziel und Stichpunkte. Sie werden angezeigt, aber nie als gelernt gezählt und nie in Tests verwendet. Seit 2.6.0 sind alle Lektionen fertig; der Mechanismus bleibt für spätere Erweiterungen erhalten. Nach der letzten Lektion zeigt die Zusammenfassung dann „Kursun son dersini bitirdin – tebrikler!“ statt „Yeni dersler hazırlanıyor“.
 
 Schreibhilfen (`src/content/helpers.ts`): `noun`, `verb`, `adj`, `phrase` … für Wörter; `gap`, `meaning`, `translate`, `situation`, `compare`, `fix`, `pick`, `order`, `err`, `tf`, `match`, `spell`, `typeIn`, `read` für Aufgaben.
 

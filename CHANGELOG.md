@@ -1,5 +1,23 @@
 # Änderungen
 
+## 2.6.0 – 2026-11-29
+
+**B2 ist vollständig – damit sind alle sechs Stufen fertig.** 27 neue Lektionen in 9 Kapiteln. Die Gliederung wurde an die ursprünglichen Vorgaben angepasst (vorher 13 Lektionen in 5 Kapiteln): Es fehlten u. a. Gesundheit, Beziehungen, komplexe Satzstrukturen und selbstständiges Textverständnis.
+
+- Kapitel 1 *Karmaşık cümleler*: *falls, sofern, indem, auf diese Weise* · *sodass, so … dass, ohne … zu, statt … zu* (mit dem Rat, nie ungelesen zu unterschreiben) · *je … desto/umso, während, im Gegensatz zu*
+- Kapitel 2 *Resmî dil*: Nominalstil (*nach Erhalt, bei Ankunft, fällig*) · Nomen-Verb-Verbindungen (*einen Antrag stellen, in Kraft treten*) · *aufgrund, außerhalb, bezüglich, mithilfe, gemäß* · *ist … zu, lässt sich, -bar*, Zustandspassiv · Partizipien als Adjektive (*die folgenden/beigefügten Unterlagen, der zu zahlende Betrag*)
+- Kapitel 3 *Konjunktiv ve tahmin*: *hätte gemacht / wäre gekommen*, *Ich hätte … sollen* · Konjunktiv I in Nachrichten erkennen (*sei, habe, es gebe*) · Vermutungen nach Sicherheit geordnet (*muss – dürfte – wird wohl – kann*, *angeblich*)
+- Kapitel 4 *Çalışma hayatı ve ekonomi*: Arbeitsbedingungen, Mindestlohn, Betriebsrat, Weiterbildung, Homeoffice · Bewerbungsschreiben in vier Teilen · Inflation, Unternehmen, Gewinn/Verlust, Kredit und Zinsen
+- Kapitel 5 *İnsanlar ve toplum*: Beziehungen (*sich verlassen auf, sich versöhnen*) · gesunde Lebensweise, seelische Gesundheit, Vorsorgeuntersuchung · Vielfalt, Vorurteile, Diskriminierung (verboten; kostenlose Beratungsstellen), Gleichberechtigung
+- Kapitel 6 *Teknoloji ve çevre*: Apps, Datenschutz, künstliche Intelligenz (Wichtiges mit einer zweiten Quelle prüfen) · Umwelt, Klimawandel, Mülltrennung (Gelbe/Blaue Tonne, Biotonne), Energie sparen
+- Kapitel 7 *Medya ve siyaset dili*: Schlagzeilen, Quellen (*laut, nach Angaben von, zufolge*), Nachricht vs. Kommentar · Politik als Wortschatz, ausdrücklich ohne politische Wertung (Demokratie, Bundestag, Wahl, Gesetz, Grundgesetz)
+- Kapitel 8 *Tartışma ve özet*: Argumentieren (Meinung – Begründung – Beispiel – Gegenargument – Schluss) · schriftlich diskutieren (zustimmen, widersprechen, ergänzen) · zusammenfassen
+- Kapitel 9 *Dilin incelikleri ve bağımsız okuma*: Redewendungen (*Daumen drücken, nur Bahnhof verstehen*) · Modalpartikeln (*doch, mal, ja, eben, eigentlich, ruhig*) · Abschlusslektion „selbstständig lesen“ mit dem ehrlichen Hinweis, dass B2 ein langfristiges Ziel bleibt
+- Nach der letzten Lektion zeigt die Zusammenfassung „Kursun son dersini bitirdin – tebrikler!“ (vorher „Yeni dersler hazırlanıyor“, solange es noch geplante Lektionen gab)
+- B2 ist ein eigenes Paket (`levels/b2/`); `planned.ts` entfällt
+- Gesamt jetzt: 198 fertige Lektionen, 1 335 Wörter, rund 10 000 Übungen
+- Geprüft: alle 27 B2-Lektionen bei sehr großer Schrift vollständig durchgespielt, Unit- und Browser-Tests (siehe Testbericht)
+
 ## 2.5.0 – 2026-11-29
 
 **B1+ ist vollständig.** 17 neue Lektionen in 6 Kapiteln. Die Gliederung wurde um ein Kapitel ergänzt, damit die B1-Grammatik vollständig ist.

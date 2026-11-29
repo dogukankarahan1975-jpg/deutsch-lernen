@@ -1,6 +1,6 @@
 # Almanca Öğreniyorum – Persönliche Deutschlern-App
 
-Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut null an** Schritt für Schritt durch die deutsche Sprache führt – zuerst ein Vor-A1-Kurs, dann A1, später A2, B1 und eine B2-Orientierung.
+Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut null an** Schritt für Schritt durch die deutsche Sprache führt – von einem Vor-A1-Kurs über A1, A2, B1 und B1+ bis zur B2-Orientierung.
 
 - **Oberfläche komplett auf Türkisch**, Deutsch ist nur die Lernsprache.
 - **Keine Sprachfunktionen:** kein Mikrofon, keine Audio-Aufgaben, keine Aussprachetests. Gelernt wird durch Lesen, Sehen, Auswählen, Zuordnen und Bauen.
@@ -35,7 +35,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 171 fertige Lektionen (Vor-A1, A1, A2, B1 und B1+ komplett), 1 171 eingeführte Wörter, rund 8 600 Übungen; 13 weitere Lektionen (B2) gegliedert.
+**Umfang heute:** 198 fertige Lektionen – alle Stufen von Vor-A1 bis B2 komplett –, 1 335 eingeführte Wörter, rund 10 000 Übungen.
 
 ### Stand der Inhalte (ehrlich)
 
@@ -46,9 +46,9 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICU
 | **A2** | ✅ 40 fertige Lektionen in 11 Kapiteln: Perfekt mit *haben*/*sein*, *war*/*hatte* · trennbare und reflexive Verben, Tagesablauf · Akkusativ, Dativ, Pronomen (*mich/mir*), Possessivartikel · Präpositionen (Dativ, Akkusativ, *Wo?/Wohin?*, Zeit) · *und/aber/denn/deshalb*, *weil*, *dass*, *wenn* (mit Notrufnummern) · Arzttermin, Beschwerden, Beipackzettel, Krankmeldung · Bürgeramt, Bank, Briefe vom Amt, Verträge · Stellensuche, Kollegen, Schichtarbeit · Wohnungsanzeigen, Miete, Probleme in der Wohnung · Telefonate (als Lesetexte), Kurznachrichten, E-Mail · Hobbys, Gefühle, Reisen, Reklamationen |
 | **B1** | ✅ 40 fertige Lektionen in 12 Kapiteln: Präteritum (regelmäßig, unregelmäßig, Modalverben), Perfekt oder Präteritum, Futur mit *werden* · Nebensätze (*da, obwohl/trotzdem, als/wenn, bevor/nachdem* + Plusquamperfekt, *damit/um … zu*, *zu* + Infinitiv, indirekte Fragen mit *ob*) · Konjunktiv II (*würde, hätte, wäre, könnte, sollte*) · Relativsätze · Adjektivendungen, Komparativ, *als / so … wie* · Passiv (Präsens, Präteritum, mit Modalverb) · Verben mit Präpositionen, *worauf/darauf* · Meinung, Vor- und Nachteile, Begründungen · formelle E-Mail, Beschwerde, Behördenbriefe (*Bescheid, Widerspruch, Frist*), Nachrichten · Arztbriefe, Versicherungen · Arbeitsvertrag, Lohnabrechnung, Jobcenter/Ausländerbehörde · Medien und Betrug im Internet, Gesellschaft |
 | **B1+** | ✅ 17 fertige Lektionen in 6 Kapiteln: Genitiv, *lassen*, *entweder … oder / weder … noch* · Wiederholung aller Fälle, aller Zeiten und langer Sätze · Lesestrategien (Überschrift, Hauptaussage, Details, Fahrplan) · Online-Kauf und Rückgabe (Widerrufsrecht), Schule und Elternabend, Konflikte mit Nachbarn und Kollegen · typische Fehler türkischsprachiger Lernender (Artikel, Wortstellung, Präpositionen) · Mischaufgaben Umzug und Arzt/Versicherung |
-| **B2** | 📝 vollständige Gliederung (Kapitel, Unterkapitel, Lernziele), als „Hazırlanıyor“ markiert |
+| **B2** | ✅ 27 fertige Lektionen in 9 Kapiteln: *falls/sofern/indem, sodass, ohne … zu, statt … zu, je … desto, während* · Amtssprache (Nominalstil, *einen Antrag stellen*, *aufgrund/außerhalb/bezüglich*, *ist … zu / lässt sich / -bar*, Partizipien wie *die beigefügten Unterlagen*) · Konjunktiv II der Vergangenheit, Konjunktiv I in Nachrichten, Vermutungen (*wird wohl, dürfte, soll*) · Arbeitswelt (Mindestlohn, Betriebsrat, Weiterbildung), Bewerbungsschreiben, Wirtschaft (Inflation, Kredit, Zinsen) · Beziehungen, gesunde Lebensweise und Vorsorge, Vielfalt und Hilfe bei Diskriminierung · Datenschutz und KI, Umwelt und Mülltrennung · Nachrichtensprache, Politik als Wortschatz (neutral) · Argumentieren, schriftlich diskutieren, zusammenfassen · Redewendungen, Modalpartikeln, selbstständiges Lesen |
 
-Geplante Lektionen sind in der App sichtbar, aber eindeutig als **„Bu ders hazırlanıyor“** gekennzeichnet. Sie zählen weder als gelernt noch erscheinen sie in Tests.
+Alle Lektionen sind fertig. B2 ist dabei ehrlich als **langfristiges Ziel** beschrieben: Die letzte Lektion sagt ausdrücklich, dass der Abschluss der Lektionen keine bestandene B2-Prüfung bedeutet. Werden später neue Lektionen gegliedert, zeigt die App sie wie bisher als **„Bu ders hazırlanıyor“** an; sie zählen dann weder als gelernt noch erscheinen sie in Tests.
 
 ---
 
@@ -114,7 +114,7 @@ src/
     levels/a2/        A2, 11 Kapitel (komplett)
     levels/b1/        B1, 12 Kapitel (komplett)
     levels/b1p/       B1+, 6 Kapitel (komplett)
-    levels/planned.ts Gliederung B2
+    levels/b2/        B2, 9 Kapitel (komplett)
     levels/index.ts   Liste der Stufen-Pakete (jede Stufe = eigene Datei im Build)
     index.ts          Registry: lädt die Stufen beim Start, Nachschlagen von Lektionen, Wörtern, Übungen
   engine/             Lernlogik ohne Oberfläche
