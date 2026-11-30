@@ -1744,6 +1744,146 @@ const arastirma = vocab({
   ],
 });
 
+// ================================================================ Teil 11: Diplomatie, Recht und Kriminalität, Redeeinleitungen, Fernsehen, Armut und Gleichheit, Bevölkerung
+const diplomasi = vocab({
+  id: 'b2-k-diplomasi',
+  title: 'Diplomasi',
+  about: 'antlaşma, ittifak, yaptırım, zirve, resmî ziyaret, heyet, büyükelçi, büyükelçilik, ateşkes, Birleşmiş Milletler',
+  words: [
+    N('das', 'Abkommen', 'Abkommen', 'antlaşma', 'apkomın', ['Die Länder unterschreiben ein {Abkommen}.', 'Ülkeler bir antlaşma imzalıyor.']),
+    N('das', 'Bündnis', 'Bündnisse', 'ittifak', 'büntnis', ['Die Türkei ist Mitglied in einem {Bündnis}.', 'Türkiye bir ittifakın üyesi.']),
+    N('die', 'Sanktion', 'Sanktionen', 'yaptırım', 'zanktsyoon', ['Es gibt neue {Sanktionen} gegen das Land.', 'Ülkeye karşı yeni yaptırımlar var.']),
+    N('das', 'Gipfeltreffen', 'Gipfeltreffen', 'zirve toplantısı', 'gipfıltrefın', ['Beim {Gipfeltreffen} sprechen die Präsidenten über das Klima.', 'Zirvede devlet başkanları iklim hakkında konuşuyor.']),
+    N('der', 'Staatsbesuch', 'Staatsbesuche', 'resmî ziyaret (devlet)', 'ştaatsbezuuh', ['Der Präsident ist auf {Staatsbesuch} in Berlin.', 'Cumhurbaşkanı Berlin’de resmî ziyarette.']),
+    N('die', 'Delegation', 'Delegationen', 'heyet', 'delegatsyoon', ['Eine {Delegation} aus Ankara besucht Berlin.', 'Ankara’dan bir heyet Berlin’i ziyaret ediyor.']),
+    N('der', 'Botschafter', 'Botschafter', 'büyükelçi', 'bootşaftır', ['Der {Botschafter} spricht gut Deutsch.', 'Büyükelçi iyi Almanca konuşuyor.'], { cat: 'meslek' }),
+    N('die', 'Botschaft', 'Botschaften', 'büyükelçilik; mesaj', 'bootşaft', ['Für das Visum gehe ich zur {Botschaft}.', 'Vize için büyükelçiliğe gidiyorum.']),
+    N('der', 'Waffenstillstand', 'Waffenstillstände', 'ateşkes', 'vafınştilştant', ['Seit gestern gibt es einen {Waffenstillstand}.', 'Dünden beri ateşkes var.']),
+    N('die', 'Vereinten Nationen', '-', 'Birleşmiş Milletler (BM)', 'feraynten natsyoonın', ['Die Türkei ist Mitglied der {Vereinten Nationen}.', 'Türkiye Birleşmiş Milletler üyesi.'], { id: 'vereinte-nationen' }),
+    N('der', 'Außenminister', 'Außenminister', 'dışişleri bakanı', 'ausınministır', ['Der {Außenminister} fliegt nach Ankara.', 'Dışişleri bakanı Ankara’ya uçuyor.'], { cat: 'meslek' }),
+    A('diplomatisch', 'diplomatik', 'diplomaatiş', ['Sie antwortet sehr {diplomatisch}.', 'Çok diplomatik cevap veriyor.']),
+  ],
+});
+
+const hukuk2 = vocab({
+  id: 'b2-k-hukuk2',
+  title: 'Hukuk (B2-2)',
+  about: 'sözleşme şartları, madde, dava, dava açmak, tanık, suçlu, suçsuz, kabahat, para cezası, ertelenmiş ceza, adalet',
+  words: [
+    N('die', 'Vertragsbedingungen', '-', 'sözleşme şartları (hep çoğul)', 'fertraaksbedingungın', ['Lesen Sie die {Vertragsbedingungen} genau.', 'Sözleşme şartlarını dikkatle okuyun.']),
+    N('die', 'Klausel', 'Klauseln', 'madde (sözleşmede)', 'klauzıl', ['Im Vertrag steht eine wichtige {Klausel}.', 'Sözleşmede önemli bir madde var.']),
+    N('die', 'Klage', 'Klagen', 'dava', 'klaage', ['Die {Klage} hat Erfolg.', 'Dava başarılı oluyor.']),
+    V('klagen', 'klagt', 'hat geklagt', 'dava açmak; yakınmak', 'klaagın', ['Sie {klagt} gegen den Vermieter.', 'Ev sahibine dava açıyor.']),
+    V('verklagen', 'verklagt', 'hat verklagt', 'dava etmek', 'ferklaagın', ['Der Kunde {verklagt} die Firma.', 'Müşteri şirketi dava ediyor.']),
+    N('der', 'Zeuge', 'Zeugen', 'tanık', 'tsoyge', ['Der {Zeuge} hat alles gesehen.', 'Tanık her şeyi gördü.'], { cat: 'kisi' }),
+    A('schuldig', 'suçlu', 'şuldih', ['Das Gericht findet ihn {schuldig}.', 'Mahkeme onu suçlu buluyor.']),
+    A('unschuldig', 'suçsuz', 'unşuldih', ['Ich bin {unschuldig}!', 'Ben suçsuzum!']),
+    N('die', 'Schuld', '-', 'suç, kabahat', 'şult', ['Das ist nicht meine {Schuld}.', 'Bu benim suçum değil.']),
+    N('die', 'Geldstrafe', 'Geldstrafen', 'para cezası', 'geltştraafe', ['Er muss eine {Geldstrafe} zahlen.', 'Para cezası ödemek zorunda.']),
+    N('die', 'Bewährung', '-', 'ertelenmiş ceza (şartlı)', 'beveerung', ['Er bekommt ein Jahr auf {Bewährung}.', 'Bir yıl ertelenmiş ceza alıyor.']),
+    N('die', 'Gerechtigkeit', '-', 'adalet', 'gerehtihkayt', ['Die Menschen wollen {Gerechtigkeit}.', 'İnsanlar adalet istiyor.']),
+  ],
+});
+
+const suc = vocab({
+  id: 'b2-k-suc',
+  title: 'Suç ve polis',
+  about: 'karakol, polise bildirmek, hırsızlık, ev soygunu, dolandırmak, gözaltı, şüpheli, hapis, şiddet, soygun, olay',
+  words: [
+    N('die', 'Polizeiwache', 'Polizeiwachen', 'karakol', 'politsayvahe', ['Wo ist die nächste {Polizeiwache}?', 'En yakın karakol nerede?']),
+    V('anzeigen', 'zeigt an', 'hat angezeigt', 'polise bildirmek, şikâyet etmek', 'antsaygın', ['Ich zeige den Diebstahl bei der Polizei {an}.', 'Hırsızlığı polise bildiriyorum.']),
+    N('der', 'Diebstahl', 'Diebstähle', 'hırsızlık', 'diipştaal', ['Der {Diebstahl} ist in der Nacht passiert.', 'Hırsızlık gece oldu.']),
+    N('der', 'Einbruch', 'Einbrüche', 'ev soygunu (zorla girme)', 'aynbruh', ['Bei uns gab es einen {Einbruch}.', 'Evimize hırsız girdi.']),
+    V('einbrechen', 'bricht ein', 'ist eingebrochen', 'zorla girmek (soymak için)', 'aynbrehın', ['Diebe sind in die Wohnung {eingebrochen}.', 'Hırsızlar daireye girdi.']),
+    V('betrügen', 'betrügt', 'hat betrogen', 'dolandırmak; aldatmak', 'betrüügın', ['Der Verkäufer hat mich {betrogen}.', 'Satıcı beni dolandırdı.']),
+    N('die', 'Festnahme', 'Festnahmen', 'gözaltı, yakalama', 'festnaame', ['Nach der {Festnahme} spricht der Täter nicht.', 'Gözaltından sonra fail konuşmuyor.']),
+    A('verdächtig', 'şüpheli', 'ferdehtih', ['Der Mann ist {verdächtig}.', 'Adam şüpheli.']),
+    N('die', 'Haft', '-', 'hapis, tutukluluk', 'haft', ['Er sitzt in {Haft}.', 'Hapiste yatıyor.']),
+    N('die', 'Gewalt', '-', 'şiddet', 'gevalt', ['{Gewalt} ist keine Lösung.', 'Şiddet çözüm değildir.']),
+    N('der', 'Überfall', 'Überfälle', 'soygun, saldırı', 'üübırfal', ['Es gab einen {Überfall} auf eine Bank.', 'Bir bankaya soygun yapıldı.']),
+    N('die', 'Tat', 'Taten', 'eylem, suç', 'taat', ['Die Polizei sucht Zeugen für die {Tat}.', 'Polis olay için tanık arıyor.']),
+  ],
+});
+
+const aktarma = vocab({
+  id: 'b2-k-aktarma',
+  title: 'Söyleneni aktarmak',
+  about: 'açıklama yapmak, vurgulamak, ima etmek, netleştirmek, çağrıda bulunmak, uyarmak, suçlamak, sitem, kendini savunmak',
+  words: [
+    V('sich äußern', 'äußert sich', 'hat sich geäußert', 'görüş bildirmek, açıklama yapmak', 'zih oysırn', ['Der Minister {äußert} sich nicht.', 'Bakan açıklama yapmıyor.']),
+    V('betonen', 'betont', 'hat betont', 'vurgulamak', 'betoonın', ['Der Arzt {betont}, dass Sport wichtig ist.', 'Doktor sporun önemli olduğunu vurguluyor.']),
+    V('andeuten', 'deutet an', 'hat angedeutet', 'ima etmek', 'andoytın', ['Sie deutet {an}, dass sie kündigen will.', 'İşten ayrılmak istediğini ima ediyor.']),
+    V('klarstellen', 'stellt klar', 'hat klargestellt', 'açıkça belirtmek', 'klaarştelın', ['Ich möchte etwas {klarstellen}.', 'Bir şeyi açıkça belirtmek istiyorum.']),
+    V('auffordern', 'fordert auf', 'hat aufgefordert', 'çağrıda bulunmak, istemek', 'auffordırn', ['Die Polizei fordert die Leute {auf}, zu Hause zu bleiben.', 'Polis insanlara evde kalma çağrısı yapıyor.']),
+    N('die', 'Aufforderung', 'Aufforderungen', 'çağrı, talep', 'auffordırung', ['Wir haben eine {Aufforderung} zur Zahlung bekommen.', 'Ödeme talebi aldık.']),
+    V('warnen', 'warnt', 'hat gewarnt', 'uyarmak', 'varnın', ['Die Polizei {warnt} vor Glatteis.', 'Polis buzlanmaya karşı uyarıyor.']),
+    N('die', 'Warnung', 'Warnungen', 'uyarı', 'varnung', ['Es gibt eine {Warnung} vor dem Unwetter.', 'Kötü havaya karşı bir uyarı var.']),
+    V('beschuldigen', 'beschuldigt', 'hat beschuldigt', 'suçlamak', 'beşuldigın', ['Sie {beschuldigt} ihren Nachbarn.', 'Komşusunu suçluyor.']),
+    V('vorwerfen', 'wirft vor', 'hat vorgeworfen', 'sitem etmek, kabahat bulmak', 'foorverfın', ['Er wirft mir {vor}, dass ich zu spät komme.', 'Geç kaldığım için bana sitem ediyor.']),
+    N('der', 'Vorwurf', 'Vorwürfe', 'suçlama, sitem', 'foorvurf', ['Das ist ein schwerer {Vorwurf}.', 'Bu ağır bir suçlama.']),
+    V('sich rechtfertigen', 'rechtfertigt sich', 'hat sich gerechtfertigt', 'kendini savunmak', 'zih rehtfertigın', ['Du musst dich nicht {rechtfertigen}.', 'Kendini savunmak zorunda değilsin.']),
+  ],
+});
+
+const medya3 = vocab({
+  id: 'b2-k-medya3',
+  title: 'Televizyon ve yayın',
+  about: 'reyting, reklam filmi, reklam arası, sunucu, sunmak, yayınlamak, canlı yayın, çevrim içi arşiv, format',
+  words: [
+    N('die', 'Einschaltquote', 'Einschaltquoten', 'izlenme oranı (reyting)', 'aynşaltkvoote', ['Die Serie hat eine hohe {Einschaltquote}.', 'Dizinin reytingi yüksek.']),
+    N('der', 'Werbespot', 'Werbespots', 'reklam filmi', 'verbeşpot', ['Der {Werbespot} ist sehr lustig.', 'Reklam filmi çok komik.']),
+    N('die', 'Werbepause', 'Werbepausen', 'reklam arası', 'verbepauze', ['In der {Werbepause} koche ich Tee.', 'Reklam arasında çay demliyorum.']),
+    N('der', 'Moderator', 'Moderatoren', 'sunucu (program)', 'moderaator', ['Der {Moderator} spricht sehr schnell.', 'Sunucu çok hızlı konuşuyor.'], { cat: 'meslek' }),
+    V('moderieren', 'moderiert', 'hat moderiert', '(programı) sunmak', 'moderiirın', ['Sie {moderiert} eine Talkshow.', 'Bir sohbet programı sunuyor.']),
+    V('ausstrahlen', 'strahlt aus', 'hat ausgestrahlt', 'yayınlamak (TV)', 'ausştraalın', ['Der Sender strahlt den Film am Sonntag {aus}.', 'Kanal filmi pazar günü yayınlıyor.']),
+    V('übertragen', 'überträgt', 'hat übertragen', 'canlı yayınlamak; aktarmak', 'üübırtraagın', ['Das Fernsehen {überträgt} das Spiel.', 'Televizyon maçı yayınlıyor.']),
+    N('die', 'Übertragung', 'Übertragungen', 'yayın (canlı)', 'üübırtraagung', ['Die {Übertragung} beginnt um acht Uhr.', 'Yayın saat sekizde başlıyor.']),
+    N('die', 'Mediathek', 'Mediatheken', 'çevrim içi arşiv (kanalın)', 'mediyateek', ['Den Film kann man in der {Mediathek} sehen.', 'Filmi kanalın çevrim içi arşivinde izleyebilirsiniz.']),
+    N('der', 'Livestream', 'Livestreams', 'canlı yayın (internette)', 'layfstriim', ['Ich sehe das Konzert im {Livestream}.', 'Konseri internetten canlı izliyorum.']),
+    N('das', 'Format', 'Formate', 'format', 'formaat', ['Das {Format} der Sendung ist neu.', 'Programın formatı yeni.']),
+  ],
+});
+
+const toplum3 = vocab({
+  id: 'b2-k-toplum3',
+  title: 'Yoksulluk ve eşitlik',
+  about: 'yoksulluk, zenginlik, eşitsizlik, eşitlik, evsizlik, evsiz, sosyal yardım, vatandaş parası, fırsat eşitliği, ayrımcılık',
+  words: [
+    N('die', 'Armut', '-', 'yoksulluk', 'armuut', ['Viele Kinder leben in {Armut}.', 'Birçok çocuk yoksulluk içinde yaşıyor.']),
+    N('der', 'Reichtum', 'Reichtümer', 'zenginlik', 'rayhtuum', ['Geld und {Reichtum} sind nicht alles.', 'Para ve zenginlik her şey değildir.']),
+    N('die', 'Ungleichheit', 'Ungleichheiten', 'eşitsizlik', 'unglayhhayt', ['Die {Ungleichheit} zwischen Arm und Reich wächst.', 'Zenginle fakir arasındaki eşitsizlik büyüyor.']),
+    N('die', 'Gleichheit', '-', 'eşitlik', 'glayhhayt', ['Die {Gleichheit} von Mann und Frau ist wichtig.', 'Kadın erkek eşitliği önemli.']),
+    N('die', 'Obdachlosigkeit', '-', 'evsizlik', 'opdahloozihkayt', ['Die Stadt tut etwas gegen {Obdachlosigkeit}.', 'Şehir evsizliğe karşı bir şeyler yapıyor.']),
+    A('obdachlos', 'evsiz', 'opdahloos', ['Der Mann ist seit einem Jahr {obdachlos}.', 'Adam bir yıldır evsiz.']),
+    N('die', 'Sozialhilfe', '-', 'sosyal yardım', 'zotsyaalhilfe', ['Sie lebt von {Sozialhilfe}.', 'Sosyal yardımla geçiniyor.']),
+    N('das', 'Bürgergeld', '-', 'vatandaş parası (işsizlere devlet desteği)', 'bürgırgelt', ['Ohne Arbeit bekommt man {Bürgergeld}.', 'İşi olmayan vatandaş parası alır.']),
+    N('die', 'Altersarmut', '-', 'yaşlılıkta yoksulluk', 'altırsarmuut', ['Viele Rentner haben Angst vor {Altersarmut}.', 'Birçok emekli yaşlılıkta yoksul kalmaktan korkuyor.']),
+    N('die', 'Chancengleichheit', '-', 'fırsat eşitliği', 'şangsınglayhhayt', ['Alle Kinder brauchen {Chancengleichheit}.', 'Bütün çocukların fırsat eşitliğine ihtiyacı var.']),
+    N('die', 'Benachteiligung', 'Benachteiligungen', 'ayrımcılık, dezavantajlı bırakma', 'benahtayligung', ['Das ist eine {Benachteiligung} von Frauen.', 'Bu kadınlara karşı ayrımcılık.']),
+    V('benachteiligen', 'benachteiligt', 'hat benachteiligt', 'haksızlık etmek, dezavantajlı bırakmak', 'benahtayligın', ['Das Gesetz {benachteiligt} Familien.', 'Yasa ailelere haksızlık ediyor.']),
+  ],
+});
+
+const nufus = vocab({
+  id: 'b2-k-nufus',
+  title: 'Nüfus ve göç',
+  about: 'kuşak çatışması, doğum oranı, yaşam süresi, göç, göç etmek, göçmen, vatandaşlık, oy hakkı, sivil toplum, toplumsal katılım',
+  words: [
+    N('der', 'Generationenkonflikt', 'Generationenkonflikte', 'kuşak çatışması', 'generatsyoonınkonflikt', ['Zwischen Eltern und Kindern gibt es oft einen {Generationenkonflikt}.', 'Ebeveynlerle çocuklar arasında sık sık kuşak çatışması olur.']),
+    N('die', 'Geburtenrate', 'Geburtenraten', 'doğum oranı', 'gebuurtınraate', ['Die {Geburtenrate} in Deutschland ist niedrig.', 'Almanya’da doğum oranı düşük.']),
+    N('die', 'Lebenserwartung', '-', 'ortalama yaşam süresi', 'leebınservartung', ['Die {Lebenserwartung} steigt.', 'Ortalama yaşam süresi artıyor.']),
+    N('die', 'Einwanderung', '-', 'göç (ülkeye gelme)', 'aynvandırung', ['Deutschland braucht {Einwanderung}.', 'Almanya’nın göçe ihtiyacı var.']),
+    N('die', 'Auswanderung', '-', 'göç (ülkeden gitme)', 'ausvandırung', ['Nach der {Auswanderung} war alles neu.', 'Göç ettikten sonra her şey yeniydi.']),
+    V('auswandern', 'wandert aus', 'ist ausgewandert', 'başka ülkeye göç etmek', 'ausvandırn', ['Mein Onkel will {auswandern}.', 'Amcam başka bir ülkeye göç etmek istiyor.']),
+    V('einwandern', 'wandert ein', 'ist eingewandert', 'bir ülkeye göç etmek', 'aynvandırn', ['Meine Eltern sind 1970 nach Deutschland {eingewandert}.', 'Annemle babam 1970’te Almanya’ya göç etti.']),
+    N('der', 'Einwanderer', 'Einwanderer', 'göçmen', 'aynvandırır', ['Viele {Einwanderer} lernen Deutsch.', 'Birçok göçmen Almanca öğreniyor.'], { cat: 'kisi' }),
+    N('die', 'Staatsbürgerschaft', 'Staatsbürgerschaften', 'vatandaşlık', 'ştaatsbürgırşaft', ['Er hat zwei {Staatsbürgerschaften}.', 'İki vatandaşlığı var.']),
+    N('das', 'Wahlrecht', '-', 'oy hakkı', 'vaalreht', ['Ab 18 hat man das {Wahlrecht}.', '18 yaşından itibaren oy hakkı vardır.']),
+    N('die', 'Zivilgesellschaft', '-', 'sivil toplum', 'tsiviilgezelşaft', ['Die {Zivilgesellschaft} hilft den Flüchtlingen.', 'Sivil toplum mültecilere yardım ediyor.']),
+    N('die', 'Teilhabe', '-', 'toplumsal hayata katılım', 'taylhaabe', ['Sprache ist wichtig für die {Teilhabe}.', 'Dil, topluma katılım için önemli.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2, fiil4],
@@ -1752,7 +1892,7 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-4': [calisma1, calisma2, isyasam3, ekonomi1, ekonomi2, ekonomi3, basvuru1, basvuru2, basvuru3, degisim, proje1, proje2],
   'b2-5': [saglik1, saglik2, saglik3, ruh, birlikte1, birlikte2, ask, iletisim3, kisilik1, kisilik2, cocuk1, cocuk2],
   'b2-6': [bilim, arastirma, dijital1, dijital2, ayarlar, cevre1, cevre2, cevre3, hava3, ekosistem, ariza, tamir, ulasim],
-  'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2, toplumsal],
+  'b2-7': [siyaset1, siyaset2, diplomasi, hukuk, hukuk2, suc, olay, aktarma, basin1, basin2, medya3, toplumsal, toplum3, nufus],
   'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4, sifat1, sifat2, sifat3],
   'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat],
 };

@@ -918,6 +918,23 @@ const ofis = vocab({
   ],
 });
 
+const devlet = vocab({
+  id: 'b1-k-devlet',
+  title: 'Devlet ve siyaset',
+  about: 'cumhurbaşkanı, meclis, politikacı, uluslararası, ulusal, millet, AB, vatandaş, belediye idaresi',
+  words: [
+    N('der', 'Präsident', 'Präsidenten', 'cumhurbaşkanı, başkan', 'prezident', ['Der {Präsident} besucht Deutschland.', 'Cumhurbaşkanı Almanya’yı ziyaret ediyor.'], { cat: 'kisi' }),
+    N('das', 'Parlament', 'Parlamente', 'meclis, parlamento', 'parlament', ['Das {Parlament} ist in Berlin.', 'Meclis Berlin’de.']),
+    N('der', 'Politiker', 'Politiker', 'politikacı', 'politikır', ['Viele {Politiker} kommen zum Fest.', 'Birçok politikacı şenliğe geliyor.'], { cat: 'meslek' }),
+    A('international', 'uluslararası', 'internatsyonaal', ['Das ist eine {internationale} Firma.', 'Bu uluslararası bir şirket.']),
+    A('national', 'ulusal', 'natsyonaal', ['Heute ist ein {nationaler} Feiertag.', 'Bugün ulusal bayram.']),
+    N('die', 'Nation', 'Nationen', 'millet, ulus', 'natsyoon', ['Viele {Nationen} arbeiten zusammen.', 'Birçok ulus birlikte çalışıyor.']),
+    N('die', 'EU', '-', 'Avrupa Birliği (AB)', 'ee-uu', ['Deutschland ist in der {EU}.', 'Almanya AB’de.']),
+    N('der', 'Staatsbürger', 'Staatsbürger', 'vatandaş (bir devletin)', 'ştaatsbürgır', ['Alle {Staatsbürger} dürfen wählen.', 'Bütün vatandaşlar oy kullanabilir.'], { cat: 'kisi' }),
+    N('die', 'Stadtverwaltung', 'Stadtverwaltungen', 'belediye idaresi', 'ştatfervaltung', ['Die {Stadtverwaltung} ist im Rathaus.', 'Belediye idaresi belediye binasında.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-1': [zaman, plan, hayvan],
@@ -931,5 +948,5 @@ export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-9': [yazisma, formular],
   'b1-10': [hastane, sigorta, organ, belirti],
   'b1-11': [meslekB1, para, resmi, ofis],
-  'b1-12': [toplum, medya, gelenek, din, goc],
+  'b1-12': [toplum, devlet, medya, gelenek, din, goc],
 };
