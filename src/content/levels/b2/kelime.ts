@@ -878,15 +878,252 @@ const tuketici2 = vocab({
   ],
 });
 
+// ================================================================ Block 2: häufige B2-Verben, Nomen und Adjektive
+const fiil1 = vocab({
+  id: 'b2-k-fiil1',
+  title: 'Önemli fiiller (B2-1)',
+  about: 'üstesinden gelmek, etkilemek, katkıda bulunmak, dikkate almak, değerlendirmek, mümkün kılmak',
+  words: [
+    V('bewältigen', 'bewältigt', 'hat bewältigt', 'üstesinden gelmek', 'beveltigın', ['Wir haben die Krise gut {bewältigt}.', 'Krizin üstesinden iyi geldik.']),
+    V('beeinflussen', 'beeinflusst', 'hat beeinflusst', 'etkilemek', 'beaynflusın', ['Das Wetter {beeinflusst} meine Laune.', 'Hava ruh hâlimi etkiliyor.']),
+    V('beitragen', 'trägt bei', 'hat beigetragen', 'katkıda bulunmak', 'baytraagın', ['Jeder kann zum Umweltschutz {beitragen}.', 'Herkes çevre korumaya katkıda bulunabilir.']),
+    V('berücksichtigen', 'berücksichtigt', 'hat berücksichtigt', 'dikkate almak', 'berükzihtigın', ['Bitte {berücksichtigen} Sie meine Wünsche.', 'Lütfen isteklerimi dikkate alın.']),
+    V('betreffen', 'betrifft', 'hat betroffen', 'ilgilendirmek', 'betrefın', ['Das Problem {betrifft} uns alle.', 'Sorun hepimizi ilgilendiriyor.']),
+    V('bewerten', 'bewertet', 'hat bewertet', 'değerlendirmek', 'beveertın', ['Die Kunden {bewerten} das Hotel sehr gut.', 'Müşteriler oteli çok iyi değerlendiriyor.']),
+    V('bezeichnen', 'bezeichnet', 'hat bezeichnet', 'adlandırmak', 'betsayhnın', ['Wie {bezeichnet} man das auf Deutsch?', 'Buna Almancada ne denir?']),
+    V('darstellen', 'stellt dar', 'hat dargestellt', 'göstermek, tasvir etmek', 'daarştelın', ['Das Bild stellt eine Familie {dar}.', 'Resim bir aileyi tasvir ediyor.']),
+    V('durchführen', 'führt durch', 'hat durchgeführt', 'gerçekleştirmek', 'durhfüürın', ['Wir führen eine Umfrage {durch}.', 'Bir anket gerçekleştiriyoruz.']),
+    V('ermöglichen', 'ermöglicht', 'hat ermöglicht', 'mümkün kılmak', 'ermööklihın', ['Das Geld {ermöglicht} ihr das Studium.', 'Para ona üniversite okumayı mümkün kılıyor.']),
+    V('erfordern', 'erfordert', 'hat erfordert', 'gerektirmek', 'erfordırn', ['Die Arbeit {erfordert} viel Geduld.', 'İş çok sabır gerektiriyor.']),
+    V('festlegen', 'legt fest', 'hat festgelegt', 'belirlemek', 'festleegın', ['Wir legen den Termin {fest}.', 'Randevuyu belirliyoruz.']),
+  ],
+});
+
+const fiil2 = vocab({
+  id: 'b2-k-fiil2',
+  title: 'Önemli fiiller (B2-2)',
+  about: 'tespit etmek, desteklemek, vurgulamak, düşünmek, azalmak, etkilemek, hayata geçirmek',
+  words: [
+    V('feststellen', 'stellt fest', 'hat festgestellt', 'tespit etmek', 'festştelın', ['Der Arzt stellt eine Entzündung {fest}.', 'Doktor bir iltihap tespit ediyor.']),
+    V('fördern', 'fördert', 'hat gefördert', 'desteklemek, teşvik etmek', 'fördırn', ['Die Stadt {fördert} die Kultur.', 'Şehir kültürü destekliyor.']),
+    V('gewährleisten', 'gewährleistet', 'hat gewährleistet', 'güvence altına almak', 'geveerlaystın', ['Die Firma {gewährleistet} die Sicherheit.', 'Firma güvenliği garanti ediyor.']),
+    V('hervorheben', 'hebt hervor', 'hat hervorgehoben', 'vurgulamak', 'herfoorheebın', ['Ich möchte das Problem {hervorheben}.', 'Bu sorunu vurgulamak istiyorum.']),
+    V('nachdenken', 'denkt nach', 'hat nachgedacht', 'üzerinde düşünmek', 'naahdenkın', ['Ich muss darüber {nachdenken}.', 'Bunun üzerinde düşünmem lazım.']),
+    V('nachlassen', 'lässt nach', 'hat nachgelassen', 'azalmak, hafiflemek', 'naahlasın', ['Die Schmerzen lassen {nach}.', 'Ağrılar hafifliyor.'], { ich: '–' }),
+    V('sich auseinandersetzen', 'setzt sich auseinander', 'hat sich auseinandergesetzt', 'ele almak, uğraşmak (mit)', 'zih auseynandırzetsın', ['Wir müssen uns mit dem Problem {auseinandersetzen}.', 'Sorunu ele almalıyız.']),
+    V('sich auswirken', 'wirkt sich aus', 'hat sich ausgewirkt', 'etki etmek (auf)', 'zih ausvirkın', ['Der Stress wirkt sich auf die Gesundheit {aus}.', 'Stres sağlığı etkiliyor.'], { ich: '–' }),
+    V('sich ergeben', 'ergibt sich', 'hat sich ergeben', 'ortaya çıkmak', 'zih ergeebın', ['Es {ergibt} sich ein neues Problem.', 'Yeni bir sorun ortaya çıkıyor.'], { ich: '–' }),
+    V('sich herausstellen', 'stellt sich heraus', 'hat sich herausgestellt', 'anlaşılmak', 'zih herausştelın', ['Es hat sich {herausgestellt}, dass er recht hatte.', 'Onun haklı olduğu anlaşıldı.'], { ich: '–' }),
+    V('umsetzen', 'setzt um', 'hat umgesetzt', 'hayata geçirmek', 'umzetsın', ['Wir setzen den Plan {um}.', 'Planı hayata geçiriyoruz.']),
+    V('unterscheiden', 'unterscheidet', 'hat unterschieden', 'ayırt etmek', 'untırşaydın', ['Ich kann die Zwillinge nicht {unterscheiden}.', 'İkizleri birbirinden ayıramıyorum.']),
+  ],
+});
+
+const fiil3 = vocab({
+  id: 'b2-k-fiil3',
+  title: 'Önemli fiiller (B2-3)',
+  about: 'açıklığa kavuşturmak, aktarmak, sebep olmak, dayanmak, karşılamak, geçerli olmak',
+  words: [
+    V('verdeutlichen', 'verdeutlicht', 'hat verdeutlicht', 'açıkça göstermek', 'ferdoytlihın', ['Das Beispiel {verdeutlicht} das Problem.', 'Örnek sorunu açıkça gösteriyor.']),
+    V('vermitteln', 'vermittelt', 'hat vermittelt', 'aktarmak; aracılık etmek', 'fermitıln', ['Die Lehrerin {vermittelt} Wissen.', 'Öğretmen bilgi aktarıyor.']),
+    V('verursachen', 'verursacht', 'hat verursacht', 'sebep olmak', 'feruurzahın', ['Rauchen {verursacht} Krebs.', 'Sigara kansere yol açar.']),
+    V('vorkommen', 'kommt vor', 'ist vorgekommen', 'olmak, rastlanmak', 'foorkomın', ['Das kann {vorkommen}.', 'Böyle şeyler olabilir.'], { ich: '–' }),
+    V('beruhen', 'beruht', 'hat beruht', 'dayanmak (auf)', 'beruuın', ['Der Film {beruht} auf einer wahren Geschichte.', 'Film gerçek bir hikâyeye dayanıyor.'], { ich: '–' }),
+    V('sich beziehen', 'bezieht sich', 'hat sich bezogen', 'atıfta bulunmak (auf)', 'zih betsiiın', ['Ich {beziehe} mich auf Ihren Brief.', 'Mektubunuza atıfta bulunuyorum.']),
+    V('entsprechen', 'entspricht', 'hat entsprochen', 'karşılamak, uymak', 'entşprehın', ['Das {entspricht} nicht meinen Erwartungen.', 'Bu beklentilerimi karşılamıyor.']),
+    V('gelten', 'gilt', 'hat gegolten', 'geçerli olmak', 'geltın', ['Die Regel {gilt} für alle.', 'Kural herkes için geçerli.']),
+    V('herrschen', 'herrscht', 'hat geherrscht', 'hâkim olmak', 'herşın', ['Hier {herrscht} Ordnung.', 'Burada düzen hâkim.']),
+    V('stammen', 'stammt', 'hat gestammt', 'kökeni olmak', 'ştamın', ['Meine Familie {stammt} aus Ankara.', 'Ailem Ankaralı.']),
+    V('überwiegen', 'überwiegt', 'hat überwogen', 'ağır basmak', 'üübırviigın', ['Die Vorteile {überwiegen}.', 'Avantajlar ağır basıyor.'], { ich: '–' }),
+    V('verfügen', 'verfügt', 'hat verfügt', 'sahip olmak (über)', 'ferfüügın', ['Das Hotel {verfügt} über einen Parkplatz.', 'Otelin bir otoparkı var.']),
+  ],
+});
+
+const kavram1 = vocab({
+  id: 'b2-k-kavram1',
+  title: 'Soyut kavramlar (1)',
+  about: 'yaklaşım, vesile, hak, boyut, ihtiyaç, alan, bilinç, temel, zorluk, arka plan',
+  words: [
+    N('der', 'Ansatz', 'Ansätze', 'yaklaşım', 'anzats', ['Das ist ein guter {Ansatz}.', 'Bu iyi bir yaklaşım.']),
+    N('der', 'Anlass', 'Anlässe', 'vesile, sebep', 'anlas', ['Der {Anlass} ist ein Geburtstag.', 'Vesile bir doğum günü.']),
+    N('der', 'Anspruch', 'Ansprüche', 'hak (talep)', 'anşpruh', ['Sie haben {Anspruch} auf Urlaub.', 'İzin hakkınız var.']),
+    N('das', 'Ausmaß', 'Ausmaße', 'boyut', 'ausmaas', ['Das {Ausmaß} der Katastrophe ist groß.', 'Felaketin boyutu büyük.']),
+    N('der', 'Bedarf', '-', 'ihtiyaç', 'bedarf', ['Bei {Bedarf} rufen Sie mich an.', 'İhtiyaç olursa beni arayın.']),
+    N('das', 'Bedürfnis', 'Bedürfnisse', 'gereksinim', 'bedürfnis', ['Schlaf ist ein {Bedürfnis}.', 'Uyku bir gereksinimdir.']),
+    N('der', 'Bereich', 'Bereiche', 'alan', 'berayh', ['Sie arbeitet im {Bereich} Pflege.', 'Bakım alanında çalışıyor.']),
+    N('das', 'Bewusstsein', '-', 'bilinç, farkındalık', 'bevustzayn', ['Das {Bewusstsein} für die Umwelt wächst.', 'Çevre bilinci artıyor.']),
+    N('die', 'Erkenntnis', 'Erkenntnisse', 'bulgu, kavrayış', 'erkentnis', ['Die Forschung bringt neue {Erkenntnisse}.', 'Araştırma yeni bulgular getiriyor.']),
+    N('die', 'Grundlage', 'Grundlagen', 'temel', 'gruntlaage', ['Sprache ist die {Grundlage} für Integration.', 'Dil uyumun temelidir.']),
+    N('die', 'Herausforderung', 'Herausforderungen', 'zorluk, meydan okuma', 'herausfordırung', ['Die neue Stelle ist eine {Herausforderung}.', 'Yeni iş bir meydan okuma.']),
+    N('der', 'Hintergrund', 'Hintergründe', 'arka plan', 'hintırgrunt', ['Ich kenne den {Hintergrund} nicht.', 'Arka planı bilmiyorum.']),
+  ],
+});
+
+const kavram2 = vocab({
+  id: 'b2-k-kavram2',
+  title: 'Soyut kavramlar (2)',
+  about: 'ilgi, ayrıntı, ölçüt, belirti, yöntem, odak, seviye, ilke, süreç, çerçeve',
+  words: [
+    N('das', 'Interesse', 'Interessen', 'ilgi', 'interese', ['Danke für Ihr {Interesse}.', 'İlginiz için teşekkürler.']),
+    N('das', 'Detail', 'Details', 'ayrıntı', 'detay', ['Erzählen Sie mir alle {Details}.', 'Bana bütün ayrıntıları anlatın.']),
+    N('der', 'Maßstab', 'Maßstäbe', 'ölçüt', 'maasştaap', ['Das ist kein guter {Maßstab}.', 'Bu iyi bir ölçüt değil.']),
+    N('das', 'Merkmal', 'Merkmale', 'özellik, belirti', 'merkmaal', ['Ein {Merkmal} der Krankheit ist Fieber.', 'Hastalığın bir belirtisi ateştir.']),
+    N('die', 'Methode', 'Methoden', 'yöntem', 'metoode', ['Das ist eine gute {Methode} zum Lernen.', 'Bu öğrenmek için iyi bir yöntem.']),
+    N('der', 'Mittelpunkt', 'Mittelpunkte', 'merkez, odak', 'mitılpunkt', ['Das Kind steht im {Mittelpunkt}.', 'Çocuk ilgi odağında.']),
+    N('das', 'Motiv', 'Motive', 'sebep, güdü', 'motiif', ['Das {Motiv} ist nicht klar.', 'Sebep belli değil.']),
+    N('das', 'Niveau', 'Niveaus', 'seviye', 'nivoo', ['Das {Niveau} ist sehr gut.', 'Seviye çok iyi.']),
+    N('das', 'Prinzip', 'Prinzipien', 'ilke, prensip', 'printsiip', ['Das ist eine Frage des {Prinzips}.', 'Bu bir prensip meselesi.']),
+    N('der', 'Prozess', 'Prozesse', 'süreç; dava', 'protses', ['Lernen ist ein {Prozess}, der Zeit braucht.', 'Öğrenmek zaman alan bir süreçtir.']),
+    N('der', 'Rahmen', 'Rahmen', 'çerçeve, kapsam', 'raamın', ['Im {Rahmen} des Projekts lernen wir viel.', 'Proje kapsamında çok şey öğreniyoruz.']),
+    N('der', 'Schwerpunkt', 'Schwerpunkte', 'odak noktası', 'şveerpunkt', ['Der {Schwerpunkt} ist das Sprechen.', 'Odak noktası konuşmak.']),
+  ],
+});
+
+const kavram3 = vocab({
+  id: 'b2-k-kavram3',
+  title: 'Soyut kavramlar (3)',
+  about: 'yapı, eğilim, koşul, işlem, karşılaştırma, değişim, değer, fırsat, alışkanlık, fikir',
+  known: ['wichtiger', 'schlechte'],
+  words: [
+    N('die', 'Struktur', 'Strukturen', 'yapı', 'ştruktuur', ['Der Text hat eine klare {Struktur}.', 'Metnin açık bir yapısı var.']),
+    N('die', 'Tendenz', 'Tendenzen', 'eğilim', 'tendents', ['Die {Tendenz} ist positiv.', 'Eğilim olumlu.']),
+    N('der', 'Umgang', '-', 'ilişki, davranış biçimi (mit)', 'umgang', ['Der {Umgang} mit Kunden ist wichtig.', 'Müşterilerle ilişki önemli.']),
+    N('der', 'Umstand', 'Umstände', 'koşul, durum', 'umştant', ['Die {Umstände} sind schwierig.', 'Koşullar zor.']),
+    N('das', 'Verfahren', 'Verfahren', 'işlem; dava', 'ferfaarın', ['Das {Verfahren} dauert drei Monate.', 'İşlem üç ay sürüyor.']),
+    N('der', 'Vergleich', 'Vergleiche', 'karşılaştırma', 'ferglayh', ['Im {Vergleich} zu gestern ist es heute warm.', 'Düne kıyasla bugün hava sıcak.']),
+    N('der', 'Vorgang', 'Vorgänge', 'süreç, işlem', 'foorgang', ['Der {Vorgang} ist kompliziert.', 'İşlem karmaşık.']),
+    N('der', 'Wandel', '-', 'değişim', 'vandıl', ['Die Gesellschaft ist im {Wandel}.', 'Toplum değişim içinde.']),
+    N('der', 'Wert', 'Werte', 'değer', 'veert', ['Familie ist für mich ein wichtiger {Wert}.', 'Aile benim için önemli bir değer.']),
+    N('die', 'Gelegenheit', 'Gelegenheiten', 'fırsat', 'geleegınhayt', ['Das ist eine gute {Gelegenheit}.', 'Bu iyi bir fırsat.']),
+    N('die', 'Gewohnheit', 'Gewohnheiten', 'alışkanlık', 'gevoonhayt', ['Rauchen ist eine schlechte {Gewohnheit}.', 'Sigara içmek kötü bir alışkanlık.']),
+    N('die', 'Vorstellung', 'Vorstellungen', 'fikir, tasavvur', 'foorştelung', ['Ich habe keine {Vorstellung}, wie das geht.', 'Bunun nasıl olduğuna dair hiçbir fikrim yok.']),
+  ],
+});
+
+const kavram4 = vocab({
+  id: 'b2-k-kavram4',
+  title: 'Kavramlar ve fiiller',
+  about: 'bakış açısı, olgu, öncelik, kabul etmek, izin vermek, temsil etmek, paylaşmak, yararlanmak',
+  words: [
+    N('die', 'Perspektive', 'Perspektiven', 'gelecek umudu; bakış açısı', 'perspektiive', ['Junge Leute brauchen eine {Perspektive}.', 'Gençlerin bir gelecek umuduna ihtiyacı var.']),
+    N('das', 'Phänomen', 'Phänomene', 'olgu', 'fenomeen', ['Das ist ein neues {Phänomen}.', 'Bu yeni bir olgu.']),
+    N('die', 'Priorität', 'Prioritäten', 'öncelik', 'prioriteet', ['Die Familie hat für mich {Priorität}.', 'Benim için aile öncelikli.']),
+    V('zugeben', 'gibt zu', 'hat zugegeben', 'kabul etmek, itiraf etmek', 'tsuugeebın', ['Er gibt seinen Fehler {zu}.', 'Hatasını kabul ediyor.']),
+    V('zulassen', 'lässt zu', 'hat zugelassen', 'izin vermek', 'tsuulasın', ['Das kann ich nicht {zulassen}.', 'Buna izin veremem.']),
+    V('vertreten', 'vertritt', 'hat vertreten', 'temsil etmek', 'fertreetın', ['Der Anwalt {vertritt} mich vor Gericht.', 'Avukat beni mahkemede temsil ediyor.']),
+    V('vorsehen', 'sieht vor', 'hat vorgesehen', 'öngörmek', 'foorzeeın', ['Das Gesetz sieht eine Strafe {vor}.', 'Yasa bir ceza öngörüyor.']),
+    V('zählen', 'zählt', 'hat gezählt', 'saymak', 'tseelın', ['Das Kind {zählt} bis zehn.', 'Çocuk ona kadar sayıyor.']),
+    V('teilen', 'teilt', 'hat geteilt', 'paylaşmak; bölmek', 'taylın', ['Wir {teilen} das Essen.', 'Yemeği paylaşıyoruz.']),
+    V('leiden', 'leidet', 'hat gelitten', 'acı çekmek (unter/an)', 'laydın', ['Sie {leidet} unter Kopfschmerzen.', 'Baş ağrısı çekiyor.']),
+    V('mangeln', 'mangelt', 'hat gemangelt', 'eksik olmak', 'mangıln', ['Es {mangelt} an Zeit.', 'Zaman eksik.'], { ich: '–' }),
+    V('nutzen', 'nutzt', 'hat genutzt', 'yararlanmak, kullanmak', 'nutsın', ['Ich {nutze} die Gelegenheit.', 'Fırsattan yararlanıyorum.'], { id: 'nutzen-v' }),
+  ],
+});
+
+const degisim = vocab({
+  id: 'b2-k-degisim',
+  title: 'Artış ve azalış',
+  about: 'artmak, azalmak, dalgalanmak, iyileşmek, kötüleşmek, artırmak, düşürmek, yetmek',
+  words: [
+    V('zunehmen', 'nimmt zu', 'hat zugenommen', 'artmak; kilo almak', 'tsuuneemın', ['Der Verkehr nimmt immer mehr {zu}.', 'Trafik giderek artıyor.']),
+    V('zurückgehen', 'geht zurück', 'ist zurückgegangen', 'azalmak, düşmek', 'tsurükgeeın', ['Die Arbeitslosigkeit geht {zurück}.', 'İşsizlik azalıyor.']),
+    V('schwanken', 'schwankt', 'hat geschwankt', 'dalgalanmak', 'şvankın', ['Die Preise {schwanken} stark.', 'Fiyatlar çok dalgalanıyor.'], { ich: '–' }),
+    V('sich verbessern', 'verbessert sich', 'hat sich verbessert', 'iyileşmek', 'zih ferbesırn', ['Mein Deutsch hat sich {verbessert}.', 'Almancam gelişti.']),
+    V('sich verschlechtern', 'verschlechtert sich', 'hat sich verschlechtert', 'kötüleşmek', 'zih ferşlehtırn', ['Das Wetter {verschlechtert} sich.', 'Hava kötüleşiyor.']),
+    V('verringern', 'verringert', 'hat verringert', 'azaltmak', 'ferringırn', ['Wir müssen den Verbrauch {verringern}.', 'Tüketimi azaltmalıyız.']),
+    V('erhöhen', 'erhöht', 'hat erhöht', 'artırmak', 'erhööın', ['Der Vermieter {erhöht} die Miete.', 'Ev sahibi kirayı artırıyor.']),
+    V('senken', 'senkt', 'hat gesenkt', 'düşürmek', 'zenkın', ['Die Firma {senkt} die Preise.', 'Firma fiyatları düşürüyor.']),
+    V('ansteigen', 'steigt an', 'ist angestiegen', 'yükselmek', 'anştaygın', ['Die Temperatur steigt {an}.', 'Sıcaklık yükseliyor.'], { ich: '–' }),
+    V('ausreichen', 'reicht aus', 'hat ausgereicht', 'yetmek', 'ausrayhın', ['Das Geld reicht nicht {aus}.', 'Para yetmiyor.'], { ich: '–' }),
+    V('schaden', 'schadet', 'hat geschadet', 'zarar vermek', 'şaadın', ['Rauchen {schadet} der Gesundheit.', 'Sigara sağlığa zarar verir.'], { id: 'schaden-v' }),
+    N('der', 'Anstieg', 'Anstiege', 'artış', 'anştiik', ['Der {Anstieg} der Preise ist ein Problem.', 'Fiyatlardaki artış bir sorun.']),
+  ],
+});
+
+const kisilik1 = vocab({
+  id: 'b2-k-kisilik1',
+  title: 'Kişilik (B2-1)',
+  about: 'hırslı, sakin, hassas, bencil, açık fikirli, içine kapanık, azimli, esprili',
+  words: [
+    A('ehrgeizig', 'hırslı', 'eergaytsih', ['Meine Tochter ist sehr {ehrgeizig}.', 'Kızım çok hırslı.']),
+    A('gelassen', 'sakin, soğukkanlı', 'gelasın', ['Er bleibt immer {gelassen}.', 'O her zaman sakin kalır.']),
+    A('empfindlich', 'hassas, alıngan', 'empfintlih', ['Meine Haut ist sehr {empfindlich}.', 'Cildim çok hassas.']),
+    A('egoistisch', 'bencil', 'egoistiş', ['Das ist sehr {egoistisch}.', 'Bu çok bencilce.']),
+    A('aufgeschlossen', 'açık fikirli', 'aufgeşlosın', ['Meine Nachbarin ist sehr {aufgeschlossen}.', 'Komşum çok açık fikirli.']),
+    A('verschlossen', 'içine kapanık', 'ferşlosın', ['Der Junge ist sehr {verschlossen}.', 'Çocuk çok içine kapanık.']),
+    A('spontan', 'anlık, plansız', 'şpontaan', ['Wir machen {spontan} einen Ausflug.', 'Plansızca bir geziye çıkıyoruz.']),
+    A('zielstrebig', 'azimli', 'tsiilştreebih', ['Er ist sehr {zielstrebig}.', 'Çok azimli.']),
+    A('temperamentvoll', 'hareketli, ateşli', 'temperamentfol', ['Meine Tante ist sehr {temperamentvoll}.', 'Teyzem çok hareketli biri.']),
+    A('humorvoll', 'esprili', 'humoorfol', ['Unser Lehrer ist sehr {humorvoll}.', 'Öğretmenimiz çok esprili.']),
+    A('launisch', 'huysuz', 'launiş', ['Heute ist er sehr {launisch}.', 'Bugün çok huysuz.']),
+    A('sensibel', 'duyarlı, hassas', 'zenziibıl', ['Das Kind ist sehr {sensibel}.', 'Çocuk çok duyarlı.']),
+  ],
+});
+
+const kisilik2 = vocab({
+  id: 'b2-k-kisilik2',
+  title: 'Kişilik (B2-2)',
+  about: 'görev bilinci, sorumluluk sahibi, uyumlu, girişken, coşku, çaresizlik, merak, hırs',
+  words: [
+    A('pflichtbewusst', 'görev bilinci olan', 'pflihtbevust', ['Sie ist sehr {pflichtbewusst}.', 'Görev bilinci çok yüksek.']),
+    A('verantwortungsbewusst', 'sorumluluk sahibi', 'ferantvortungsbevust', ['Er ist ein {verantwortungsbewusster} Vater.', 'O sorumluluk sahibi bir baba.']),
+    A('anpassungsfähig', 'uyum sağlayabilen', 'anpasungsfeehih', ['Kinder sind sehr {anpassungsfähig}.', 'Çocuklar kolay uyum sağlar.']),
+    A('kontaktfreudig', 'girişken', 'kontaktfroydih', ['Meine Tochter ist sehr {kontaktfreudig}.', 'Kızım çok girişken.']),
+    N('die', 'Begeisterung', '-', 'coşku', 'begaystırung', ['Die Kinder spielen mit {Begeisterung}.', 'Çocuklar coşkuyla oynuyor.']),
+    A('begeistert', 'çok memnun, hayran', 'begaystırt', ['Ich bin von dem Film {begeistert}.', 'Filme hayran kaldım.']),
+    N('die', 'Verzweiflung', '-', 'çaresizlik', 'fertsvayflung', ['In ihrer {Verzweiflung} ruft sie die Polizei.', 'Çaresizlik içinde polisi arıyor.']),
+    N('die', 'Erleichterung', 'Erleichterungen', 'rahatlama', 'erlayhtırung', ['Das ist eine große {Erleichterung}.', 'Bu büyük bir rahatlama.']),
+    N('die', 'Neugier', '-', 'merak', 'noygiir', ['Aus {Neugier} öffnet er den Brief.', 'Meraktan mektubu açıyor.']),
+    N('die', 'Gelassenheit', '-', 'sükûnet', 'gelasınhayt', ['Mit {Gelassenheit} geht alles leichter.', 'Sükûnetle her şey daha kolay olur.']),
+    N('die', 'Ungeduld', '-', 'sabırsızlık', 'ungedult', ['Seine {Ungeduld} ist ein Problem.', 'Sabırsızlığı bir sorun.']),
+    N('der', 'Ehrgeiz', '-', 'hırs', 'eergayts', ['Mit {Ehrgeiz} schafft man viel.', 'Hırsla insan çok şey başarır.']),
+  ],
+});
+
+const cocuk1 = vocab({
+  id: 'b2-k-cocuk1',
+  title: 'Çocuk bakımı ve okul',
+  about: 'kreş, okul sonrası bakım, tam gün okul, eğitmen, bakıcı anne, okula başlama',
+  words: [
+    N('die', 'Kita', 'Kitas', 'kreş', 'kiita', ['Mein Enkel geht in die {Kita}.', 'Torunum kreşe gidiyor.'], { cat: 'okul' }),
+    N('der', 'Hort', 'Horte', 'okul sonrası bakım evi', 'hort', ['Nach der Schule geht das Kind in den {Hort}.', 'Okuldan sonra çocuk bakım evine gidiyor.'], { cat: 'okul' }),
+    N('die', 'Ganztagsschule', 'Ganztagsschulen', 'tam gün okul', 'gantstaaksşuule', ['Unsere Tochter besucht eine {Ganztagsschule}.', 'Kızımız tam gün okula gidiyor.'], { cat: 'okul' }),
+    N('die', 'Betreuung', '-', 'bakım, gözetim', 'betroyung', ['Die {Betreuung} der Kinder ist gut.', 'Çocukların bakımı iyi.']),
+    N('der', 'Erzieher', 'Erzieher', 'eğitmen (kreş)', 'ertsiiır', ['Der {Erzieher} spielt mit den Kindern.', 'Eğitmen çocuklarla oynuyor.'], { cat: 'meslek' }),
+    N('die', 'Erzieherin', 'Erzieherinnen', 'eğitmen (kreş, kadın)', 'ertsiiırin', ['Die {Erzieherin} ist sehr geduldig.', 'Eğitmen çok sabırlı.'], { cat: 'meslek' }),
+    N('die', 'Tagesmutter', 'Tagesmütter', 'gündüz bakıcı anne', 'taagesmutır', ['Die {Tagesmutter} betreut drei Kinder.', 'Bakıcı anne üç çocuğa bakıyor.'], { cat: 'meslek' }),
+    N('der', 'Elternbeirat', 'Elternbeiräte', 'okul aile birliği', 'eltırnbayraat', ['Ich bin im {Elternbeirat}.', 'Okul aile birliğindeyim.']),
+    N('die', 'Einschulung', 'Einschulungen', 'okula başlama', 'aynşuulung', ['Die {Einschulung} ist im September.', 'Okula başlama eylülde.']),
+    N('der', 'Schulweg', 'Schulwege', 'okul yolu', 'şuulveek', ['Der {Schulweg} ist nicht weit.', 'Okul yolu uzak değil.']),
+    N('die', 'Schultüte', 'Schultüten', 'okul külahı (ilk gün hediyesi)', 'şuultüüte', ['Das Kind bekommt eine {Schultüte}.', 'Çocuk bir okul külahı alıyor.']),
+    N('der', 'Schulranzen', 'Schulranzen', 'okul çantası', 'şuulrantsın', ['Der {Schulranzen} ist schwer.', 'Okul çantası ağır.']),
+  ],
+});
+
+const cocuk2 = vocab({
+  id: 'b2-k-cocuk2',
+  title: 'Okul hayatı (B2)',
+  about: 'beslenme, sınıf geçme, sınıfta kalmak, destek, ödev etüdü, veli toplantısı',
+  words: [
+    N('das', 'Pausenbrot', 'Pausenbrote', 'okul beslenmesi', 'pauzınbroot', ['Ich mache meinem Sohn ein {Pausenbrot}.', 'Oğluma okul için beslenme hazırlıyorum.']),
+    N('die', 'Versetzung', 'Versetzungen', 'sınıf geçme', 'ferzetsung', ['Die {Versetzung} ist nicht sicher.', 'Sınıf geçmesi kesin değil.']),
+    V('sitzenbleiben', 'bleibt sitzen', 'ist sitzengeblieben', 'sınıfta kalmak', 'zitsınblaybın', ['Mein Neffe ist {sitzengeblieben}.', 'Yeğenim sınıfta kaldı.']),
+    N('die', 'Gesamtschule', 'Gesamtschulen', 'Gesamtschule (birleşik okul)', 'gezamtşuule', ['Mein Sohn geht auf die {Gesamtschule}.', 'Oğlum Gesamtschule’ye gidiyor.'], { cat: 'okul' }),
+    N('die', 'Förderung', 'Förderungen', 'destek, teşvik', 'fördırung', ['Das Kind braucht {Förderung} in Deutsch.', 'Çocuğun Almancada desteğe ihtiyacı var.']),
+    N('die', 'Hausaufgabenbetreuung', '-', 'ödev etüdü', 'hausaufgaabınbetroyung', ['Die Schule bietet {Hausaufgabenbetreuung} an.', 'Okul ödev etüdü sunuyor.']),
+    N('die', 'Elternversammlung', 'Elternversammlungen', 'veli toplantısı', 'eltırnferzamlung', ['Morgen ist {Elternversammlung}.', 'Yarın veli toplantısı var.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
   'b2-2': [resmi1, resmi2, edat, kalip1, kalip2],
-  'b2-3': [tahmin1, tahmin2],
-  'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3],
-  'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2],
+  'b2-3': [tahmin1, tahmin2, kavram2, kavram3],
+  'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3, degisim],
+  'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2, kisilik1, kisilik2, cocuk1, cocuk2],
   'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3],
   'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2],
-  'b2-8': [arguman1, arguman2, arguman3, ozet],
+  'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4],
   'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2],
 };
