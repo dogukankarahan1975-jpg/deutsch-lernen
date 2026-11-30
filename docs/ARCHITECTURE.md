@@ -8,6 +8,7 @@
 | Lernlogik | `src/engine/` | Lektionsablauf, automatische Wortübungen, Wiederholungssystem, Wiederholungen und Tests, Auswertungen |
 | Lernstand | `src/store/` | Zustand (zustand) mit sofortiger Speicherung in `localStorage`, Export/Import |
 | Oberfläche | `src/pages/`, `src/components/`, `src/ui/` | Seiten, Übungskomponenten, Designsystem |
+| Theorie | `src/content/theory/` | Themenseiten „Konu anlatımı“ – Daten wie die Lektionen, als eigenes Paket |
 | Routing | `src/router.ts` | Kleiner Hash-Router (`#/dersler/…`) |
 | PWA | `vite.config.ts` | Manifest, Service Worker (Workbox, Vorab-Cache aller Dateien) |
 
@@ -99,6 +100,13 @@ Als „bearbeitet“ gilt eine Lektion, die abgeschlossen ist oder in der die Ü
 - Knöpfe: Wortkarte (Wort und Beispielsatz), Wortübersicht, Zusammenfassung („Kelimelerin durumu“), Wortliste, Beispielsätze und Buchstabenkarten in den Erklärungen. **Nicht** in Übungen: Es gibt keine Hör-Aufgaben, und der Knopf soll keine Lösung verraten.
 - Einstellungen: `ses` (an/aus, Standard an) und `sesHizi` (`normal`/`yavas`). Ältere gespeicherte Stände und Sicherungen bekommen die Standardwerte automatisch.
 
+## Theoriebereich „Konu anlatımı“ (`content/theory/`, `pages/TheoryPages.tsx`)
+
+- **Daten:** `types.ts` beschreibt eine Themenseite (`TheoryTopic`): Gruppe, Stufe, türkischer Titel, deutscher Fachbegriff, Kurzfassung, Abschnitte aus Bausteinen (Absatz, Beispiele, Tabelle, Schritte, Liste, Gegenüberstellung, typische Fehler, Regel-/Tipp-/Achtung-Kasten), Verweise auf verwechselbare Themen (`confuse`), Lektionen (`lessons`), Zusatzwörter (`known`) und Suchwörter. Eine Datei je Gruppe (`cumle.ts`, `zaman.ts`, `soru.ts`, `fiil.ts`, `isim.ts`, `hal.ts`, `edat.ts`, `sifat.ts`, `yan.ts`, `kip.ts`, `pratik.ts`), Reihenfolge in `topics.ts`, Gruppen in `index.ts`.
+- **Laden:** `loadTheory()` lädt `topics.ts` per `import()`: ein eigenes Paket (rund 265 KB, 83 KB komprimiert), das erst beim ersten Öffnen eines Themas oder einer Lektion mit Themenverweis geladen wird. Der Service Worker speichert es vorab, offline funktioniert also alles. Während des Ladens steht „Konular yükleniyor …“, bei einem Fehler eine türkische Meldung.
+- **Farbrollen:** In deutschen Texten markiert `[v:…]` usw. das Satzglied (`engine/text.ts`: `splitRoles`, `rolesIn`, `stripMarks`). `De` (`ui/kit.tsx`) färbt die Rollen, `RoleLegend` zeigt nur die Farben, die auf der Seite vorkommen. In Satzbau-Tabellen (`layout: 'slots'`) bekommt ein Baustein, der ganz aus einer Rolle besteht, deren Farbe (`components/ExplainTable.tsx`). Die Vorlesefunktion entfernt die Markierungen (`ui/speech.ts`). Türkische Texte (`Tr`) dürfen deutsche Stellen auch innerhalb von Fettdruck enthalten.
+- **Seiten:** Themenliste mit Suche (Groß/Klein, deutsche Umlaute und türkische Sonderzeichen werden angeglichen) und Themenseite mit Kurzfassung, Farblegende, Inhaltsverzeichnis, Abschnitten, Verwechslungen, Lektionen sowie vorherigem und nächstem Thema. `TheoryLinks` zeigt auf Einführung und Zusammenfassung einer Lektion bis zu drei Themenseiten, deren `lessons` die Lektion enthalten (Hauptthema zuerst: die Lektion steht dort weiter vorn).
+
 ## Lernstand (`store/`)
 
 `useProgress` (zustand + `persist`) speichert unter dem Schlüssel `almanca-ogreniyorum` in `localStorage`:
@@ -110,13 +118,14 @@ Jede Antwort wird **sofort** gespeichert. Ist der Speicher nicht verfügbar (z. 
 
 ## Routing und Veröffentlichung
 
-- Hash-Routen (`#/`, `#/dersler`, `#/dersler/<stufe>`, `#/bolum/<kapitel>`, `#/ders/<lektion>`, `#/tekrar`, `#/tekrar/oturum`, `#/test`, `#/test/oturum`, `#/test/sonuc/<id>`, `#/ogrendiklerim`, `#/ogrendiklerim/kelimeler`, `#/ayarlar`, `#/yardim`). Unbekannte Adressen zeigen eine Seite mit Weg zurück.
+- Hash-Routen (`#/`, `#/dersler`, `#/dersler/<stufe>`, `#/bolum/<kapitel>`, `#/ders/<lektion>`, `#/tekrar`, `#/tekrar/oturum`, `#/test`, `#/test/oturum`, `#/test/sonuc/<id>`, `#/konular`, `#/konular/<thema>`, `#/ogrendiklerim`, `#/ogrendiklerim/kelimeler`, `#/ayarlar`, `#/yardim`). Eine Themenseite mit `?ders=<lektion>` (aus einer Lektion geöffnet) führt mit „Zurück“ und „Derse dön“ wieder in die Lektion. Unbekannte Adressen zeigen eine Seite mit Weg zurück.
 - „Geri“ führt immer zur logischen übergeordneten Seite (nicht zur Browser-Historie), damit es auch in der installierten iPhone-App ohne Browser-Zurück funktioniert.
 - Vite-`base` = `/deutsch-lernen/` (über `BASE_PATH` änderbar). Der Service Worker cached alle Dateien vorab; neue Versionen werden im Hintergrund geladen und aktiviert. Beim Start werden Caches der Vorgängerversion 1.x gelöscht.
 
 ## Qualitätssicherung
 
 - `tests/content.test.ts`: Struktur, eindeutige IDs, gültige Aufgaben, **nur bekannte deutsche Wörter je Lektion**, türkische Aufgabenstellungen, Artikel und Okunuş, genug Übungen je Lektion.
+- `tests/theory.test.ts`: jede Themenseite: Kurzfassung, mindestens 4 Abschnitte und 8 Beispiele, saubere Markierungen (gerade Zahl von `` ` `` und `**`, keine Reste von `[ ] { }`), gültige Gruppen, Stufen, Verweise und Lektionen, **nur bis zur Stufe der Seite eingeführte deutsche Wörter** (Wortteile wie `-ieren` oder `ein·ge·kauft` ausgenommen, Zusatzformen in `known`).
 - `tests/speech.test.ts`: Vorlesetexte aller Wörter und Beispielsätze, Wahl der deutschen Stimme.
 - `tests/engine.test.ts`: Wiederholungssystem, Text-Hilfen, Generatoren, Lektionsablauf, Wiederholung/Test nur aus bearbeiteten Inhalten, Speicherlogik, Sicherung.
 - `e2e/app.test.cjs`: Browser-Tests (Chromium mit iPhone-13-Emulation) gegen den E2E-Build (`--mode e2e`), in dem richtige Antworten als `data-correct` markiert sind, damit Lektionen automatisch gelöst werden können. Der Produktions-Build enthält diese Markierungen nicht.

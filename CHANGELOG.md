@@ -1,5 +1,21 @@
 # Änderungen
 
+## 2.10.0 – 2026-11-30
+
+**Neuer Bereich „Konu anlatımı“ (Theorie)** (Wunsch: alle wichtigen Themen an einer Stelle, sehr ausführlich und farbig erklärt – wie es funktioniert, wie man es anwendet und womit man es verwechseln kann –, ohne sich durch ganze Lektionen klicken zu müssen).
+
+- **60 ausführliche Themenseiten in 11 Gruppen:** Cümle yapısı (7), Zamanlar (7), Soru sormak (4), Fiiller (8), İsimler ve zamirler (4), Hâller (4), Edatlar (3), Sıfatlar (2), Bağlaçlar ve yan cümleler (9), Kipler ve resmî dil (7), Günlük hayat (5). Erreichbar über die neue Karte **„Konu anlatımı“** auf der Startseite.
+- **Jede Seite** hat eine Kurzfassung („Kısaca“), ein Inhaltsverzeichnis und 4–8 Abschnitte: Wozu dient das? Wie wird es gebildet (Schritt für Schritt, Satzbau-Bausteine, Tabellen)? Wann benutzt man es? Was ist anders als im Türkischen? Dazu Regel-, Tipp- und Achtung-Kästen, typische Fehler mit Korrektur und Begründung, **„Karıştırılan konular“** (Verweise auf leicht verwechselbare Themen) und die Lektionen, in denen das Thema geübt wird.
+- **Abgrenzungen**, die oft verwechselt werden, z. B.: *Perfekt* oder *Präteritum* (und dass es den Unterschied *-di / -miş* im Deutschen nicht gibt), *-mıştı* ≈ Plusquamperfekt, *als / wenn / wann*, *dass / ob / wenn*, *weil / denn / deshalb*, *obwohl / trotzdem / trotz*, *damit / um … zu*, *nicht müssen* (nicht nötig) und *nicht dürfen* (verboten), die drei Aufgaben von *werden*, *seit / vor*, *zu Hause / nach Hause*, *liegen / legen*, *sein / ihr*, *konnte / könnte*, *halb neun* = 8:30.
+- **Farben für Satzglieder** in allen deutschen Beispielen: Verb, Subjekt, Akkusativ, Dativ, Genitiv, Zeit/Ort/Art, Konjunktion/Fragewort, Verneinung – mit Farblegende auf jeder Seite. Satzbau-Tabellen zeigen jeden Baustein in seiner Farbe.
+- Suche (Groß/Klein und Umlaute egal), Lautsprecher-Knopf bei jedem Beispiel, „Önceki / Sonraki konu“.
+- **Verknüpfung mit den Lektionen:** Auf der Einführung und der Zusammenfassung einer Lektion erscheinen bis zu drei passende Themenseiten (das Hauptthema zuerst). Von dort führt **„Derse dön“** zurück an dieselbe Stelle der Lektion.
+- **Nur bekannte Wörter:** Die deutschen Beispiele einer Themenseite benutzen nur Wörter, die bis zu ihrer Stufe im Kurs eingeführt sind, und wenige auf der Seite selbst erklärte Formen (z. B. Konjugationstabellen). Ein neuer Test prüft das für jede Seite.
+- Die Hilfe-Seite erklärt den neuen Bereich und die Farben.
+- Technik: Die Themenseiten sind ein eigenes Paket (rund 83 KB komprimiert), das erst beim Öffnen geladen und für die Offline-Nutzung vorab gespeichert wird. In türkischen Texten dürfen fett gedruckte Stellen jetzt auch deutsche Wörter enthalten.
+- Beim Schreiben aufgefallen, noch nicht geändert: Der Kurs hat keine eigene Lektion zum Imperativ (*Komm! Kommen Sie!*) und keine zu Ordnungszahlen im Datum (*am dritten Mai*). Beide Themen gibt es jetzt als Themenseite.
+- Geprüft: 2 919 Unit-Tests (davon 182 für die Themenseiten), 15 Browser-Tests (zwei neue: Themenliste, Suche, Themenseite, Verweise, Lektion und zurück; jede Themenseite bei sehr großer Schrift ohne Überbreite und ohne Rohmarkierungen).
+
 ## 2.9.0 – 2026-11-30
 
 **Reihenfolge und Aufbau nach Sprachlern-Forschung.** Es wurden keine Inhalte neu geschrieben, sondern vorhandene umgeordnet. Quellen und Begründungen stehen im Lehrplan (Abschnitt „Forschungsgrundlage“).
