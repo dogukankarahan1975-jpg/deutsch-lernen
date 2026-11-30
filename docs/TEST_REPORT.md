@@ -1,6 +1,6 @@
 # Testbericht
 
-**Datum:** 30.11.2026 · **Version:** 2.10.0
+**Datum:** 30.11.2026 · **Version:** 2.11.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
@@ -111,3 +111,5 @@ Für 2.9.0 (Reihenfolge und Aufbau nach Forschung) wurden die umgestellten Lekti
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).
 
 Für 2.10.0 (Konu anlatımı) wurden Bildschirmfotos im iPhone-Format geprüft: Themenliste, Themenseiten mit Kurzfassung, Farblegende, Satzbau-Bausteinen in Rollenfarben (*Almanca cümlenin temeli*, *Yan cümle*, *dass ve ob*), breite Tabellen als Karten (*Präteritum*), Zahlentabellen (*Sayılar*), Themenverweise in einer Lektion und „Derse dön“. Gefunden und behoben: Satzbau-Tabellen zeigten die Farbmarkierungen roh an (`[s:Ich]`); deutsche Wörter innerhalb von Fettdruck erschienen mit Backticks. Alle 60 Seiten werden außerdem bei jedem Browser-Testlauf bei sehr großer Schrift geprüft (Test 15).
+
+Für 2.11.0 (Themen sortieren) wurde die Themenliste in allen drei Reihenfolgen bei normaler, großer und sehr großer Schrift auf Bildschirmfotos geprüft. Gefunden und behoben: Bei sehr großer Schrift brachen die Knopf-Beschriftungen mitten im Wort um, und Nummer und Stufen-Etikett ließen dem Titel der Themenkarte zu wenig Platz. Jetzt rutschen die Knöpfe bei Bedarf untereinander, und Nummer, Stufe und Gruppe stehen über dem Titel.

@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2.11.0 – 2026-11-30
+
+**Konu anlatımı: Themen sortieren** (Wunsch: die Themen mit einem Knopf nach empfohlener Reihenfolge, in der alles aufeinander aufbaut, und nach Schwierigkeit ordnen).
+
+- Neuer Umschalter **„Sıralama“** über der Themenliste: **„Önerilen“** – empfohlene Reihenfolge, in der jedes Thema auf den vorherigen aufbaut (nummeriert 1–60, Stufe für Stufe wie im Kurs, Grundlagen zuerst: z. B. Artikel vor Akkusativ, Satzklammer vor Inversion, *zu* + Infinitiv vor *damit / um … zu*); **„Zorluk“** – nach Schwierigkeit von Başlangıç bis B2, mit Überschrift je Stufe; **„Gruplar“** – nach Themengruppen. Die Wahl wird gespeichert, und „Önceki / Sonraki konu“ auf den Themenseiten folgt ihr (mit Anzeige „Önerilen sıra · 7 / 60“).
+- Die Themenkarten zeigen Nummer, Stufe und Gruppe jetzt oben; der Titel hat die volle Breite und bleibt auch bei sehr großer Schrift gut lesbar.
+- Die Hilfe-Seite erklärt die drei Reihenfolgen.
+- Geprüft: 2 923 Unit-Tests (neu: empfohlene Reihenfolge vollständig, Stufen werden nie wieder leichter, Grundlagen zuerst, Sortierung nach Stufe und Gruppe), 15 Browser-Tests (erweitert um alle drei Ansichten und das Speichern der Wahl), Bildschirmfotos bei normaler, großer und sehr großer Schrift.
+
 ## 2.10.0 – 2026-11-30
 
 **Neuer Bereich „Konu anlatımı“ (Theorie)** (Wunsch: alle wichtigen Themen an einer Stelle, sehr ausführlich und farbig erklärt – wie es funktioniert, wie man es anwendet und womit man es verwechseln kann –, ohne sich durch ganze Lektionen klicken zu müssen).
@@ -8,7 +17,6 @@
 - **Jede Seite** hat eine Kurzfassung („Kısaca“), ein Inhaltsverzeichnis und 4–8 Abschnitte: Wozu dient das? Wie wird es gebildet (Schritt für Schritt, Satzbau-Bausteine, Tabellen)? Wann benutzt man es? Was ist anders als im Türkischen? Dazu Regel-, Tipp- und Achtung-Kästen, typische Fehler mit Korrektur und Begründung, **„Karıştırılan konular“** (Verweise auf leicht verwechselbare Themen) und die Lektionen, in denen das Thema geübt wird.
 - **Abgrenzungen**, die oft verwechselt werden, z. B.: *Perfekt* oder *Präteritum* (und dass es den Unterschied *-di / -miş* im Deutschen nicht gibt), *-mıştı* ≈ Plusquamperfekt, *als / wenn / wann*, *dass / ob / wenn*, *weil / denn / deshalb*, *obwohl / trotzdem / trotz*, *damit / um … zu*, *nicht müssen* (nicht nötig) und *nicht dürfen* (verboten), die drei Aufgaben von *werden*, *seit / vor*, *zu Hause / nach Hause*, *liegen / legen*, *sein / ihr*, *konnte / könnte*, *halb neun* = 8:30.
 - **Farben für Satzglieder** in allen deutschen Beispielen: Verb, Subjekt, Akkusativ, Dativ, Genitiv, Zeit/Ort/Art, Konjunktion/Fragewort, Verneinung – mit Farblegende auf jeder Seite. Satzbau-Tabellen zeigen jeden Baustein in seiner Farbe.
-- **Sortieren mit einem Knopf** (Wunsch): **„Önerilen“** – empfohlene Reihenfolge, in der jedes Thema auf den vorherigen aufbaut (nummeriert 1–60, Stufe für Stufe wie im Kurs, Grundlagen zuerst: z. B. Artikel vor Akkusativ, Satzklammer vor Inversion, *zu* + Infinitiv vor *damit / um … zu*); **„Zorluk“** – nach Schwierigkeit von Başlangıç bis B2, mit Überschrift je Stufe; **„Gruplar“** – nach Themengruppen. Die Wahl wird gespeichert, und „Önceki / Sonraki konu“ auf den Themenseiten folgt ihr (mit Anzeige „Önerilen sıra · 7 / 60“).
 - Suche (Groß/Klein und Umlaute egal), Lautsprecher-Knopf bei jedem Beispiel, „Önceki / Sonraki konu“.
 - **Verknüpfung mit den Lektionen:** Auf der Einführung und der Zusammenfassung einer Lektion erscheinen bis zu drei passende Themenseiten (das Hauptthema zuerst). Von dort führt **„Derse dön“** zurück an dieselbe Stelle der Lektion.
 - **Nur bekannte Wörter:** Die deutschen Beispiele einer Themenseite benutzen nur Wörter, die bis zu ihrer Stufe im Kurs eingeführt sind, und wenige auf der Seite selbst erklärte Formen (z. B. Konjugationstabellen). Ein neuer Test prüft das für jede Seite.
