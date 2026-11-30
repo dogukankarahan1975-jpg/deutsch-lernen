@@ -1,5 +1,6 @@
 // A1 – Bölüm 11: Modal fiiller (können, müssen, wollen/möchten, dürfen, Satzklammer)
 import type { ChapterDef } from '../../types';
+import { satzbau } from './ch7';
 import { adj, adv, compare, err, ex, fix, gap, match, meaning, noun, order, phrase, pick, pron, read, situation, tf, translate, typeIn, verb } from '../../helpers';
 import { lesson } from '../../build';
 
@@ -536,7 +537,9 @@ const satzklammer = lesson({
 
 export const A1_CH11: ChapterDef = {
   id: 'a1-11',
-  title: 'Modal fiiller',
-  description: 'yapabilmek, zorunda olmak, istemek, izinli olmak – ve ikinci fiil sonda.',
-  topics: [{ id: 'a1-11-1', title: 'Modal fiiller', lessons: [koennen, muessen, wollen, duerfen, satzklammer] }],
+  title: 'Modal fiiller ve fiilin yeri',
+  description: 'yapabilmek, zorunda olmak, istemek, izinli olmak – ikinci fiil sonda ve fiil hep ikinci sırada.',
+  // Erst die Satzklammer (Modalverb + Infinitiv am Ende), dann die Inversion (Heute arbeite ich.) –
+  // in dieser Reihenfolge werden die Wortstellungsregeln im Deutschen erworben (ZISA; Pienemann 1984, 1998).
+  topics: [{ id: 'a1-11-1', title: 'Modal fiiller ve fiilin yeri', lessons: [koennen, muessen, wollen, duerfen, satzklammer, satzbau] }],
 };

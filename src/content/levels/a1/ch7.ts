@@ -21,6 +21,8 @@ const tagesablauf = lesson({
     verb('duschen', 'duschen', 'duş almak', { ok: 'duşın', em: '🚿', forms: ['dusche', 'duschst', 'duscht'] }),
     verb('putzen', 'putzen', 'temizlemek', { ok: 'putsın', em: '🧹', forms: ['putze', 'putzt'] }),
     phrase('nach-hause', 'nach Hause', 'eve (doğru)', { ok: 'naah hauze' }),
+    adv('zuerst', 'zuerst', 'önce / ilk önce', { ok: 'tsuuerst' }),
+    adv('dann', 'dann', 'sonra / ardından', { ok: 'dan' }),
     other('von-bis', 'von … bis', '…den …e kadar', { ok: 'fon … bis' }),
   ],
   known: ['schlafe', 'schläfst', 'schläft'],
@@ -144,6 +146,8 @@ const gern = lesson({
     noun('obst', 'das', 'Obst', 'meyve', { ok: 'oopst', em: '🍇' }),
     noun('schokolade', 'die', 'Schokolade', 'çikolata', { ok: 'şokolaade', em: '🍫', pl: 'Schokoladen' }),
     noun('eis', 'das', 'Eis', 'dondurma', { ok: 'ays', em: '🍦' }),
+    adv('immer', 'immer', 'her zaman / hep', { ok: 'imır' }),
+    adv('manchmal', 'manchmal', 'bazen', { ok: 'manhmaal' }),
   ],
   reuse: ['gern', 'kochen', 'tee', 'kaffee', 'fisch'],
   gen: { article: true },
@@ -271,6 +275,8 @@ const freizeit = lesson({
     phrase('spazieren-gehen', 'spazieren gehen', 'yürüyüşe çıkmak', { ok: 'şpatsiirın geen', em: '🌳' }),
     noun('garten', 'der', 'Garten', 'bahçe', { ok: 'gartın', em: '🌻', pl: 'Gärten' }),
     noun('fussball', 'der', 'Fußball', 'futbol', { ok: 'fuusbal', em: '🥅' }),
+    adv('oft', 'oft', 'sık sık', { ok: 'oft' }),
+    adv('nie', 'nie', 'hiçbir zaman', { ok: 'nii' }),
   ],
   reuse: ['gern', 'musik', 'spielen', 'machen'],
   skills: [{ id: 'freizeit', title: 'Boş zaman ve hobiler', type: 'vocab' }],
@@ -359,7 +365,8 @@ const freizeit = lesson({
 });
 
 // ---------------------------------------------------------------------------
-const satzbau = lesson({
+// Wird nach den Modalverben (Satzklammer) gelernt – siehe Kapitel a1-11 und die Erwerbsreihenfolge (ZISA, Pienemann).
+export const satzbau = lesson({
   id: 'a1-satzbau',
   title: 'Fiil ikinci sırada',
   goal: 'Almanca cümlede fiilin yerini öğreneceksin: `Heute arbeite ich.`',
@@ -368,14 +375,8 @@ const satzbau = lesson({
     'Merak etme: çok örnekle, adım adım ilerleyeceğiz.',
   ],
   words: [
-    adv('dann', 'dann', 'sonra / ardından', { ok: 'dan' }),
-    adv('zuerst', 'zuerst', 'önce / ilk önce', { ok: 'tsuuerst' }),
-    adv('immer', 'immer', 'her zaman / hep', { ok: 'imır' }),
-    adv('oft', 'oft', 'sık sık', { ok: 'oft' }),
-    adv('manchmal', 'manchmal', 'bazen', { ok: 'manhmaal' }),
-    adv('nie', 'nie', 'hiçbir zaman', { ok: 'nii' }),
   ],
-  reuse: ['heute', 'morgen', 'am', 'fruehstuecken'],
+  reuse: ['heute', 'morgen', 'am', 'fruehstuecken', 'zuerst', 'dann', 'immer', 'oft', 'manchmal', 'nie'],
   skills: [{ id: 'satzbau-v2', title: 'Fiil ikinci sırada', type: 'grammar' }],
   explain: [
     {
@@ -493,6 +494,6 @@ const satzbau = lesson({
 export const A1_CH7: ChapterDef = {
   id: 'a1-7',
   title: 'Günlük hayat',
-  description: 'Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.',
-  topics: [{ id: 'a1-7-1', title: 'Günüm', lessons: [tagesablauf, gern, freizeit, satzbau] }],
+  description: 'Günüm, sevdiğim şeyler, boş zaman.',
+  topics: [{ id: 'a1-7-1', title: 'Günüm', lessons: [tagesablauf, gern, freizeit] }],
 };
