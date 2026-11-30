@@ -1884,6 +1884,151 @@ const nufus = vocab({
   ],
 });
 
+// ================================================================ Teil 12: B2-Verben, wichtige Adverbien, Redewendungen, Universität
+const fiil7 = vocab({
+  id: 'b2-k-fiil7',
+  title: 'B2 fiilleri (7)',
+  about: 'yaymak, takip etmek, ihmal etmek, işlememek, temin etmek, idare etmek, reddetmek, önlemek, fark etmek, adamak, zorlamak',
+  words: [
+    V('verbreiten', 'verbreitet', 'hat verbreitet', 'yaymak', 'ferbraytın', ['Im Internet {verbreiten} sich Gerüchte schnell.', 'İnternette söylentiler hızla yayılıyor.']),
+    V('verfolgen', 'verfolgt', 'hat verfolgt', 'takip etmek; peşine düşmek', 'ferfolgın', ['Ich {verfolge} die Nachrichten jeden Tag.', 'Haberleri her gün takip ediyorum.']),
+    V('vernachlässigen', 'vernachlässigt', 'hat vernachlässigt', 'ihmal etmek', 'fernaahlesigın', ['Er {vernachlässigt} seine Familie.', 'Ailesini ihmal ediyor.']),
+    V('versagen', 'versagt', 'hat versagt', 'başarısız olmak; (fren) tutmamak', 'ferzaagın', ['Die Bremsen haben {versagt}.', 'Frenler tutmadı.']),
+    V('versichern', 'versichert', 'hat versichert', 'temin etmek; sigortalamak', 'ferzihırn', ['Ich {versichere} Ihnen, alles ist in Ordnung.', 'Sizi temin ederim, her şey yolunda.']),
+    V('verwalten', 'verwaltet', 'hat verwaltet', 'idare etmek, yönetmek', 'fervaltın', ['Mein Vater {verwaltet} das Haus.', 'Babam evi idare ediyor.']),
+    V('verweigern', 'verweigert', 'hat verweigert', 'reddetmek', 'fervaygırn', ['Das Kind {verweigert} das Essen.', 'Çocuk yemeği reddediyor.']),
+    V('vorbeugen', 'beugt vor', 'hat vorgebeugt', 'önlemek (önceden)', 'foorboygın', ['Sport beugt Krankheiten {vor}.', 'Spor hastalıkları önler.']),
+    V('wahrnehmen', 'nimmt wahr', 'hat wahrgenommen', 'fark etmek, algılamak', 'vaarneemın', ['Viele Menschen nehmen das Problem nicht {wahr}.', 'Birçok insan sorunu fark etmiyor.']),
+    V('widmen', 'widmet', 'hat gewidmet', 'adamak, (zaman) ayırmak', 'vitmın', ['Sie {widmet} viel Zeit ihren Kindern.', 'Çocuklarına çok zaman ayırıyor.']),
+    V('zustehen', 'steht zu', 'hat zugestanden', 'hakkı olmak', 'tsuuşteeın', ['Ihnen steht mehr Urlaub {zu}.', 'Daha fazla izin hakkınız var.']),
+    V('zwingen', 'zwingt', 'hat gezwungen', 'zorlamak', 'tsvingın', ['Niemand {zwingt} dich.', 'Kimse seni zorlamıyor.']),
+  ],
+});
+
+const sifat6 = vocab({
+  id: 'b2-k-sifat6',
+  title: 'Önemli kelimeler (B2)',
+  about: 'az, kapsamlı, güvenilir, zahmetli, yalnızca, büyük ölçüde, ağırlıklı olarak, esas olarak, özellikle, ortak nokta, zıtlık',
+  words: [
+    A('gering', 'az, düşük', 'gering', ['Der Unterschied ist {gering}.', 'Fark az.']),
+    A('umfassend', 'kapsamlı', 'umfasınt', ['Wir brauchen eine {umfassende} Lösung.', 'Kapsamlı bir çözüme ihtiyacımız var.']),
+    A('verlässlich', 'güvenilir', 'ferleslih', ['Mein Kollege ist sehr {verlässlich}.', 'İş arkadaşım çok güvenilir.']),
+    A('mühsam', 'zahmetli', 'müüzaam', ['Die Arbeit ist {mühsam}.', 'İş zahmetli.']),
+    D('ausschließlich', 'yalnızca, sadece', 'ausşliislih', ['Der Parkplatz ist {ausschließlich} für Kunden.', 'Otopark yalnızca müşteriler için.']),
+    D('weitgehend', 'büyük ölçüde', 'vaytgeeınt', ['Die Arbeit ist {weitgehend} fertig.', 'İş büyük ölçüde bitti.']),
+    D('überwiegend', 'ağırlıklı olarak', 'üübırviigınt', ['Im Kurs sind {überwiegend} Frauen.', 'Kursta ağırlıklı olarak kadınlar var.']),
+    D('hauptsächlich', 'esas olarak', 'hauptzehlih', ['Ich lese {hauptsächlich} Krimis.', 'Esas olarak polisiye okurum.']),
+    D('insbesondere', 'özellikle', 'insbezondıre', ['Ich mag Obst, {insbesondere} Erdbeeren.', 'Meyve severim, özellikle çilek.']),
+    N('die', 'Gemeinsamkeit', 'Gemeinsamkeiten', 'ortak nokta', 'gemaynzaamkayt', ['Wir haben viele {Gemeinsamkeiten}.', 'Birçok ortak noktamız var.']),
+    N('der', 'Gegensatz', 'Gegensätze', 'zıtlık, karşıtlık', 'geegınzats', ['Im {Gegensatz} zu mir kocht mein Mann gern.', 'Benim aksime kocam yemek yapmayı sever.']),
+    V('hinweisen', 'weist hin', 'hat hingewiesen', 'dikkat çekmek, işaret etmek', 'hinvayzın', ['Ich möchte darauf {hinweisen}, dass das Büro morgen geschlossen ist.', 'Ofisin yarın kapalı olduğuna dikkat çekmek isterim.']),
+  ],
+});
+
+const deyimNot = {
+  title: 'Deyimleri nasıl öğrenmeli?',
+  text: [
+    'Deyimler **kelimesi kelimesine** çevrilmez. Her deyimi bir bütün olarak, gerçek anlamıyla öğren.',
+    'Alıştırmalarda genellikle deyimin **ana kelimesi** eksiktir.',
+  ],
+};
+
+const deyim2 = vocab({
+  id: 'b2-k-deyim2',
+  title: 'Deyimler (2)',
+  about: 'bıkmak, pot kırmak, şansı yaver gitmek, bol şans, her şey yolunda, ertelemek, buzları eritmek, göz yummak, çok şaşırmak',
+  words: [
+    P('die Nase voll haben', 'bıkmak, gına gelmek', 'dii naaze fol haabın', ['Ich habe die {Nase} voll vom Regen.', 'Yağmurdan bıktım.']),
+    P('ins Fettnäpfchen treten', 'pot kırmak, gaf yapmak', 'ins fetnepfhın treetın', ['Ich bin ins {Fettnäpfchen} getreten.', 'Pot kırdım.'], { forms: ['getreten'] }),
+    P('Schwein haben', 'şansı yaver gitmek', 'şvayn haabın', ['Da hast du aber {Schwein} gehabt!', 'Şansın yaver gitmiş!']),
+    P('Hals- und Beinbruch!', 'bol şans! (sınav, görüşme öncesi)', 'hals unt baynbruh', ['Morgen ist deine Prüfung? {Hals- und Beinbruch}!', 'Yarın sınavın mı var? Bol şans!']),
+    P('alles in Butter', 'her şey yolunda', 'ales in butır', ['Keine Sorge, es ist {alles in Butter}.', 'Merak etme, her şey yolunda.']),
+    P('auf der Hand liegen', 'apaçık ortada olmak', 'auf deer hant liigın', ['Die Lösung liegt doch auf der {Hand}.', 'Çözüm apaçık ortada.']),
+    P('etwas auf die lange Bank schieben', 'bir işi sürekli ertelemek', 'etvas auf dii lange bank şiibın', ['Ich schiebe die Arbeit auf die lange {Bank}.', 'İşi sürekli erteliyorum.']),
+    P('das Eis brechen', 'buzları eritmek (ortamı yumuşatmak)', 'das ays brehın', ['Mit einem Lächeln kann man das {Eis} brechen.', 'Bir gülümsemeyle buzlar eritilebilir.']),
+    P('unter einen Hut bringen', '(farklı şeyleri) bir arada idare etmek', 'untır aynın huut bringın', ['Es ist schwer, Arbeit und Familie unter einen {Hut} zu bringen.', 'İş ve aileyi bir arada idare etmek zor.']),
+    P('die Ohren steif halten', 'dayanmak, yılmamak', 'dii oorın ştayf haltın', ['Halt die {Ohren} steif!', 'Dayan, pes etme!'], { forms: ['halt'] }),
+    P('ein Auge zudrücken', 'göz yummak', 'ayn auge tsuudrükın', ['Heute drücke ich ein {Auge} zu.', 'Bugün göz yumuyorum.']),
+    P('aus allen Wolken fallen', 'şaşkınlıktan donakalmak', 'aus alın volkın falın', ['Ich bin aus allen {Wolken} gefallen.', 'Şaşkınlıktan donakaldım.']),
+  ],
+  notes: [
+    {
+      ...deyimNot,
+      examples: [
+        { tr: 'Kelimesi kelimesine: Burnum dolu.', de: 'Ich habe die {Nase} voll.' },
+        { tr: 'Gerçek anlamı: Bıktım!', de: 'Ich habe die Nase voll!' },
+      ],
+    },
+  ],
+});
+
+const deyim3 = vocab({
+  id: 'b2-k-deyim3',
+  title: 'Deyimler (3)',
+  about: 'açık oynamak, bir taşla iki kuş, suda balık gibi, lafı dolandırmak, haberdar olmak, kandırmak, kulağına küpe etmek',
+  words: [
+    P('mit offenen Karten spielen', 'açık oynamak, dürüst davranmak', 'mit oofınen kartın şpiilın', ['Lass uns mit offenen {Karten} spielen.', 'Hadi açık oynayalım.']),
+    P('zwei Fliegen mit einer Klappe schlagen', 'bir taşla iki kuş vurmak', 'tsvay fliigın mit aynır klape şlaagın', ['So schlagen wir zwei {Fliegen} mit einer Klappe.', 'Böylece bir taşla iki kuş vuruyoruz.']),
+    P('wie ein Fisch im Wasser', 'suda balık gibi (çok rahat)', 'vii ayn fiş im vasır', ['In der Küche fühlt sie sich {wie ein Fisch im Wasser}.', 'Mutfakta suda balık gibi rahat.']),
+    P('um den heißen Brei herumreden', 'lafı dolandırmak', 'um deen haysın bray herumreedın', ['Er redet um den heißen {Brei} herum.', 'Lafı dolandırıyor.'], { forms: ['redet', 'herum'] }),
+    P('auf dem Laufenden sein', 'gelişmelerden haberdar olmak', 'auf deem laufındın zayn', ['Bitte halten Sie mich auf dem {Laufenden}.', 'Lütfen beni gelişmelerden haberdar edin.']),
+    P('jemandem einen Bären aufbinden', 'birini yalanla kandırmak', 'yeemandım aynın beerın aufbindın', ['Du willst mir einen {Bären} aufbinden!', 'Beni kandırmaya çalışıyorsun!']),
+    P('sich etwas hinter die Ohren schreiben', 'bir şeyi kulağına küpe etmek', 'zih etvas hintır dii oorın şraybın', ['Das schreibe ich mir hinter die {Ohren}.', 'Bunu kulağıma küpe ediyorum.']),
+    P('die Katze im Sack kaufen', 'görmeden satın almak', 'dii katse im zak kaufın', ['Ich will nicht die {Katze} im Sack kaufen.', 'Görmeden satın almak istemiyorum.']),
+    P('jemandem reinen Wein einschenken', 'birine gerçeği açıkça söylemek', 'yeemandım raynın vayn aynşenkın', ['Ich muss dir reinen {Wein} einschenken.', 'Sana gerçeği açıkça söylemem lazım.']),
+    P('auf Wolke sieben schweben', 'mutluluktan uçmak', 'auf volke ziibın şveebın', ['Seit der Hochzeit schwebt sie auf {Wolke} sieben.', 'Düğünden beri mutluluktan uçuyor.'], { forms: ['schwebt'] }),
+    P('den Faden verlieren', 'konunun ipini kaçırmak', 'deen faadın ferliirın', ['Entschuldigung, ich habe den {Faden} verloren.', 'Pardon, konunun ipini kaçırdım.']),
+    P('Öl ins Feuer gießen', 'yangına körükle gitmek', 'ööl ins foyır giisın', ['Er gießt Öl ins {Feuer}.', 'Yangına körükle gidiyor.'], { forms: ['gießt'] }),
+  ],
+  notes: [
+    {
+      ...deyimNot,
+      examples: [
+        { tr: 'Kelimesi kelimesine: Kediyi çuvalda satın almak.', de: 'die {Katze} im Sack kaufen' },
+        { tr: 'Gerçek anlamı: Görmeden satın almak.', de: 'Ich will nicht die Katze im Sack kaufen.' },
+      ],
+    },
+  ],
+});
+
+const universite1 = vocab({
+  id: 'b2-k-universite1',
+  title: 'Üniversite (1)',
+  about: 'bölüm, alan, lisans, yüksek lisans, doktora tezi, bitirme sınavı, kabul, öğrenim ücreti, kayıt, yazılı sınav, sunum ödevi',
+  words: [
+    N('der', 'Studiengang', 'Studiengänge', 'bölüm, program (üniversitede)', 'ştuudiyıngang', ['Mein Sohn wählt einen {Studiengang}.', 'Oğlum bir bölüm seçiyor.']),
+    N('das', 'Studienfach', 'Studienfächer', 'okunan alan, branş', 'ştuudiyınfah', ['Was ist dein {Studienfach}?', 'Hangi alanda okuyorsun?']),
+    N('der', 'Bachelor', 'Bachelors', 'lisans (diploması)', 'beçılır', ['Sie macht ihren {Bachelor} in Köln.', 'Lisansını Köln’de yapıyor.']),
+    N('der', 'Master', 'Master', 'yüksek lisans', 'maastır', ['Nach dem Bachelor mache ich den {Master}.', 'Lisanstan sonra yüksek lisans yapacağım.']),
+    N('die', 'Doktorarbeit', 'Doktorarbeiten', 'doktora tezi', 'doktorarbayt', ['Er schreibt seine {Doktorarbeit}.', 'Doktora tezini yazıyor.']),
+    N('die', 'Abschlussprüfung', 'Abschlussprüfungen', 'bitirme sınavı', 'apşlusprüüfung', ['Die {Abschlussprüfung} ist im Juni.', 'Bitirme sınavı haziranda.']),
+    N('die', 'Zulassung', 'Zulassungen', 'kabul (üniversiteye); ruhsat', 'tsuulasung', ['Ich habe die {Zulassung} für das Studium bekommen.', 'Üniversiteye kabul edildim.']),
+    N('die', 'Studiengebühren', '-', 'öğrenim ücreti (hep çoğul)', 'ştuudiyıngebüürın', ['In Deutschland gibt es kaum {Studiengebühren}.', 'Almanya’da neredeyse hiç öğrenim ücreti yok.']),
+    N('die', 'Immatrikulation', 'Immatrikulationen', 'üniversite kaydı', 'imatrikulatsyoon', ['Für die {Immatrikulation} brauche ich meinen Pass.', 'Üniversite kaydı için pasaportuma ihtiyacım var.']),
+    V('sich immatrikulieren', 'immatrikuliert sich', 'hat sich immatrikuliert', 'üniversiteye kaydolmak', 'zih imatrikuliirın', ['Meine Tochter {immatrikuliert} sich an der Universität.', 'Kızım üniversiteye kaydoluyor.']),
+    N('die', 'Klausur', 'Klausuren', 'yazılı sınav (üniversitede)', 'klauzuur', ['Morgen schreibe ich eine {Klausur}.', 'Yarın yazılı sınavım var.']),
+    N('das', 'Referat', 'Referate', 'sunum ödevi', 'referaat', ['Ich halte morgen ein {Referat}.', 'Yarın bir sunum yapıyorum.']),
+  ],
+});
+
+const universite2 = vocab({
+  id: 'b2-k-universite2',
+  title: 'Üniversite (2)',
+  about: 'yemekhane, amfi, profesör, öğretim görevlisi, okul arkadaşı, kontenjan, fakülte, diploma, mezuniyet, bitirme tezi',
+  words: [
+    N('die', 'Mensa', 'Mensen', 'üniversite yemekhanesi', 'menza', ['Mittags esse ich in der {Mensa}.', 'Öğlenleri yemekhanede yerim.']),
+    N('der', 'Hörsaal', 'Hörsäle', 'amfi (derslik)', 'höörzaal', ['Der {Hörsaal} ist voll.', 'Amfi dolu.']),
+    N('der', 'Professor', 'Professoren', 'profesör', 'profesor', ['Der {Professor} erklärt sehr gut.', 'Profesör çok iyi anlatıyor.'], { cat: 'meslek' }),
+    N('der', 'Dozent', 'Dozenten', 'öğretim görevlisi', 'dotsent', ['Die {Dozenten} sind sehr nett.', 'Öğretim görevlileri çok iyi.'], { cat: 'meslek' }),
+    N('der', 'Kommilitone', 'Kommilitonen', 'okul arkadaşı (üniversitede)', 'komilitoone', ['Ich lerne mit meinen {Kommilitonen}.', 'Okul arkadaşlarımla ders çalışıyorum.'], { cat: 'kisi' }),
+    N('der', 'Studienplatz', 'Studienplätze', 'üniversitede yer (kontenjan)', 'ştuudiyınplats', ['Er sucht einen {Studienplatz}.', 'Üniversitede yer arıyor.']),
+    N('die', 'Fakultät', 'Fakultäten', 'fakülte', 'fakulteet', ['Die {Fakultät} ist in der Innenstadt.', 'Fakülte şehir merkezinde.']),
+    N('das', 'Diplom', 'Diplome', 'diploma', 'diploom', ['Sie bekommt heute ihr {Diplom}.', 'Bugün diplomasını alıyor.'], { em: '📜' }),
+    N('der', 'Abschluss', 'Abschlüsse', 'mezuniyet; bitirme', 'apşlus', ['Nach dem {Abschluss} suche ich Arbeit.', 'Mezun olduktan sonra iş arayacağım.'], { em: '🎓' }),
+    N('die', 'Abschlussarbeit', 'Abschlussarbeiten', 'bitirme tezi', 'apşlusarbayt', ['Ich schreibe meine {Abschlussarbeit}.', 'Bitirme tezimi yazıyorum.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2, fiil4],
@@ -1893,6 +2038,6 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-5': [saglik1, saglik2, saglik3, ruh, birlikte1, birlikte2, ask, iletisim3, kisilik1, kisilik2, cocuk1, cocuk2],
   'b2-6': [bilim, arastirma, dijital1, dijital2, ayarlar, cevre1, cevre2, cevre3, hava3, ekosistem, ariza, tamir, ulasim],
   'b2-7': [siyaset1, siyaset2, diplomasi, hukuk, hukuk2, suc, olay, aktarma, basin1, basin2, medya3, toplumsal, toplum3, nufus],
-  'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4, sifat1, sifat2, sifat3],
-  'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat],
+  'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, fiil7, kavram1, kavram4, sifat1, sifat2, sifat3, sifat6],
+  'b2-9': [sanat, sahne, egitim, universite1, universite2, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat, deyim2, deyim3],
 };
