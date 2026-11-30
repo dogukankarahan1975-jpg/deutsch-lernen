@@ -7,6 +7,7 @@ import { A, D, N, P, V, vocab } from '../../vocab';
 // ================================================================ Kapitel 1: Geçmişi anlatmak
 const gecmis = vocab({
   id: 'a2-k-gecmis',
+  after: 'a2-war-hatte',
   title: 'Geçmişte olanlar',
   about: 'olmak, yaşamak, nihayet, ilk kez, hiç gibi geçmişi anlatan kelimeler',
   words: [
@@ -145,6 +146,7 @@ const esya2 = vocab({
 // ================================================================ Kapitel 3: Akkusativ ve Dativ
 const dativ = vocab({
   id: 'a2-k-dativ',
+  after: 'a2-dativ',
   title: 'Kime? Fiiller',
   about: 'üzgün olmak, tavsiye etmek, dilemek, izin vermek, ikram etmek',
   words: [
@@ -276,6 +278,7 @@ const trafik = vocab({
 // ================================================================ Kapitel 5: Cümleleri bağlamak
 const baglac = vocab({
   id: 'a2-k-baglac',
+  after: 'a2-weil',
   title: 'Cümleyi zenginleştiren kelimeler',
   about: 'yoksa, bu yüzden, özellikle, oldukça, hatta, umarım, örneğin',
   words: [
@@ -498,6 +501,7 @@ const evisi = vocab({
 // ================================================================ Kapitel 10: İletişim
 const bilgisayar = vocab({
   id: 'a2-k-bilgisayar',
+  after: 'a2-email',
   title: 'Bilgisayar ve internet',
   about: 'wifi, ekran, klavye, dosya, kaydetmek, silmek, yazdırmak',
   words: [

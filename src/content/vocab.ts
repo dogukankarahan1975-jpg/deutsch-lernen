@@ -295,12 +295,18 @@ export interface VocabInput {
   practice?: ExerciseDraft[];
   review?: ExerciseDraft[];
   test?: ExerciseDraft[];
+  /** Grammatiklektion desselben Kapitels, deren Wörter diese Lektion braucht: Sie wird frühestens danach eingeordnet. */
+  after?: string;
 }
+
+/** Wortlektion → Grammatiklektion, nach der sie frühestens kommen darf (aus `VocabInput.after`). */
+const AFTER = new Map<string, string>();
 
 /** Anzahl Antwortoptionen in Lückensätzen. */
 const GAP_OPTIONS = 4;
 
 export function vocab(v: VocabInput): Lesson {
+  if (v.after) AFTER.set(v.id, v.after);
   const words = v.words.map((w) => (v.cat && w.pos === 'noun' && !w.cat ? { ...w, cat: v.cat } : w));
   const n = words.length;
   const nouns = words.filter((w) => w.pos === 'noun');
@@ -351,11 +357,43 @@ export function vocab(v: VocabInput): Lesson {
   });
 }
 
-/** Hängt die Wortschatz-Lektionen eines Kapitels als eigenes Unterkapitel „Kelime hazinesi“ an (bei `beforeLast` vor dem letzten Unterkapitel, z. B. vor einer Gesamtwiederholung). */
+/**
+ * Verteilt die Wortschatz-Lektionen eines Kapitels gleichmäßig zwischen die Grammatiklektionen, statt sie als Block
+ * ans Kapitelende zu hängen. Grund: verteiltes und abwechselndes Üben (Spacing, Interleaving) führt nachweislich zu
+ * besserem Behalten als geblocktes Üben (Cepeda u. a. 2006; Nakata & Suzuki 2019; Pan u. a. 2019). Außerdem mischen
+ * die Wiederholungsteile der folgenden Lektionen so Wörter und Grammatik.
+ * Eine Wortlektion kommt in das Unterkapitel der Grammatiklektion davor. Bei `beforeLast` bleibt das letzte
+ * Unterkapitel (z. B. eine Gesamtwiederholung) am Ende und ohne Wortlektionen.
+ */
 export function withVocab(ch: ChapterDef, byChapter: Record<string, Lesson[]>, beforeLast: string[] = []): ChapterDef {
-  const ls = byChapter[ch.id];
-  if (!ls?.length) return ch;
-  const topic = { id: `${ch.id}-k`, title: 'Kelime hazinesi', lessons: ls };
-  const topics = beforeLast.includes(ch.id) ? [...ch.topics.slice(0, -1), topic, ch.topics[ch.topics.length - 1]] : [...ch.topics, topic];
-  return { ...ch, topics };
+  const vocabLessons = byChapter[ch.id];
+  if (!vocabLessons?.length) return ch;
+  const tail = beforeLast.includes(ch.id) ? ch.topics.slice(-1) : [];
+  const main = tail.length ? ch.topics.slice(0, -1) : ch.topics;
+  const grammar = main.flatMap((t) => t.lessons.map((l) => l.id));
+  const nG = grammar.length;
+  const nV = vocabLessons.length;
+  // Wortlektion j folgt auf Grammatiklektion floor((j + 0.5) · nG / nV): gleichmäßig über das Kapitel verteilt –
+  // aber nie vor der Grammatiklektion, deren Wörter sie braucht (`after`).
+  const slot = vocabLessons.map((v, j) => {
+    let at = Math.min(nG - 1, Math.floor(((j + 0.5) * nG) / nV));
+    const need = AFTER.get(v.id);
+    if (need) {
+      const k = grammar.indexOf(need);
+      if (k < 0) throw new Error(`${v.id}: after '${need}' ist keine Lektion in ${ch.id}`);
+      at = Math.max(at, k);
+    }
+    return at;
+  });
+  let g = 0;
+  const topics = main.map((t) => {
+    const lessons: typeof t.lessons = [];
+    for (const l of t.lessons) {
+      lessons.push(l);
+      vocabLessons.forEach((v, j) => slot[j] === g && lessons.push(v));
+      g++;
+    }
+    return { ...t, lessons };
+  });
+  return { ...ch, topics: [...topics, ...tail] };
 }

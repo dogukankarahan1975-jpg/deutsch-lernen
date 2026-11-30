@@ -372,6 +372,7 @@ const edatli = vocab({
 
 const fiil = vocab({
   id: 'b1-k-fiil',
+  after: 'b1-wo-da',
   title: 'Önemli fiiller (B1)',
   about: 'geliştirmek, tarif etmek, talep etmek, önlemek, vazgeçmek, değmek',
   words: [
@@ -545,6 +546,7 @@ const hastane = vocab({
 
 const sigorta = vocab({
   id: 'b1-k-sigorta',
+  after: 'b1-versicherung',
   title: 'Sağlık ve sigorta',
   about: 'sağlık sigortası, aşı, kontrol, beslenmek, hareket etmek, dinlenmek',
   words: [
@@ -627,6 +629,7 @@ const para = vocab({
 
 const resmi = vocab({
   id: 'b1-k-resmi',
+  after: 'b1-behoerde',
   title: 'Resmî işler (B1)',
   about: 'sosyal sigorta, emeklilik sigortası, işsizlik parası, oturma izni, vatandaşlık, belge',
   words: [

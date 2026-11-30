@@ -138,6 +138,7 @@ const etki = vocab({
 // ================================================================ Kapitel 4: Zor günlük durumlar
 const veli = vocab({
   id: 'b1p-k-veli',
+  after: 'b1p-elternabend',
   title: 'Okulda veli olarak',
   about: 'sınıf öğretmeni, okul müdürlüğü, ders programı, özel ders, davranış, övgü, ceza',
   cat: 'okul',

@@ -8,6 +8,7 @@ import { A, D, N, O, P, V, vocab } from '../../vocab';
 // ================================================================ Kapitel 1: Tanışma
 const kisisel = vocab({
   id: 'a1-k-kisisel',
+  after: 'a1-alter',
   title: 'Kişisel bilgiler',
   about: 'formlarda sorulan kişisel bilgiler',
   words: [
@@ -47,6 +48,7 @@ const tanisma = vocab({
 // ================================================================ Kapitel 3: Sorular ve olumsuzluk
 const kucuk1 = vocab({
   id: 'a1-k-kucuk1',
+  after: 'a1-nicht-kein',
   title: 'Soru kelimeleri ve küçük kelimeler',
   about: '“ne?”, “kaç?”, “her şey”, “hiç kimse” gibi küçük ama çok kullanılan kelimeler',
   words: [
@@ -119,6 +121,7 @@ const aile = vocab({
 
 const ev = vocab({
   id: 'a1-k-ev',
+  after: 'a1-wo-ist',
   title: 'Evin bölümleri',
   about: 'koridor, bodrum, merdiven, banyo gibi evin bölümleri',
   cat: 'ev',
@@ -178,6 +181,7 @@ const evNasil = vocab({
 // ================================================================ Kapitel 5: Yemek ve alışveriş
 const kahvalti = vocab({
   id: 'a1-k-kahvalti',
+  after: 'a1-akkusativ',
   title: 'Kahvaltı',
   about: 'kahvaltıda yediğimiz şeyler',
   cat: 'yiyecek',
@@ -199,6 +203,7 @@ const kahvalti = vocab({
 
 const meyve = vocab({
   id: 'a1-k-meyve',
+  after: 'a1-mengen',
   title: 'Meyve ve sebze',
   about: 'pazarda ve süpermarkette aldığımız meyve ve sebzeler',
   words: [
@@ -219,6 +224,7 @@ const meyve = vocab({
 
 const yemek = vocab({
   id: 'a1-k-yemek',
+  after: 'a1-mengen',
   title: 'Yemekler',
   about: 'öğle ve akşam yemeği, çorba, makarna gibi yemekler',
   cat: 'yiyecek',
@@ -240,6 +246,7 @@ const yemek = vocab({
 
 const icecek = vocab({
   id: 'a1-k-icecek',
+  after: 'a1-mengen',
   title: 'İçecekler ve tatlar',
   about: 'içecekler ve yemeklerin tadı',
   cat: 'icecek',
@@ -303,6 +310,7 @@ const dukkan = vocab({
 // ================================================================ Kapitel 6: Zaman
 const hava = vocab({
   id: 'a1-k-hava',
+  after: 'a1-monate',
   title: 'Hava durumu',
   about: 'yağmur, kar, rüzgâr, sıcak ve soğuk',
   cat: 'hava',
@@ -387,6 +395,7 @@ const bos = vocab({
 
 const gunluk = vocab({
   id: 'a1-k-gunluk',
+  after: 'a1-freizeit',
   title: 'Günlük işler ve hobiler',
   about: 'uyanmak, yıkamak, giyinmek, resim yapmak, fotoğraf çekmek',
   words: [
@@ -449,6 +458,7 @@ const doga = vocab({
 // ================================================================ Kapitel 8: Şehirde ve yolda
 const sehir = vocab({
   id: 'a1-k-sehir',
+  after: 'a1-praep',
   title: 'Şehirde',
   about: 'merkez, meydan, köprü, anaokulu, kütüphane gibi yerler',
   cat: 'yer',
@@ -470,6 +480,7 @@ const sehir = vocab({
 
 const yol = vocab({
   id: 'a1-k-yol',
+  after: 'a1-verkehr',
   title: 'Yolda',
   about: 'banliyö treni, gemi, bilet, kalkış, peron, kavşak',
   words: [
@@ -489,6 +500,7 @@ const yol = vocab({
 
 const yolculuk = vocab({
   id: 'a1-k-yolculuk',
+  after: 'a1-verkehr',
   title: 'Binmek, inmek, aktarma yapmak',
   about: 'otobüse binmek, inmek, aktarma yapmak, geri gelmek',
   words: [
@@ -517,6 +529,7 @@ const yolculuk = vocab({
 
 const koymak = vocab({
   id: 'a1-k-koymak',
+  after: 'a1-praep',
   title: 'Koymak, vermek, açmak, kapatmak',
   about: 'eşyaları koymak, durmak, vermek, açmak ve kapatmak',
   words: [
@@ -589,6 +602,7 @@ const yer = vocab({
 // ================================================================ Kapitel 9: Vücut ve sağlık
 const saglik = vocab({
   id: 'a1-k-saglik',
+  after: 'a1-apotheke',
   title: 'Vücut ve sağlık',
   about: 'saç, yüz, omuz, kalp, grip, kaza',
   words: [
@@ -610,6 +624,7 @@ const saglik = vocab({
 // ================================================================ Kapitel 10: Giyim
 const giyim = vocab({
   id: 'a1-k-giyim',
+  after: 'a1-kleidung-kaufen',
   title: 'Kıyafetler',
   about: 'bluz, palto, çizme, çorap, bere, eldiven gibi giysiler',
   cat: 'giyim',

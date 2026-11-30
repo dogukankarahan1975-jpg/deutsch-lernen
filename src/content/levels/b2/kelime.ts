@@ -118,6 +118,7 @@ const resmi2 = vocab({
 
 const edat = vocab({
   id: 'b2-k-edat',
+  after: 'b2-praep-genitiv',
   title: 'Resmî edatlar',
   about: '… sonucunda, … ile ilgili, … yoluyla, … amacıyla, … içinde, … sayesinde',
   words: [
@@ -278,6 +279,7 @@ const calisma2 = vocab({
 
 const ekonomi1 = vocab({
   id: 'b2-k-ekonomi1',
+  after: 'b2-wirtschaft',
   title: 'Ekonomi (1)',
   about: 'holding, sektör, rekabet, ciro, yatırım, tedarikçi, ihracat, ithalat',
   words: [
@@ -298,6 +300,7 @@ const ekonomi1 = vocab({
 
 const ekonomi2 = vocab({
   id: 'b2-k-ekonomi2',
+  after: 'b2-wirtschaft',
   title: 'Ekonomi (2)',
   about: 'ticaret, büyüme, fiyat artışı, hisse senedi, borsa, iflas, kriz',
   words: [
@@ -589,6 +592,7 @@ const cevre3 = vocab({
 // ================================================================ Kapitel 7: Nachrichten und Politik
 const siyaset1 = vocab({
   id: 'b2-k-siyaset1',
+  after: 'b2-politik',
   title: 'Siyaset (B2-1)',
   about: 'federal hükümet, başbakan, bakanlık, milletvekili, muhalefet, koalisyon, seçim, oy',
   words: [
@@ -609,6 +613,7 @@ const siyaset1 = vocab({
 
 const siyaset2 = vocab({
   id: 'b2-k-siyaset2',
+  after: 'b2-politik',
   title: 'Siyaset (B2-2)',
   about: 'aday, yasa tasarısı, karar almak, anayasa, insan hakları, reform, skandal, yolsuzluk',
   words: [
@@ -1586,6 +1591,7 @@ const isyasam3 = vocab({
 
 const ekonomi3 = vocab({
   id: 'b2-k-ekonomi3',
+  after: 'b2-wirtschaft',
   title: 'Ekonomi (B2-3)',
   about: 'konjonktür, durgunluk, ekonomik kriz, işsizlik oranı, talep, satın alma gücü, fiyat artışı, küreselleşme, yatırımcı, birleşme',
   words: [
@@ -2034,10 +2040,10 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2, fiil4],
   'b2-2': [resmi1, resmi2, resmi3, edat, kalip1, kalip2, fiil5, finans1, finans2, konut3],
   'b2-3': [tahmin1, tahmin2, kavram2, kavram3, fiil6, duygu3, duygu4],
-  'b2-4': [calisma1, calisma2, isyasam3, ekonomi1, ekonomi2, ekonomi3, basvuru1, basvuru2, basvuru3, degisim, proje1, proje2],
+  'b2-4': [calisma1, calisma2, isyasam3, basvuru1, basvuru2, basvuru3, degisim, proje1, proje2, ekonomi1, ekonomi2, ekonomi3],
   'b2-5': [saglik1, saglik2, saglik3, ruh, birlikte1, birlikte2, ask, iletisim3, kisilik1, kisilik2, cocuk1, cocuk2],
   'b2-6': [bilim, arastirma, dijital1, dijital2, ayarlar, cevre1, cevre2, cevre3, hava3, ekosistem, ariza, tamir, ulasim],
-  'b2-7': [siyaset1, siyaset2, diplomasi, hukuk, hukuk2, suc, olay, aktarma, basin1, basin2, medya3, toplumsal, toplum3, nufus],
+  'b2-7': [diplomasi, hukuk, hukuk2, suc, olay, aktarma, basin1, siyaset1, siyaset2, basin2, medya3, toplumsal, toplum3, nufus],
   'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, fiil7, kavram1, kavram4, sifat1, sifat2, sifat3, sifat6],
   'b2-9': [sanat, sahne, egitim, universite1, universite2, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat, deyim2, deyim3],
 };
