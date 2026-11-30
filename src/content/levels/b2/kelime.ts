@@ -1346,12 +1346,270 @@ const seyahat = vocab({
   ],
 });
 
+// ================================================================ Teil 9: weitere B2-Verben, Finanzen, Ämter, Wohnungsmarkt, Gefühle, Projektarbeit, Wirtschaft
+const fiil4 = vocab({
+  id: 'b2-k-fiil4',
+  title: 'B2 fiilleri (4)',
+  about: 'alıkoymak, dikkat dağıtmak, duyurmak, hedeflemek, tetiklemek, icra etmek, ödüllendirmek, tehdit etmek',
+  words: [
+    V('abhalten', 'hält ab', 'hat abgehalten', 'alıkoymak; (toplantı) yapmak', 'aphaltın', ['Der Regen hält mich nicht vom Joggen {ab}.', 'Yağmur beni koşudan alıkoymuyor.']),
+    V('ablenken', 'lenkt ab', 'hat abgelenkt', 'dikkatini dağıtmak', 'aplenkın', ['Das Handy lenkt mich beim Lernen {ab}.', 'Telefon ders çalışırken dikkatimi dağıtıyor.']),
+    V('ankündigen', 'kündigt an', 'hat angekündigt', 'duyurmak, önceden haber vermek', 'ankündigın', ['Die Firma kündigt neue Preise {an}.', 'Şirket yeni fiyatlar duyuruyor.']),
+    V('anstreben', 'strebt an', 'hat angestrebt', 'hedeflemek', 'anştreebın', ['Wir streben eine Lösung {an}.', 'Bir çözüm hedefliyoruz.']),
+    V('auslösen', 'löst aus', 'hat ausgelöst', 'neden olmak, tetiklemek', 'auslöözın', ['Der Unfall löst einen Stau {aus}.', 'Kaza trafik sıkışıklığına neden oluyor.']),
+    V('ausüben', 'übt aus', 'hat ausgeübt', '(meslek) yapmak; (baskı) uygulamak', 'ausüübın', ['Sie übt ihren Beruf gern {aus}.', 'Mesleğini severek yapıyor.']),
+    V('auszeichnen', 'zeichnet aus', 'hat ausgezeichnet', 'ödüllendirmek', 'austsayhnın', ['Die Stadt zeichnet die Lehrerin {aus}.', 'Şehir öğretmeni ödüllendiriyor.']),
+    V('bedrohen', 'bedroht', 'hat bedroht', 'tehdit etmek', 'bedrooın', ['Der Mann {bedroht} die Verkäuferin.', 'Adam satıcıyı tehdit ediyor.']),
+    V('befürchten', 'befürchtet', 'hat befürchtet', 'korkmak, endişe etmek', 'befürhtın', ['Ich {befürchte}, dass es zu spät ist.', 'Korkarım ki çok geç.']),
+    V('begrenzen', 'begrenzt', 'hat begrenzt', 'sınırlamak', 'begrentsın', ['Die Stadt {begrenzt} die Zahl der Autos.', 'Şehir araç sayısını sınırlıyor.']),
+    V('beinhalten', 'beinhaltet', 'hat beinhaltet', 'içermek, kapsamak', 'bainhaltın', ['Der Preis {beinhaltet} das Frühstück.', 'Fiyata kahvaltı dahil.']),
+    V('bekämpfen', 'bekämpft', 'hat bekämpft', 'mücadele etmek', 'bekempfın', ['Ärzte {bekämpfen} die Krankheit.', 'Doktorlar hastalıkla mücadele ediyor.']),
+  ],
+});
+
+const fiil5 = vocab({
+  id: 'b2-k-fiil5',
+  title: 'B2 fiilleri (5)',
+  about: 'yük olmak, yükü hafifletmek, kısıtlamak, azaltmak, cezalandırmak, değerlendirmek, korumak, şüphe etmek, müdahale etmek',
+  words: [
+    V('belasten', 'belastet', 'hat belastet', 'yük olmak, yıpratmak', 'belastın', ['Die Sorgen {belasten} mich sehr.', 'Endişeler beni çok yıpratıyor.']),
+    V('entlasten', 'entlastet', 'hat entlastet', 'yükünü hafifletmek', 'entlastın', ['Die neue Kollegin {entlastet} das Team.', 'Yeni meslektaş ekibin yükünü hafifletiyor.']),
+    V('beschränken', 'beschränkt', 'hat beschränkt', 'kısıtlamak (sınır koymak)', 'beşrenkın', ['Das Gesetz {beschränkt} die Miete.', 'Yasa kirayı kısıtlıyor.']),
+    V('einschränken', 'schränkt ein', 'hat eingeschränkt', 'kısmak, azaltmak', 'aynşrenkın', ['Ich muss das Rauchen {einschränken}.', 'Sigarayı azaltmam lazım.']),
+    V('bestrafen', 'bestraft', 'hat bestraft', 'cezalandırmak', 'beştraafın', ['Die Eltern {bestrafen} das Kind nicht.', 'Ebeveynler çocuğu cezalandırmıyor.']),
+    V('beurteilen', 'beurteilt', 'hat beurteilt', 'değerlendirmek, yargılamak', 'beurtaylın', ['Das kann ich nicht {beurteilen}.', 'Bunu değerlendiremem.']),
+    V('bewahren', 'bewahrt', 'hat bewahrt', 'korumak, muhafaza etmek', 'bevaarın', ['Bitte {bewahren} Sie Ruhe.', 'Lütfen sakin olun.']),
+    V('bewirken', 'bewirkt', 'hat bewirkt', 'etki yapmak, sağlamak', 'bevirkın', ['Das Medikament {bewirkt} nichts.', 'İlaç hiçbir etki yapmıyor.']),
+    V('bezweifeln', 'bezweifelt', 'hat bezweifelt', 'şüphe etmek', 'betsvayfıln', ['Ich {bezweifle}, dass er pünktlich kommt.', 'Onun zamanında geleceğinden şüpheliyim.']),
+    V('einbeziehen', 'bezieht ein', 'hat einbezogen', 'dahil etmek', 'aynbetsiiın', ['Wir beziehen die Kinder in die Entscheidung {ein}.', 'Çocukları karara dahil ediyoruz.']),
+    V('eingreifen', 'greift ein', 'hat eingegriffen', 'müdahale etmek', 'ayngrayfın', ['Die Polizei greift sofort {ein}.', 'Polis hemen müdahale ediyor.']),
+    V('empfinden', 'empfindet', 'hat empfunden', 'hissetmek, algılamak', 'empfindın', ['Wie {empfinden} Sie die Situation?', 'Durumu nasıl hissediyorsunuz?']),
+  ],
+});
+
+const finans1 = vocab({
+  id: 'b2-k-finans1',
+  title: 'Banka ve birikim',
+  about: 'vadesiz hesap, tasarruf hesabı, eksi bakiye, faiz oranı, hesap ücreti, düzenli ödeme talimatı, servet, yatırım, hayat sigortası',
+  words: [
+    N('das', 'Girokonto', 'Girokonten', 'vadesiz hesap (maaş hesabı)', 'jiirokonto', ['Für das Gehalt brauchen Sie ein {Girokonto}.', 'Maaş için vadesiz bir hesaba ihtiyacınız var.']),
+    N('das', 'Sparkonto', 'Sparkonten', 'tasarruf hesabı', 'şpaarkonto', ['Ich lege jeden Monat Geld auf mein {Sparkonto}.', 'Her ay tasarruf hesabıma para koyuyorum.']),
+    N('der', 'Dispo', 'Dispos', 'eksi bakiye limiti', 'dispo', ['Ich bin im {Dispo}.', 'Hesabım ekside.']),
+    V('überziehen', 'überzieht', 'hat überzogen', '(hesabı) eksiye düşürmek', 'üübırtsiiın', ['Ich habe mein Konto {überzogen}.', 'Hesabımı eksiye düşürdüm.']),
+    N('der', 'Zinssatz', 'Zinssätze', 'faiz oranı', 'tsinszats', ['Der {Zinssatz} liegt bei fünf Prozent.', 'Faiz oranı yüzde beş.']),
+    N('die', 'Kontoführungsgebühr', 'Kontoführungsgebühren', 'hesap işletim ücreti', 'kontofüürungsgebüür', ['Die Bank verlangt eine {Kontoführungsgebühr}.', 'Banka hesap işletim ücreti alıyor.']),
+    N('der', 'Dauerauftrag', 'Daueraufträge', 'düzenli ödeme talimatı', 'dauırauftraak', ['Für die Miete habe ich einen {Dauerauftrag}.', 'Kira için düzenli ödeme talimatım var.']),
+    N('das', 'Vermögen', 'Vermögen', 'servet, mal varlığı', 'fermöögın', ['Er hat ein großes {Vermögen}.', 'Büyük bir serveti var.']),
+    V('anlegen', 'legt an', 'hat angelegt', '(para) yatırmak', 'anleegın', ['Ich lege mein Geld bei der Bank {an}.', 'Paramı bankaya yatırıyorum.']),
+    N('die', 'Geldanlage', 'Geldanlagen', 'yatırım (para)', 'geltanlaage', ['Eine Wohnung ist eine gute {Geldanlage}.', 'Bir daire iyi bir yatırımdır.']),
+    N('die', 'Altersvorsorge', '-', 'emeklilik için birikim', 'altırsfoorzorge', ['Für die {Altersvorsorge} spare ich jeden Monat.', 'Emeklilik için her ay birikim yapıyorum.']),
+    N('die', 'Lebensversicherung', 'Lebensversicherungen', 'hayat sigortası', 'leebınsferzihırung', ['Mein Mann hat eine {Lebensversicherung}.', 'Kocamın hayat sigortası var.']),
+  ],
+});
+
+const finans2 = vocab({
+  id: 'b2-k-finans2',
+  title: 'Maaş, vergi ve borç',
+  about: 'vergi sınıfı, net ve brüt maaş, sosyal güvenlik kesintileri, gelir, gider, tutumlu, savurgan, borçlanmak, kefalet',
+  words: [
+    N('die', 'Steuerklasse', 'Steuerklassen', 'vergi sınıfı', 'ştoyırklase', ['Welche {Steuerklasse} haben Sie?', 'Hangi vergi sınıfındasınız?']),
+    N('das', 'Nettogehalt', 'Nettogehälter', 'net maaş', 'netogehalt', ['Mein {Nettogehalt} ist 2000 Euro.', 'Net maaşım 2000 euro.']),
+    N('das', 'Bruttogehalt', 'Bruttogehälter', 'brüt maaş', 'brutogehalt', ['Das {Bruttogehalt} ist höher als das Nettogehalt.', 'Brüt maaş net maaştan yüksektir.']),
+    N('die', 'Bürgschaft', 'Bürgschaften', 'kefalet', 'bürkşaft', ['Für die Wohnung brauche ich eine {Bürgschaft}.', 'Daire için bir kefalete ihtiyacım var.']),
+    N('die', 'Sozialabgaben', '-', 'sosyal güvenlik kesintileri (hep çoğul)', 'zotsyaalapgaabın', ['Vom Gehalt gehen {Sozialabgaben} ab.', 'Maaştan sosyal güvenlik kesintileri düşülür.']),
+    N('die', 'Lohnsteuer', '-', 'gelir vergisi (maaştan)', 'loonştoyır', ['Die {Lohnsteuer} ist hoch.', 'Gelir vergisi yüksek.']),
+    N('die', 'Einnahme', 'Einnahmen', 'gelir (giren para)', 'aynnaame', ['Unsere {Einnahmen} sind gestiegen.', 'Gelirlerimiz arttı.']),
+    N('die', 'Ausgabe', 'Ausgaben', 'harcama, gider', 'ausgaabe', ['Die {Ausgaben} für Lebensmittel steigen.', 'Gıda harcamaları artıyor.']),
+    A('sparsam', 'tutumlu', 'şpaarzaam', ['Meine Mutter ist sehr {sparsam}.', 'Annem çok tutumlu.']),
+    A('verschwenderisch', 'savurgan', 'ferşvendıriş', ['Mit Geld ist er sehr {verschwenderisch}.', 'Parayla çok savurgan.']),
+    V('sich verschulden', 'verschuldet sich', 'hat sich verschuldet', 'borçlanmak', 'zih ferşuldın', ['Viele Familien {verschulden} sich für ein Haus.', 'Birçok aile ev için borçlanıyor.']),
+    N('die', 'Verschuldung', 'Verschuldungen', 'borçluluk, borç yükü', 'ferşuldung', ['Die {Verschuldung} der Familie ist hoch.', 'Ailenin borç yükü yüksek.']),
+  ],
+});
+
+const resmi3 = vocab({
+  id: 'b2-k-resmi3',
+  title: 'Resmî işlemler (B2-3)',
+  about: 'süresiz oturma izni, vatandaşlık testi, ikamet belgesi, sabıka kaydı, çeviri, süresi içinde, ücretli, ücretsiz, belediye, ilçe',
+  words: [
+    N('die', 'Niederlassungserlaubnis', 'Niederlassungserlaubnisse', 'süresiz oturma izni', 'niidırlasungserlaupnis', ['Er hat jetzt eine {Niederlassungserlaubnis}.', 'Artık süresiz oturma izni var.']),
+    N('der', 'Einbürgerungstest', 'Einbürgerungstests', 'vatandaşlık testi', 'aynbürgırungstest', ['Ich lerne für den {Einbürgerungstest}.', 'Vatandaşlık testine çalışıyorum.']),
+    N('die', 'Meldebescheinigung', 'Meldebescheinigungen', 'ikamet belgesi', 'meldebeşaynigung', ['Für das Konto brauchen Sie eine {Meldebescheinigung}.', 'Hesap için ikamet belgesine ihtiyacınız var.']),
+    N('das', 'Führungszeugnis', 'Führungszeugnisse', 'sabıka kaydı belgesi', 'füürungstsoyknis', ['Für die Arbeit im Kindergarten braucht man ein {Führungszeugnis}.', 'Anaokulunda çalışmak için sabıka kaydı belgesi gerekir.']),
+    N('die', 'Übersetzung', 'Übersetzungen', 'çeviri', 'üübırzetsung', ['Die {Übersetzung} kostet 50 Euro.', 'Çeviri 50 euro tutuyor.']),
+    A('fristgerecht', 'süresi içinde', 'fristgereht', ['Bitte zahlen Sie die Rechnung {fristgerecht}.', 'Lütfen faturayı süresi içinde ödeyin.']),
+    A('gebührenpflichtig', 'ücretli', 'gebüürınpflihtih', ['Der Parkplatz ist {gebührenpflichtig}.', 'Otopark ücretli.']),
+    A('gebührenfrei', 'ücretsiz', 'gebüürınfray', ['Der Antrag ist {gebührenfrei}.', 'Başvuru ücretsiz.']),
+    V('abstempeln', 'stempelt ab', 'hat abgestempelt', 'mühürlemek', 'apştempıln', ['Bitte stempeln Sie das Formular {ab}.', 'Lütfen formu mühürleyin.']),
+    N('die', 'Gemeinde', 'Gemeinden', 'belediye (küçük yerleşim); cemaat', 'gemaynde', ['Unsere {Gemeinde} hat 5000 Einwohner.', 'Belediyemizin 5000 sakini var.']),
+    N('der', 'Landkreis', 'Landkreise', 'il idari bölgesi (Almanya)', 'lantkrays', ['Das Dorf gehört zum {Landkreis} Köln.', 'Köy Köln idari bölgesine bağlı.']),
+    N('der', 'Bezirk', 'Bezirke', 'ilçe, semt (büyük şehirde)', 'betsirk', ['Berlin hat zwölf {Bezirke}.', 'Berlin’in on iki ilçesi var.']),
+  ],
+});
+
+const konut3 = vocab({
+  id: 'b2-k-konut3',
+  title: 'Konut piyasası',
+  about: 'konut piyasası, konut sıkıntısı, kira endeksi, kira bedeli, sosyal konut, kira yardımı, metrekare fiyatı, alt kiracı',
+  words: [
+    N('der', 'Wohnungsmarkt', 'Wohnungsmärkte', 'konut piyasası', 'voonungsmarkt', ['Der {Wohnungsmarkt} in München ist sehr schwierig.', 'Münih’te konut piyasası çok zor.']),
+    N('die', 'Wohnungsnot', '-', 'konut sıkıntısı', 'voonungsnoot', ['In Großstädten gibt es oft {Wohnungsnot}.', 'Büyük şehirlerde sık sık konut sıkıntısı olur.']),
+    N('der', 'Mietspiegel', 'Mietspiegel', 'kira endeksi (ortalama kiralar tablosu)', 'miitşpiigıl', ['Laut {Mietspiegel} ist die Miete zu hoch.', 'Kira endeksine göre kira çok yüksek.']),
+    N('der', 'Mietpreis', 'Mietpreise', 'kira bedeli', 'miitprays', ['Die {Mietpreise} steigen immer weiter.', 'Kira bedelleri durmadan artıyor.']),
+    N('die', 'Sozialwohnung', 'Sozialwohnungen', 'sosyal konut', 'zotsyaalvoonung', ['Die Familie wohnt in einer {Sozialwohnung}.', 'Aile sosyal konutta oturuyor.']),
+    N('das', 'Wohngeld', '-', 'kira yardımı (devletten)', 'voongelt', ['Mit wenig Einkommen kann man {Wohngeld} beantragen.', 'Geliri az olan kira yardımı isteyebilir.']),
+    N('der', 'Hausbesitzer', 'Hausbesitzer', 'ev sahibi (mülk sahibi)', 'hausbezitsır', ['Der {Hausbesitzer} repariert das Dach.', 'Ev sahibi çatıyı tamir ediyor.'], { cat: 'kisi' }),
+    N('die', 'Wohnfläche', 'Wohnflächen', 'oturma alanı (m²)', 'voonflehe', ['Die {Wohnfläche} ist 70 Quadratmeter.', 'Oturma alanı 70 metrekare.']),
+    N('der', 'Quadratmeterpreis', 'Quadratmeterpreise', 'metrekare fiyatı', 'kvadraatmeetırprays', ['Der {Quadratmeterpreis} ist in der Stadt sehr hoch.', 'Şehirde metrekare fiyatı çok yüksek.']),
+    N('der', 'Untermieter', 'Untermieter', 'alt kiracı', 'untırmiitır', ['Wir haben einen {Untermieter}.', 'Bir alt kiracımız var.'], { cat: 'kisi' }),
+    V('untervermieten', 'vermietet unter', 'hat untervermietet', 'alt kiraya vermek', 'untırfermiitın', ['Darf ich ein Zimmer {untervermieten}?', 'Bir odayı alt kiraya verebilir miyim?']),
+    N('die', 'Nachbarschaftshilfe', '-', 'komşuluk yardımı', 'nahbaarşaftshilfe', ['Im Dorf ist {Nachbarschaftshilfe} normal.', 'Köyde komşuların birbirine yardım etmesi olağan.']),
+  ],
+});
+
+const fiil6 = vocab({
+  id: 'b2-k-fiil6',
+  title: 'B2 fiilleri (6)',
+  about: 'tasarlamak, kaydetmek, açıklamak, genişletmek, edinmek, elde etmek, düzenlemek, şekillendirmek, artırmak, gözetlemek',
+  words: [
+    V('entwerfen', 'entwirft', 'hat entworfen', 'tasarlamak', 'entverfın', ['Sie {entwirft} Kleider.', 'Elbise tasarlıyor.']),
+    V('erfassen', 'erfasst', 'hat erfasst', 'kaydetmek (veri); kavramak', 'erfasın', ['Die Polizei {erfasst} alle Autos.', 'Polis bütün arabaları kaydediyor.']),
+    V('erläutern', 'erläutert', 'hat erläutert', 'ayrıntılı açıklamak', 'erloytırn', ['Der Lehrer {erläutert} die Regel.', 'Öğretmen kuralı açıklıyor.']),
+    V('erweitern', 'erweitert', 'hat erweitert', 'genişletmek', 'ervaytırn', ['Die Firma {erweitert} das Angebot.', 'Şirket ürün yelpazesini genişletiyor.']),
+    V('erwerben', 'erwirbt', 'hat erworben', 'edinmek; satın almak', 'erverbın', ['Sie hat viel Erfahrung {erworben}.', 'Çok tecrübe edindi.']),
+    V('erzielen', 'erzielt', 'hat erzielt', 'elde etmek (sonuç)', 'ertsiilın', ['Die Mannschaft {erzielt} zwei Tore.', 'Takım iki gol atıyor.']),
+    V('gestalten', 'gestaltet', 'hat gestaltet', 'düzenlemek, şekil vermek', 'geştaltın', ['Wir {gestalten} den Garten neu.', 'Bahçeyi yeniden düzenliyoruz.']),
+    V('prägen', 'prägt', 'hat geprägt', 'derin iz bırakmak, şekillendirmek', 'preegın', ['Die Kindheit {prägt} den Menschen.', 'Çocukluk insanı şekillendirir.']),
+    V('sichern', 'sichert', 'hat gesichert', 'güvenceye almak; yedeklemek (veri)', 'zihırn', ['Bitte {sichern} Sie Ihre Dateien.', 'Lütfen dosyalarınızı yedekleyin.']),
+    V('steigern', 'steigert', 'hat gesteigert', 'artırmak', 'ştaygırn', ['Die Firma {steigert} die Produktion.', 'Şirket üretimi artırıyor.']),
+    V('überwachen', 'überwacht', 'hat überwacht', 'gözetim altında tutmak, denetlemek', 'üübırvahın', ['Die Ärzte {überwachen} den Patienten.', 'Doktorlar hastayı gözetim altında tutuyor.']),
+    V('umgehen', 'geht um', 'ist umgegangen', 'davranmak, başa çıkmak (mit)', 'umgeeın', ['Sie kann gut mit Kindern {umgehen}.', 'Çocuklarla iyi anlaşır.']),
+  ],
+});
+
+const duygu3 = vocab({
+  id: 'b2-k-duygu3',
+  title: 'Duygular (B2-1)',
+  about: 'sevgi, hoşlanmama, güvensizlik, tutku, utanç, pişmanlık, intikam, hayranlık, umutlu',
+  words: [
+    N('die', 'Zuneigung', '-', 'sevgi, yakınlık', 'tsunaygung', ['Die Kinder brauchen viel {Zuneigung}.', 'Çocukların çok sevgiye ihtiyacı var.']),
+    N('die', 'Abneigung', 'Abneigungen', 'hoşlanmama, antipati', 'apnaygung', ['Ich habe eine {Abneigung} gegen Lärm.', 'Gürültüden hoşlanmam.']),
+    N('das', 'Misstrauen', '-', 'güvensizlik', 'mistrauın', ['Zwischen den Nachbarn gibt es viel {Misstrauen}.', 'Komşular arasında çok güvensizlik var.']),
+    N('die', 'Leidenschaft', 'Leidenschaften', 'tutku', 'laydınşaft', ['Kochen ist meine {Leidenschaft}.', 'Yemek yapmak benim tutkum.']),
+    A('leidenschaftlich', 'tutkulu', 'laydınşaftlih', ['Er ist ein {leidenschaftlicher} Koch.', 'O tutkulu bir aşçı.']),
+    N('die', 'Scham', '-', 'utanç', 'şaam', ['Sie wird rot vor {Scham}.', 'Utançtan kızarıyor.']),
+    N('die', 'Reue', '-', 'pişmanlık', 'roye', ['Er zeigt keine {Reue}.', 'Hiç pişmanlık göstermiyor.']),
+    N('die', 'Rache', '-', 'intikam', 'rahe', ['Er will keine {Rache}.', 'İntikam istemiyor.']),
+    N('die', 'Bewunderung', '-', 'hayranlık', 'bevundırung', ['Ich spreche mit {Bewunderung} über meine Mutter.', 'Annemden hayranlıkla bahsediyorum.']),
+    V('bewundern', 'bewundert', 'hat bewundert', 'hayran olmak', 'bevundırn', ['Ich {bewundere} dich.', 'Sana hayranım.']),
+    A('zuversichtlich', 'umutlu, iyimser', 'tsuuferzihtlih', ['Ich bin {zuversichtlich}, dass alles gut wird.', 'Her şeyin iyi olacağından umutluyum.']),
+  ],
+});
+
+const duygu4 = vocab({
+  id: 'b2-k-duygu4',
+  title: 'Duygular (B2-2)',
+  about: 'panik, umursamaz, teselli, teselli etmek, dert, sempati, umutsuz, şüpheci, küçümseme',
+  words: [
+    N('die', 'Panik', '-', 'panik', 'paanik', ['Keine {Panik}! Wir haben noch Zeit.', 'Panik yok! Daha vaktimiz var.']),
+    A('gleichgültig', 'umursamaz, ilgisiz', 'glayhgültih', ['Das ist mir {gleichgültig}.', 'Bu bana vız gelir.']),
+    N('der', 'Trost', '-', 'teselli', 'troost', ['Die Musik ist mein {Trost}.', 'Müzik benim tesellim.']),
+    V('trösten', 'tröstet', 'hat getröstet', 'teselli etmek', 'tröstın', ['Die Mutter {tröstet} das Kind.', 'Anne çocuğu teselli ediyor.']),
+    N('der', 'Kummer', '-', 'dert, keder', 'kumır', ['Sie hat viel {Kummer}.', 'Çok derdi var.']),
+    N('die', 'Sympathie', 'Sympathien', 'sempati, hoşlanma', 'zümpatii', ['Ich habe viel {Sympathie} für ihn.', 'Ona karşı çok sempati duyuyorum.']),
+    A('hoffnungslos', 'umutsuz', 'hofnungsloos', ['Die Situation ist nicht {hoffnungslos}.', 'Durum umutsuz değil.']),
+    A('misstrauisch', 'şüpheci, güvenmeyen', 'mistrauiş', ['Mein Nachbar ist sehr {misstrauisch}.', 'Komşum çok şüpheci.']),
+    N('die', 'Verachtung', '-', 'küçümseme, hor görme', 'ferahtung', ['Er sieht mich mit {Verachtung} an.', 'Bana küçümseyerek bakıyor.']),
+    V('verachten', 'verachtet', 'hat verachtet', 'hor görmek', 'ferahtın', ['Er {verachtet} Menschen ohne Geld.', 'Parası olmayan insanları hor görüyor.']),
+  ],
+});
+
+const proje1 = vocab({
+  id: 'b2-k-proje1',
+  title: 'Proje çalışması (1)',
+  about: 'proje yöneticisi, toplantı, tutanak, gündem, sunum, akış, zaman planı, bütçe, müşteri, hedef kitle, önemli aşama',
+  words: [
+    N('der', 'Projektleiter', 'Projektleiter', 'proje yöneticisi', 'proyektlaytır', ['Der {Projektleiter} plant die Arbeit.', 'Proje yöneticisi işi planlıyor.'], { cat: 'meslek' }),
+    N('das', 'Meeting', 'Meetings', 'toplantı (iş)', 'miiting', ['Das {Meeting} beginnt um neun Uhr.', 'Toplantı saat dokuzda başlıyor.']),
+    N('das', 'Protokoll', 'Protokolle', 'tutanak', 'protokol', ['Wer schreibt heute das {Protokoll}?', 'Bugün tutanağı kim yazıyor?']),
+    N('die', 'Tagesordnung', 'Tagesordnungen', 'gündem', 'taagısordnung', ['Was steht auf der {Tagesordnung}?', 'Gündemde ne var?']),
+    N('die', 'Präsentation', 'Präsentationen', 'sunum', 'prezentatsyoon', ['Meine {Präsentation} dauert zehn Minuten.', 'Sunumum on dakika sürüyor.']),
+    V('präsentieren', 'präsentiert', 'hat präsentiert', 'sunmak', 'prezentiirın', ['Sie {präsentiert} die Ergebnisse.', 'Sonuçları sunuyor.']),
+    N('der', 'Ablauf', 'Abläufe', 'akış, işleyiş', 'aplauf', ['Der {Ablauf} ist klar.', 'Akış belli.']),
+    N('der', 'Zeitplan', 'Zeitpläne', 'zaman planı', 'tsaytplaan', ['Wir halten den {Zeitplan} ein.', 'Zaman planına uyuyoruz.']),
+    N('das', 'Budget', 'Budgets', 'bütçe', 'büdjee', ['Das {Budget} für das Projekt ist klein.', 'Projenin bütçesi küçük.']),
+    N('der', 'Auftraggeber', 'Auftraggeber', 'müşteri (işi veren)', 'auftraakgeebır', ['Der {Auftraggeber} ist zufrieden.', 'Müşteri memnun.'], { cat: 'kisi' }),
+    N('die', 'Zielgruppe', 'Zielgruppen', 'hedef kitle', 'tsiilgrupe', ['Die {Zielgruppe} sind Familien.', 'Hedef kitle aileler.']),
+    N('der', 'Meilenstein', 'Meilensteine', 'önemli aşama (kilometre taşı)', 'maylınştayn', ['Das ist ein wichtiger {Meilenstein}.', 'Bu önemli bir aşama.']),
+  ],
+});
+
+const proje2 = vocab({
+  id: 'b2-k-proje2',
+  title: 'Proje çalışması (2)',
+  about: 'iş birliği, koordine etmek, görev devretmek, görev dağılımı, oylama, zaman baskısı, aşırı yük, başarısız olmak, geri bildirim',
+  words: [
+    N('die', 'Zusammenarbeit', '-', 'iş birliği', 'tsuzamınarbayt', ['Danke für die gute {Zusammenarbeit}!', 'İyi iş birliği için teşekkürler!']),
+    V('zusammenarbeiten', 'arbeitet zusammen', 'hat zusammengearbeitet', 'birlikte çalışmak', 'tsuzamınarbaytın', ['Wir arbeiten gut {zusammen}.', 'Birlikte iyi çalışıyoruz.']),
+    V('koordinieren', 'koordiniert', 'hat koordiniert', 'koordine etmek', 'ko-ordiniirın', ['Sie {koordiniert} die Termine.', 'Randevuları koordine ediyor.']),
+    V('delegieren', 'delegiert', 'hat delegiert', 'görev devretmek', 'delegiirın', ['Der Chef {delegiert} die Aufgaben.', 'Şef görevleri dağıtıyor.']),
+    N('die', 'Aufgabenverteilung', 'Aufgabenverteilungen', 'görev dağılımı', 'aufgaabınfertaylung', ['Wir sprechen über die {Aufgabenverteilung}.', 'Görev dağılımı hakkında konuşuyoruz.']),
+    N('die', 'Abstimmung', 'Abstimmungen', 'oylama; koordinasyon', 'apştimung', ['Nach der {Abstimmung} ist alles klar.', 'Oylamadan sonra her şey belli.']),
+    V('abstimmen', 'stimmt ab', 'hat abgestimmt', 'oylamak; uzlaştırmak', 'apştimın', ['Wir stimmen über den Vorschlag {ab}.', 'Öneriyi oyluyoruz.']),
+    N('der', 'Zeitdruck', '-', 'zaman baskısı', 'tsaytdruk', ['Wir arbeiten unter {Zeitdruck}.', 'Zaman baskısı altında çalışıyoruz.']),
+    A('überlastet', 'iş yükü fazla, aşırı yüklenmiş', 'üübırlastıt', ['Das Team ist {überlastet}.', 'Ekibin iş yükü çok fazla.']),
+    V('scheitern', 'scheitert', 'ist gescheitert', 'başarısız olmak', 'şaytırn', ['Das Projekt ist {gescheitert}.', 'Proje başarısız oldu.']),
+    N('der', 'Misserfolg', 'Misserfolge', 'başarısızlık', 'miserfolk', ['Aus einem {Misserfolg} kann man lernen.', 'Bir başarısızlıktan ders çıkarılabilir.']),
+    N('die', 'Rückmeldung', 'Rückmeldungen', 'geri bildirim', 'rükmeldung', ['Bitte geben Sie mir eine {Rückmeldung}.', 'Lütfen bana geri bildirim verin.']),
+  ],
+});
+
+const isyasam3 = vocab({
+  id: 'b2-k-isyasam3',
+  title: 'Çalışma hayatı (B2-3)',
+  about: 'izin hakkı, emeklilik hakkı, grev, ihtar, kısa çalışma, tam zamanlı, iş seyahati, iş masrafları, insan kaynakları, pazarlık',
+  words: [
+    N('der', 'Rentenanspruch', 'Rentenansprüche', 'emeklilik hakkı', 'rentınanşpruh', ['Ich habe einen {Rentenanspruch}.', 'Emeklilik hakkım var.']),
+    N('der', 'Urlaubsanspruch', 'Urlaubsansprüche', 'izin hakkı', 'urlaupsanşpruh', ['Mein {Urlaubsanspruch} ist 30 Tage.', 'İzin hakkım 30 gün.']),
+    V('streiken', 'streikt', 'hat gestreikt', 'grev yapmak', 'ştraykın', ['Heute {streiken} die Ärzte.', 'Bugün doktorlar grev yapıyor.']),
+    N('die', 'Abmahnung', 'Abmahnungen', 'ihtar (iş yerinde)', 'apmaanung', ['Er hat eine {Abmahnung} bekommen.', 'İhtar aldı.']),
+    N('die', 'Kurzarbeit', '-', 'kısa çalışma (devlet destekli)', 'kurtsarbayt', ['In der Firma gibt es {Kurzarbeit}.', 'Şirkette kısa çalışma var.']),
+    N('die', 'Vollzeit', '-', 'tam zamanlı çalışma', 'foltsayt', ['Ich arbeite in {Vollzeit}.', 'Tam zamanlı çalışıyorum.']),
+    N('die', 'Dienstreise', 'Dienstreisen', 'iş seyahati', 'diinstrayze', ['Mein Mann ist auf {Dienstreise}.', 'Kocam iş seyahatinde.']),
+    N('die', 'Spesen', '-', 'iş masrafları (hep çoğul)', 'şpeezın', ['Die Firma bezahlt die {Spesen}.', 'Şirket iş masraflarını ödüyor.']),
+    N('die', 'Belegschaft', 'Belegschaften', 'şirketin tüm çalışanları', 'beleekşaft', ['Die ganze {Belegschaft} ist heute da.', 'Bugün bütün çalışanlar burada.']),
+    N('die', 'Personalabteilung', 'Personalabteilungen', 'insan kaynakları bölümü', 'perzonaalaptaylung', ['Bitte schicken Sie den Antrag an die {Personalabteilung}.', 'Lütfen başvuruyu insan kaynaklarına gönderin.']),
+    V('verhandeln', 'verhandelt', 'hat verhandelt', 'pazarlık etmek, müzakere etmek', 'ferhandıln', ['Wir {verhandeln} über das Gehalt.', 'Maaş üzerine pazarlık ediyoruz.']),
+    N('die', 'Verhandlung', 'Verhandlungen', 'müzakere; duruşma', 'ferhandlung', ['Die {Verhandlungen} dauern lange.', 'Müzakereler uzun sürüyor.']),
+  ],
+});
+
+const ekonomi3 = vocab({
+  id: 'b2-k-ekonomi3',
+  title: 'Ekonomi (B2-3)',
+  about: 'konjonktür, durgunluk, ekonomik kriz, işsizlik oranı, talep, satın alma gücü, fiyat artışı, küreselleşme, yatırımcı, birleşme',
+  words: [
+    N('die', 'Konjunktur', 'Konjunkturen', 'ekonomik durum (konjonktür)', 'konyunktuur', ['Die {Konjunktur} ist zurzeit schwach.', 'Ekonomi şu sıralar zayıf.']),
+    N('die', 'Rezession', 'Rezessionen', 'durgunluk (ekonomide)', 'retsesyoon', ['Das Land ist in einer {Rezession}.', 'Ülke durgunluk içinde.']),
+    N('die', 'Wirtschaftskrise', 'Wirtschaftskrisen', 'ekonomik kriz', 'virtşaftskriize', ['In der {Wirtschaftskrise} verlieren viele ihre Arbeit.', 'Ekonomik krizde birçok kişi işini kaybediyor.']),
+    N('die', 'Arbeitslosenquote', 'Arbeitslosenquoten', 'işsizlik oranı', 'arbaytsloozınkvoote', ['Die {Arbeitslosenquote} liegt bei sechs Prozent.', 'İşsizlik oranı yüzde altı.']),
+    N('die', 'Nachfrage', 'Nachfragen', 'talep', 'naahfraage', ['Die {Nachfrage} nach Wohnungen ist groß.', 'Konut talebi büyük.']),
+    N('die', 'Kaufkraft', '-', 'satın alma gücü', 'kaufkraft', ['Durch die Inflation sinkt die {Kaufkraft}.', 'Enflasyon yüzünden satın alma gücü düşüyor.']),
+    N('die', 'Preissteigerung', 'Preissteigerungen', 'fiyat artışı', 'praysştaygırung', ['Die {Preissteigerungen} sind ein Problem für Familien.', 'Fiyat artışları aileler için bir sorun.']),
+    N('die', 'Subvention', 'Subventionen', 'devlet desteği (sübvansiyon)', 'zupventsyoon', ['Viele Firmen bekommen {Subventionen}.', 'Birçok şirket devlet desteği alıyor.']),
+    N('die', 'Globalisierung', '-', 'küreselleşme', 'gloobaliziirung', ['Die {Globalisierung} hat Vorteile und Nachteile.', 'Küreselleşmenin avantajları ve dezavantajları var.']),
+    N('der', 'Standort', 'Standorte', 'konum (şirket, fabrika)', 'ştantort', ['Die Firma sucht einen neuen {Standort}.', 'Şirket yeni bir konum arıyor.']),
+    N('der', 'Investor', 'Investoren', 'yatırımcı', 'investoor', ['Ein {Investor} kauft das Hotel.', 'Bir yatırımcı oteli satın alıyor.'], { cat: 'kisi' }),
+    N('die', 'Fusion', 'Fusionen', 'birleşme (şirket)', 'fuzyoon', ['Nach der {Fusion} hat die Firma 5000 Mitarbeiter.', 'Birleşmeden sonra şirketin 5000 çalışanı var.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
-  'b2-1': [baglac1, baglac2, zaman1, zaman2],
-  'b2-2': [resmi1, resmi2, edat, kalip1, kalip2],
-  'b2-3': [tahmin1, tahmin2, kavram2, kavram3],
-  'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3, degisim],
+  'b2-1': [baglac1, baglac2, zaman1, zaman2, fiil4],
+  'b2-2': [resmi1, resmi2, resmi3, edat, kalip1, kalip2, fiil5, finans1, finans2, konut3],
+  'b2-3': [tahmin1, tahmin2, kavram2, kavram3, fiil6, duygu3, duygu4],
+  'b2-4': [calisma1, calisma2, isyasam3, ekonomi1, ekonomi2, ekonomi3, basvuru1, basvuru2, basvuru3, degisim, proje1, proje2],
   'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2, kisilik1, kisilik2, cocuk1, cocuk2],
   'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3, ariza, tamir, ulasim],
   'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2, toplumsal],
