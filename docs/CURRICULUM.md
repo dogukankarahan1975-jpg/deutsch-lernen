@@ -3,20 +3,20 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion). Alle sechs Stufen sind fertig.
 
-**Stand:** 446 fertige Lektionen (alle Stufen von Başlangıç bis B2 komplett), 4 008 eingeführte Wörter, rund 22 000 Übungen (je Durchgang neu zusammengestellt). B2 bleibt ein langfristiges Ziel: Die Lektionen führen in Richtung B2, sie ersetzen keine B2-Prüfung.
+**Stand:** 446 fertige Lektionen (alle Stufen von Başlangıç bis B2 komplett), 4 006 eingeführte Wörter, rund 22 000 Übungen (je Durchgang neu zusammengestellt). B2 bleibt ein langfristiges Ziel: Die Lektionen führen in Richtung B2, sie ersetzen keine B2-Prüfung.
 
 ## Wortschatz je Stufe
 
-Der Wortschatz entspricht dem Umfang, den die Stufen üblicherweise verlangen (A1 rund 650–900 Wörter, A2 rund 1 300–1 600, B1 rund 2 400, B2 rund 4 000 – jeweils insgesamt). Jedes Kapitel endet mit dem Unterkapitel **Kelime hazinesi**: thematische Wortschatzlektionen mit bis zu 12 Wörtern, Tabellen (Artikel und Mehrzahl, Verbformen), Lückensätzen, Satzbau, Satzverständnis und Lautsprecher-Knopf für jedes Wort und jeden Beispielsatz.
+Der Wortschatz entspricht dem Umfang, den die Stufen üblicherweise verlangen (A1 rund 650–900 Wörter, A2 rund 1 300–1 600, B1 rund 2 400, B2 rund 4 000 – jeweils insgesamt). In jedem Kapitel wechseln sich Grammatik- und Wortschatzlektionen ab (siehe Forschungsgrundlage): thematische Wortschatzlektionen („Kelimeler: …“) mit bis zu 12 Wörtern, Tabellen (Artikel und Mehrzahl, Verbformen), Lückensätzen, Satzbau, Satzverständnis und Lautsprecher-Knopf für jedes Wort und jeden Beispielsatz.
 
 | Stufe | Lektionen | neue Wörter | Wörter insgesamt |
 |---|---|---|---|
 | Başlangıç | 31 | 166 | 166 |
-| A1 | 85 | 736 | 902 |
-| A2 | 80 | 735 | 1 637 |
+| A1 | 85 | 735 | 901 |
+| A2 | 80 | 736 | 1 637 |
 | B1 | 86 | 765 | 2 402 |
 | B1+ | 36 | 299 | 2 701 |
-| B2 | 128 | 1 307 | 4 008 |
+| B2 | 128 | 1 305 | 4 006 |
 
 ## Didaktische Grundsätze
 
@@ -30,6 +30,44 @@ Der Wortschatz entspricht dem Umfang, den die Stufen üblicherweise verlangen (A
 8. **Alltagsnah.** Begrüßung beim Arzt, Anrede mit *Frau/Herr*, Formulare (Vorname, Nachname, Geburtsdatum, Unterschrift), „Ich verstehe nicht“, „Bitte langsam!“.
 9. **Ehrliche Fortschrittsanzeige.** „Öğrenildi“ erst nach richtigen Antworten an mindestens drei verschiedenen Tagen; Tests nur aus bearbeiteten Inhalten.
 10. **Schreiben schrittweise.** Erst Wörter aus Buchstaben legen, dann einzelne Wörter tippen (mit ä/ö/ü/ß-Tasten), später Sätze.
+
+## Forschungsgrundlage von Reihenfolge und Aufbau
+
+Seit 2.9.0 folgen Reihenfolge und Aufbau belegten Ergebnissen der Zweitspracherwerbs-, Lese- und Gedächtnisforschung. Dafür wurden keine Inhalte neu geschrieben, sondern vorhandene umgeordnet. Vier automatische Tests (`tests/content.test.ts`, „Aufbau“) sichern die Regeln ab.
+
+| Prinzip | Befund | Umsetzung |
+|---|---|---|
+| **Verteilt und abwechselnd lernen** (Spacing, Interleaving) | Verteiltes Üben führt zu deutlich besserem Behalten als geblocktes Üben; das zeigt eine Metaanalyse über mehrere hundert Experimente (Cepeda u. a. 2006). Auch im Fremdsprachenunterricht werden abwechselnd geübte Grammatikstrukturen langfristig besser behalten (Nakata & Suzuki 2019; für Verbformen Pan u. a. 2019). | Die Wortschatzlektionen stehen nicht mehr als Block am Kapitelende, sondern sind gleichmäßig zwischen die Grammatiklektionen verteilt. Jede Lektion wiederholt Aufgaben aus den vier vorherigen Lektionen, deshalb mischen sich Wörter und Grammatik jetzt auch in der Wiederholung. Höchstens 4 Wortlektionen am Stück (B2: höchstens 7, dort kommen auf 2–3 Grammatiklektionen bis zu 14 Wortlektionen). Braucht eine Wortlektion Wörter aus einer bestimmten Grammatiklektion, kommt sie frühestens danach. |
+| **Erwerbsreihenfolge der Wortstellung** | Lernende des Deutschen erwerben die Wortstellung in fester Reihenfolge: Subjekt–Verb–Objekt → Adverb vorne → Satzklammer (*Ich muss heute arbeiten.*) → Inversion (*Heute arbeite ich.*) → Verb am Ende im Nebensatz (Clahsen, Meisel & Pienemann 1983; Pienemann 1998). Unterricht zu einer Stufe wirkt erst, wenn die Stufe davor erreicht ist (Pienemann 1984). | Die Lektion *Fiil ikinci sırada* (Inversion) kommt in A1 jetzt nach den Modalverben und *İkinci fiil sonda* (Satzklammer), vorher stand sie davor. Nebensätze mit Verb am Ende (*weil, dass*) bleiben in A2. Fragen wie *Wo wohnst du?* bleiben früh: Sie werden als feste Wendungen gelernt und erst später zerlegt, das ist gut belegt (Myles, Hooper & Mitchell 1998). |
+| **Lesen: Laut-Buchstaben-Regeln früh und systematisch** | Systematischer Unterricht der Laut-Buchstaben-Beziehungen wirkt am besten früh (National Reading Panel 2000; Ehri u. a. 2001). Deutsch und Türkisch werden sehr regelmäßig geschrieben, die Regeln führen deshalb schnell zum Ziel (Seymour, Aro & Erskine 2003). Für Erwachsene mit wenig Leseerfahrung wird empfohlen, die Regeln an vertrauten Wörtern zu üben (z. B. Young-Scholten & Strom 2006). | *Okuma kuralları (1)* (Vokallänge, Wortendungen, harte Endlaute) steht jetzt direkt nach *İlk kelimeler*. Dann kennt die Lernende genug Wörter zum Üben. *Okuma kuralları (2)* (weitere Buchstabengruppen, Betonung, Fremdwörter) bleibt am Ende von Başlangıç. |
+| **Keine Gegensätze und Fast-Synonyme in derselben Wortlektion** | Werden Wörter aus einem engen Bedeutungsfeld gleichzeitig neu gelernt, besonders Gegensätze und Fast-Synonyme, verwechseln Lernende sie häufiger und lernen langsamer (Tinkham 1993; Waring 1997; Nation 2000; Erten & Tekin 2008 mit türkischen Lernenden des Englischen). Thematisch zusammengehörige Wörter (*Arzt, Termin, Rezept*) lernt man dagegen gut zusammen (Tinkham 1997). | Dafür wurden 88 Wörter in eine andere Lektion verschoben, einige im Tausch. Betroffen waren z. B. *voll* und *leer*, *ziehen* und *drücken*, *wütend*, *sauer* und *böse*, *Norden* und *Süden*, *öffnen* und *aufmachen*. Zwei doppelt eingeführte Wörter fielen weg (*Einnahme*, *Ausgabe* in B2, schon in B1 als *Einnahmen*/*Ausgaben*). |
+| **Wortfamilien bleiben zusammen** | Wörter einer Wortfamilie und durchsichtige Wortbildungen erleichtern sich gegenseitig das Lernen (Bauer & Nation 1993; Nation 2013). | Bewusst zusammen bleiben: *Lüge/lügen*, *Lehrer/Lehrerin*, *treu/untreu*, *einsteigen/aussteigen*, *Einwanderung/Auswanderung*. |
+
+**Bewusst unverändert:**
+- Geordnete Reihen wie Zahlen, Wochentage, Monate, Jahreszeiten und Farben bleiben zusammen. Sie werden als Reihe gebraucht, etwa beim Datum, beim Preis oder bei der Uhrzeit.
+- Grammatiklektionen, deren Thema der Gegensatz selbst ist (z. B. *Vor- und Nachteile*, *links/rechts* beim Wegbeschreiben), bleiben unverändert.
+- Abrufübungen bleiben wie bisher. Abschlusskontrolle, Wiederholungssystem und Tests nutzen den Testeffekt: Wer Gelerntes aktiv abruft, behält es länger (Roediger & Karpicke 2006).
+
+**Quellen**
+- Bauer, L. & Nation, P. (1993). Word families. *International Journal of Lexicography*, 6(4), 253–279.
+- Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin*, 132(3), 354–380.
+- Clahsen, H., Meisel, J. M. & Pienemann, M. (1983). *Deutsch als Zweitsprache: Der Spracherwerb ausländischer Arbeiter*. Tübingen: Narr.
+- Ehri, L. C., Nunes, S. R., Stahl, S. A. & Willows, D. M. (2001). Systematic phonics instruction helps students learn to read. *Review of Educational Research*, 71(3), 393–447.
+- Erten, İ. H. & Tekin, M. (2008). Effects on vocabulary acquisition of presenting new words in semantic sets versus semantically unrelated sets. *System*, 36(3), 407–422.
+- Myles, F., Hooper, J. & Mitchell, R. (1998). Rote or rule? Exploring the role of formulaic language in classroom foreign language learning. *Language Learning*, 48(3), 323–363.
+- Nakata, T. & Suzuki, Y. (2019). Mixed grammar exercises facilitate long-term retention: Effects of blocking, interleaving, and increasing practice. *The Modern Language Journal*, 103(3), 629–647.
+- Nation, P. (2000). Learning vocabulary in lexical sets: Dangers and guidelines. *TESOL Journal*, 9(2), 6–10.
+- Nation, I. S. P. (2013). *Learning Vocabulary in Another Language* (2. Aufl.). Cambridge University Press.
+- National Reading Panel (2000). *Teaching Children to Read*. Washington, DC: National Institute of Child Health and Human Development.
+- Pan, S. C., Tajran, J., Lovelett, J., Osuna, J. & Rickard, T. C. (2019). Does interleaved practice enhance foreign language learning? *Journal of Educational Psychology*, 111(7), 1172–1188.
+- Pienemann, M. (1984). Psychological constraints on the teachability of languages. *Studies in Second Language Acquisition*, 6(2), 186–214.
+- Pienemann, M. (1998). *Language Processing and Second Language Development: Processability Theory*. Amsterdam: Benjamins.
+- Roediger, H. L. & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, 17(3), 249–255.
+- Seymour, P. H. K., Aro, M. & Erskine, J. M. (2003). Foundation literacy acquisition in European orthographies. *British Journal of Psychology*, 94(2), 143–174.
+- Tinkham, T. (1993). The effect of semantic clustering on the learning of second language vocabulary. *System*, 21(3), 371–380.
+- Tinkham, T. (1997). The effects of semantic and thematic clustering on the learning of second language vocabulary. *Second Language Research*, 13(2), 138–163.
+- Waring, R. (1997). The negative effects of learning words in semantic sets: A replication. *System*, 25(2), 261–274.
+- Young-Scholten, M. & Strom, N. (2006). First-time L2 readers: Is there a critical period? In I. van de Craats, J. Kurvers & M. Young-Scholten (Hg.), *Low-Educated Second Language and Literacy Acquisition*. Utrecht: LOT.
 
 ## Aufbau jeder Lektion
 
@@ -48,7 +86,7 @@ Der Wortschatz entspricht dem Umfang, den die Stufen üblicherweise verlangen (A
 
 ### Seviye 0 · Başlangıç – Almancaya Başlangıç
 
-Sıfırdan başlıyoruz: harfler, ilk kelimeler, kelime türleri, ilk cümleler ve okuma kuralları. Hiçbir ön bilgi gerekmez.
+Sıfırdan başlıyoruz: harfler, ilk kelimeler, okuma kuralları, kelime türleri ve ilk cümleler. Hiçbir ön bilgi gerekmez.
 
 Stand: 31 von 31 Lektionen fertig.
 
@@ -65,22 +103,25 @@ Stand: 31 von 31 Lektionen fertig.
 - Konu 2.4 Renkler: Renkler ✅ (8 kelime, ~54 alıştırma)
 - Konu 2.5 Sayılar: Sayılar: 0’dan 5’e ✅ (6 kelime, ~44 alıştırma) · Sayılar: 6’dan 10’a ✅ (5 kelime, ~46 alıştırma) · Sayılar: 11’den 20’ye ✅ (10 kelime, ~51 alıştırma) · Sayılar: 20’den 100’e ✅ (8 kelime, ~48 alıştırma)
 
-**Bölüm 3: Kelime türleri** – Dilin yapı taşları: isimler, fiiller ve sıfatlar. Türkçe örneklerle, kolayca.
+**Bölüm 3: Okuma kuralları (1)** – Uzun ve kısa sesliler, kelime sonları ve sonda sertleşen harfler – her örnek 🔊 ile dinlenebilir.
 
-- Konu 3.1 İsimler ve artikeller: İsim nedir? – der, die, das ✅ (6 kelime, ~50 alıştırma)
-- Konu 3.2 Fiiller: Fiil nedir? ✅ (7 kelime, ~48 alıştırma)
-- Konu 3.3 Sıfatlar: Nasıl? – Sıfatlar ✅ (7 kelime, ~49 alıştırma)
+- Konu 3.1 Doğru okumak: Uzun ve kısa sesliler ✅ (0 kelime, ~25 alıştırma) · Kelime sonları: -er, -e, -en, -el, -ig ✅ (0 kelime, ~24 alıştırma) · Sonda sertleşen harfler: b, d, g ✅ (0 kelime, ~25 alıştırma)
 
-**Bölüm 4: İlk cümleler** – İlk Almanca cümlelerini kuruyor ve anlıyorsun: Bu ne? Ben kimim? O nasıl?
+**Bölüm 4: Kelime türleri** – Dilin yapı taşları: isimler, fiiller ve sıfatlar. Türkçe örneklerle, kolayca.
 
-- Konu 4.1 Bu ne?: Bu ne? – Das ist … ✅ (6 kelime, ~45 alıştırma)
-- Konu 4.2 Ben, sen, o: Ben … – Ich bin … ✅ (5 kelime, ~45 alıştırma) · Sen ve o – du bist, er ist, sie ist ✅ (5 kelime, ~43 alıştırma)
-- Konu 4.3 Kısa metinleri anlamak: Kısa metinleri anlamak ✅ (4 kelime, ~39 alıştırma)
+- Konu 4.1 İsimler ve artikeller: İsim nedir? – der, die, das ✅ (6 kelime, ~50 alıştırma)
+- Konu 4.2 Fiiller: Fiil nedir? ✅ (7 kelime, ~48 alıştırma)
+- Konu 4.3 Sıfatlar: Nasıl? – Sıfatlar ✅ (7 kelime, ~49 alıştırma)
 
-**Bölüm 5: Okuma kuralları** – Uzun ve kısa sesliler, kelime sonları, sertleşen harfler, yeni harf grupları, vurgu ve yabancı kelimeler – her örnek 🔊 ile dinlenebilir.
+**Bölüm 5: İlk cümleler** – İlk Almanca cümlelerini kuruyor ve anlıyorsun: Bu ne? Ben kimim? O nasıl?
 
-- Konu 5.1 Doğru okumak: Uzun ve kısa sesliler ✅ (0 kelime, ~25 alıştırma) · Kelime sonları: -er, -e, -en, -el, -ig ✅ (0 kelime, ~24 alıştırma) · Sonda sertleşen harfler: b, d, g ✅ (0 kelime, ~25 alıştırma)
-- Konu 5.2 Daha fazla kural: Yeni harf grupları: ch, chs, ng, nk, sp, eu, äu ✅ (0 kelime, ~25 alıştırma) · Vurgu ve uzun kelimeler ✅ (0 kelime, ~24 alıştırma) · Yabancı kelimeler: x, qu, ph, th, c, y, v, -tion ✅ (0 kelime, ~24 alıştırma)
+- Konu 5.1 Bu ne?: Bu ne? – Das ist … ✅ (6 kelime, ~45 alıştırma)
+- Konu 5.2 Ben, sen, o: Ben … – Ich bin … ✅ (5 kelime, ~45 alıştırma) · Sen ve o – du bist, er ist, sie ist ✅ (5 kelime, ~43 alıştırma)
+- Konu 5.3 Kısa metinleri anlamak: Kısa metinleri anlamak ✅ (4 kelime, ~39 alıştırma)
+
+**Bölüm 6: Okuma kuralları (2)** – Yeni harf grupları, vurgu ve yabancı kelimeler – her örnek 🔊 ile dinlenebilir.
+
+- Konu 6.1 Daha fazla kural: Yeni harf grupları: ch, chs, ng, nk, sp, eu, äu ✅ (0 kelime, ~25 alıştırma) · Vurgu ve uzun kelimeler ✅ (0 kelime, ~25 alıştırma) · Yabancı kelimeler: x, qu, ph, th, c, y, v, -tion ✅ (0 kelime, ~25 alıştırma)
 
 
 ### Seviye 1 · A1 – A1 Temelleri
@@ -92,8 +133,7 @@ Stand: 85 von 85 Lektionen fertig.
 **Bölüm 1: Tanışma** – Adını, nereli olduğunu, hangi dilleri konuştuğunu ve kişisel bilgilerini söylemek. Basit formları anlamak.
 
 - Konu 1.1 Kendini tanıtmak: Benim adım … – Ich heiße … ✅ (5 kelime, ~43 alıştırma) · Nerelisin? Nerede oturuyorsun? ✅ (7 kelime, ~50 alıştırma) · Hangi dilleri konuşuyorsun? ✅ (7 kelime, ~46 alıştırma)
-- Konu 1.2 Kişisel bilgiler: Yaş, telefon ve adres ✅ (8 kelime, ~51 alıştırma) · Form doldurmak ✅ (9 kelime, ~52 alıştırma)
-- Konu 1.3 Kelime hazinesi: Kelimeler: Kişisel bilgiler ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Tanışırken ✅ (10 kelime, ~48 alıştırma)
+- Konu 1.2 Kişisel bilgiler: Yaş, telefon ve adres ✅ (8 kelime, ~51 alıştırma) · Kelimeler: Kişisel bilgiler ✅ (8 kelime, ~43 alıştırma) · Kelimeler: Tanışırken ✅ (11 kelime, ~51 alıştırma) · Form doldurmak ✅ (9 kelime, ~52 alıştırma)
 
 **Bölüm 2: Kişiler ve fiiller** – Bütün kişi zamirleri, sein ve haben, fiillerin kişiye göre değişmesi (şimdiki zaman).
 
@@ -103,58 +143,48 @@ Stand: 85 von 85 Lektionen fertig.
 **Bölüm 3: Sorular ve olumsuzluk** – Soru sormak ve “hayır / değil / yok” demek.
 
 - Konu 3.1 Sorular: Soru kelimeleri: wer, was, wo, wann … ✅ (4 kelime, ~43 alıştırma) · Evet / hayır soruları ✅ (4 kelime, ~41 alıştırma)
-- Konu 3.2 Olumsuzluk: nicht ve kein: “değil” ve “yok” ✅ (4 kelime, ~45 alıştırma)
-- Konu 3.3 Kelime hazinesi: Kelimeler: Soru kelimeleri ve küçük kelimeler ✅ (12 kelime, ~48 alıştırma) · Kelimeler: Küçük ama önemli kelimeler ✅ (12 kelime, ~49 alıştırma)
+- Konu 3.2 Olumsuzluk: nicht ve kein: “değil” ve “yok” ✅ (4 kelime, ~45 alıştırma) · Kelimeler: Soru kelimeleri ve küçük kelimeler ✅ (11 kelime, ~46 alıştırma) · Kelimeler: Küçük ama önemli kelimeler ✅ (11 kelime, ~47 alıştırma)
 
 **Bölüm 4: Aile ve ev** – Ailemi ve evimi anlatıyorum: benim/senin/onun, medeni hal, odalar, çoğul, yer bildirmek.
 
-- Konu 4.1 Ailem: benim, senin, onun: mein, dein, sein, ihr ✅ (6 kelime, ~47 alıştırma) · Ailemi anlatıyorum ✅ (7 kelime, ~50 alıştırma)
-- Konu 4.2 Evim: Evimdeki odalar ✅ (8 kelime, ~59 alıştırma) · Tekil ve çoğul ✅ (0 kelime, ~32 alıştırma) · Nerede? – hier, da, links, rechts ✅ (6 kelime, ~49 alıştırma)
-- Konu 4.3 Kelime hazinesi: Kelimeler: Aile ve akrabalar ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Evin bölümleri ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Evdeki eşyalar ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Evim nasıl? ✅ (8 kelime, ~39 alıştırma)
+- Konu 4.1 Ailem: benim, senin, onun: mein, dein, sein, ihr ✅ (6 kelime, ~47 alıştırma) · Kelimeler: Aile ve akrabalar ✅ (12 kelime, ~53 alıştırma) · Ailemi anlatıyorum ✅ (7 kelime, ~49 alıştırma)
+- Konu 4.2 Evim: Evimdeki odalar ✅ (8 kelime, ~59 alıştırma) · Tekil ve çoğul ✅ (0 kelime, ~32 alıştırma) · Kelimeler: Evdeki eşyalar ✅ (11 kelime, ~51 alıştırma) · Nerede? – hier, da, links, rechts ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Evin bölümleri ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Evim nasıl? ✅ (8 kelime, ~39 alıştırma)
 
 **Bölüm 5: Yemek ve alışveriş** – Kibarca istemek, “einen/den”, fiyat sormak, miktarlar, markette ve fırında alışveriş.
 
-- Konu 5.1 İstemek: Ich möchte … – kibarca istemek ✅ (8 kelime, ~55 alıştırma) · einen, den – istediğimiz şey ✅ (8 kelime, ~59 alıştırma)
-- Konu 5.2 Alışveriş: Was kostet …? – Fiyatlar ✅ (9 kelime, ~55 alıştırma) · Kilo, Liter, Packung – miktarlar ✅ (7 kelime, ~51 alıştırma) · Markette ve fırında ✅ (6 kelime, ~49 alıştırma)
-- Konu 5.3 Kelime hazinesi: Kelimeler: Kahvaltı ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Meyve ve sebze ✅ (12 kelime, ~58 alıştırma) · Kelimeler: Yemekler ✅ (12 kelime, ~55 alıştırma) · Kelimeler: İçecekler ve tatlar ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Restoranda ve mutfakta ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Dükkânlar ✅ (12 kelime, ~53 alıştırma)
+- Konu 5.1 İstemek: Ich möchte … – kibarca istemek ✅ (8 kelime, ~55 alıştırma) · einen, den – istediğimiz şey ✅ (8 kelime, ~59 alıştırma) · Kelimeler: Kahvaltı ✅ (12 kelime, ~54 alıştırma)
+- Konu 5.2 Alışveriş: Was kostet …? – Fiyatlar ✅ (9 kelime, ~55 alıştırma) · Kilo, Liter, Packung – miktarlar ✅ (7 kelime, ~51 alıştırma) · Kelimeler: Meyve ve sebze ✅ (12 kelime, ~58 alıştırma) · Kelimeler: Yemekler ✅ (12 kelime, ~55 alıştırma) · Kelimeler: İçecekler ve tatlar ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Restoranda ve mutfakta ✅ (12 kelime, ~53 alıştırma) · Markette ve fırında ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Dükkânlar ✅ (11 kelime, ~51 alıştırma)
 
 **Bölüm 6: Zaman** – Saat, haftanın günleri, aylar ve mevsimler, randevular (um, am, im).
 
-- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~49 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma)
-- Konu 6.2 Kelime hazinesi: Kelimeler: Hava durumu ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Mevsimler ve takvim ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ne zaman? Ne sıklıkla? ✅ (12 kelime, ~49 alıştırma)
+- Konu 6.1 Saat ve tarih: Saat kaç? ✅ (7 kelime, ~49 alıştırma) · Haftanın günleri ✅ (10 kelime, ~54 alıştırma) · Aylar ve mevsimler ✅ (12 kelime, ~59 alıştırma) · Kelimeler: Hava durumu ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Mevsimler ve takvim ✅ (12 kelime, ~53 alıştırma) · Randevu: um, am, im ✅ (8 kelime, ~52 alıştırma) · Kelimeler: Ne zaman? Ne sıklıkla? ✅ (12 kelime, ~49 alıştırma)
 
-**Bölüm 7: Günlük hayat** – Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.
+**Bölüm 7: Günlük hayat** – Günüm, sevdiğim şeyler, boş zaman.
 
-- Konu 7.1 Günüm: Bir günüm ✅ (9 kelime, ~59 alıştırma) · gern: sevdiğim şeyler ✅ (6 kelime, ~56 alıştırma) · Boş zaman ✅ (9 kelime, ~57 alıştırma) · Fiil ikinci sırada ✅ (6 kelime, ~48 alıştırma)
-- Konu 7.2 Kelime hazinesi: Kelimeler: Boş zaman ✅ (12 kelime, ~57 alıştırma) · Kelimeler: Günlük işler ve hobiler ✅ (12 kelime, ~49 alıştırma) · Kelimeler: İnsanlarla birlikte ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Doğa ve hayvanlar ✅ (12 kelime, ~56 alıştırma)
+- Konu 7.1 Günüm: Bir günüm ✅ (11 kelime, ~64 alıştırma) · Kelimeler: Boş zaman ✅ (12 kelime, ~57 alıştırma) · gern: sevdiğim şeyler ✅ (8 kelime, ~61 alıştırma) · Kelimeler: İnsanlarla birlikte ✅ (12 kelime, ~49 alıştırma) · Boş zaman ✅ (11 kelime, ~62 alıştırma) · Kelimeler: Günlük işler ve hobiler ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Doğa ve hayvanlar ✅ (12 kelime, ~56 alıştırma)
 
 **Bölüm 8: Şehirde ve yolda** – Şehirdeki yerler, yol sormak, ulaşım ve yer bildiren kelimeler.
 
 - Konu 8.1 Şehirde: Şehirdeki yerler ✅ (10 kelime, ~59 alıştırma) · Yol sormak ✅ (8 kelime, ~50 alıştırma)
-- Konu 8.2 Yolda ve evde: Otobüs, tren, bilet ✅ (8 kelime, ~54 alıştırma) · in, auf, neben, unter ✅ (7 kelime, ~48 alıştırma)
-- Konu 8.3 Kelime hazinesi: Kelimeler: Şehirde ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Yolda ✅ (11 kelime, ~53 alıştırma) · Kelimeler: Binmek, inmek, aktarma yapmak ✅ (7 kelime, ~37 alıştırma) · Kelimeler: Koymak, vermek, açmak, kapatmak ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Telefon ve posta ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Nerede? ✅ (9 kelime, ~42 alıştırma)
+- Konu 8.2 Yolda ve evde: Otobüs, tren, bilet ✅ (8 kelime, ~54 alıştırma) · Kelimeler: Yolda ✅ (11 kelime, ~53 alıştırma) · Kelimeler: Binmek, inmek, aktarma yapmak ✅ (9 kelime, ~42 alıştırma) · in, auf, neben, unter ✅ (7 kelime, ~48 alıştırma) · Kelimeler: Şehirde ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Koymak, vermek, açmak ✅ (9 kelime, ~42 alıştırma) · Kelimeler: Telefon ve posta ✅ (11 kelime, ~52 alıştırma) · Kelimeler: Nerede? ✅ (12 kelime, ~49 alıştırma)
 
 **Bölüm 9: Vücut ve sağlık** – Vücudumuz, ağrı ve hastalıklar, doktorda, eczanede.
 
 - Konu 9.1 Vücut ve ağrı: Vücudumuz ✅ (10 kelime, ~56 alıştırma) · Ağrı ve hastalık ✅ (8 kelime, ~50 alıştırma)
-- Konu 9.2 Doktorda ve eczanede: Doktorda ✅ (8 kelime, ~50 alıştırma) · Eczanede ✅ (7 kelime, ~49 alıştırma)
-- Konu 9.3 Kelime hazinesi: Kelimeler: Vücut ve sağlık ✅ (12 kelime, ~53 alıştırma)
+- Konu 9.2 Doktorda ve eczanede: Doktorda ✅ (8 kelime, ~50 alıştırma) · Eczanede ✅ (7 kelime, ~49 alıştırma) · Kelimeler: Vücut ve sağlık ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 10: Giyim** – Kıyafetler, renkler, beden ve kıyafet almak.
 
-- Konu 10.1 Kıyafetler: Kıyafetler ✅ (10 kelime, ~57 alıştırma) · Kıyafet almak ✅ (7 kelime, ~51 alıştırma)
-- Konu 10.2 Kelime hazinesi: Kelimeler: Kıyafetler ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Renkler ve deneme kabini ✅ (9 kelime, ~48 alıştırma)
+- Konu 10.1 Kıyafetler: Kıyafetler ✅ (10 kelime, ~57 alıştırma) · Kıyafet almak ✅ (7 kelime, ~51 alıştırma) · Kelimeler: Kıyafetler ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Renkler ve deneme kabini ✅ (10 kelime, ~50 alıştırma)
 
-**Bölüm 11: Modal fiiller** – yapabilmek, zorunda olmak, istemek, izinli olmak – ve ikinci fiil sonda.
+**Bölüm 11: Modal fiiller ve fiilin yeri** – yapabilmek, zorunda olmak, istemek, izinli olmak – ikinci fiil sonda ve fiil hep ikinci sırada.
 
-- Konu 11.1 Modal fiiller: können – yapabilmek ✅ (6 kelime, ~48 alıştırma) · müssen – zorunda olmak ✅ (5 kelime, ~45 alıştırma) · wollen ve möchten ✅ (5 kelime, ~47 alıştırma) · dürfen – izinli olmak ✅ (6 kelime, ~48 alıştırma) · İkinci fiil sonda ✅ (3 kelime, ~40 alıştırma)
-- Konu 11.2 Kelime hazinesi: Kelimeler: Kursta ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Nasıl? (1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Nasıl? (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Nasıl? (3) ✅ (8 kelime, ~39 alıştırma)
+- Konu 11.1 Modal fiiller ve fiilin yeri: können – yapabilmek ✅ (6 kelime, ~48 alıştırma) · Kelimeler: Kursta ✅ (12 kelime, ~55 alıştırma) · müssen – zorunda olmak ✅ (5 kelime, ~45 alıştırma) · wollen ve möchten ✅ (5 kelime, ~47 alıştırma) · Kelimeler: Nasıl? (1) ✅ (9 kelime, ~42 alıştırma) · dürfen – izinli olmak ✅ (6 kelime, ~48 alıştırma) · Kelimeler: Nasıl? (2) ✅ (12 kelime, ~49 alıştırma) · İkinci fiil sonda ✅ (3 kelime, ~40 alıştırma) · Fiil ikinci sırada ✅ (0 kelime, ~33 alıştırma) · Kelimeler: Nasıl? (3) ✅ (12 kelime, ~49 alıştırma)
 
 **Bölüm 12: İş ve meslek** – Meslekler, işim ve A1 genel tekrar.
 
-- Konu 12.1 İş: Meslekler ✅ (10 kelime, ~56 alıştırma) · İşim ✅ (7 kelime, ~49 alıştırma)
-- Konu 12.2 Kelime hazinesi: Kelimeler: Meslekler ve iş yerleri ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kadınlar için meslek adları ✅ (11 kelime, ~51 alıştırma)
-- Konu 12.3 A1 genel tekrar: A1 genel tekrar ✅ (0 kelime, ~39 alıştırma)
+- Konu 12.1 İş: Meslekler ✅ (10 kelime, ~56 alıştırma) · Kelimeler: Meslekler ve iş yerleri ✅ (12 kelime, ~53 alıştırma) · İşim ✅ (7 kelime, ~49 alıştırma) · Kelimeler: Kadınlar için meslek adları ✅ (11 kelime, ~51 alıştırma)
+- Konu 12.2 A1 genel tekrar: A1 genel tekrar ✅ (0 kelime, ~39 alıştırma)
 
 
 ### Seviye 2 · A2 – A2 – Günlük hayatta rahatlamak
@@ -165,58 +195,47 @@ Stand: 80 von 80 Lektionen fertig.
 
 **Bölüm 1: Geçmişi anlatmak** – Dün ne yaptın? Perfekt ile geçmişi anlatmak, war ve hatte.
 
-- Konu 1.1 Perfekt: Perfekt: haben + fiil ✅ (7 kelime, ~51 alıştırma) · Partizip: gemacht, gegessen ✅ (10 kelime, ~55 alıştırma) · Perfekt: sein + fiil ✅ (8 kelime, ~52 alıştırma) · war ve hatte ✅ (5 kelime, ~45 alıştırma)
-- Konu 1.2 Kelime hazinesi: Kelimeler: Geçmişte olanlar ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Akrabalar ve evlilik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hayatın evreleri ✅ (9 kelime, ~46 alıştırma)
+- Konu 1.1 Perfekt: Perfekt: haben + fiil ✅ (7 kelime, ~50 alıştırma) · Partizip: gemacht, gegessen ✅ (10 kelime, ~55 alıştırma) · Perfekt: sein + fiil ✅ (8 kelime, ~52 alıştırma) · Kelimeler: Akrabalar ve evlilik ✅ (12 kelime, ~53 alıştırma) · war ve hatte ✅ (5 kelime, ~45 alıştırma) · Kelimeler: Geçmişte olanlar ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Hayatın evreleri ✅ (9 kelime, ~46 alıştırma)
 
 **Bölüm 2: Ayrılabilen ve dönüşlü fiiller** – aufstehen, einkaufen, sich waschen, sich freuen – ve bir günü anlatmak.
 
-- Konu 2.1 Fiil türleri: Ayrılabilen fiiller ✅ (8 kelime, ~55 alıştırma) · Dönüşlü fiiller ✅ (8 kelime, ~50 alıştırma) · Günümü anlatıyorum ✅ (4 kelime, ~46 alıştırma)
-- Konu 2.2 Kelime hazinesi: Kelimeler: Dönüşlü fiiller ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Ayrılabilen fiiller (1) ✅ (10 kelime, ~44 alıştırma) · Kelimeler: Ayrılabilen fiiller (2) ✅ (10 kelime, ~44 alıştırma) · Kelimeler: Kişisel eşyalar ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Hareket fiilleri ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Ses ve uyku ✅ (12 kelime, ~49 alıştırma)
+- Konu 2.1 Fiil türleri: Ayrılabilen fiiller ✅ (8 kelime, ~55 alıştırma) · Kelimeler: Dönüşlü fiiller ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Ayrılabilen fiiller (1) ✅ (8 kelime, ~39 alıştırma) · Dönüşlü fiiller ✅ (8 kelime, ~51 alıştırma) · Kelimeler: Ayrılabilen fiiller (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Kişisel eşyalar ✅ (11 kelime, ~51 alıştırma) · Günümü anlatıyorum ✅ (4 kelime, ~46 alıştırma) · Kelimeler: Hareket fiilleri ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Ses ve uyku ✅ (12 kelime, ~49 alıştırma)
 
 **Bölüm 3: Akkusativ ve Dativ** – Almancanın hâlleri: neyi? kime? – zamirler ve iyelik kelimeleri.
 
-- Konu 3.1 Hâller: Akkusativ: den, einen ✅ (7 kelime, ~54 alıştırma) · Dativ: dem, der, einem ✅ (6 kelime, ~48 alıştırma) · mich, mir, dich, dir ✅ (7 kelime, ~50 alıştırma) · meinen, meinem … ✅ (7 kelime, ~54 alıştırma)
-- Konu 3.2 Kelime hazinesi: Kelimeler: Kime? Fiiller ✅ (9 kelime, ~42 alıştırma) · Kelimeler: Yiyecekler (2) ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Yemek yapmak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Alışveriş (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Yiyecekler (3) ✅ (11 kelime, ~52 alıştırma)
+- Konu 3.1 Hâller: Akkusativ: den, einen ✅ (7 kelime, ~54 alıştırma) · Dativ: dem, der, einem ✅ (6 kelime, ~48 alıştırma) · Kelimeler: Kime? Fiiller ✅ (8 kelime, ~39 alıştırma) · Kelimeler: Yiyecekler (2) ✅ (12 kelime, ~55 alıştırma) · mich, mir, dich, dir ✅ (7 kelime, ~50 alıştırma) · Kelimeler: Yemek yapmak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Alışveriş (2) ✅ (12 kelime, ~53 alıştırma) · meinen, meinem … ✅ (7 kelime, ~55 alıştırma) · Kelimeler: Yiyecekler (3) ✅ (12 kelime, ~54 alıştırma)
 
 **Bölüm 4: Edatlar** – mit, bei, für, in, auf … Nerede? Nereye? Ne zaman?
 
-- Konu 4.1 Edatlar: mit, bei, nach, von, zu ✅ (5 kelime, ~45 alıştırma) · für, ohne, durch, gegen ✅ (3 kelime, ~41 alıştırma) · in, an, auf: Wo? Wohin? ✅ (4 kelime, ~47 alıştırma) · am, um, im, seit, vor ✅ (6 kelime, ~47 alıştırma)
-- Konu 4.2 Kelime hazinesi: Kelimeler: Tren ve uçak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Trafikte ✅ (12 kelime, ~53 alıştırma)
+- Konu 4.1 Edatlar: mit, bei, nach, von, zu ✅ (5 kelime, ~45 alıştırma) · für, ohne, durch, gegen ✅ (3 kelime, ~41 alıştırma) · Kelimeler: Tren ve uçak ✅ (10 kelime, ~48 alıştırma) · in, an, auf: Wo? Wohin? ✅ (4 kelime, ~47 alıştırma) · am, um, im, seit, vor ✅ (6 kelime, ~47 alıştırma) · Kelimeler: Trafikte ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 5: Cümleleri bağlamak** – ve, ama, çünkü, -dığını, eğer … Daha uzun cümleler.
 
-- Konu 5.1 Bağlaçlar: und, aber, oder, denn ✅ (3 kelime, ~41 alıştırma) · weil: çünkü ✅ (6 kelime, ~45 alıştırma) · dass: -dığını ✅ (7 kelime, ~50 alıştırma) · wenn: -ırsa / -dığında ✅ (5 kelime, ~46 alıştırma)
-- Konu 5.2 Kelime hazinesi: Kelimeler: Cümleyi zenginleştiren kelimeler ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Hava durumu (2) ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Toprak ve gökyüzü ✅ (8 kelime, ~45 alıştırma) · Kelimeler: Yönler ve şehirler ✅ (12 kelime, ~53 alıştırma)
+- Konu 5.1 Bağlaçlar: und, aber, oder, denn ✅ (3 kelime, ~41 alıştırma) · weil: çünkü ✅ (6 kelime, ~45 alıştırma) · Kelimeler: Cümleyi zenginleştiren kelimeler ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Hava durumu (2) ✅ (11 kelime, ~52 alıştırma) · dass: -dığını ✅ (7 kelime, ~50 alıştırma) · Kelimeler: Toprak ve gökyüzü ✅ (12 kelime, ~55 alıştırma) · wenn: -ırsa / -dığında ✅ (5 kelime, ~46 alıştırma) · Kelimeler: Yönler ve şehirler ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 6: Doktor ve sağlık** – Randevu, şikâyetler, ilaç bilgileri, işe hastalık bildirmek.
 
-- Konu 6.1 Sağlık: Doktordan randevu almak ✅ (8 kelime, ~50 alıştırma) · Şikâyetlerini anlatmak ✅ (9 kelime, ~53 alıştırma) · İlaç ve prospektüs ✅ (8 kelime, ~51 alıştırma) · İşe hastalık bildirmek ✅ (7 kelime, ~48 alıştırma)
-- Konu 6.2 Kelime hazinesi: Kelimeler: Doktorda (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Sağlıklı yaşam ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Vücudumuz (2) ✅ (12 kelime, ~53 alıştırma)
+- Konu 6.1 Sağlık: Doktordan randevu almak ✅ (8 kelime, ~50 alıştırma) · Kelimeler: Doktorda (2) ✅ (12 kelime, ~53 alıştırma) · Şikâyetlerini anlatmak ✅ (9 kelime, ~53 alıştırma) · İlaç ve prospektüs ✅ (8 kelime, ~51 alıştırma) · Kelimeler: Sağlıklı yaşam ✅ (11 kelime, ~51 alıştırma) · İşe hastalık bildirmek ✅ (7 kelime, ~48 alıştırma) · Kelimeler: Vücudumuz (2) ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 7: Resmî işler ve banka** – Bürgeramt, banka, resmî mektuplar ve sözleşmeler.
 
-- Konu 7.1 Resmî işler: Belediyede (Anmeldung) ✅ (8 kelime, ~50 alıştırma) · Bankada ✅ (8 kelime, ~50 alıştırma) · Resmî mektubu anlamak ✅ (7 kelime, ~46 alıştırma) · Basit sözleşmeler ✅ (8 kelime, ~50 alıştırma)
-- Konu 7.2 Kelime hazinesi: Kelimeler: Resmî dairede ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Bankada ✅ (8 kelime, ~43 alıştırma)
+- Konu 7.1 Resmî işler: Belediyede (Anmeldung) ✅ (8 kelime, ~50 alıştırma) · Bankada ✅ (8 kelime, ~50 alıştırma) · Kelimeler: Resmî dairede ✅ (12 kelime, ~52 alıştırma) · Resmî mektubu anlamak ✅ (7 kelime, ~46 alıştırma) · Basit sözleşmeler ✅ (8 kelime, ~50 alıştırma) · Kelimeler: Bankada ✅ (9 kelime, ~46 alıştırma)
 
 **Bölüm 8: İş hayatı** – İş aramak, iş arkadaşları, vardiya ve çalışma planı.
 
-- Konu 8.1 İş: İş aramak ✅ (9 kelime, ~53 alıştırma) · İş arkadaşlarıyla ✅ (7 kelime, ~48 alıştırma) · Vardiya ve çalışma saatleri ✅ (8 kelime, ~50 alıştırma)
-- Konu 8.2 Kelime hazinesi: Kelimeler: İş yerinde ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Okul ve eğitim ✅ (12 kelime, ~53 alıştırma)
+- Konu 8.1 İş: İş aramak ✅ (9 kelime, ~53 alıştırma) · Kelimeler: İş yerinde ✅ (12 kelime, ~53 alıştırma) · İş arkadaşlarıyla ✅ (7 kelime, ~48 alıştırma) · Vardiya ve çalışma saatleri ✅ (8 kelime, ~50 alıştırma) · Kelimeler: Okul ve eğitim ✅ (11 kelime, ~51 alıştırma)
 
 **Bölüm 9: Ev ve kira** – Ev ilanları, kira ve yan giderler, evdeki sorunlar.
 
-- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kira ve aidat ✅ (9 kelime, ~53 alıştırma) · Evde sorun var ✅ (7 kelime, ~49 alıştırma)
-- Konu 9.2 Kelime hazinesi: Kelimeler: Apartmanda ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ev işleri ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Temizlik ve çamaşır ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Küçük eşyalar ve aletler ✅ (12 kelime, ~56 alıştırma)
+- Konu 9.1 Ev: Ev ilanlarını anlamak ✅ (10 kelime, ~55 alıştırma) · Kelimeler: Apartmanda ✅ (12 kelime, ~53 alıştırma) · Kira ve aidat ✅ (9 kelime, ~53 alıştırma) · Kelimeler: Ev işleri ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Temizlik ve çamaşır ✅ (11 kelime, ~52 alıştırma) · Evde sorun var ✅ (7 kelime, ~49 alıştırma) · Kelimeler: Küçük eşyalar ve aletler ✅ (12 kelime, ~56 alıştırma)
 
 **Bölüm 10: İletişim** – Telefon konuşmalarını anlamak (yazılı), kısa mesajlar ve e-posta.
 
-- Konu 10.1 İletişim: Telefonda ✅ (8 kelime, ~50 alıştırma) · Mesajlar ve WhatsApp ✅ (8 kelime, ~49 alıştırma) · Kısa e-posta ✅ (8 kelime, ~52 alıştırma)
-- Konu 10.2 Kelime hazinesi: Kelimeler: Bilgisayar ve internet ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Haberleşmek ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Televizyon ✅ (10 kelime, ~49 alıştırma)
+- Konu 10.1 İletişim: Telefonda ✅ (8 kelime, ~50 alıştırma) · Mesajlar ve WhatsApp ✅ (8 kelime, ~49 alıştırma) · Kelimeler: Haberleşmek ✅ (12 kelime, ~53 alıştırma) · Kısa e-posta ✅ (8 kelime, ~52 alıştırma) · Kelimeler: Bilgisayar ve internet ✅ (11 kelime, ~52 alıştırma) · Kelimeler: Televizyon ✅ (12 kelime, ~54 alıştırma)
 
 **Bölüm 11: Boş zaman ve duygular** – Hobiler, duygular, seyahat ve sorunları anlatmak.
 
-- Konu 11.1 Hayat: Hobiler ✅ (7 kelime, ~49 alıştırma) · Duygular ✅ (9 kelime, ~53 alıştırma) · Seyahat ✅ (9 kelime, ~52 alıştırma) · Sorunları anlatmak ✅ (8 kelime, ~51 alıştırma)
-- Konu 11.2 Kelime hazinesi: Kelimeler: Spor ve şenlik ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Hobiler (2) ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Tatil ve kültür ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Çiftlik ve doğa ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Duygular (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Duygular (2) ✅ (7 kelime, ~37 alıştırma)
+- Konu 11.1 Hayat: Hobiler ✅ (7 kelime, ~49 alıştırma) · Kelimeler: Spor ve şenlik ✅ (12 kelime, ~53 alıştırma) · Duygular ✅ (9 kelime, ~53 alıştırma) · Kelimeler: Hobiler (2) ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Tatil ve kültür ✅ (12 kelime, ~56 alıştırma) · Seyahat ✅ (9 kelime, ~52 alıştırma) · Kelimeler: Çiftlik ve doğa ✅ (12 kelime, ~55 alıştırma) · Sorunları anlatmak ✅ (8 kelime, ~51 alıştırma) · Kelimeler: Duygular (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Duygular (2) ✅ (6 kelime, ~33 alıştırma)
 
 
 ### Seviye 3 · B1 – B1 – Bağımsız iletişim
@@ -227,68 +246,56 @@ Stand: 86 von 86 Lektionen fertig.
 
 **Bölüm 1: Geçmiş ve gelecek** – Yazı dilindeki geçmiş zaman (Präteritum), konnte / musste ve gelecek zaman (werden).
 
-- Konu 1.1 Präteritum: Präteritum: machte, wohnte ✅ (6 kelime, ~49 alıştırma) · Düzensiz fiiller: ging, kam, gab ✅ (8 kelime, ~53 alıştırma) · konnte, musste, wollte ✅ (7 kelime, ~52 alıştırma) · Perfekt mi, Präteritum mu? ✅ (4 kelime, ~44 alıştırma)
-- Konu 1.2 Gelecek: Gelecek zaman: werden ✅ (7 kelime, ~52 alıştırma)
-- Konu 1.3 Kelime hazinesi: Kelimeler: Zaman ve değişim ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Planlar ve hayaller ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Evcil ve vahşi hayvanlar ✅ (12 kelime, ~54 alıştırma)
+- Konu 1.1 Präteritum: Präteritum: machte, wohnte ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Zaman ve değişim ✅ (12 kelime, ~53 alıştırma) · Düzensiz fiiller: ging, kam, gab ✅ (8 kelime, ~53 alıştırma) · konnte, musste, wollte ✅ (7 kelime, ~52 alıştırma) · Kelimeler: Planlar ve hayaller ✅ (12 kelime, ~53 alıştırma) · Perfekt mi, Präteritum mu? ✅ (4 kelime, ~44 alıştırma)
+- Konu 1.2 Gelecek: Gelecek zaman: werden ✅ (7 kelime, ~52 alıştırma) · Kelimeler: Evcil ve vahşi hayvanlar ✅ (12 kelime, ~54 alıştırma)
 
 **Bölüm 2: Yan cümleler** – weil, da, obwohl, als, wenn, nachdem, damit, ob … – cümleleri bağlamak.
 
-- Konu 2.1 Sebep, zıtlık ve zaman: weil, da, deswegen: sebep ve sonuç ✅ (6 kelime, ~48 alıştırma) · obwohl ve trotzdem: -e rağmen ✅ (6 kelime, ~49 alıştırma) · als ve wenn: -dığında ✅ (6 kelime, ~48 alıştırma) · bevor, nachdem, während, bis ✅ (6 kelime, ~49 alıştırma)
-- Konu 2.2 Amaç ve dolaylı sorular: um … zu ve damit: … için ✅ (6 kelime, ~49 alıştırma) · zu + fiil: -meyi, -mek ✅ (3 kelime, ~43 alıştırma) · Dolaylı sorular: Wissen Sie, …? ✅ (6 kelime, ~47 alıştırma)
-- Konu 2.3 Kelime hazinesi: Kelimeler: Sebep, sonuç, amaç ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Vurgu kelimeleri ✅ (8 kelime, ~39 alıştırma)
+- Konu 2.1 Sebep, zıtlık ve zaman: weil, da, deswegen: sebep ve sonuç ✅ (6 kelime, ~48 alıştırma) · obwohl ve trotzdem: -e rağmen ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Sebep, sonuç, amaç ✅ (12 kelime, ~53 alıştırma) · als ve wenn: -dığında ✅ (6 kelime, ~48 alıştırma) · bevor, nachdem, während, bis ✅ (6 kelime, ~49 alıştırma)
+- Konu 2.2 Amaç ve dolaylı sorular: um … zu ve damit: … için ✅ (6 kelime, ~49 alıştırma) · zu + fiil: -meyi, -mek ✅ (3 kelime, ~43 alıştırma) · Kelimeler: Vurgu kelimeleri ✅ (8 kelime, ~39 alıştırma) · Dolaylı sorular: Wissen Sie, …? ✅ (6 kelime, ~47 alıştırma)
 
 **Bölüm 3: Kibar rica ve dilekler** – würde, hätte, wäre, könnte, sollte: kibar konuşmak, dilek ve tavsiye.
 
-- Konu 3.1 Konjunktiv II: würde gern: dilekler ✅ (6 kelime, ~50 alıştırma) · hätte, wäre: … olsa ✅ (6 kelime, ~49 alıştırma) · Könnten Sie …? Du solltest … ✅ (6 kelime, ~51 alıştırma)
-- Konu 3.2 Kelime hazinesi: Kelimeler: Rica, öneri ve izin ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Duygular (B1) ✅ (12 kelime, ~53 alıştırma)
+- Konu 3.1 Konjunktiv II: würde gern: dilekler ✅ (6 kelime, ~50 alıştırma) · Kelimeler: Rica, öneri ve izin ✅ (12 kelime, ~53 alıştırma) · hätte, wäre: … olsa ✅ (6 kelime, ~49 alıştırma) · Könnten Sie …? Du solltest … ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Duygular (B1) ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 4: İlgi cümleleri** – der Mann, der … – kişileri ve şeyleri açıklayan cümleler.
 
-- Konu 4.1 Relativsätze: İlgi cümleleri: der, die, das ✅ (4 kelime, ~44 alıştırma) · mit dem, in der: edatlı ilgi cümleleri ✅ (6 kelime, ~49 alıştırma)
-- Konu 4.2 Kelime hazinesi: Kelimeler: Karakter (1) ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Karakter (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Dış görünüş ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Dış görünüş (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ev ve konut ✅ (12 kelime, ~53 alıştırma)
+- Konu 4.1 Relativsätze: İlgi cümleleri: der, die, das ✅ (4 kelime, ~44 alıştırma) · Kelimeler: Karakter (1) ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Karakter (2) ✅ (12 kelime, ~49 alıştırma) · mit dem, in der: edatlı ilgi cümleleri ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Dış görünüş ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Dış görünüş (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ev ve konut ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 5: Sıfatlar ve karşılaştırma** – der neue Tisch, ein neuer Tisch, größer, am größten, als ve so … wie.
 
-- Konu 5.1 Sıfat çekimi: Sıfat çekimi: der neue Tisch ✅ (2 kelime, ~40 alıştırma) · Sıfat çekimi: ein neuer Tisch ✅ (3 kelime, ~43 alıştırma)
-- Konu 5.2 Karşılaştırma: größer, am größten ✅ (5 kelime, ~48 alıştırma) · so … wie, … als ✅ (6 kelime, ~49 alıştırma)
-- Konu 5.3 Kelime hazinesi: Kelimeler: Malzemeler ✅ (11 kelime, ~52 alıştırma) · Kelimeler: Şekil ve ölçü ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Şekiller ve ölçüler ✅ (12 kelime, ~56 alıştırma) · Kelimeler: Kumaş ve desen ✅ (12 kelime, ~53 alıştırma)
+- Konu 5.1 Sıfat çekimi: Sıfat çekimi: der neue Tisch ✅ (2 kelime, ~40 alıştırma) · Kelimeler: Malzemeler ✅ (11 kelime, ~52 alıştırma) · Sıfat çekimi: ein neuer Tisch ✅ (3 kelime, ~43 alıştırma) · Kelimeler: Şekil ve ölçü ✅ (12 kelime, ~53 alıştırma)
+- Konu 5.2 Karşılaştırma: größer, am größten ✅ (5 kelime, ~48 alıştırma) · Kelimeler: Şekiller ve ölçüler ✅ (12 kelime, ~56 alıştırma) · so … wie, … als ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Kumaş ve desen ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 6: Edilgen yapı (Passiv)** – wird gemacht, wurde gemacht, muss gemacht werden – resmî yazılarda çok kullanılan yapı.
 
-- Konu 6.1 Passiv: Passiv: wird gemacht ✅ (6 kelime, ~50 alıştırma) · Passiv: wurde gemacht ✅ (6 kelime, ~48 alıştırma) · muss gemacht werden ✅ (6 kelime, ~49 alıştırma)
-- Konu 6.2 Kelime hazinesi: Kelimeler: Üretim ve teknik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çevre ve geri dönüşüm ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çöp ve geri dönüşüm ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Cihazlar ve internet ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Coğrafya ✅ (12 kelime, ~54 alıştırma)
+- Konu 6.1 Passiv: Passiv: wird gemacht ✅ (6 kelime, ~50 alıştırma) · Kelimeler: Üretim ve teknik ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Çevre ve geri dönüşüm ✅ (12 kelime, ~53 alıştırma) · Passiv: wurde gemacht ✅ (6 kelime, ~48 alıştırma) · Kelimeler: Çöp ve geri dönüşüm ✅ (12 kelime, ~53 alıştırma) · muss gemacht werden ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Cihazlar ve internet ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Coğrafya ✅ (10 kelime, ~49 alıştırma)
 
 **Bölüm 7: Fiil ve edat** – warten auf, denken an, sich freuen über … – edatla kullanılan fiiller ve worauf? / darauf.
 
-- Konu 7.1 Edatlı fiiller: Edatlı fiiller ✅ (6 kelime, ~49 alıştırma) · worauf? – darauf ✅ (7 kelime, ~53 alıştırma)
-- Konu 7.2 Kelime hazinesi: Kelimeler: Edatlı fiiller ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (B1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (B1-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Gönüllülük ve dernekler ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Spor müsabakaları ✅ (12 kelime, ~54 alıştırma)
+- Konu 7.1 Edatlı fiiller: Edatlı fiiller ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Edatlı fiiller ✅ (12 kelime, ~49 alıştırma) · worauf? – darauf ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Önemli fiiller (B1) ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Önemli fiiller (B1-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Gönüllülük ve dernekler ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Spor müsabakaları ✅ (10 kelime, ~49 alıştırma)
 
 **Bölüm 8: Görüş bildirmek** – Fikir söylemek, avantaj ve dezavantaj, karar ve sebepler.
 
-- Konu 8.1 Görüş: Fikrini söylemek ✅ (7 kelime, ~53 alıştırma) · Avantaj ve dezavantaj ✅ (6 kelime, ~49 alıştırma) · Karar ve sebep ✅ (6 kelime, ~49 alıştırma)
-- Konu 8.2 Kelime hazinesi: Kelimeler: Tartışmak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Değerlendirmek ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Durum ve sonuç ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Kalıp ifadeler ✅ (9 kelime, ~42 alıştırma)
+- Konu 8.1 Görüş: Fikrini söylemek ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Tartışmak ✅ (12 kelime, ~53 alıştırma) · Avantaj ve dezavantaj ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Değerlendirmek ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Durum ve sonuç ✅ (8 kelime, ~43 alıştırma) · Karar ve sebep ✅ (6 kelime, ~49 alıştırma) · Kelimeler: Kalıp ifadeler ✅ (10 kelime, ~44 alıştırma)
 
 **Bölüm 9: Yazılı iletişim** – Resmî e-posta, şikâyet, resmî yazıları anlamak ve haberler.
 
-- Konu 9.1 Yazmak: Resmî e-posta yazmak ✅ (7 kelime, ~53 alıştırma) · Şikâyet yazmak ✅ (7 kelime, ~53 alıştırma)
-- Konu 9.2 Okumak: Resmî yazıları anlamak ✅ (7 kelime, ~54 alıştırma) · Haberleri okumak ✅ (7 kelime, ~52 alıştırma)
-- Konu 9.3 Kelime hazinesi: Kelimeler: Mektup ve e-posta ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Form doldurmak ✅ (8 kelime, ~39 alıştırma)
+- Konu 9.1 Yazmak: Resmî e-posta yazmak ✅ (7 kelime, ~53 alıştırma) · Şikâyet yazmak ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Mektup ve e-posta ✅ (12 kelime, ~53 alıştırma)
+- Konu 9.2 Okumak: Resmî yazıları anlamak ✅ (7 kelime, ~54 alıştırma) · Haberleri okumak ✅ (7 kelime, ~52 alıştırma) · Kelimeler: Form doldurmak ✅ (10 kelime, ~44 alıştırma)
 
 **Bölüm 10: Sağlık ve sigorta** – Doktor yazıları, tahlil sonuçları ve sigortalar.
 
-- Konu 10.1 Sağlık ve sigorta: Doktor yazılarını anlamak ✅ (7 kelime, ~54 alıştırma) · Sigorta ✅ (7 kelime, ~52 alıştırma)
-- Konu 10.2 Kelime hazinesi: Kelimeler: Hastanede ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Sağlık ve sigorta ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Vücudun içi ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Hastalık belirtileri ✅ (12 kelime, ~53 alıştırma)
+- Konu 10.1 Sağlık ve sigorta: Doktor yazılarını anlamak ✅ (7 kelime, ~54 alıştırma) · Kelimeler: Hastanede ✅ (12 kelime, ~53 alıştırma) · Sigorta ✅ (7 kelime, ~52 alıştırma) · Kelimeler: Sağlık ve sigorta ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Vücudun içi ✅ (12 kelime, ~55 alıştırma) · Kelimeler: Hastalık belirtileri ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 11: İş ve resmî daireler** – İş sözleşmesi, maaş bordrosu, Jobcenter ve yabancılar dairesi.
 
-- Konu 11.1 İş: İş sözleşmesi ✅ (7 kelime, ~54 alıştırma) · Maaş bordrosu ✅ (7 kelime, ~52 alıştırma)
-- Konu 11.2 Resmî daireler: Jobcenter ve yabancılar dairesi ✅ (6 kelime, ~51 alıştırma)
-- Konu 11.3 Kelime hazinesi: Kelimeler: İş hayatı (B1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Para ve harcamalar ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Resmî işler (B1) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Büro malzemeleri ✅ (12 kelime, ~55 alıştırma)
+- Konu 11.1 İş: İş sözleşmesi ✅ (7 kelime, ~54 alıştırma) · Kelimeler: İş hayatı (B1) ✅ (11 kelime, ~50 alıştırma) · Maaş bordrosu ✅ (7 kelime, ~52 alıştırma) · Kelimeler: Para ve harcamalar ✅ (11 kelime, ~51 alıştırma)
+- Konu 11.2 Resmî daireler: Jobcenter ve yabancılar dairesi ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Resmî işler (B1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Büro malzemeleri ✅ (12 kelime, ~55 alıştırma)
 
 **Bölüm 12: Toplum ve medya** – Gazete ve internet, dolandırıcılığa dikkat, toplumsal konular.
 
-- Konu 12.1 Toplum ve medya: Gazete ve internet ✅ (7 kelime, ~53 alıştırma) · Toplumsal konular ✅ (7 kelime, ~53 alıştırma)
-- Konu 12.2 Kelime hazinesi: Kelimeler: Toplum ve devlet ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Devlet ve siyaset ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Medya ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Bayramlar ve inanç ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Din ve ibadet ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Göç ve sınır ✅ (8 kelime, ~43 alıştırma)
+- Konu 12.1 Toplum ve medya: Gazete ve internet ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Toplum ve devlet ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Devlet ve siyaset ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Medya ✅ (12 kelime, ~53 alıştırma) · Toplumsal konular ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Bayramlar ve inanç ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Din ve ibadet ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Göç ve sınır ✅ (11 kelime, ~51 alıştırma)
 
 
 ### Seviye 4 · B1+ – B1’i pekiştirmek
@@ -299,33 +306,27 @@ Stand: 36 von 36 Lektionen fertig.
 
 **Bölüm 1: B1 dilbilgisini tamamlamak** – Genitiv (des / der), lassen (yaptırmak) ve iki parçalı bağlaçlar.
 
-- Konu 1.1 Eksik parçalar: Genitiv: des Mannes, der Frau ✅ (5 kelime, ~49 alıştırma) · lassen: yaptırmak ✅ (7 kelime, ~53 alıştırma) · entweder … oder, weder … noch ✅ (5 kelime, ~46 alıştırma)
-- Konu 1.2 Kelime hazinesi: Kelimeler: Önemli fiiller (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (3) ✅ (12 kelime, ~49 alıştırma)
+- Konu 1.1 Eksik parçalar: Genitiv: des Mannes, der Frau ✅ (5 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (2) ✅ (12 kelime, ~49 alıştırma) · lassen: yaptırmak ✅ (7 kelime, ~53 alıştırma) · entweder … oder, weder … noch ✅ (5 kelime, ~46 alıştırma) · Kelimeler: Önemli fiiller (3) ✅ (11 kelime, ~47 alıştırma)
 
 **Bölüm 2: Dilbilgisi tekrarı** – Hâller, zamanlar ve uzun cümleler bir arada.
 
-- Konu 2.1 Tekrar: Hâller bir arada ✅ (6 kelime, ~51 alıştırma) · Zamanlar bir arada ✅ (4 kelime, ~46 alıştırma) · Karmaşık cümleler ✅ (5 kelime, ~46 alıştırma)
-- Konu 2.2 Kelime hazinesi: Kelimeler: Önemli sıfatlar (1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli sıfatlar (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli sıfatlar (3) ✅ (7 kelime, ~37 alıştırma)
+- Konu 2.1 Tekrar: Hâller bir arada ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Önemli sıfatlar (1) ✅ (12 kelime, ~49 alıştırma) · Zamanlar bir arada ✅ (4 kelime, ~46 alıştırma) · Kelimeler: Önemli sıfatlar (2) ✅ (12 kelime, ~49 alıştırma) · Karmaşık cümleler ✅ (5 kelime, ~46 alıştırma) · Kelimeler: Önemli sıfatlar (3) ✅ (8 kelime, ~39 alıştırma)
 
 **Bölüm 3: Uzun metinler** – Uzun metinleri adım adım okumak, ana fikri ve detayları bulmak.
 
-- Konu 3.1 Okuma: Okuma stratejisi ✅ (7 kelime, ~51 alıştırma) · Ana fikri bulmak ✅ (4 kelime, ~43 alıştırma) · Detayları bulmak ✅ (5 kelime, ~45 alıştırma)
-- Konu 3.2 Kelime hazinesi: Kelimeler: Miktar ve oran ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Etki ve sorumluluk ✅ (6 kelime, ~37 alıştırma)
+- Konu 3.1 Okuma: Okuma stratejisi ✅ (7 kelime, ~51 alıştırma) · Kelimeler: Miktar ve oran ✅ (11 kelime, ~51 alıştırma) · Ana fikri bulmak ✅ (4 kelime, ~43 alıştırma) · Detayları bulmak ✅ (5 kelime, ~45 alıştırma) · Kelimeler: Etki ve sorumluluk ✅ (7 kelime, ~41 alıştırma)
 
 **Bölüm 4: Zor günlük durumlar** – İnternetten alışveriş ve iade, okul yazıları, anlaşmazlıkları çözmek.
 
-- Konu 4.1 Durumlar: Online alışveriş ve iade ✅ (6 kelime, ~50 alıştırma) · Okul ve veli toplantısı ✅ (6 kelime, ~51 alıştırma) · Anlaşmazlıkları çözmek ✅ (7 kelime, ~53 alıştırma)
-- Konu 4.2 Kelime hazinesi: Kelimeler: Okulda veli olarak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Şikâyet ve iade ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Anlaşmazlık ve barışmak ✅ (9 kelime, ~46 alıştırma)
+- Konu 4.1 Durumlar: Online alışveriş ve iade ✅ (6 kelime, ~50 alıştırma) · Okul ve veli toplantısı ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Okulda veli olarak ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Şikâyet ve iade ✅ (9 kelime, ~46 alıştırma) · Anlaşmazlıkları çözmek ✅ (7 kelime, ~53 alıştırma) · Kelimeler: Anlaşmazlık ve barışmak ✅ (10 kelime, ~48 alıştırma)
 
 **Bölüm 5: Hata analizi** – Türkçe konuşanların sık yaptığı hatalar: artikel, kelime sırası, edatlar.
 
-- Konu 5.1 Hatalar: Sık hatalar: artikel ✅ (4 kelime, ~45 alıştırma) · Sık hatalar: kelime sırası ✅ (6 kelime, ~48 alıştırma) · Sık hatalar: edatlar ✅ (4 kelime, ~46 alıştırma)
-- Konu 5.2 Kelime hazinesi: Kelimeler: Seyahat ve konaklama ✅ (12 kelime, ~53 alıştırma) · Kelimeler: İlişkiler ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Aile (B1+) ✅ (12 kelime, ~53 alıştırma)
+- Konu 5.1 Hatalar: Sık hatalar: artikel ✅ (4 kelime, ~45 alıştırma) · Kelimeler: Seyahat ve konaklama ✅ (11 kelime, ~51 alıştırma) · Sık hatalar: kelime sırası ✅ (6 kelime, ~48 alıştırma) · Kelimeler: İlişkiler ✅ (12 kelime, ~53 alıştırma) · Sık hatalar: edatlar ✅ (4 kelime, ~46 alıştırma) · Kelimeler: Aile (B1+) ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 6: Çok parçalı görevler** – Taşınma ve doktor–sigorta senaryoları: birçok beceriyi aynı anda kullanmak.
 
-- Konu 6.1 Karma görevler: Karma görev: taşınma ✅ (3 kelime, ~44 alıştırma) · Karma görev: doktor ve sigorta ✅ (5 kelime, ~49 alıştırma)
-- Konu 6.2 Kelime hazinesi: Kelimeler: Trafik kuralları ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Araba (B1+) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Mutfakta (B1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Yemek yapmak (B1+) ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Tatlar ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Duygular (B1+) ✅ (12 kelime, ~53 alıştırma)
+- Konu 6.1 Karma görevler: Karma görev: taşınma ✅ (3 kelime, ~44 alıştırma) · Kelimeler: Trafik kuralları ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Araba (B1+) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Mutfakta (B1) ✅ (12 kelime, ~53 alıştırma) · Karma görev: doktor ve sigorta ✅ (5 kelime, ~49 alıştırma) · Kelimeler: Yemek yapmak (B1+) ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Tatlar ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Duygular (B1+) ✅ (12 kelime, ~53 alıştırma)
 
 
 ### Seviye 5 · B2 – B2’ye doğru
@@ -336,46 +337,37 @@ Stand: 128 von 128 Lektionen fertig.
 
 **Bölüm 1: Karmaşık cümleler** – Şart, yol, sonuç, karşılaştırma ve karşıtlık bildiren bağlaçlar.
 
-- Konu 1.1 Bağlaçlar: falls, sofern, indem ✅ (6 kelime, ~53 alıştırma) · sodass, ohne … zu, statt … zu ✅ (6 kelime, ~50 alıştırma) · je … desto, während ✅ (6 kelime, ~50 alıştırma)
-- Konu 1.2 Kelime hazinesi: Kelimeler: Bağlayıcı kelimeler (1) ✅ (12 kelime, ~47 alıştırma) · Kelimeler: Bağlayıcı kelimeler (2) ✅ (8 kelime, ~38 alıştırma) · Kelimeler: Zaman zarfları (B2-1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Zaman zarfları (B2-2) ✅ (9 kelime, ~42 alıştırma) · Kelimeler: B2 fiilleri (4) ✅ (12 kelime, ~49 alıştırma)
+- Konu 1.1 Bağlaçlar: falls, sofern, indem ✅ (6 kelime, ~53 alıştırma) · Kelimeler: Bağlayıcı kelimeler (1) ✅ (12 kelime, ~47 alıştırma) · Kelimeler: Bağlayıcı kelimeler (2) ✅ (9 kelime, ~41 alıştırma) · sodass, ohne … zu, statt … zu ✅ (6 kelime, ~50 alıştırma) · Kelimeler: Zaman zarfları (B2-1) ✅ (11 kelime, ~47 alıştırma) · je … desto, während ✅ (6 kelime, ~50 alıştırma) · Kelimeler: Zaman zarfları (B2-2) ✅ (10 kelime, ~44 alıştırma) · Kelimeler: B2 fiilleri (4) ✅ (12 kelime, ~49 alıştırma)
 
 **Bölüm 2: Resmî dil** – Resmî yazılardaki isim ağırlıklı üslup, kalıp ifadeler ve tipik yapılar.
 
-- Konu 2.1 İsimlerle anlatım: İsim ağırlıklı üslup ✅ (5 kelime, ~50 alıştırma) · Kalıp ifadeler: einen Antrag stellen ✅ (6 kelime, ~52 alıştırma) · aufgrund, außerhalb, statt ✅ (5 kelime, ~50 alıştırma)
-- Konu 2.2 Resmî yazılarda fiiller: ist zu tun, lässt sich, -bar ✅ (5 kelime, ~50 alıştırma) · Sıfat gibi fiiller: die geschlossene Tür ✅ (5 kelime, ~49 alıştırma)
-- Konu 2.3 Kelime hazinesi: Kelimeler: Resmî dil (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Resmî dil (2) ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Resmî işlemler (B2-3) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Resmî edatlar ✅ (12 kelime, ~49 alıştırma) · Kelimeler: İsim-fiil kalıpları (1) ✅ (10 kelime, ~44 alıştırma) · Kelimeler: İsim-fiil kalıpları (2) ✅ (9 kelime, ~42 alıştırma) · Kelimeler: B2 fiilleri (5) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Banka ve birikim ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Maaş, vergi ve borç ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Konut piyasası ✅ (12 kelime, ~53 alıştırma)
+- Konu 2.1 İsimlerle anlatım: İsim ağırlıklı üslup ✅ (5 kelime, ~50 alıştırma) · Kelimeler: Resmî dil (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Resmî dil (2) ✅ (10 kelime, ~48 alıştırma) · Kalıp ifadeler: einen Antrag stellen ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Resmî işlemler (B2-3) ✅ (12 kelime, ~53 alıştırma) · aufgrund, außerhalb, statt ✅ (5 kelime, ~50 alıştırma) · Kelimeler: Resmî edatlar ✅ (12 kelime, ~49 alıştırma) · Kelimeler: İsim-fiil kalıpları (1) ✅ (11 kelime, ~47 alıştırma) · Kelimeler: İsim-fiil kalıpları (2) ✅ (9 kelime, ~42 alıştırma)
+- Konu 2.2 Resmî yazılarda fiiller: ist zu tun, lässt sich, -bar ✅ (5 kelime, ~50 alıştırma) · Kelimeler: B2 fiilleri (5) ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Banka ve birikim ✅ (12 kelime, ~53 alıştırma) · Sıfat gibi fiiller: die geschlossene Tür ✅ (5 kelime, ~49 alıştırma) · Kelimeler: Maaş, vergi ve borç ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Konut piyasası ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 3: Konjunktiv ve tahmin** – Geçmişe dair pişmanlık, haberlerde aktarılan sözler ve tahminler.
 
-- Konu 3.1 Konjunktiv: Keşke yapsaydım: hätte gemacht ✅ (5 kelime, ~50 alıştırma) · Aktarılan söz: Konjunktiv I ✅ (6 kelime, ~51 alıştırma) · Tahmin etmek: wird wohl, dürfte ✅ (6 kelime, ~52 alıştırma)
-- Konu 3.2 Kelime hazinesi: Kelimeler: Olasılık ve risk ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tahmin ve şüphe ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Soyut kavramlar (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Soyut kavramlar (3) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: B2 fiilleri (6) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Duygular (B2-1) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Duygular (B2-2) ✅ (10 kelime, ~48 alıştırma)
+- Konu 3.1 Konjunktiv: Keşke yapsaydım: hätte gemacht ✅ (5 kelime, ~50 alıştırma) · Kelimeler: Olasılık ve risk ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tahmin ve şüphe ✅ (11 kelime, ~47 alıştırma) · Aktarılan söz: Konjunktiv I ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Soyut kavramlar (2) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Soyut kavramlar (3) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: B2 fiilleri (6) ✅ (12 kelime, ~49 alıştırma) · Tahmin etmek: wird wohl, dürfte ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Duygular (B2-1) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Duygular (B2-2) ✅ (10 kelime, ~48 alıştırma)
 
 **Bölüm 4: Çalışma hayatı ve ekonomi** – Çalışma koşulları, iş başvurusu ve ekonomi haberleri.
 
-- Konu 4.1 İş ve ekonomi: Çalışma dünyası ✅ (6 kelime, ~51 alıştırma) · İş başvurusu yazmak ✅ (6 kelime, ~52 alıştırma) · Ekonomi dili ✅ (7 kelime, ~55 alıştırma)
-- Konu 4.2 Kelime hazinesi: Kelimeler: Çalışma hayatı (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çalışma hayatı (B2-2) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Çalışma hayatı (B2-3) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ekonomi (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ekonomi (2) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Ekonomi (B2-3) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: İş başvurusu (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Eğitim ve meslek (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Güçlü ve zayıf yönler ✅ (6 kelime, ~33 alıştırma) · Kelimeler: Artış ve azalış ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Proje çalışması (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Proje çalışması (2) ✅ (12 kelime, ~53 alıştırma)
+- Konu 4.1 İş ve ekonomi: Çalışma dünyası ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Çalışma hayatı (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çalışma hayatı (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çalışma hayatı (B2-3) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: İş başvurusu (B2-1) ✅ (12 kelime, ~53 alıştırma) · İş başvurusu yazmak ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Eğitim ve meslek (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Güçlü ve zayıf yönler ✅ (7 kelime, ~40 alıştırma) · Kelimeler: Artış ve azalış ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Proje çalışması (1) ✅ (12 kelime, ~53 alıştırma) · Ekonomi dili ✅ (7 kelime, ~55 alıştırma) · Kelimeler: Proje çalışması (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ekonomi (1) ✅ (11 kelime, ~50 alıştırma) · Kelimeler: Ekonomi (2) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Ekonomi (B2-3) ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 5: İnsanlar ve toplum** – İlişkiler, sağlıklı yaşam, çeşitlilik ve eşitlik.
 
-- Konu 5.1 İnsanlar: İlişkiler ✅ (6 kelime, ~51 alıştırma) · Sağlıklı yaşam ✅ (6 kelime, ~52 alıştırma) · Çeşitlilik ve eşitlik ✅ (6 kelime, ~52 alıştırma)
-- Konu 5.2 Kelime hazinesi: Kelimeler: Sağlık sistemi ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hastalıklar ve bakım ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Hastanede ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ruh sağlığı ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Birlikte yaşamak (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Birlikte yaşamak (B2-2) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Aşk ve evlilik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Konuşurken (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kişilik (B2-1) ✅ (12 kelime, ~48 alıştırma) · Kelimeler: Kişilik (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çocuk bakımı ve okul ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Okul hayatı (B2) ✅ (7 kelime, ~41 alıştırma)
+- Konu 5.1 İnsanlar: İlişkiler ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Sağlık sistemi ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hastalıklar ve bakım ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Hastanede ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Ruh sağlığı ✅ (10 kelime, ~48 alıştırma) · Sağlıklı yaşam ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Birlikte yaşamak (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Birlikte yaşamak (B2-2) ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Aşk ve evlilik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Konuşurken (B2) ✅ (12 kelime, ~53 alıştırma) · Çeşitlilik ve eşitlik ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Kişilik (B2-1) ✅ (11 kelime, ~46 alıştırma) · Kelimeler: Kişilik (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Çocuk bakımı ve okul ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Okul hayatı (B2) ✅ (9 kelime, ~46 alıştırma)
 
 **Bölüm 6: Teknoloji ve çevre** – Dijital hayat, verilerin korunması, çevre ve enerji tasarrufu.
 
-- Konu 6.1 Teknoloji ve çevre: Dijital hayat ve veri koruma ✅ (6 kelime, ~51 alıştırma) · Çevre ve iklim ✅ (5 kelime, ~50 alıştırma)
-- Konu 6.2 Kelime hazinesi: Kelimeler: Bilim ve ilerleme ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Araştırma ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Dijital dünya (1) ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Dijital dünya (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Telefon ve uygulama ayarları ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kirlilik ve enerji ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kaynaklar ve doğa koruma ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Afetler ve tüketim ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hava durumu (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Doğa ve ekosistem ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Evde arıza ve enerji ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tamir ve tadilat ✅ (12 kelime, ~56 alıştırma) · Kelimeler: Ulaşım (B2) ✅ (12 kelime, ~53 alıştırma)
+- Konu 6.1 Teknoloji ve çevre: Dijital hayat ve veri koruma ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Bilim ve ilerleme ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Araştırma ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Dijital dünya (1) ✅ (12 kelime, ~54 alıştırma) · Kelimeler: Dijital dünya (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Telefon ve uygulama ayarları ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kirlilik ve enerji ✅ (12 kelime, ~53 alıştırma) · Çevre ve iklim ✅ (5 kelime, ~50 alıştırma) · Kelimeler: Kaynaklar ve doğa koruma ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Afetler ve tüketim ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hava durumu (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Doğa ve ekosistem ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Evde arıza ve enerji ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tamir ve tadilat ✅ (12 kelime, ~56 alıştırma) · Kelimeler: Ulaşım (B2) ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 7: Medya ve siyaset dili** – Haber dilini ve siyasi kelimeleri tarafsız olarak anlamak.
 
-- Konu 7.1 Medya ve siyaset: Haber dili ✅ (6 kelime, ~52 alıştırma) · Siyasetin dili ✅ (6 kelime, ~52 alıştırma)
-- Konu 7.2 Kelime hazinesi: Kelimeler: Siyaset (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Siyaset (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Diplomasi ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hukuk ve suç ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hukuk (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Suç ve polis ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Olaylar ve protesto ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Söyleneni aktarmak ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Basın ve yayın (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Basın ve yayın (2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Televizyon ve yayın ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Toplumsal değişim ✅ (10 kelime, ~44 alıştırma) · Kelimeler: Yoksulluk ve eşitlik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Nüfus ve göç ✅ (12 kelime, ~53 alıştırma)
+- Konu 7.1 Medya ve siyaset: Haber dili ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Diplomasi ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Hukuk ve suç ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Hukuk (B2-2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Suç ve polis ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Olaylar ve protesto ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Söyleneni aktarmak ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Basın ve yayın (1) ✅ (12 kelime, ~53 alıştırma) · Siyasetin dili ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Siyaset (B2-1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Siyaset (B2-2) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Basın ve yayın (2) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Televizyon ve yayın ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Toplumsal değişim ✅ (12 kelime, ~48 alıştırma) · Kelimeler: Yoksulluk ve eşitlik ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Nüfus ve göç ✅ (12 kelime, ~53 alıştırma)
 
 **Bölüm 8: Tartışma ve özet** – Yazılı olarak görüş savunmak, tartışmak ve özetlemek.
 
-- Konu 8.1 Yazılı tartışma: Argüman kurmak ✅ (6 kelime, ~52 alıştırma) · Yazılı tartışma ✅ (6 kelime, ~51 alıştırma) · Özet yazmak ✅ (6 kelime, ~51 alıştırma)
-- Konu 8.2 Kelime hazinesi: Kelimeler: Argüman ve kanıt ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Sonuç ve etkiler ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Değerlendirme (B2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Özetlemek ✅ (6 kelime, ~33 alıştırma) · Kelimeler: Önemli fiiller (B2-1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (B2-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (B2-3) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: B2 fiilleri (7) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Soyut kavramlar (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Kavramlar ve fiiller ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Sıfatlar (B2-1) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Sıfatlar (B2-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Sıfatlar (B2-3) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli kelimeler (B2) ✅ (12 kelime, ~49 alıştırma)
+- Konu 8.1 Yazılı tartışma: Argüman kurmak ✅ (6 kelime, ~52 alıştırma) · Kelimeler: Argüman ve kanıt ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Sonuç ve etkiler ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Değerlendirme (B2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Özetlemek ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Önemli fiiller (B2-1) ✅ (12 kelime, ~49 alıştırma) · Yazılı tartışma ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Önemli fiiller (B2-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli fiiller (B2-3) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: B2 fiilleri (7) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Soyut kavramlar (1) ✅ (12 kelime, ~53 alıştırma) · Özet yazmak ✅ (6 kelime, ~51 alıştırma) · Kelimeler: Kavramlar ve fiiller ✅ (12 kelime, ~52 alıştırma) · Kelimeler: Sıfatlar (B2-1) ✅ (11 kelime, ~47 alıştırma) · Kelimeler: Sıfatlar (B2-2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Sıfatlar (B2-3) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Önemli kelimeler (B2) ✅ (12 kelime, ~49 alıştırma)
 
 **Bölüm 9: Dilin incelikleri ve bağımsız okuma** – Deyimler, cümleye duygu katan küçük kelimeler ve uzun metinleri kendi başına okumak.
 
-- Konu 9.1 İncelikler: Deyimler ✅ (7 kelime, ~55 alıştırma) · Küçük kelimeler: doch, mal, ja ✅ (6 kelime, ~50 alıştırma) · Kendi başına okumak ✅ (6 kelime, ~53 alıştırma)
-- Konu 9.2 Kelime hazinesi: Kelimeler: Edebiyat ve sanat ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Sahne ve müzik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Eğitim ve üniversite ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Üniversite (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Üniversite (2) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Tüketici hakları (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tüketici hakları (2) ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Sıfatlar (B2-4) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Sıfatlar (B2-5) ✅ (8 kelime, ~39 alıştırma) · Kelimeler: İnternetten alışveriş (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: İnternetten alışveriş (2) ✅ (8 kelime, ~43 alıştırma) · Kelimeler: Seyahat (B2) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Deyimler (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Deyimler (3) ✅ (12 kelime, ~49 alıştırma)
+- Konu 9.1 İncelikler: Deyimler ✅ (7 kelime, ~55 alıştırma) · Kelimeler: Edebiyat ve sanat ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Sahne ve müzik ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Eğitim ve üniversite ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Üniversite (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Üniversite (2) ✅ (10 kelime, ~48 alıştırma) · Küçük kelimeler: doch, mal, ja ✅ (6 kelime, ~50 alıştırma) · Kelimeler: Tüketici hakları (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: Tüketici hakları (2) ✅ (10 kelime, ~48 alıştırma) · Kelimeler: Sıfatlar (B2-4) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Sıfatlar (B2-5) ✅ (10 kelime, ~44 alıştırma) · Kendi başına okumak ✅ (6 kelime, ~53 alıştırma) · Kelimeler: İnternetten alışveriş (1) ✅ (12 kelime, ~53 alıştırma) · Kelimeler: İnternetten alışveriş (2) ✅ (9 kelime, ~46 alıştırma) · Kelimeler: Seyahat (B2) ✅ (11 kelime, ~51 alıştırma) · Kelimeler: Deyimler (2) ✅ (12 kelime, ~49 alıştırma) · Kelimeler: Deyimler (3) ✅ (12 kelime, ~49 alıştırma)

@@ -1,4 +1,4 @@
-// Başlangıç – Bölüm 5: Okuma kuralları (Vokallänge, Wortenden, Auslautverhärtung, Buchstabengruppen, Betonung, Fremdwörter)
+// Başlangıç – Okuma kuralları (1) nach Bölüm 2 und (2) am Ende: Vokallänge, Wortenden, Auslautverhärtung, Buchstabengruppen, Betonung, Fremdwörter
 // Die Regeln werden an bekannten Wörtern geübt; jedes Beispiel hat einen Lautsprecher-Knopf.
 import type { ChapterDef } from '../../types';
 import { lesson } from '../../build';
@@ -16,7 +16,7 @@ const uzun = lesson({
     'Bazen sadece bu fark anlamı değiştirir! Bu derste uzunluğu yazıdan tanımayı öğreneceksin. Örneklerdeki 🔊 düğmesiyle farkı dinleyebilirsin.',
   ],
   words: [],
-  known: ['Mann'],
+  known: ['Mann', 'Name', 'kommen', 'essen'],
   skills: [{ id: 'oku-uzun', title: 'Uzun ve kısa sesliler', type: 'letters' }],
   explain: [
     {
@@ -117,7 +117,7 @@ const son = lesson({
     'Bu sonlar hep aynı şekilde, kısa ve hafif okunur. Onları tanırsan yeni kelimeleri de kolayca okursun.',
   ],
   words: [],
-  known: ['schlafen', 'Bruder'],
+  known: ['schlafen', 'Bruder', 'essen', 'lernen', 'kommen'],
   skills: [{ id: 'oku-son', title: 'Kelime sonlarını okumak', type: 'letters' }],
   explain: [
     {
@@ -212,7 +212,7 @@ const sert = lesson({
     'Almancada da benzer bir kural var: Kelimenin sonundaki **b, d, g** sert okunur: **p, t, k**. Ama yazı değişmez!',
   ],
   words: [],
-  known: ['Hunde', 'Tage', 'Abend', 'Kinder'],
+  known: ['Hunde', 'Tage', 'Abend', 'Kinder', 'Hund', 'Stadt', 'Name'],
   skills: [{ id: 'oku-sert', title: 'Sonda b, d, g ve s', type: 'letters' }],
   explain: [
     {
@@ -604,12 +604,20 @@ const yabanci = lesson({
   ],
 });
 
+// Systematische Leseregeln früh und verteilt: Die Grundregeln kommen direkt nach den ersten Wörtern
+// (dann können sie an vertrauten Wörtern geübt werden), die schwierigeren Regeln am Ende von Başlangıç.
+/** Okuma kuralları (1): Vokallänge, Wortendungen, harte Endlaute – direkt nach „İlk kelimeler“. */
+export const CH_OKU1: ChapterDef = {
+  id: 'b-oku1',
+  title: 'Okuma kuralları (1)',
+  description: 'Uzun ve kısa sesliler, kelime sonları ve sonda sertleşen harfler – her örnek 🔊 ile dinlenebilir.',
+  topics: [{ id: 'b5-1', title: 'Doğru okumak', lessons: [uzun, son, sert] }],
+};
+
+/** Okuma kuralları (2): weitere Buchstabengruppen, Betonung, Fremdwörter – am Ende von Başlangıç. */
 export const CH5: ChapterDef = {
   id: 'b5',
-  title: 'Okuma kuralları',
-  description: 'Uzun ve kısa sesliler, kelime sonları, sertleşen harfler, yeni harf grupları, vurgu ve yabancı kelimeler – her örnek 🔊 ile dinlenebilir.',
-  topics: [
-    { id: 'b5-1', title: 'Doğru okumak', lessons: [uzun, son, sert] },
-    { id: 'b5-2', title: 'Daha fazla kural', lessons: [grup, vurgu, yabanci] },
-  ],
+  title: 'Okuma kuralları (2)',
+  description: 'Yeni harf grupları, vurgu ve yabancı kelimeler – her örnek 🔊 ile dinlenebilir.',
+  topics: [{ id: 'b5-2', title: 'Daha fazla kural', lessons: [grup, vurgu, yabanci] }],
 };

@@ -1,5 +1,16 @@
 # Änderungen
 
+## 2.9.0 – 2026-11-30
+
+**Reihenfolge und Aufbau nach Sprachlern-Forschung.** Es wurden keine Inhalte neu geschrieben, sondern vorhandene umgeordnet. Quellen und Begründungen stehen im Lehrplan (Abschnitt „Forschungsgrundlage“).
+
+- **Wortschatz und Grammatik wechseln sich ab:** Die Wortschatzlektionen stehen nicht mehr als Block am Kapitelende (vorher bis zu 14 hintereinander), sondern sind gleichmäßig zwischen die Grammatiklektionen verteilt. Verteiltes, abwechselndes Lernen wird nachweislich besser behalten (Cepeda u. a. 2006; Nakata & Suzuki 2019). Die Wiederholung in jeder Lektion mischt jetzt Wörter und Grammatik.
+- **A1: Satzklammer vor Inversion:** *Fiil ikinci sırada* (*Heute arbeite ich.*) kommt jetzt nach den Modalverben (*Ich muss heute arbeiten.*), so wie Lernende die deutsche Wortstellung nachweislich erwerben (Clahsen, Meisel & Pienemann 1983; Pienemann 1998). Die Wörter *zuerst, dann, immer, oft, manchmal, nie* werden dafür schon im Kapitel *Zaman* eingeführt, verteilt auf drei Lektionen.
+- **Leseregeln früher:** *Okuma kuralları (1)* (Vokallänge, Wortendungen, harte Endlaute) steht jetzt direkt nach den ersten Wörtern. *Okuma kuralları (2)* (Buchstabengruppen, Betonung, Fremdwörter) bleibt am Ende von Başlangıç. Grund: systematische Leseregeln wirken früh am besten.
+- **Keine Gegensätze und Fast-Synonyme gleichzeitig neu:** 88 Wörter wurden in eine andere Lektion verschoben, damit z. B. *voll/leer*, *ziehen/drücken*, *Norden/Süden* oder *wütend/sauer/böse* nicht in derselben Lektion neu sind. Solche Paare werden sonst häufiger verwechselt (Tinkham 1993; Waring 1997; Nation 2000). Wortfamilien (*Lüge/lügen*), weibliche Formen und durchsichtige Bildungen (*treu/untreu*, *einsteigen/aussteigen*) bleiben bewusst zusammen. Zwei doppelt eingeführte Wörter entfallen (*Einnahme*, *Ausgabe* in B2).
+- Vier neue automatische Prüfungen sichern diese Regeln ab.
+- Gesamt: 446 Lektionen, 4 006 Wörter, rund 22 000 Übungen. Der Lernstand bleibt erhalten, alle IDs sind unverändert.
+
 ## 2.8.0 – 2026-11-30
 
 **Wortschatz auf echtem Niveau und Leseregeln** (Wunsch: so viele Wörter, dass man wirklich A1, A2, B1 und B2 erreicht, und Lesen Schritt für Schritt lernen).

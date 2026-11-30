@@ -359,7 +359,8 @@ const freizeit = lesson({
 });
 
 // ---------------------------------------------------------------------------
-const satzbau = lesson({
+// Wird nach den Modalverben (Satzklammer) gelernt – siehe Kapitel a1-11 und die Erwerbsreihenfolge (ZISA, Pienemann).
+export const satzbau = lesson({
   id: 'a1-satzbau',
   title: 'Fiil ikinci sırada',
   goal: 'Almanca cümlede fiilin yerini öğreneceksin: `Heute arbeite ich.`',
@@ -368,14 +369,8 @@ const satzbau = lesson({
     'Merak etme: çok örnekle, adım adım ilerleyeceğiz.',
   ],
   words: [
-    adv('dann', 'dann', 'sonra / ardından', { ok: 'dan' }),
-    adv('zuerst', 'zuerst', 'önce / ilk önce', { ok: 'tsuuerst' }),
-    adv('immer', 'immer', 'her zaman / hep', { ok: 'imır' }),
-    adv('oft', 'oft', 'sık sık', { ok: 'oft' }),
-    adv('manchmal', 'manchmal', 'bazen', { ok: 'manhmaal' }),
-    adv('nie', 'nie', 'hiçbir zaman', { ok: 'nii' }),
   ],
-  reuse: ['heute', 'morgen', 'am', 'fruehstuecken'],
+  reuse: ['heute', 'morgen', 'am', 'fruehstuecken', 'zuerst', 'dann', 'immer', 'oft', 'manchmal', 'nie'],
   skills: [{ id: 'satzbau-v2', title: 'Fiil ikinci sırada', type: 'grammar' }],
   explain: [
     {
@@ -493,6 +488,6 @@ const satzbau = lesson({
 export const A1_CH7: ChapterDef = {
   id: 'a1-7',
   title: 'Günlük hayat',
-  description: 'Günüm, sevdiğim şeyler, boş zaman. Fiil ikinci sırada.',
-  topics: [{ id: 'a1-7-1', title: 'Günüm', lessons: [tagesablauf, gern, freizeit, satzbau] }],
+  description: 'Günüm, sevdiğim şeyler, boş zaman.',
+  topics: [{ id: 'a1-7-1', title: 'Günüm', lessons: [tagesablauf, gern, freizeit] }],
 };
