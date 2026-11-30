@@ -1,5 +1,20 @@
 # Änderungen
 
+## 2.8.0 – 2026-11-30
+
+**Wortschatz auf echtem Niveau und Leseregeln** (Wunsch: so viele Wörter, dass man wirklich A1, A2, B1 und B2 erreicht, und Lesen Schritt für Schritt lernen).
+
+- **Lesen lernen:** neues Kapitel *Okuma kuralları* am Ende von Başlangıç (6 Lektionen): lange und kurze Vokale (*ie, ah, ee*, Doppelkonsonanten), Wortendungen (*-er, -e, -en, -el, -ig*), harte Endlaute (*Hund, Tag, Kind*), *ch* (*ich/ach*), *chs, ng, nk, sp, st, eu/äu*, Betonung, Fremdwörter (*-tion, -ieren, ph, th, v*). Jedes Beispiel hat einen Lautsprecher-Knopf.
+- **Wortschatz von 1 335 auf 4 008 Wörter:** Jedes Kapitel endet jetzt mit dem Unterkapitel *Kelime hazinesi* – 242 thematische Wortschatzlektionen passend zum Kapitel (z. B. Körper und Gesundheit beim Arzt-Kapitel, Bank, Steuern und Wohnungsmarkt bei der Amtssprache).
+- Wörter insgesamt: nach A1 **902**, nach A2 **1 637**, nach B1 **2 402**, nach B1+ **2 701**, nach B2 **4 008** – das entspricht dem üblichen Umfang der Stufen (B1 rund 2 400, B2 rund 4 000).
+- Jede Wortschatzlektion hat türkische Erklärkarten mit Tabellen (Artikel und Mehrzahl; Verben mit *ich*- und *er/sie*-Form, ab A2 mit Perfekt), Lückensätze mit türkischer Bedeutung, Satzverständnis, Satzbau und die üblichen Wortübungen (Bedeutung, Bild, Zuordnen, Artikel, Schreiben). Wiederholungen und Tests nutzen die neuen Wörter automatisch.
+- Aussprache: Lautsprecher-Knopf für jedes neue Wort und jeden Beispielsatz, *okunuş* für alle neuen Wörter.
+- Grundwörter, die bisher erst spät vorkamen (z. B. *Wetter, Frühstück, kaputt, geben, Handy, arm, hungrig, halten, fallen*), werden jetzt auf der passenden Stufe eingeführt. Verschobene Wörter behalten ihre ID – der Lernstand bleibt erhalten.
+- Neu u. a.: Bewegungsverben, Körperteile, Putzen und Werkzeug, Himmelsrichtungen, Fernsehen, Hobbys (A2) · Krankheitszeichen, Aussehen, Stoffe und Muster, Formen und Maße, Mülltrennung, Büro, Religion und Feste, Staat (B1) · Familie, Auto, Kochen und Geschmack (B1+) · Bank und Steuern, Wohnungsmarkt, Projektarbeit, Krankenhaus, Liebe und Ehe, Unwetter und Ökosysteme, Recht und Polizei, Diplomatie, Bevölkerung, Universität, Redewendungen (B2).
+- Inhaltsprüfung erweitert: Kein Wort wird zweimal mit derselben Bedeutung eingeführt, und jedes Bild (Emoji) gehört zu genau einem Wort (sonst gäbe es zwei gleiche Bilder in einer Bild-Übung).
+- Gesamt jetzt: 446 fertige Lektionen, 4 008 Wörter, rund 22 000 Übungen.
+- Geprüft: 2 733 Unit-Tests, 13 Browser-Tests, 17 neue Lektionen aus allen Stufen bei sehr großer Schrift vollständig durchgespielt (siehe Testbericht).
+
 ## 2.7.1 – 2026-11-29
 
 **Sprachausgabe robuster** (Rückmeldung: auf dem Handy kam kein Ton).

@@ -13,12 +13,8 @@ const adjektiv = lesson({
     'Almancada sıfat bir isimden **önce** gelince sonuna bir ek alır: `neu` → `der neue Tisch`. `der`, `die`, `das` ile sadece iki ek var: **-e** ve **-en**.',
   ],
   words: [
-    adj('bequem', 'bequem', 'rahat', { ok: 'bekveem', forms: ['bequeme', 'bequemen'] }),
     adj('modern', 'modern', 'modern', { ok: 'modern', forms: ['moderne', 'modernen'] }),
-    adj('praktisch', 'praktisch', 'kullanışlı, pratik', { ok: 'praktiş', forms: ['praktische', 'praktischen'] }),
     adj('dunkel', 'dunkel', 'karanlık; koyu', { ok: 'dunkıl', forms: ['dunkle', 'dunklen'] }),
-    adj('sauber', 'sauber', 'temiz', { ok: 'zaubır', forms: ['saubere', 'sauberen'] }),
-    adj('schmutzig', 'schmutzig', 'kirli', { ok: 'şmutsih', forms: ['schmutzige', 'schmutzigen'] }),
   ],
   known: [
     'neue', 'neuen', 'alte', 'alten', 'große', 'großen', 'kleine', 'kleinen', 'rote', 'roten', 'blaue', 'blauen', 'graue', 'grauen',
@@ -147,11 +143,8 @@ const adjektivEin = lesson({
   ],
   words: [
     adj('gebraucht', 'gebraucht', 'kullanılmış, ikinci el', { ok: 'gebrauht', forms: ['gebrauchte', 'gebrauchten', 'gebrauchtes', 'gebrauchter'] }),
-    adj('frisch', 'frisch', 'taze', { ok: 'friş', forms: ['frische', 'frischen', 'frisches', 'frischer'] }),
     adj('lecker', 'lecker', 'lezzetli', { ok: 'lekır', forms: ['leckere', 'leckeren', 'leckeres', 'leckerer'] }),
-    adj('gemuetlich', 'gemütlich', 'rahat, sıcak (ortam)', { ok: 'gemüütlih', forms: ['gemütliche', 'gemütlichen', 'gemütliches', 'gemütlicher'] }),
     adj('guenstig', 'günstig', 'uygun (fiyat)', { ok: 'günstih', forms: ['günstige', 'günstigen', 'günstiges'] }),
-    noun('angebot', 'das', 'Angebot', 'teklif; kampanya, indirim', { pl: 'Angebote', ok: 'angeboot' }),
   ],
   known: ['neuer', 'neues', 'alter', 'altes', 'großer', 'großes', 'kleiner', 'kleines', 'guter', 'gutes', 'heißer', 'nette'],
   reuse: ['koffer', 'wohnung', 'teuer', 'billig'],
@@ -271,7 +264,6 @@ const komparativ = lesson({
   words: [
     other('besser', 'besser', 'daha iyi', { ok: 'besır' }),
     phrase('am-besten', 'am besten', 'en iyi', { ok: 'am bestın' }),
-    other('mehr', 'mehr', 'daha çok', { ok: 'meer' }),
     phrase('am-meisten', 'am meisten', 'en çok', { ok: 'am maystın' }),
     adj('hoch', 'hoch', 'yüksek', { ok: 'hooh', forms: ['höher', 'am höchsten'] }),
     adj('nah', 'nah', 'yakın', { ok: 'naa', forms: ['näher', 'am nächsten'] }),

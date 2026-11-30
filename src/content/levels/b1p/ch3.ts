@@ -1,6 +1,6 @@
 // B1+ – Bölüm 3: Uzun metinler (Lesestrategie, Hauptaussage, Details finden)
 import type { ChapterDef } from '../../types';
-import { adj, compare, err, ex, gap, match, meaning, noun, order, phrase, pick, read, tf, translate, typeIn, verb } from '../../helpers';
+import { adj, compare, err, ex, gap, match, meaning, noun, order, pick, read, tf, translate, typeIn, verb } from '../../helpers';
 import { lesson } from '../../build';
 
 // ---------------------------------------------------------------------------
@@ -124,9 +124,7 @@ const hauptaussage = lesson({
     'Bu derste ana fikri bulmayı ve kısa bir cümleyle söylemeyi öğreneceksin.',
   ],
   words: [
-    noun('thema', 'das', 'Thema', 'konu', { pl: 'Themen', ok: 'teema' }),
     noun('inhalt', 'der', 'Inhalt', 'içerik', { pl: 'Inhalte', ok: 'inhalt' }),
-    phrase('es-geht-um', 'Es geht um …', 'Konu … hakkında.', { ok: 'es geet um' }),
     verb('zusammenfassen', 'zusammenfassen', 'özetlemek', { ok: 'tsuzamınfasın', forms: ['fasse zusammen', 'fasst zusammen', 'zusammengefasst'] }),
     noun('meldung', 'die', 'Meldung', 'kısa haber, bildirim', { pl: 'Meldungen', ok: 'meldung' }),
     adj('allgemein', 'allgemein', 'genel', { ok: 'algımayn' }),
@@ -218,7 +216,6 @@ const details = lesson({
     'Bu derste metni hızlıca tarayıp detayları bulmayı öğreneceksin.',
   ],
   words: [
-    noun('angabe', 'die', 'Angabe', 'bilgi, veri', { pl: 'Angaben', ok: 'angaabe' }),
     noun('fahrplan', 'der', 'Fahrplan', 'sefer tarifesi', { pl: 'Fahrpläne', ok: 'faarplaan' }),
     noun('oeffnungszeiten', 'die', 'Öffnungszeiten', 'açılış saatleri', { pl: '-', ok: 'öfnungstsaytın' }),
     noun('veranstaltung', 'die', 'Veranstaltung', 'etkinlik', { pl: 'Veranstaltungen', ok: 'feranştaltung' }),

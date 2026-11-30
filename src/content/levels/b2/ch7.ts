@@ -136,7 +136,6 @@ const politik = lesson({
     noun('demokratie', 'die', 'Demokratie', 'demokrasi', { pl: '-', ok: 'demokratii' }),
     noun('bundestag', 'der', 'Bundestag', 'Almanya Federal Meclisi', { pl: '-', ok: 'bundıstaak' }),
     noun('wahl', 'die', 'Wahl', 'seçim', { pl: 'Wahlen', ok: 'vaal' }),
-    verb('waehlen', 'wählen', 'seçmek, oy vermek', { ok: 'veelın', forms: ['wähle', 'wählt', 'gewählt'] }),
     noun('partei', 'die', 'Partei', 'parti', { pl: 'Parteien', ok: 'partay' }),
     noun('gesetz', 'das', 'Gesetz', 'kanun, yasa', { pl: 'Gesetze', ok: 'gezets' }),
     noun('buerger', 'der', 'Bürger', 'vatandaş', { pl: 'Bürger', ok: 'bürgır' }),

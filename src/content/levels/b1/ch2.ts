@@ -246,7 +246,6 @@ const alsWenn = lesson({
   words: [
     other('als-zaman', 'als', '-dığında (geçmişte bir kere)', { ok: 'als' }),
     phrase('als-kind', 'als Kind', 'çocukken', { ok: 'als kint' }),
-    noun('kindheit', 'die', 'Kindheit', 'çocukluk', { pl: '-', ok: 'kinthayt' }),
     phrase('jedes-mal', 'jedes Mal', 'her seferinde', { ok: 'yeedıs maal' }),
     verb('ankommen', 'ankommen', 'varmak, ulaşmak', { ok: 'ankomın', forms: ['komme an', 'kommt an', 'angekommen', 'kam an', 'ankam', 'ankamen'] }),
     verb('umziehen', 'umziehen', 'taşınmak (ev)', { ok: 'umtsiiın', forms: ['ziehe um', 'zieht um', 'umgezogen'] }),
@@ -480,7 +479,6 @@ const damit = lesson({
     noun('ziel', 'das', 'Ziel', 'hedef, amaç', { pl: 'Ziele', ok: 'tsiil', em: '🎯' }),
     verb('verdienen', 'verdienen', '(para) kazanmak', { ok: 'ferdiinın', forms: ['verdiene', 'verdienst', 'verdient'] }),
     verb('sparen', 'sparen', 'para biriktirmek', { ok: 'şpaarın', forms: ['spare', 'sparst', 'spart', 'gespart'] }),
-    noun('ausbildung', 'die', 'Ausbildung', 'meslek eğitimi', { pl: 'Ausbildungen', ok: 'ausbildung' }),
   ],
   known: ['anzukommen', 'einzukaufen', 'Briefe'],
   reuse: ['verstehen', 'eroeffnen', 'einkaufen'],
@@ -588,10 +586,7 @@ const zuInf = lesson({
   ],
   words: [
     verb('versuchen', 'versuchen', 'denemek, -meye çalışmak', { ok: 'ferzuuhın', forms: ['versuche', 'versuchst', 'versucht'] }),
-    verb('beginnen', 'beginnen', 'başlamak', { ok: 'beginın', forms: ['beginne', 'beginnst', 'beginnt', 'begonnen'] }),
     verb('aufhoeren', 'aufhören', 'bırakmak, son vermek', { ok: 'aufhöörın', forms: ['höre auf', 'hört auf', 'aufgehört'] }),
-    adj('schwer', 'schwer', 'zor; ağır', { ok: 'şveer' }),
-    adj('leicht', 'leicht', 'kolay; hafif', { ok: 'layht' }),
     phrase('lust-haben', 'Lust haben', 'canı istemek', { ok: 'lust haabın' }),
   ],
   known: ['anzurufen', 'aufzustehen', 'aufzuräumen'],

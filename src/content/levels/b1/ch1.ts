@@ -19,7 +19,6 @@ const praeteritum = lesson({
     other('sagte', 'sagte', 'dedi (sagen)', { ok: 'zaakte' }),
     adv('damals', 'damals', 'o zamanlar', { ok: 'daamals' }),
     verb('erzaehlen', 'erzählen', 'anlatmak', { ok: 'ertseelın', forms: ['erzähle', 'erzählst', 'erzählt', 'erzählte', 'erzählten'] }),
-    noun('geschichte', 'die', 'Geschichte', 'hikâye', { pl: 'Geschichten', ok: 'geşihte', em: '📖' }),
   ],
   known: [
     'machtest', 'machten', 'machtet', 'wohntest', 'wohnten', 'wohntet', 'arbeitetest', 'arbeiteten', 'sagten',
@@ -417,11 +416,9 @@ const perfektPraet = lesson({
     'Kural çok basit: **konuşurken Perfekt, yazarken Präteritum**. Birkaç istisnası var.',
   ],
   words: [
-    noun('zeitung', 'die', 'Zeitung', 'gazete', { pl: 'Zeitungen', ok: 'tsaytung', em: '📰' }),
     noun('bericht', 'der', 'Bericht', 'rapor, haber yazısı', { pl: 'Berichte', ok: 'beriht' }),
     noun('maerchen', 'das', 'Märchen', 'masal', { pl: 'Märchen', ok: 'meerhın', em: '🧚' }),
     phrase('es-war-einmal', 'Es war einmal …', 'Bir varmış, bir yokmuş …', { ok: 'es vaar aynmaal' }),
-    noun('unfall', 'der', 'Unfall', 'kaza', { pl: 'Unfälle', ok: 'unfal' }),
     adv('meistens', 'meistens', 'çoğu zaman', { ok: 'maystıns' }),
   ],
   known: ['gewesen'],

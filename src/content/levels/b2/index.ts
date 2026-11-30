@@ -10,6 +10,8 @@ import { B2_CH6 } from './ch6';
 import { B2_CH7 } from './ch7';
 import { B2_CH8 } from './ch8';
 import { B2_CH9 } from './ch9';
+import { B2_KELIME } from './kelime';
+import { withVocab } from '../../vocab';
 
 export const B2: LevelDef = {
   id: 'b2',
@@ -17,5 +19,5 @@ export const B2: LevelDef = {
   title: 'B2’ye doğru',
   description: 'Uzun vadeli hedef: karmaşık cümleler, resmî dil, toplumsal konular, haberler, argümanlar, özetler ve dilin incelikleri.',
   optionCount: 4,
-  chapters: [B2_CH1, B2_CH2, B2_CH3, B2_CH4, B2_CH5, B2_CH6, B2_CH7, B2_CH8, B2_CH9],
+  chapters: [B2_CH1, B2_CH2, B2_CH3, B2_CH4, B2_CH5, B2_CH6, B2_CH7, B2_CH8, B2_CH9].map((ch) => withVocab(ch, B2_KELIME)),
 };

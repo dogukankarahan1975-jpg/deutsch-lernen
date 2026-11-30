@@ -16,7 +16,6 @@ const wuerde = lesson({
     other('wuerde', 'würde', '-erdi, -ardı (dilek, hayal)', { ok: 'vürde', forms: ['würdest', 'würden', 'würdet'] }),
     phrase('wuerde-gern', 'Ich würde gern …', '… isterdim', { ok: 'ih vürde gern' }),
     noun('traum', 'der', 'Traum', 'rüya; hayal', { pl: 'Träume', ok: 'traum', em: '💭' }),
-    noun('meer', 'das', 'Meer', 'deniz', { pl: 'Meere', ok: 'meer', em: '🌊' }),
     adv('irgendwann', 'irgendwann', 'bir gün, günün birinde', { ok: 'irgıntvan' }),
     adj('reich', 'reich', 'zengin', { ok: 'rayh' }),
     verb('gewinnen', 'gewinnen', 'kazanmak (oyunda, piyangoda)', { ok: 'gevinın', forms: ['gewinne', 'gewinnst', 'gewinnt', 'gewonnen'] }),
@@ -269,7 +268,6 @@ const koennteSollte = lesson({
   words: [
     other('koennte', 'könnte', '-ebilirdi; -ebilir mi (kibar)', { ok: 'könte', forms: ['könntest', 'könnten', 'könntet'] }),
     other('sollte-rat', 'sollte', '-meli, -malı (tavsiye)', { ok: 'zolte', forms: ['solltest', 'solltet'] }),
-    verb('bekommen', 'bekommen', 'almak, elde etmek', { ok: 'bekomın', forms: ['bekomme', 'bekommst', 'bekommt', 'bekam'] }),
     noun('rat', 'der', 'Rat', 'tavsiye, öğüt', { pl: '-', ok: 'raat' }),
     phrase('an-deiner-stelle', 'An deiner Stelle würde ich …', 'Senin yerinde olsam …', { ok: 'an dayner ştele' }),
     verb('sich-ausruhen', 'sich ausruhen', 'dinlenmek', { ok: 'zih ausruuın', forms: ['ruhe mich aus', 'ruh dich aus', 'ausgeruht'] }),

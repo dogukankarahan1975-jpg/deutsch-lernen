@@ -13,6 +13,8 @@ import { B1_CH9 } from './ch9';
 import { B1_CH10 } from './ch10';
 import { B1_CH11 } from './ch11';
 import { B1_CH12 } from './ch12';
+import { B1_KELIME } from './kelime';
+import { withVocab } from '../../vocab';
 
 export const B1: LevelDef = {
   id: 'b1',
@@ -20,5 +22,5 @@ export const B1: LevelDef = {
   title: 'B1 – Bağımsız iletişim',
   description: 'Deneyimleri anlatmak, kibar rica etmek, fikir söylemek, resmî yazıları ve haberleri anlamak. Yan cümleler, ilgi cümleleri, edilgen yapı.',
   optionCount: 4,
-  chapters: [B1_CH1, B1_CH2, B1_CH3, B1_CH4, B1_CH5, B1_CH6, B1_CH7, B1_CH8, B1_CH9, B1_CH10, B1_CH11, B1_CH12],
+  chapters: [B1_CH1, B1_CH2, B1_CH3, B1_CH4, B1_CH5, B1_CH6, B1_CH7, B1_CH8, B1_CH9, B1_CH10, B1_CH11, B1_CH12].map((ch) => withVocab(ch, B1_KELIME)),
 };

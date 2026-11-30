@@ -33,22 +33,25 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 - **Abschlusskontrolle:** 8 Fragen, ab 75 % gilt die Lektion als abgeschlossen. Sonst: neuer Versuch mit anderen Fragen, Erklärung erneut lesen oder Übungen wiederholen.
 - **Tests und Wiederholungen** verwenden **nur Inhalte aus bereits bearbeiteten Lektionen**, auch die falschen Antwortoptionen.
 - **Okunuş:** ungefähre Aussprache in türkischen Buchstaben als reine Lesehilfe (z. B. *Wasser [vasır]*), abschaltbar.
-- **Aussprache anhören:** Lautsprecher-Knopf auf jeder Wortkarte (Wort mit Artikel und Beispielsatz), in der Wortübersicht, in der Zusammenfassung und in der Wortliste. Es wird nur mit einer **deutschen** Stimme vorgelesen; hat ein Gerät keine, erscheint ein türkischer Hinweis statt einer falschen Aussprache. In Übungen gibt es keinen Knopf – das Hören ist nie Voraussetzung.
+- **Aussprache anhören:** Lautsprecher-Knopf auf jeder Wortkarte (Wort mit Artikel und Beispielsatz), bei jedem Beispielsatz in den Erklärungen, in der Wortübersicht, in der Zusammenfassung und in der Wortliste. Es wird nur mit einer **deutschen** Stimme vorgelesen; hat ein Gerät keine, erscheint ein türkischer Hinweis statt einer falschen Aussprache. In Übungen gibt es keinen Knopf – das Hören ist nie Voraussetzung.
+
+- **Lesen lernen:** Das Kapitel *Okuma kuralları* (Başlangıç, Kapitel 5) bringt die Leseregeln Schritt für Schritt bei: lange und kurze Vokale (*ie, ah, ee*, Doppelkonsonanten), Wortendungen (*-er, -e, -en, -el, -ig*), harte Endlaute (*Hund, Tag*), *ch, chs, ng, nk, sp, st, eu/äu*, Betonung und Fremdwörter (*-tion, ph, v*). Jedes Beispiel lässt sich anhören.
+- **Wortschatz auf echtem Niveau:** Jedes Kapitel endet mit dem Unterkapitel *Kelime hazinesi* – thematische Wortschatzlektionen mit Tabellen (Artikel und Mehrzahl, Verbformen), Lückensätzen, Satzbau und Satzverständnis. Insgesamt kennt man nach A1 rund 900, nach A2 rund 1 600, nach B1 rund 2 400 und nach B2 rund 4 000 Wörter.
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 198 fertige Lektionen – alle Stufen von Vor-A1 bis B2 komplett –, 1 335 eingeführte Wörter, rund 10 000 Übungen.
+**Umfang heute:** 446 fertige Lektionen – alle Stufen von Vor-A1 bis B2 komplett –, 4 008 eingeführte Wörter, rund 22 000 Übungen.
 
 ### Stand der Inhalte (ehrlich)
 
 | Stufe | Stand |
 |---|---|
-| **Başlangıç (Vor-A1)** | ✅ 25 fertige Lektionen in 4 Kapiteln: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze |
-| **A1** | ✅ 49 fertige Lektionen in 12 Kapiteln: Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie, Wohnung, Plural · *möchte*, Akkusativ (*einen/den*), Preise, Mengen, Einkaufen · Uhrzeit, Wochentage, Monate, Termine (*um/am/im*) · Tagesablauf, *gern*/*mögen*, Freizeit, Verb an Position 2 · Orte, Weg, Verkehr, *in/auf/neben/unter* · Körper, Schmerzen, Arzt, Apotheke · Kleidung · Modalverben (*können, müssen, wollen, dürfen*) mit Verb am Satzende · Berufe, Arbeit · A1-Gesamtwiederholung |
-| **A2** | ✅ 40 fertige Lektionen in 11 Kapiteln: Perfekt mit *haben*/*sein*, *war*/*hatte* · trennbare und reflexive Verben, Tagesablauf · Akkusativ, Dativ, Pronomen (*mich/mir*), Possessivartikel · Präpositionen (Dativ, Akkusativ, *Wo?/Wohin?*, Zeit) · *und/aber/denn/deshalb*, *weil*, *dass*, *wenn* (mit Notrufnummern) · Arzttermin, Beschwerden, Beipackzettel, Krankmeldung · Bürgeramt, Bank, Briefe vom Amt, Verträge · Stellensuche, Kollegen, Schichtarbeit · Wohnungsanzeigen, Miete, Probleme in der Wohnung · Telefonate (als Lesetexte), Kurznachrichten, E-Mail · Hobbys, Gefühle, Reisen, Reklamationen |
-| **B1** | ✅ 40 fertige Lektionen in 12 Kapiteln: Präteritum (regelmäßig, unregelmäßig, Modalverben), Perfekt oder Präteritum, Futur mit *werden* · Nebensätze (*da, obwohl/trotzdem, als/wenn, bevor/nachdem* + Plusquamperfekt, *damit/um … zu*, *zu* + Infinitiv, indirekte Fragen mit *ob*) · Konjunktiv II (*würde, hätte, wäre, könnte, sollte*) · Relativsätze · Adjektivendungen, Komparativ, *als / so … wie* · Passiv (Präsens, Präteritum, mit Modalverb) · Verben mit Präpositionen, *worauf/darauf* · Meinung, Vor- und Nachteile, Begründungen · formelle E-Mail, Beschwerde, Behördenbriefe (*Bescheid, Widerspruch, Frist*), Nachrichten · Arztbriefe, Versicherungen · Arbeitsvertrag, Lohnabrechnung, Jobcenter/Ausländerbehörde · Medien und Betrug im Internet, Gesellschaft |
-| **B1+** | ✅ 17 fertige Lektionen in 6 Kapiteln: Genitiv, *lassen*, *entweder … oder / weder … noch* · Wiederholung aller Fälle, aller Zeiten und langer Sätze · Lesestrategien (Überschrift, Hauptaussage, Details, Fahrplan) · Online-Kauf und Rückgabe (Widerrufsrecht), Schule und Elternabend, Konflikte mit Nachbarn und Kollegen · typische Fehler türkischsprachiger Lernender (Artikel, Wortstellung, Präpositionen) · Mischaufgaben Umzug und Arzt/Versicherung |
-| **B2** | ✅ 27 fertige Lektionen in 9 Kapiteln: *falls/sofern/indem, sodass, ohne … zu, statt … zu, je … desto, während* · Amtssprache (Nominalstil, *einen Antrag stellen*, *aufgrund/außerhalb/bezüglich*, *ist … zu / lässt sich / -bar*, Partizipien wie *die beigefügten Unterlagen*) · Konjunktiv II der Vergangenheit, Konjunktiv I in Nachrichten, Vermutungen (*wird wohl, dürfte, soll*) · Arbeitswelt (Mindestlohn, Betriebsrat, Weiterbildung), Bewerbungsschreiben, Wirtschaft (Inflation, Kredit, Zinsen) · Beziehungen, gesunde Lebensweise und Vorsorge, Vielfalt und Hilfe bei Diskriminierung · Datenschutz und KI, Umwelt und Mülltrennung · Nachrichtensprache, Politik als Wortschatz (neutral) · Argumentieren, schriftlich diskutieren, zusammenfassen · Redewendungen, Modalpartikeln, selbstständiges Lesen |
+| **Başlangıç (Vor-A1)** | ✅ 31 fertige Lektionen in 5 Kapiteln, 166 Wörter: Wörter, Alphabet und Lesen, erste Wörter (Begrüßung, Menschen, Familie, Zuhause, Essen, Farben, Zahlen 0–100), Wortarten, erste Sätze, Leseregeln |
+| **A1** | ✅ 85 fertige Lektionen in 12 Kapiteln (davon 36 Wortschatzlektionen), 736 neue Wörter: Kennenlernen, Herkunft, Sprachen, Alter/Adresse, Formulare · Personalpronomen, *sein*, Präsens aller Personen, *haben* · W-Fragen, Ja/Nein-Fragen, *nicht*/*kein* · *mein/dein/sein/ihr*, Familie, Wohnung, Plural · *möchte*, Akkusativ (*einen/den*), Preise, Mengen, Einkaufen · Uhrzeit, Wochentage, Monate, Termine (*um/am/im*) · Tagesablauf, *gern*/*mögen*, Freizeit, Verb an Position 2 · Orte, Weg, Verkehr, *in/auf/neben/unter* · Körper, Schmerzen, Arzt, Apotheke · Kleidung · Modalverben (*können, müssen, wollen, dürfen*) mit Verb am Satzende · Berufe, Arbeit · A1-Gesamtwiederholung |
+| **A2** | ✅ 80 fertige Lektionen in 11 Kapiteln (davon 40 Wortschatzlektionen), 735 neue Wörter: Perfekt mit *haben*/*sein*, *war*/*hatte* · trennbare und reflexive Verben, Tagesablauf · Akkusativ, Dativ, Pronomen (*mich/mir*), Possessivartikel · Präpositionen (Dativ, Akkusativ, *Wo?/Wohin?*, Zeit) · *und/aber/denn/deshalb*, *weil*, *dass*, *wenn* (mit Notrufnummern) · Arzttermin, Beschwerden, Beipackzettel, Krankmeldung · Bürgeramt, Bank, Briefe vom Amt, Verträge · Stellensuche, Kollegen, Schichtarbeit · Wohnungsanzeigen, Miete, Probleme in der Wohnung · Telefonate (als Lesetexte), Kurznachrichten, E-Mail · Hobbys, Gefühle, Reisen, Reklamationen |
+| **B1** | ✅ 86 fertige Lektionen in 12 Kapiteln (davon 46 Wortschatzlektionen), 765 neue Wörter: Präteritum (regelmäßig, unregelmäßig, Modalverben), Perfekt oder Präteritum, Futur mit *werden* · Nebensätze (*da, obwohl/trotzdem, als/wenn, bevor/nachdem* + Plusquamperfekt, *damit/um … zu*, *zu* + Infinitiv, indirekte Fragen mit *ob*) · Konjunktiv II (*würde, hätte, wäre, könnte, sollte*) · Relativsätze · Adjektivendungen, Komparativ, *als / so … wie* · Passiv (Präsens, Präteritum, mit Modalverb) · Verben mit Präpositionen, *worauf/darauf* · Meinung, Vor- und Nachteile, Begründungen · formelle E-Mail, Beschwerde, Behördenbriefe (*Bescheid, Widerspruch, Frist*), Nachrichten · Arztbriefe, Versicherungen · Arbeitsvertrag, Lohnabrechnung, Jobcenter/Ausländerbehörde · Medien und Betrug im Internet, Gesellschaft |
+| **B1+** | ✅ 36 fertige Lektionen in 6 Kapiteln (davon 19 Wortschatzlektionen), 299 neue Wörter: Genitiv, *lassen*, *entweder … oder / weder … noch* · Wiederholung aller Fälle, aller Zeiten und langer Sätze · Lesestrategien (Überschrift, Hauptaussage, Details, Fahrplan) · Online-Kauf und Rückgabe (Widerrufsrecht), Schule und Elternabend, Konflikte mit Nachbarn und Kollegen · typische Fehler türkischsprachiger Lernender (Artikel, Wortstellung, Präpositionen) · Mischaufgaben Umzug und Arzt/Versicherung |
+| **B2** | ✅ 128 fertige Lektionen in 9 Kapiteln (davon 101 Wortschatzlektionen), 1 307 neue Wörter: *falls/sofern/indem, sodass, ohne … zu, statt … zu, je … desto, während* · Amtssprache (Nominalstil, *einen Antrag stellen*, *aufgrund/außerhalb/bezüglich*, *ist … zu / lässt sich / -bar*, Partizipien wie *die beigefügten Unterlagen*) · Konjunktiv II der Vergangenheit, Konjunktiv I in Nachrichten, Vermutungen (*wird wohl, dürfte, soll*) · Arbeitswelt (Mindestlohn, Betriebsrat, Weiterbildung), Bewerbungsschreiben, Wirtschaft (Inflation, Kredit, Zinsen) · Beziehungen, gesunde Lebensweise und Vorsorge, Vielfalt und Hilfe bei Diskriminierung · Datenschutz und KI, Umwelt und Mülltrennung · Nachrichtensprache, Politik als Wortschatz (neutral) · Argumentieren, schriftlich diskutieren, zusammenfassen · Redewendungen, Modalpartikeln, selbstständiges Lesen |
 
 Alle Lektionen sind fertig. B2 ist dabei ehrlich als **langfristiges Ziel** beschrieben: Die letzte Lektion sagt ausdrücklich, dass der Abschluss der Lektionen keine bestandene B2-Prüfung bedeutet. Werden später neue Lektionen gegliedert, zeigt die App sie wie bisher als **„Bu ders hazırlanıyor“** an; sie zählen dann weder als gelernt noch erscheinen sie in Tests.
 
@@ -111,7 +114,9 @@ src/
   content/            Lerninhalte (strikt getrennt von der Oberfläche)
     types.ts          Datentypen: Stufe, Kapitel, Unterkapitel, Lektion, Wort, Übung …
     helpers.ts        Kurze Schreibhilfen für Wörter und Übungen
-    levels/basla/     Başlangıç (Vor-A1), 4 Kapitel
+    vocab.ts          Baukasten für Wortschatzlektionen (Wortformen, Tabellen, Lückensätze)
+    levels/basla/     Başlangıç (Vor-A1), 5 Kapitel
+    levels/*/kelime.ts Wortschatzlektionen je Kapitel („Kelime hazinesi“)
     levels/a1/        A1, 12 Kapitel (komplett)
     levels/a2/        A2, 11 Kapitel (komplett)
     levels/b1/        B1, 12 Kapitel (komplett)
@@ -153,10 +158,27 @@ const beispiel = lesson({
 });
 ```
 
-Danach `npm test` ausführen. Die **Inhaltsprüfung** (`tests/content.test.ts`) meldet u. a.:
+### Neue Wortschatzlektion hinzufügen
+
+Wortschatzlektionen entstehen aus Wörtern mit Beispielsatz (siehe `src/content/levels/b2/kelime.ts`). Das neue Wort steht im Beispiel in geschweiften Klammern; Tabellen, Lückensätze, Satzbau und alle üblichen Wortübungen werden daraus erzeugt:
+
+```ts
+const mutfak = vocab({
+  id: 'b1p-k-mutfak2',
+  title: 'Yemek yapmak (B1+)',
+  about: 'baharat koymak, rendelemek, doğramak …',
+  words: [
+    V('reiben', 'reibt', 'hat gerieben', 'rendelemek', 'raybın', ['Ich {reibe} den Käse.', 'Peyniri rendeliyorum.']),
+    N('das', 'Schneidebrett', 'Schneidebretter', 'kesme tahtası', 'şnaydebret', ['Das {Schneidebrett} ist aus Holz.', 'Kesme tahtası ahşap.']),
+  ],
+});
+```
+
+Danach die Lektion in der Liste am Dateiende dem Kapitel zuordnen und `npm test` ausführen. Die **Inhaltsprüfung** (`tests/content.test.ts`) meldet u. a.:
 - deutsche Wörter in Aufgaben, die bis zu dieser Lektion **noch nicht eingeführt** wurden,
 - ungültige Aufgaben (falscher Lösungsindex, doppelte Optionen, Fehlerindex außerhalb des Satzes …),
 - doppelte IDs, fehlende Artikel, fehlendes Okunuş in Vor-A1,
+- dasselbe Wort zweimal mit gleicher Bedeutung, ein Bild (Emoji) für zwei verschiedene Wörter,
 - deutsche statt türkischer Aufgabenstellungen,
 - Lektionen mit zu wenigen Übungen.
 

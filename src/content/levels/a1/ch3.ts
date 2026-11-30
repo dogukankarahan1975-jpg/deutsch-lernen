@@ -135,8 +135,8 @@ const jaNein = lesson({
   words: [
     adv('vielleicht', 'vielleicht', 'belki', { ok: 'filayht', em: '🤔' }),
     adv('natuerlich', 'natürlich', 'tabii / elbette', { ok: 'natüürlih' }),
-    adv('gern', 'gern', 'seve seve / memnuniyetle', { ok: 'gern', em: '😊' }),
-    adv('genau', 'genau', 'aynen / tam olarak', { ok: 'genau', em: '🎯' }),
+    adv('gern', 'gern', 'seve seve / memnuniyetle', { ok: 'gern' }),
+    adv('genau', 'genau', 'aynen / tam olarak', { ok: 'genau' }),
   ],
   reuse: ['ja', 'nein', 'haben', 'sprechen'],
   skills: [{ id: 'ja-nein-fragen', title: 'Evet/hayır soruları (fiil başta)', type: 'grammar' }],

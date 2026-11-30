@@ -131,7 +131,6 @@ const zeiten = lesson({
   ],
   words: [
     noun('erinnerung', 'die', 'Erinnerung', 'anı, hatıra', { pl: 'Erinnerungen', ok: 'erinırung' }),
-    verb('sich-erinnern', 'sich erinnern an', 'hatırlamak', { ok: 'zih erinırn an', forms: ['erinnere', 'erinnerst', 'erinnert'] }),
     adv('inzwischen', 'inzwischen', 'bu arada, artık', { ok: 'intsvişın' }),
     adv('seitdem', 'seitdem', 'o zamandan beri', { ok: 'zaytdeem' }),
     phrase('in-rente-gehen', 'in Rente gehen', 'emekli olmak', { ok: 'in rente geeın' }),
@@ -249,7 +248,6 @@ const satz = lesson({
     noun('komma', 'das', 'Komma', 'virgül', { pl: 'Kommas', ok: 'koma' }),
     noun('hauptsatz', 'der', 'Hauptsatz', 'ana cümle', { pl: 'Hauptsätze', ok: 'hauptzats' }),
     noun('nebensatz', 'der', 'Nebensatz', 'yan cümle', { pl: 'Nebensätze', ok: 'neebınzats' }),
-    verb('beantragen', 'beantragen', '(resmî olarak) başvurmak', { ok: 'beantraagın', forms: ['beantrage', 'beantragt'] }),
     noun('voraussetzung', 'die', 'Voraussetzung', 'şart, ön koşul', { pl: 'Voraussetzungen', ok: 'forausdzetsung' }),
   ],
   known: ['umzieht', 'Bestätigung'],

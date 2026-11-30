@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { Exercise, Lesson, Opt } from '../src/content/types';
 import { isReady } from '../src/content/types';
 import { allEntries, chapterById, entryById, levels, readyIndex, readyLessons, skillById, topicById, wordById, wordsUpTo } from '../src/content';
-import { orderTiles, wordTokens, stripMarks } from '../src/engine/text';
+import { meaningsOverlap, orderTiles, wordTokens, stripMarks } from '../src/engine/text';
 import { buildLessonPlan, countExercises } from '../src/engine/lessonPlan';
 
 /** Eigennamen, die überall vorkommen dürfen (Personen, Städte). */
@@ -287,5 +287,26 @@ describe('Lektionen', () => {
 describe('Wörter', () => {
   it('Wort-IDs sind eindeutig über alle Lektionen', () => {
     expect(wordById.size).toBe(readyLessons.reduce((n, l) => n + l.words.length, 0));
+  });
+
+  it('kein Wort wird zweimal mit derselben Bedeutung eingeführt', () => {
+    const byDe = new Map<string, { id: string; tr: string }[]>();
+    for (const l of readyLessons)
+      for (const w of l.words) {
+        const key = `${w.art ?? ''} ${w.de}`.toLowerCase();
+        byDe.set(key, [...(byDe.get(key) ?? []), { id: w.id, tr: w.tr }]);
+      }
+    const dups: string[] = [];
+    for (const [key, ws] of byDe)
+      for (let i = 0; i < ws.length; i++)
+        for (let j = i + 1; j < ws.length; j++) if (meaningsOverlap(ws[i].tr, ws[j].tr)) dups.push(`${key}: ${ws[i].id} / ${ws[j].id}`);
+    expect(dups).toEqual([]);
+  });
+
+  it('jedes Bild (Emoji) gehört zu genau einem Wort', () => {
+    const byEm = new Map<string, string[]>();
+    for (const l of readyLessons) for (const w of l.words) if (w.em) byEm.set(w.em, [...(byEm.get(w.em) ?? []), w.id]);
+    const dups = [...byEm.entries()].filter(([, ids]) => ids.length > 1).map(([em, ids]) => `${em} ${ids.join(', ')}`);
+    expect(dups).toEqual([]);
   });
 });

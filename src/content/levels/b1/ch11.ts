@@ -237,7 +237,6 @@ const behoerde = lesson({
     noun('auslaenderbehoerde', 'die', 'Ausländerbehörde', 'yabancılar dairesi', { pl: 'Ausländerbehörden', ok: 'auslendırbehöörde' }),
     noun('aufenthaltstitel', 'der', 'Aufenthaltstitel', 'oturma izni', { pl: 'Aufenthaltstitel', ok: 'aufınthaltstiitıl' }),
     adj('gueltig', 'gültig', 'geçerli', { ok: 'gültih' }),
-    noun('einladung', 'die', 'Einladung', 'davet', { pl: 'Einladungen', ok: 'aynlaadung' }),
     noun('leistungen', 'die', 'Leistungen', 'yardımlar, ödemeler (daireden)', { pl: '-', ok: 'laystungın' }),
   ],
   known: ['erscheinen'],
