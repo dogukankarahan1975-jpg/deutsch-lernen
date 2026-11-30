@@ -1,7 +1,7 @@
 // Inhaltsprüfung für den Theoriebereich „Konu anlatımı“.
 import { describe, expect, it } from 'vitest';
 import { entryById, readyLessons } from '../src/content';
-import { THEORY_CATS } from '../src/content/theory';
+import { sortTopics, THEORY_CATS, THEORY_LEVELS, THEORY_PATH } from '../src/content/theory';
 import { TOPICS } from '../src/content/theory/topics';
 import type { TheoryTopic } from '../src/content/theory/types';
 import { stripMarks, wordTokens } from '../src/engine/text';
@@ -107,6 +107,42 @@ describe('Konu anlatımı: Aufbau', () => {
       for (const l of t.lessons ?? []) if (!entryById.has(l)) bad.push(`${t.id}: Lektion ${l}`);
     }
     expect(bad).toEqual([]);
+  });
+});
+
+describe('Konu anlatımı: Reihenfolgen', () => {
+  it('empfohlene Reihenfolge: jedes Thema genau einmal', () => {
+    const ids = TOPICS.map((t) => t.id).sort();
+    expect([...THEORY_PATH].sort()).toEqual(ids);
+  });
+
+  it('empfohlene Reihenfolge: die Stufen werden nie wieder leichter', () => {
+    const level = (id: string) => THEORY_LEVELS.indexOf(TOPICS.find((t) => t.id === id)!.level);
+    const back = THEORY_PATH.filter((id, i) => i > 0 && level(id) < level(THEORY_PATH[i - 1]));
+    expect(back).toEqual([]);
+  });
+
+  it('empfohlene Reihenfolge: Grundlagen kommen vor dem, was auf ihnen aufbaut', () => {
+    const before = (a: string, b: string) => expect(THEORY_PATH.indexOf(a), `${a} vor ${b}`).toBeLessThan(THEORY_PATH.indexOf(b));
+    before('artikel', 'akkusativ');
+    before('cumle-temel', 'fiil-ikinci');
+    before('cumle-koprusu', 'fiil-ikinci');
+    before('perfekt', 'plusquamperfekt');
+    before('partizip2', 'passiv');
+    before('yan-cumle', 'neden');
+    before('zu-mastar', 'amac');
+    before('konjunktiv2', 'kibar-rica');
+    before('konjunktiv2', 'konjunktiv2-gecmis');
+    before('hal-genel', 'genitiv');
+  });
+
+  it('sortiert nach Reihenfolge, Stufe und Gruppe', () => {
+    expect(sortTopics(TOPICS, 'onerilen').map((t) => t.id)).toEqual(THEORY_PATH);
+    const byLevel = sortTopics(TOPICS, 'zorluk').map((t) => THEORY_LEVELS.indexOf(t.level));
+    expect(byLevel).toEqual([...byLevel].sort((a, b) => a - b));
+    const byCat = sortTopics(TOPICS, 'grup').map((t) => THEORY_CATS.findIndex((c) => c.id === t.cat));
+    expect(byCat).toEqual([...byCat].sort((a, b) => a - b));
+    for (const s of ['onerilen', 'zorluk', 'grup'] as const) expect(sortTopics(TOPICS, s)).toHaveLength(TOPICS.length);
   });
 });
 

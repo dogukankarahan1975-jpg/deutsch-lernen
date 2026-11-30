@@ -39,6 +39,11 @@ export function HelpPage() {
             ve daha fazlası. Bir konuya dokununca ayrıntılı açıklama açılır: nasıl kurulur, ne zaman kullanılır, Türkçeden farkı, sık yapılan hatalar ve karıştırılan konular.
           </p>
           <p>
+            Konuları üç şekilde sıralayabilirsin: <strong>Önerilen</strong> (konular birbirinin üzerine kurulur, 1. konudan başlayıp sırayla okursun),{' '}
+            <strong>Zorluk</strong> (en kolaydan en zora: Başlangıç, A1 … B2) ve <strong>Gruplar</strong> (cümle yapısı, zamanlar, fiiller …). Seçimin
+            kaydedilir; konu sayfasındaki “Sonraki konu” da bu sırayı izler.
+          </p>
+          <p>
             Arama kutusuna bir kelime yazarsan (örneğin <span lang="de" className="font-semibold">Perfekt</span> ya da “soru”) konu hemen bulunur. Derslerde de konuya giden
             kısayollar var; okuduktan sonra <strong>“Derse dön”</strong> ile kaldığın yere dönersin.
           </p>
