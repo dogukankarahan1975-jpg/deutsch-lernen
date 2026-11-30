@@ -286,6 +286,90 @@ const duygu = vocab({
     A('erleichtert', 'rahatlamış', 'erlayhtırt', ['Ich bin {erleichtert}!', 'İçim rahatladı!']),
     A('beruhigt', 'içi rahat', 'beruuiht', ['Jetzt bin ich {beruhigt}.', 'Şimdi içim rahat.']),
     A('verzweifelt', 'çaresiz, umutsuz', 'fertsvayfılt', ['Sie ist {verzweifelt}.', 'O çaresiz.']),
+    N('die', 'Langeweile', '-', 'can sıkıntısı', 'langvayle', ['Aus {Langeweile} sieht er fern.', 'Can sıkıntısından televizyon izliyor.']),
+    A('gelangweilt', 'sıkılmış', 'gelangvaylt', ['Die Kinder sind {gelangweilt}.', 'Çocuklar sıkıldı.']),
+    A('ärgerlich', 'can sıkıcı; kızgın', 'ergırlih', ['Das ist sehr {ärgerlich}!', 'Bu çok can sıkıcı!']),
+    A('neidisch', 'kıskanç (haset)', 'naydiş', ['Er ist {neidisch} auf seinen Bruder.', 'Kardeşini kıskanıyor.']),
+  ],
+});
+
+// ================================================================ Ergänzungen B1+
+const aile3 = vocab({
+  id: 'b1p-k-aile3',
+  title: 'Aile (B1+)',
+  about: 'büyük büyükanne, üvey baba, üvey anne, üvey kardeş, manevi evlat, akrabalar, terbiye, evlat edinmek, boşanmak',
+  words: [
+    N('die', 'Urgroßmutter', 'Urgroßmütter', 'büyük büyükanne', 'uurgroosmutır', ['Meine {Urgroßmutter} ist 95 Jahre alt.', 'Büyük büyükannem 95 yaşında.'], { cat: 'kisi' }),
+    N('der', 'Stiefvater', 'Stiefväter', 'üvey baba', 'ştiiffaatır', ['Mein {Stiefvater} ist sehr nett.', 'Üvey babam çok iyi biri.'], { cat: 'kisi' }),
+    N('die', 'Stiefmutter', 'Stiefmütter', 'üvey anne', 'ştiifmutır', ['Ihre {Stiefmutter} kommt aus Bremen.', 'Üvey annesi Bremenli.'], { cat: 'kisi' }),
+    N('der', 'Halbbruder', 'Halbbrüder', 'üvey kardeş (erkek)', 'halpbruudır', ['Ich habe einen {Halbbruder}.', 'Bir üvey erkek kardeşim var.'], { cat: 'kisi' }),
+    N('die', 'Halbschwester', 'Halbschwestern', 'üvey kardeş (kız)', 'halpşvestır', ['Meine {Halbschwester} wohnt in Berlin.', 'Üvey kız kardeşim Berlin’de oturuyor.'], { cat: 'kisi' }),
+    N('das', 'Patenkind', 'Patenkinder', 'manevi evlat (vaftiz çocuğu)', 'paatınkint', ['Lisa ist mein {Patenkind}.', 'Lisa benim manevi evladım.']),
+    N('der', 'Pate', 'Paten', 'manevi baba (vaftiz babası)', 'paate', ['Mein Bruder ist der {Pate} von meinem Sohn.', 'Ağabeyim oğlumun manevi babası.'], { cat: 'kisi' }),
+    N('die', 'Verwandtschaft', '-', 'akrabalar (hepsi)', 'fervantşaft', ['Zur Hochzeit kommt die ganze {Verwandtschaft}.', 'Düğüne bütün akrabalar geliyor.']),
+    N('die', 'Erziehung', '-', 'terbiye, yetiştirme (çocuk)', 'ertsiiung', ['Die {Erziehung} der Kinder ist nicht leicht.', 'Çocukları yetiştirmek kolay değil.']),
+    N('die', 'Adoption', 'Adoptionen', 'evlat edinme', 'adoptsyoon', ['Die {Adoption} dauert lange.', 'Evlat edinme uzun sürüyor.']),
+    V('adoptieren', 'adoptiert', 'hat adoptiert', 'evlat edinmek', 'adoptiirın', ['Das Paar {adoptiert} ein Kind.', 'Çift bir çocuk evlat ediniyor.']),
+    V('sich scheiden lassen', 'lässt sich scheiden', 'hat sich scheiden lassen', 'boşanmak', 'zih şaydın lasın', ['Meine Nachbarn {lassen} sich scheiden.', 'Komşularım boşanıyor.'], { ich: 'lasse mich scheiden' }),
+  ],
+});
+
+const araba = vocab({
+  id: 'b1p-k-araba',
+  title: 'Araba (B1+)',
+  about: 'sürücü sınavı, plaka, dizel, radar, park yasağı, çekmek, fren, emniyet kemeri, direksiyon, bagaj, dinlenme tesisi',
+  words: [
+    N('die', 'Fahrprüfung', 'Fahrprüfungen', 'sürücü sınavı', 'faarprüüfung', ['Morgen habe ich die {Fahrprüfung}.', 'Yarın sürücü sınavım var.']),
+    N('das', 'Kennzeichen', 'Kennzeichen', 'plaka', 'kentsayhın', ['Das {Kennzeichen} ist schmutzig.', 'Plaka kirli.']),
+    N('der', 'Diesel', '-', 'dizel', 'diizıl', ['Mein Auto fährt mit {Diesel}.', 'Arabam dizelle çalışıyor.']),
+    N('der', 'Blitzer', 'Blitzer', 'hız radarı', 'blitsır', ['Langsam! Da ist ein {Blitzer}.', 'Yavaş! Orada radar var.']),
+    N('das', 'Parkverbot', 'Parkverbote', 'park yasağı', 'parkferboot', ['Hier ist {Parkverbot}.', 'Burada park yasak.']),
+    V('abschleppen', 'schleppt ab', 'hat abgeschleppt', 'çekiciyle çekmek', 'apşlepın', ['Die Polizei schleppt das Auto {ab}.', 'Polis arabayı çekiyor.']),
+    N('die', 'Bremse', 'Bremsen', 'fren', 'bremze', ['Die {Bremsen} funktionieren nicht.', 'Frenler çalışmıyor.']),
+    N('der', 'Sicherheitsgurt', 'Sicherheitsgurte', 'emniyet kemeri', 'zihırhaytsgurt', ['Bitte legen Sie den {Sicherheitsgurt} an.', 'Lütfen emniyet kemerini takın.']),
+    V('sich anschnallen', 'schnallt sich an', 'hat sich angeschnallt', 'kemer takmak', 'zih anşnalın', ['Im Auto schnallen wir uns immer {an}.', 'Arabada hep kemer takarız.']),
+    N('das', 'Lenkrad', 'Lenkräder', 'direksiyon', 'lenkraat', ['Beide Hände bleiben am {Lenkrad}.', 'İki el direksiyonda kalır.']),
+    N('der', 'Kofferraum', 'Kofferräume', 'bagaj (araba)', 'kofırraum', ['Die Taschen sind im {Kofferraum}.', 'Çantalar bagajda.']),
+    N('die', 'Raststätte', 'Raststätten', 'dinlenme tesisi (otoyol)', 'rastştete', ['Wir machen eine Pause an der {Raststätte}.', 'Dinlenme tesisinde mola veriyoruz.']),
+  ],
+});
+
+const mutfak2 = vocab({
+  id: 'b1p-k-mutfak2',
+  title: 'Yemek yapmak (B1+)',
+  about: 'baharat koymak, tadını ayarlamak, kavurmak, buğulamak, rendelemek, doğramak, yoğurmak, fırını ısıtmak',
+  words: [
+    V('würzen', 'würzt', 'hat gewürzt', 'baharat koymak', 'vürtsın', ['Ich {würze} das Fleisch mit Salz und Pfeffer.', 'Eti tuz ve karabiberle baharatlıyorum.']),
+    V('abschmecken', 'schmeckt ab', 'hat abgeschmeckt', 'tadına bakıp ayarlamak', 'apşmekın', ['Ich schmecke die Suppe mit Salz {ab}.', 'Çorbanın tadına bakıp tuzunu ayarlıyorum.']),
+    V('anbraten', 'brät an', 'hat angebraten', 'kavurmak', 'anbraatın', ['Ich brate die Zwiebeln kurz {an}.', 'Soğanları kısaca kavuruyorum.']),
+    V('dünsten', 'dünstet', 'hat gedünstet', 'buğulamak', 'dünstın', ['Ich {dünste} das Gemüse.', 'Sebzeleri buğuluyorum.']),
+    V('reiben', 'reibt', 'hat gerieben', 'rendelemek', 'raybın', ['Ich {reibe} den Käse.', 'Peyniri rendeliyorum.']),
+    V('hacken', 'hackt', 'hat gehackt', 'ince doğramak', 'hakın', ['Ich {hacke} den Knoblauch.', 'Sarımsağı ince doğruyorum.']),
+    V('kneten', 'knetet', 'hat geknetet', 'yoğurmak', 'kneetın', ['Ich {knete} den Teig.', 'Hamuru yoğuruyorum.']),
+    V('vorheizen', 'heizt vor', 'hat vorgeheizt', 'fırını önceden ısıtmak', 'foorhaytsın', ['Ich heize den Backofen {vor}.', 'Fırını önceden ısıtıyorum.']),
+    N('das', 'Schneidebrett', 'Schneidebretter', 'kesme tahtası', 'şnaydebret', ['Das {Schneidebrett} ist aus Holz.', 'Kesme tahtası ahşap.']),
+    N('der', 'Schneebesen', 'Schneebesen', 'çırpma teli', 'şneebeezın', ['Ich brauche einen {Schneebesen}.', 'Bir çırpma teline ihtiyacım var.']),
+    N('die', 'Portion', 'Portionen', 'porsiyon', 'portsyoon', ['Eine {Portion} Pommes, bitte.', 'Bir porsiyon patates kızartması, lütfen.']),
+    A('gar', 'tam pişmiş', 'gaar', ['Die Kartoffeln sind noch nicht {gar}.', 'Patatesler daha pişmedi.']),
+  ],
+});
+
+const tat = vocab({
+  id: 'b1p-k-tat',
+  title: 'Tatlar',
+  about: 'tat, yağlı, acı, baharatlı, nefis, yavan, çıtır, sulu, yumuşak, hafif, tatsız',
+  words: [
+    N('der', 'Geschmack', 'Geschmäcker', 'tat; zevk', 'geşmak', ['Die Suppe hat einen guten {Geschmack}.', 'Çorbanın tadı güzel.']),
+    A('fettig', 'yağlı', 'fetih', ['Die Pommes sind zu {fettig}.', 'Patates kızartması çok yağlı.']),
+    A('bitter', 'acı (tat)', 'bitır', ['Der Kaffee ist {bitter}.', 'Kahve acı.']),
+    A('würzig', 'baharatlı', 'vürtsih', ['Das Essen ist sehr {würzig}.', 'Yemek çok baharatlı.']),
+    A('köstlich', 'nefis', 'köstlih', ['Der Kuchen ist {köstlich}!', 'Kek nefis!']),
+    A('fade', 'yavan, tatsız tuzsuz', 'faade', ['Ohne Salz ist die Suppe {fade}.', 'Tuzsuz çorba yavan.']),
+    A('knusprig', 'çıtır', 'knusprih', ['Das Brot ist frisch und {knusprig}.', 'Ekmek taze ve çıtır.']),
+    A('saftig', 'sulu', 'zaftih', ['Die Orangen sind sehr {saftig}.', 'Portakallar çok sulu.']),
+    A('zart', 'yumuşak (et); narin', 'tsaart', ['Das Fleisch ist sehr {zart}.', 'Et çok yumuşak.']),
+    A('mild', 'hafif (acı değil)', 'milt', ['Der Käse ist {mild}.', 'Peynir hafif.']),
+    A('geschmacklos', 'tatsız; zevksiz', 'geşmaklos', ['Die Tomaten sind {geschmacklos}.', 'Domatesler tatsız.']),
   ],
 });
 
@@ -295,6 +379,6 @@ export const B1P_KELIME: Record<string, Lesson[]> = {
   'b1p-2': [sifat1, sifat2, sifat3],
   'b1p-3': [olcu, etki],
   'b1p-4': [veli, sikayet, anlasmazlik],
-  'b1p-5': [seyahat, iliski],
-  'b1p-6': [trafik, mutfak, duygu],
+  'b1p-5': [seyahat, iliski, aile3],
+  'b1p-6': [trafik, araba, mutfak, mutfak2, tat, duygu],
 };
