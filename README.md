@@ -24,6 +24,7 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 | **Übungsarten** | Auswahl, Wort ↔ Bedeutung, Bild ↔ Wort, Lückentext, Satzbausteine ordnen, Fehler antippen, Satz korrigieren, Sätze vergleichen, Bedeutung eines Satzes, Situationen, Dialoge, Lesetexte, Richtig/Falsch, Buchstaben legen, Tippen (mit ä/ö/ü/ß-Tasten) |
 | **Tekrar et** | Tageswiederholung, nur Fehler, nur Wörter, nur Grammatik, zufällig, je Kapitel/Unterkapitel/Stufe |
 | **Test yap** | 8 Testarten (Genel, Bölüm, Konu, Seviye, Kelime, Dilbilgisi, Hatalarımdan, Karışık), 10/15/20 Fragen, Auswertung je Thema, Vergleich mit dem letzten Test |
+| **Konu anlatımı** | 60 ausführliche Themenseiten in 11 Gruppen (Satzbau, Zeiten, Fragen, Verben, Nomen und Pronomen, Fälle, Präpositionen, Adjektive, Nebensätze, Konjunktiv/Passiv/Stil, Alltag): Kurzfassung, Bildung, Anwendung, Vergleich mit dem Türkischen, Verwechslungsgefahr, typische Fehler; farbige Satzglieder, Suche, Verweise auf ähnliche Themen und auf die passenden Lektionen (und zurück) |
 | **Öğrendiklerim** | Status aller Wörter und Themen, „Tekrar etmen gerekenler“, Wortliste mit Suche, Aktivität der letzten 7 Tage |
 | **Ayarlar** | Schriftgröße (3 Stufen), Lesehilfe „okunuş“ an/aus, Aussprache anhören an/aus mit Tempo (normal/langsam) und „Sesi dene“, Sicherung als Datei oder Text, Wiederherstellung, Zurücksetzen |
 
@@ -38,10 +39,11 @@ Eine mobile Web-App (PWA), die eine türkischsprachige Erwachsene **von absolut 
 - **Lesen lernen:** Die Kapitel *Okuma kuralları (1)* (direkt nach den ersten Wörtern) und *(2)* (am Ende von Başlangıç) bringen die Leseregeln Schritt für Schritt bei: lange und kurze Vokale (*ie, ah, ee*, Doppelkonsonanten), Wortendungen (*-er, -e, -en, -el, -ig*), harte Endlaute (*Hund, Tag*), *ch, chs, ng, nk, sp, st, eu/äu*, Betonung und Fremdwörter (*-tion, ph, v*). Jedes Beispiel lässt sich anhören.
 - **Wortschatz auf echtem Niveau:** In jedem Kapitel wechseln sich Grammatik- und thematische Wortschatzlektionen ab („Kelimeler: …“, mit Tabellen für Artikel und Mehrzahl und Verbformen, Lückensätzen, Satzbau und Satzverständnis). Insgesamt kennt man nach A1 rund 900, nach A2 rund 1 600, nach B1 rund 2 400 und nach B2 rund 4 000 Wörter.
 - **Reihenfolge nach der Forschung:** Wortschatz und Grammatik werden abwechselnd gelernt, nicht in Blöcken (Spacing, Interleaving). Die Wortstellung folgt der belegten Erwerbsreihenfolge (Satzklammer vor Inversion). Die Leseregeln kommen früh, und Gegensätze oder Fast-Synonyme sind nie gleichzeitig neu. Quellen stehen im [Lehrplan](docs/CURRICULUM.md#forschungsgrundlage-von-reihenfolge-und-aufbau).
+- **Konu anlatımı (Theorie zum Nachlesen):** Jedes Grammatikthema hat eine eigene, ausführliche Seite – ohne Übungen, nur zum Lesen und Verstehen. Deutsche Beispiele sind nach Satzgliedern eingefärbt (Verb, Subjekt, Akkusativ, Dativ, Genitiv, Zeit/Ort/Art, Konjunktion/Fragewort, Verneinung). Jede Seite grenzt das Thema von ähnlichen Themen ab und verweist auf die Lektionen; die Lektionen verweisen zurück. Die Beispiele benutzen nur Wörter, die bis zur jeweiligen Stufe eingeführt sind.
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Lehrplan: [docs/CURRICULUM.md](docs/CURRICULUM.md)
 
-**Umfang heute:** 446 fertige Lektionen – alle Stufen von Vor-A1 bis B2 komplett –, 4 006 eingeführte Wörter, rund 22 000 Übungen.
+**Umfang heute:** 446 fertige Lektionen – alle Stufen von Vor-A1 bis B2 komplett –, 4 006 eingeführte Wörter, rund 22 000 Übungen und 60 Themenseiten im Bereich „Konu anlatımı“.
 
 ### Stand der Inhalte (ehrlich)
 
@@ -124,6 +126,7 @@ src/
     levels/b1p/       B1+, 6 Kapitel (komplett)
     levels/b2/        B2, 9 Kapitel (komplett)
     levels/index.ts   Liste der Stufen-Pakete (jede Stufe = eigene Datei im Build)
+    theory/           Konu anlatımı: 60 Themenseiten, eine Datei je Gruppe (eigenes Paket im Build)
     index.ts          Registry: lädt die Stufen beim Start, Nachschlagen von Lektionen, Wörtern, Übungen
   engine/             Lernlogik ohne Oberfläche
     lessonPlan.ts     Ablauf einer Lektion (deterministisch per Startwert)
@@ -158,6 +161,15 @@ const beispiel = lesson({
   summary: ['Was gelernt wurde …'],
 });
 ```
+
+### Neue Themenseite (Konu anlatımı) hinzufügen
+
+Themenseiten stehen in `src/content/theory/` (eine Datei je Gruppe, z. B. `zaman.ts`) und werden in `topics.ts` in der Reihenfolge der Liste eingetragen. Schreibhilfen aus `theory/build.ts`: `sec` (Abschnitt), `p`, `ex` (Beispiele), `table`, `steps`, `list`, `cmp` (Gegenüberstellung), `wrong` (typische Fehler), `rule`, `tip`, `warn`.
+
+- Farben in deutschen Texten: `[v:…]` Verb, `[s:…]` Subjekt, `[a:…]` Akkusativ, `[d:…]` Dativ, `[g:…]` Genitiv, `[t:…]` Zeit/Ort/Art, `[k:…]` Konjunktion/Fragewort, `[n:…]` Verneinung; `{…}` hebt Endungen hervor (`arbeit{est}`).
+- In türkischen Texten: `**fett**` und `` `Deutsch` `` (wird deutsch formatiert und gefärbt).
+- `confuse` verweist auf verwechselbare Themen, `lessons` auf Lektionen (die Lektionen zeigen dann automatisch einen Link zurück), `known` erlaubt zusätzliche Formen, die die Seite selbst erklärt.
+- `tests/theory.test.ts` prüft: Kurzfassung, mindestens 4 Abschnitte und 8 Beispiele, saubere Markierungen, gültige Verweise und Lektionen und nur bis zur Stufe eingeführte Wörter.
 
 ### Neue Wortschatzlektion hinzufügen
 

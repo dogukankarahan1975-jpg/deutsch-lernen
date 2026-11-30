@@ -1,15 +1,15 @@
 # Testbericht
 
-**Datum:** 30.11.2026 · **Version:** 2.9.0
+**Datum:** 30.11.2026 · **Version:** 2.10.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
 
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
-| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 24 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 2 737 / 2 737 |
-| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 13 / 13 |
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe und für die Themenseiten, Service Worker mit 25 vorab gespeicherten Dateien |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 2 919 / 2 919 |
+| Browser-Tests (E2E) | `npm run test:e2e` | ✅ 15 / 15 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
@@ -25,6 +25,13 @@ Für **jede** der 446 fertigen Lektionen:
 - Aufbau (seit 2.9.0): keine Wortschatzlektion führt ein Gegensatzpaar oder Fast-Synonyme gleichzeitig ein (geprüfte Liste von 87 Paaren); Wortschatz- und Grammatiklektionen wechseln sich ab (höchstens 4 Wortlektionen am Stück, in B2 höchstens 7; kein Kapitel beginnt mit einer Wortlektion); A1: Satzklammer vor Inversion; Başlangıç: Grundregeln des Lesens direkt nach den ersten Wörtern
 
 Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lektion 1) wurde erkannt.
+
+### Themenseiten (`tests/theory.test.ts`, seit 2.10.0)
+Für **jede** der 60 Themenseiten:
+- ausführlich: Kurzfassung mit mindestens 2 Punkten, mindestens 4 Abschnitte, mindestens 8 Beispiele (Beispiele, Gegenüberstellungen, typische Fehler), kein leerer Abschnitt
+- saubere Markierungen: gerade Anzahl von `` ` `` und `**` in türkischen Texten, keine Reste von `[ ] { }` nach dem Entfernen der Farbmarkierungen
+- **nur bekannte deutsche Wörter:** Beispiele, deutsche Tabellenspalten und korrigierte Sätze benutzen nur Wörter, die bis zur Stufe der Seite im Kurs eingeführt sind (plus die auf der Seite erklärten Zusatzformen); deutsche Stellen im türkischen Text müssen irgendwo im Kurs vorkommen; absichtlich falsche Sätze werden nicht auf Wörter geprüft
+- Aufbau: jede der 11 Gruppen hat Themen, eindeutige IDs, gültige Gruppen und Stufen, Verweise nur auf vorhandene andere Themen, Lektionen nur mit gültigen IDs
 
 ### Lern-Engine (`tests/engine.test.ts`)
 - Wiederholungssystem: eine richtige Antwort ≠ gelernt; mehrere am selben Tag zählen einmal; „Öğrenildi“ erst nach 3 Tagen, „Pekiştirildi“ nach langen Abständen; Fehler senken den Kasten, Korrektur am selben Tag befördert nicht
@@ -53,6 +60,9 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 11. Offline: nach dem ersten Laden ohne Netz neu laden und navigieren
 12. Ladefehler: Stufen-Paket nicht erreichbar → türkische Meldung „Dersler yüklenemedi.“ ohne Überbreite → „Tekrar dene“ lädt die App
 13. Aussprache (Sprachausgabe nachgebildet, weil das Test-Chromium keine Stimmen hat): „Dinle“ auf der Wortkarte liest das Wort vor – Sprache de-DE, Stimme „Anna“ statt englischer oder Spaßstimme, Tempo 0,9; in den Ayarlar Tempo „Yavaş“ (0,6) und „Sesi dene“ mit Anzeige der Stimme; Gerät ohne deutsche Stimme → nichts vorgelesen, türkischer Hinweis; ausgeschaltet → kein Knopf; bei sehr großer Schrift keine Überbreite; keine Fehler
+
+14. Konu anlatımı: Karte auf der Startseite und Zurück; Themenliste mit 11 Gruppen und 60 Themen; Suche „PRÄTERİTUM“ (Groß/Klein, Umlaut, türkisches İ) findet *Präteritum*, „qqqq“ zeigt „Bu aramaya uygun konu yok.“; Themenseite *fiil 2. yerde* mit Kurzfassung, Farblegende, ≥ 4 Abschnitten, Beispielen, Satzbau-Tabelle mit gefärbten Bausteinen und typischen Fehlern; Verweis auf ein verwechselbares Thema; Themenseite → Lektion (mit Hinweis „Önce önceki dersi …“ und „Yine de bu dersi başlat“) → Themenverweis in der Lektion → „Derse dön“ zurück in die Lektion; keine Fehler
+15. Jede der 60 Themenseiten bei sehr großer Schrift: keine Rohmarkierungen (`[v:`, `**`, `` ` ``, `{ }`) im sichtbaren Text, kein horizontaler Scroll, keine Fehler
 
 ### Sichtprüfung
 Bildschirmfotos (iPhone-Format) von Startseite, Wortkarte, Erklärung mit Tabelle, allen Übungsarten, Rückmeldung (richtig/falsch), Blockende, Zusammenfassung, Kursübersicht, Kapitel, Einstellungen wurden geprüft.
@@ -98,3 +108,5 @@ Für 2.9.0 (Reihenfolge und Aufbau nach Forschung) wurden die umgestellten Lekti
 - **Echte Sprachausgabe:** Klang der deutschen Stimme auf dem iPhone, Lautstärke und Stummschalter (hier gibt es keine Stimmen, die Ausgabe wurde im Test nachgebildet). Empfehlung: auf dem iPhone einmal „Ayarlar → Sesli okunuş → Sesi dene“ antippen.
 - Die Veröffentlichung von 2.8.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).
+
+Für 2.10.0 (Konu anlatımı) wurden Bildschirmfotos im iPhone-Format geprüft: Themenliste, Themenseiten mit Kurzfassung, Farblegende, Satzbau-Bausteinen in Rollenfarben (*Almanca cümlenin temeli*, *Yan cümle*, *dass ve ob*), breite Tabellen als Karten (*Präteritum*), Zahlentabellen (*Sayılar*), Themenverweise in einer Lektion und „Derse dön“. Gefunden und behoben: Satzbau-Tabellen zeigten die Farbmarkierungen roh an (`[s:Ich]`); deutsche Wörter innerhalb von Fettdruck erschienen mit Backticks. Alle 60 Seiten werden außerdem bei jedem Browser-Testlauf bei sehr großer Schrift geprüft (Test 15).

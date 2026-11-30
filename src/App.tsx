@@ -9,6 +9,7 @@ import { ReviewPage, SessionPage, TestPage, TestResultPage } from './pages/Revie
 import { LearnedPage, WordsPage } from './pages/LearnedPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { HelpPage } from './pages/HelpPage';
+import { TheoryListPage, TheoryTopicPage } from './pages/TheoryPages';
 import { NotFound } from './pages/NotFound';
 import { SpeechNotice } from './ui/Speak';
 import { initSpeech } from './ui/speech';
@@ -43,6 +44,8 @@ export default function App() {
   else if (a === 'test' && !b) page = <TestPage />;
   else if (a === 'test' && b === 'oturum') page = <SessionPage kind="test" />;
   else if (a === 'test' && b === 'sonuc' && c) page = <TestResultPage id={c} />;
+  else if (a === 'konular' && !b) page = <TheoryListPage />;
+  else if (a === 'konular' && b) page = <TheoryTopicPage topicId={b} fromLesson={route.query.get('ders') ?? undefined} />;
   else if (a === 'ogrendiklerim' && !b) page = <LearnedPage />;
   else if (a === 'ogrendiklerim' && b === 'kelimeler') page = <WordsPage />;
   else if (a === 'ayarlar') page = <SettingsPage />;

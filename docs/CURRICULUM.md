@@ -3,7 +3,7 @@
 Dieser Lehrplan führt eine türkischsprachige Erwachsene ohne systematische Schulbildung **von unter A1 bis zur B2-Orientierung**.
 Die Übersicht unten wird aus den Inhaltsdaten erzeugt (✅ = fertige Lektion). Alle sechs Stufen sind fertig.
 
-**Stand:** 446 fertige Lektionen (alle Stufen von Başlangıç bis B2 komplett), 4 006 eingeführte Wörter, rund 22 000 Übungen (je Durchgang neu zusammengestellt). B2 bleibt ein langfristiges Ziel: Die Lektionen führen in Richtung B2, sie ersetzen keine B2-Prüfung.
+**Stand:** 446 fertige Lektionen (alle Stufen von Başlangıç bis B2 komplett), 4 006 eingeführte Wörter, rund 22 000 Übungen (je Durchgang neu zusammengestellt) und 60 Themenseiten zum Nachlesen (*Konu anlatımı*). B2 bleibt ein langfristiges Ziel: Die Lektionen führen in Richtung B2, sie ersetzen keine B2-Prüfung.
 
 ## Wortschatz je Stufe
 
@@ -68,6 +68,61 @@ Seit 2.9.0 folgen Reihenfolge und Aufbau belegten Ergebnissen der Zweitspracherw
 - Tinkham, T. (1997). The effects of semantic and thematic clustering on the learning of second language vocabulary. *Second Language Research*, 13(2), 138–163.
 - Waring, R. (1997). The negative effects of learning words in semantic sets: A replication. *System*, 25(2), 261–274.
 - Young-Scholten, M. & Strom, N. (2006). First-time L2 readers: Is there a critical period? In I. van de Craats, J. Kurvers & M. Young-Scholten (Hg.), *Low-Educated Second Language and Literacy Acquisition*. Utrecht: LOT.
+
+## Theorie zum Nachlesen: Konu anlatımı
+
+Seit 2.10.0 hat jedes Grammatikthema eine eigene, ausführliche Seite. Die Lektionen bleiben der Lernweg (erklären, üben, wiederholen); die Themenseiten sind das **Nachschlagewerk**: Man kann ein Thema jederzeit gezielt nachlesen, ohne eine Lektion zu öffnen. Jede Seite folgt demselben Aufbau:
+
+1. **Kısaca** – die wichtigsten 3–5 Regeln in einem Satz.
+2. **Wozu?** – Bedeutung und Gebrauch, mit Beispielen.
+3. **Wie wird es gebildet?** – Schritt für Schritt, Satzbau-Bausteine und Tabellen.
+4. **Türkisch und Deutsch** – was gleich ist, was anders ist (z. B. kein Unterschied *-di / -miş*, *-mıştı* ≈ Plusquamperfekt, Zahlen „bir ve yirmi“).
+5. **Abgrenzung** – Gegenüberstellung leicht verwechselbarer Formen (*als / wenn / wann*, *nicht müssen / nicht dürfen*, *seit / vor* …) und Verweise auf die verwandten Themen.
+6. **Sık yapılan hatalar** – typische Fehler türkischsprachiger Lernender mit Korrektur und Begründung.
+7. **Bu konuyu şu derslerde çalışırsın** – die Lektionen zum Thema; die Lektionen verweisen zurück.
+
+Alle deutschen Beispiele sind nach Satzgliedern eingefärbt und benutzen nur Wörter, die bis zur Stufe der Seite eingeführt sind (automatisch geprüft).
+
+**Cümle yapısı** (7): Almanca cümlenin temeli: fiil 2. yerde *(A1)* · Zaman başta: Heute arbeite ich *(A1)* · İki parçalı fiil: cümle köprüsü *(A1)* · Yan cümle: fiil en sonda *(A2)* · Ortadaki öğelerin sırası *(B1)* · Olumsuzluk: nicht ve kein *(A1)* · Bağlaçlar fiilin yerini nasıl değiştirir? *(A2)*
+
+**Zamanlar** (7): Almancada zamanlar: genel bakış *(A2)* · Şimdiki ve geniş zaman: Präsens *(A1)* · Konuşmada geçmiş zaman: Perfekt *(A2)* · Partizip II nasıl yapılır? *(A2)* · Yazıda geçmiş zaman: Präteritum *(B1)* · Geçmişten önceki geçmiş: Plusquamperfekt *(B1)* · Gelecek zaman: Futur I *(B1)*
+
+**Soru sormak** (4): Soru kelimeleriyle sorular *(A1)* · Evet / hayır soruları: fiil başta *(A1)* · Dolaylı sorular: Wissen Sie, wo …? *(B1)* · Kibar rica ve sorular: Könnten Sie …? *(B1)*
+
+**Fiiller** (8): olmak ve sahip olmak: sein, haben, es gibt *(A1)* · Modal fiiller: können, müssen, dürfen … *(A1)* · Ayrılabilen fiiller: anrufen, aufstehen … *(A2)* · Dönüşlü fiiller: sich waschen, sich freuen *(A2)* · Emir ve rica: Komm! Kommen Sie! *(A1)* · Edatlı fiiller: warten auf, denken an *(B1)* · zu + mastar: Deutsch zu lernen, um … zu *(B1)* · lassen: bırakmak ve yaptırmak *(B1+)*
+
+**İsimler ve zamirler** (4): Artikel: der, die, das *(A1)* · Çoğul: bir kitap, iki kitap *(A1)* · Şahıs zamirleri: ich, mich, mir *(A2)* · İyelik: mein, dein, sein, ihr *(A2)*
+
+**Hâller (Kasus)** (4): Hâller: genel bakış *(A2)* · Akkusativ: kimi? neyi? *(A1)* · Dativ: kime? *(A2)* · Genitiv: kimin? *(B1+)*
+
+**Edatlar** (3): Edatlar ve hâller *(A2)* · Yer ve yön edatları: in, nach, zu, bei, aus *(A2)* · Zaman edatları: um, am, im, seit, vor *(A2)*
+
+**Sıfatlar** (2): Sıfat ekleri: der neue Tisch, ein neuer Tisch *(B1)* · Karşılaştırma: größer, am größten, so … wie *(B1)*
+
+**Bağlaçlar ve yan cümleler** (9): Sebep ve sonuç: weil, denn, deshalb *(A2)* · dass ve ob: -dığını, -ip -mediğini *(A2)* · wenn, als, wann: üç farklı "-dığında" *(B1)* · Zaman bildiren yan cümleler: bevor, nachdem, während … *(B1)* · -e rağmen: obwohl, trotzdem, trotz *(B1)* · Amaç: damit ve um … zu *(B1)* · İlgi cümleleri: der Mann, der … *(B1)* · İki parçalı bağlaçlar: entweder … oder, weder … noch *(B1+)* · İleri bağlaçlar: falls, indem, sodass, ohne dass *(B2)*
+
+**Kipler ve resmî dil** (7): Dilek, rica ve hayal: Konjunktiv II *(B1)* · Keşke yapsaydım: Konjunktiv II geçmiş *(B2)* · Aktarılan söz: Konjunktiv I *(B2)* · Edilgen çatı: Das Auto wird repariert *(B1)* · Tahmin: muss, dürfte, wird wohl, könnte *(B2)* · Resmî dil: isimler ve kalıplar *(B2)* · Küçük kelimeler: doch, mal, ja, denn *(B2)*
+
+**Günlük hayat** (5): Okuma kuralları: Almanca nasıl okunur? *(Başlangıç)* · Sayılar: einundzwanzig, hundert, tausend *(Başlangıç)* · du mu, Sie mi? Hitap *(A1)* · Saat, gün ve tarih *(A1)* · Resmî e-posta ve mektup *(B1)*
+
+| Prinzip | Befund | Umsetzung |
+|---|---|---|
+| **Explizite Erklärung** | Ausdrückliche Erklärung von Regeln wirkt im Fremdsprachenunterricht im Durchschnitt stärker als reines Beispiellernen, bei einfachen wie bei schwierigen Strukturen (Metaanalysen: Norris & Ortega 2000; Spada & Tomita 2010). | Jede Seite erklärt die Regel ausdrücklich, auf Türkisch, mit Fachbegriff und Beispielen. |
+| **Muttersprache als Bezugspunkt** | Die Erstsprache beeinflusst das Lernen der Zweitsprache, im Guten wie im Schlechten (Odlin 1989; Jarvis & Pavlenko 2008). | Jede Seite vergleicht mit dem Türkischen und nennt die typischen Fehler, die aus dem Türkischen kommen (Verb am Ende, „var“ = *haben* oder *es gibt*, *-den korkmak* ≠ *von*). |
+| **Vergleichen statt einzeln lernen** | Wer zwei ähnliche Fälle direkt vergleicht, erkennt die entscheidenden Unterschiede besser (Metaanalyse: Alfieri, Nokes-Malach & Schunn 2013). | Gegenüberstellungen (*cmp*) und „Karıştırılan konular“ auf jeder Seite. |
+| **Hervorhebung** | Farbliche oder typografische Hervorhebung lenkt die Aufmerksamkeit auf eine Form; der Effekt allein ist klein, als Ergänzung zur Erklärung sinnvoll (Sharwood Smith 1993; Lee & Huang 2008; Signal-Prinzip bei Mayer 2009). | Gleiche Farbe = gleiche Aufgabe im Satz, auf allen Seiten gleich, mit Legende. Hervorgehobene Endungen (`arbeit{est}`). |
+| **Bekannter Wortschatz** | Ein Text wird gut verstanden, wenn fast alle Wörter bekannt sind (Hu & Nation 2000). | Die Beispiele benutzen nur Wörter bis zur Stufe der Seite; jedes Beispiel hat die türkische Übersetzung. |
+
+**Quellen (Theoriebereich)**
+- Alfieri, L., Nokes-Malach, T. J. & Schunn, C. D. (2013). Learning through case comparisons: A meta-analytic review. *Educational Psychologist*, 48(2), 87–113.
+- Hu, M. & Nation, I. S. P. (2000). Unknown vocabulary density and reading comprehension. *Reading in a Foreign Language*, 13(1), 403–430.
+- Jarvis, S. & Pavlenko, A. (2008). *Crosslinguistic Influence in Language and Cognition*. New York: Routledge.
+- Lee, S.-K. & Huang, H.-T. (2008). Visual input enhancement and grammar learning: A meta-analytic review. *Studies in Second Language Acquisition*, 30(3), 307–331.
+- Mayer, R. E. (2009). *Multimedia Learning* (2. Aufl.). Cambridge University Press.
+- Norris, J. M. & Ortega, L. (2000). Effectiveness of L2 instruction: A research synthesis and quantitative meta-analysis. *Language Learning*, 50(3), 417–528.
+- Odlin, T. (1989). *Language Transfer: Cross-Linguistic Influence in Language Learning*. Cambridge University Press.
+- Sharwood Smith, M. (1993). Input enhancement in instructed SLA: Theoretical bases. *Studies in Second Language Acquisition*, 15(2), 165–179.
+- Spada, N. & Tomita, Y. (2010). Interactions between type of instruction and type of language feature: A meta-analysis. *Language Learning*, 60(2), 263–308.
 
 ## Aufbau jeder Lektion
 

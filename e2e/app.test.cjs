@@ -103,7 +103,7 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     await page.waitForSelector('[data-testid=continue-card]');
     assert.match(await page.textContent('[data-testid=continue-card]'), /Merhaba! Almanca öğrenmeye devam edelim\./);
     assert.match(await page.textContent('[data-testid=continue-btn]'), /İlk derse başla/);
-    for (const id of ['menu-course', 'menu-review', 'menu-test', 'menu-learned']) assert.equal(await page.locator(`[data-testid=${id}]`).count(), 1);
+    for (const id of ['menu-course', 'menu-review', 'menu-test', 'menu-theory', 'menu-learned']) assert.equal(await page.locator(`[data-testid=${id}]`).count(), 1);
     await noHorizontalScroll(page);
     assert.deepEqual(errors, []);
   });
@@ -129,6 +129,7 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     for (const [menu, marker] of [
       ['menu-review', 'h1:has-text("Tekrar et")'],
       ['menu-test', 'h1:has-text("Test yap")'],
+      ['menu-theory', 'h1:has-text("Konu anlatımı")'],
       ['menu-learned', 'h1:has-text("Öğrendiklerim")'],
       ['home-settings', 'h1:has-text("Ayarlar")'],
       ['home-help', 'h1:has-text("Yardım")'],
@@ -346,6 +347,79 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     assert.ok(longWordSeen, 'Wortkarte „Staatsangehörigkeit“ nicht gesehen');
     await go(page, '/ayarlar');
     await page.click('[data-testid=font-normal]');
+    assert.deepEqual(errors, []);
+  });
+
+  test('Konu anlatımı: Liste, Suche, ausführliche Themenseite mit Farben, Verweisen und Lektionen', async () => {
+    const { page, errors } = ctx;
+    await go(page, '/');
+    await page.click('[data-testid=menu-theory]');
+    await page.waitForSelector('[data-testid=theory-topic]');
+    await noHorizontalScroll(page);
+    assert.ok((await page.locator('[data-testid=theory-cat]').count()) >= 10);
+    const all = await page.locator('[data-testid=theory-topic]').count();
+    assert.ok(all >= 40, `nur ${all} Themen`);
+    // Suche: Groß/klein und Umlaute egal
+    await page.fill('[data-testid=theory-search]', 'PRÄTERİTUM');
+    await page.waitForFunction((n) => document.querySelectorAll('[data-testid=theory-topic]').length < n, all);
+    assert.ok((await page.locator('[data-testid=theory-topic]', { hasText: 'Präteritum' }).count()) >= 1);
+    await page.fill('[data-testid=theory-search]', 'qqqq');
+    await page.waitForSelector('[data-testid=theory-empty]');
+    await page.fill('[data-testid=theory-search]', '');
+    await page.waitForFunction((n) => document.querySelectorAll('[data-testid=theory-topic]').length === n, all);
+    // Ausführliche Themenseite
+    await page.click('[data-testid=theory-topic]:has-text("fiil 2. yerde")');
+    await page.waitForSelector('[data-topic=cumle-temel]');
+    await page.waitForSelector('[data-testid=role-legend]');
+    assert.ok((await page.locator('[data-testid=theory-key] li').count()) >= 2);
+    assert.ok((await page.locator('[data-testid=theory-section]').count()) >= 4);
+    assert.ok((await page.locator('[data-testid=theory-example]').count()) >= 5);
+    assert.ok((await page.locator('[data-layout=slots] .role-v').count()) >= 1, 'Satzbau-Tabelle mit Farbrollen');
+    assert.ok((await page.locator('[data-testid=theory-wrong]').count()) >= 1);
+    await noHorizontalScroll(page);
+    // Verweis auf ein leicht verwechselbares Thema
+    await page.click('[data-testid=theory-confuse-link] >> nth=0');
+    await page.waitForFunction(() => {
+      const a = document.querySelector('[data-testid=theory-page]');
+      return a && a.getAttribute('data-topic') !== 'cumle-temel';
+    });
+    await page.click('[data-testid=nav-back]');
+    await page.waitForSelector('[data-testid=theory-search]');
+    // Von der Themenseite in die passende Lektion
+    await go(page, '/konular/perfekt');
+    await page.waitForSelector('[data-topic=perfekt]');
+    await page.click('[data-testid=theory-lesson-link] >> nth=0');
+    // Vorherige Lektion noch nicht gemacht: Hinweis, dann trotzdem starten
+    await page.click('[data-testid=gate-continue]');
+    await page.waitForSelector('[data-testid=intro]');
+    // Aus der Lektion zur Themenseite und mit „Derse dön“ zurück in die Lektion
+    await page.click('[data-testid=lesson-theory-link] >> nth=0');
+    await page.waitForSelector('[data-testid=theory-page]');
+    assert.match(await page.textContent('[data-testid=nav-back]'), /Derse dön/);
+    await page.click('[data-testid=nav-back]');
+    await page.waitForSelector('[data-testid=intro]');
+    assert.deepEqual(errors, []);
+  });
+
+  test('Konu anlatımı: jede Themenseite ohne Rohmarkierungen und ohne Überbreite, auch bei sehr großer Schrift', async () => {
+    const { page, errors } = ctx;
+    await go(page, '/ayarlar');
+    await page.click('[data-testid=font-xlarge]');
+    try {
+      await go(page, '/konular');
+      await page.waitForSelector('[data-testid=theory-topic]');
+      const ids = await page.$$eval('[data-testid=theory-topic]', (as) => as.map((a) => decodeURIComponent(a.getAttribute('href').split('/konular/')[1])));
+      for (const id of ids) {
+        await go(page, `/konular/${id}`);
+        await page.waitForSelector(`[data-topic="${id}"]`);
+        const text = await page.textContent('[data-testid=theory-page]');
+        assert.doesNotMatch(text, /\[[vsadgtkn]:|\*\*|`|[{}]/, `Rohmarkierung in ${id}`);
+        await noHorizontalScroll(page);
+      }
+    } finally {
+      await go(page, '/ayarlar');
+      await page.click('[data-testid=font-normal]');
+    }
     assert.deepEqual(errors, []);
   });
 
