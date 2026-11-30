@@ -586,6 +586,128 @@ const cevre3 = vocab({
   ],
 });
 
+// ================================================================ Kapitel 7: Nachrichten und Politik
+const siyaset1 = vocab({
+  id: 'b2-k-siyaset1',
+  title: 'Siyaset (B2-1)',
+  about: 'federal hükümet, başbakan, bakanlık, milletvekili, muhalefet, koalisyon, seçim, oy',
+  words: [
+    N('die', 'Bundesregierung', 'Bundesregierungen', 'federal hükümet', 'bundısreegiirung', ['Die {Bundesregierung} plant ein neues Gesetz.', 'Federal hükümet yeni bir yasa planlıyor.']),
+    N('der', 'Bundeskanzler', 'Bundeskanzler', 'başbakan (Almanya)', 'bundıskantslır', ['Der {Bundeskanzler} besucht die Türkei.', 'Başbakan Türkiye’yi ziyaret ediyor.'], { cat: 'meslek' }),
+    N('die', 'Bundeskanzlerin', 'Bundeskanzlerinnen', 'başbakan (kadın)', 'bundıskantslırin', ['Die {Bundeskanzlerin} gibt ein Interview.', 'Başbakan bir röportaj veriyor.'], { cat: 'meslek' }),
+    N('das', 'Ministerium', 'Ministerien', 'bakanlık', 'ministeerium', ['Das {Ministerium} ist in Berlin.', 'Bakanlık Berlin’de.']),
+    N('der', 'Abgeordnete', 'Abgeordneten', 'milletvekili', 'apgeordnıte', ['Der {Abgeordnete} spricht im Bundestag.', 'Milletvekili mecliste konuşuyor.'], { forms: ['Abgeordneter'], cat: 'kisi' }),
+    N('die', 'Opposition', 'Oppositionen', 'muhalefet', 'opozitsyoon', ['Die {Opposition} ist gegen das Gesetz.', 'Muhalefet yasaya karşı.']),
+    N('die', 'Koalition', 'Koalitionen', 'koalisyon', 'koalitsyoon', ['Die {Koalition} hat die Mehrheit.', 'Koalisyonun çoğunluğu var.']),
+    N('der', 'Wahlkampf', 'Wahlkämpfe', 'seçim kampanyası', 'vaalkampf', ['Der {Wahlkampf} beginnt im Sommer.', 'Seçim kampanyası yazın başlıyor.']),
+    N('das', 'Wahlergebnis', 'Wahlergebnisse', 'seçim sonucu', 'vaalergeepnis', ['Wir warten auf das {Wahlergebnis}.', 'Seçim sonucunu bekliyoruz.']),
+    N('die', 'Stimme', 'Stimmen', 'oy; ses', 'ştime', ['Ich gebe meine {Stimme} der Partei.', 'Oyumu partiye veriyorum.']),
+    N('der', 'Wähler', 'Wähler', 'seçmen', 'veelır', ['Die {Wähler} sind unzufrieden.', 'Seçmenler memnun değil.'], { cat: 'kisi' }),
+    N('die', 'Wählerin', 'Wählerinnen', 'seçmen (kadın)', 'veelırin', ['Die junge {Wählerin} geht zum ersten Mal wählen.', 'Genç seçmen ilk kez oy vermeye gidiyor.'], { cat: 'kisi' }),
+  ],
+});
+
+const siyaset2 = vocab({
+  id: 'b2-k-siyaset2',
+  title: 'Siyaset (B2-2)',
+  about: 'aday, yasa tasarısı, karar almak, anayasa, insan hakları, reform, skandal, yolsuzluk',
+  words: [
+    N('der', 'Kandidat', 'Kandidaten', 'aday', 'kandidaat', ['Der {Kandidat} hat viele Wähler.', 'Adayın çok seçmeni var.'], { cat: 'kisi' }),
+    N('die', 'Kandidatin', 'Kandidatinnen', 'aday (kadın)', 'kandidaatin', ['Die {Kandidatin} gewinnt die Wahl.', 'Kadın aday seçimi kazanıyor.'], { cat: 'kisi' }),
+    N('der', 'Gesetzentwurf', 'Gesetzentwürfe', 'yasa tasarısı', 'gezetsentvurf', ['Der Bundestag diskutiert den {Gesetzentwurf}.', 'Meclis yasa tasarısını tartışıyor.']),
+    V('beschließen', 'beschließt', 'hat beschlossen', 'karar almak', 'beşliisın', ['Die Regierung hat ein neues Gesetz {beschlossen}.', 'Hükümet yeni bir yasa kabul etti.']),
+    V('verabschieden', 'verabschiedet', 'hat verabschiedet', 'kabul etmek (yasa)', 'ferapşiidın', ['Das Gesetz wurde {verabschiedet}.', 'Yasa kabul edildi.']),
+    N('die', 'Verfassung', 'Verfassungen', 'anayasa', 'ferfasung', ['Die {Verfassung} schützt die Freiheit.', 'Anayasa özgürlüğü korur.']),
+    N('das', 'Grundgesetz', '-', 'Anayasa (Almanya)', 'gruntgezets', ['Im {Grundgesetz} stehen unsere Rechte.', 'Anayasada haklarımız yazıyor.']),
+    N('die', 'Diktatur', 'Diktaturen', 'diktatörlük', 'diktatuur', ['In einer {Diktatur} gibt es keine Freiheit.', 'Diktatörlükte özgürlük yoktur.']),
+    N('die', 'Menschenrechte', '-', 'insan hakları (hep çoğul)', 'menşınrehte', ['Die {Menschenrechte} sind für alle Menschen.', 'İnsan hakları bütün insanlar içindir.']),
+    N('die', 'Reform', 'Reformen', 'reform', 'reform', ['Das Land braucht eine {Reform}.', 'Ülkenin bir reforma ihtiyacı var.']),
+    N('der', 'Skandal', 'Skandale', 'skandal', 'skandaal', ['Das ist ein {Skandal}!', 'Bu bir skandal!']),
+    N('die', 'Korruption', '-', 'yolsuzluk', 'koruptsyoon', ['Die Zeitung berichtet über {Korruption}.', 'Gazete yolsuzluk hakkında haber yapıyor.']),
+  ],
+});
+
+const hukuk = vocab({
+  id: 'b2-k-hukuk',
+  title: 'Hukuk ve suç',
+  about: 'hâkim, avukat, karar, suç, fail, mağdur, soruşturma, şüphe',
+  words: [
+    N('der', 'Richter', 'Richter', 'hâkim', 'rihtır', ['Der {Richter} spricht das Urteil.', 'Hâkim kararı açıklıyor.'], { cat: 'meslek' }),
+    N('die', 'Richterin', 'Richterinnen', 'hâkim (kadın)', 'rihtırin', ['Die {Richterin} ist sehr streng.', 'Hâkim çok sert.'], { cat: 'meslek' }),
+    N('der', 'Anwalt', 'Anwälte', 'avukat', 'anvalt', ['Ich brauche einen {Anwalt}.', 'Bir avukata ihtiyacım var.'], { cat: 'meslek' }),
+    N('die', 'Anwältin', 'Anwältinnen', 'avukat (kadın)', 'anveltin', ['Meine Tochter ist {Anwältin}.', 'Kızım avukat.'], { cat: 'meslek' }),
+    N('das', 'Urteil', 'Urteile', 'karar, hüküm', 'urtayl', ['Das {Urteil} kommt nächste Woche.', 'Karar gelecek hafta çıkıyor.']),
+    N('das', 'Verbrechen', 'Verbrechen', 'suç', 'ferbrehın', ['Das ist ein schweres {Verbrechen}.', 'Bu ağır bir suç.']),
+    N('der', 'Täter', 'Täter', 'fail', 'teetır', ['Die Polizei sucht den {Täter}.', 'Polis faili arıyor.'], { cat: 'kisi' }),
+    N('die', 'Täterin', 'Täterinnen', 'fail (kadın)', 'teetırin', ['Die {Täterin} ist jung.', 'Fail genç bir kadın.'], { cat: 'kisi' }),
+    N('das', 'Opfer', 'Opfer', 'mağdur, kurban', 'opfır', ['Das {Opfer} ist im Krankenhaus.', 'Mağdur hastanede.']),
+    N('die', 'Ermittlung', 'Ermittlungen', 'soruşturma', 'ermitlung', ['Die {Ermittlungen} dauern noch.', 'Soruşturma hâlâ sürüyor.']),
+    V('ermitteln', 'ermittelt', 'hat ermittelt', 'soruşturma yürütmek', 'ermitıln', ['Die Polizei {ermittelt} gegen den Mann.', 'Polis adam hakkında soruşturma yürütüyor.']),
+    N('der', 'Verdacht', '-', 'şüphe (suç)', 'ferdaht', ['Er steht unter {Verdacht}.', 'Şüpheli durumda.']),
+  ],
+});
+
+const olay = vocab({
+  id: 'b2-k-olay',
+  title: 'Olaylar ve protesto',
+  about: 'savaş, barış, kaçış, felaket, saldırı, gösteri, protesto, tutuklamak, hapishane',
+  words: [
+    N('der', 'Krieg', 'Kriege', 'savaş', 'kriik', ['Niemand will {Krieg}.', 'Kimse savaş istemez.']),
+    N('der', 'Frieden', '-', 'barış', 'friidın', ['Wir wünschen uns {Frieden}.', 'Barış diliyoruz.']),
+    N('die', 'Flucht', '-', 'kaçış (zorunlu göç)', 'fluht', ['Nach der {Flucht} lebt die Familie in Deutschland.', 'Kaçıştan sonra aile Almanya’da yaşıyor.']),
+    N('die', 'Katastrophe', 'Katastrophen', 'felaket', 'katastroofe', ['Das ist eine {Katastrophe}!', 'Bu bir felaket!']),
+    N('der', 'Anschlag', 'Anschläge', 'saldırı', 'anşlaak', ['Es gab einen {Anschlag} auf den Bahnhof.', 'İstasyona bir saldırı oldu.']),
+    N('die', 'Demonstration', 'Demonstrationen', 'gösteri, eylem', 'demonstratsyoon', ['Am Samstag gibt es eine {Demonstration}.', 'Cumartesi günü bir gösteri var.']),
+    V('demonstrieren', 'demonstriert', 'hat demonstriert', 'gösteri yapmak', 'demonstriirın', ['Die Leute {demonstrieren} für den Frieden.', 'İnsanlar barış için gösteri yapıyor.']),
+    N('der', 'Protest', 'Proteste', 'protesto', 'protest', ['Es gibt viel {Protest} gegen den Plan.', 'Plana karşı çok protesto var.']),
+    V('protestieren', 'protestiert', 'hat protestiert', 'protesto etmek', 'protestiirın', ['Die Eltern {protestieren} gegen das Gesetz.', 'Veliler yasayı protesto ediyor.']),
+    V('verhaften', 'verhaftet', 'hat verhaftet', 'tutuklamak', 'ferhaftın', ['Die Polizei hat den Täter {verhaftet}.', 'Polis faili tutukladı.']),
+    N('das', 'Gefängnis', 'Gefängnisse', 'hapishane', 'gefengnis', ['Er muss ins {Gefängnis}.', 'Hapse girmesi gerekiyor.']),
+    N('die', 'Pressekonferenz', 'Pressekonferenzen', 'basın toplantısı', 'presekonferents', ['Der Minister gibt eine {Pressekonferenz}.', 'Bakan bir basın toplantısı düzenliyor.']),
+  ],
+});
+
+const basin1 = vocab({
+  id: 'b2-k-basin1',
+  title: 'Basın ve yayın (1)',
+  about: 'basın özgürlüğü, dergi, belgesel, muhabir, araştırmak, yayımlamak, okur',
+  known: ['hohe'],
+  words: [
+    N('die', 'Pressefreiheit', '-', 'basın özgürlüğü', 'presefrayhayt', ['Die {Pressefreiheit} ist sehr wichtig.', 'Basın özgürlüğü çok önemli.']),
+    N('das', 'Magazin', 'Magazine', 'dergi (magazin)', 'magatsiin', ['Ich lese ein {Magazin} über Gesundheit.', 'Sağlık hakkında bir dergi okuyorum.']),
+    N('die', 'Reportage', 'Reportagen', 'belgesel haber', 'reportaaje', ['Im Fernsehen läuft eine {Reportage} über die Türkei.', 'Televizyonda Türkiye hakkında bir belgesel var.']),
+    N('der', 'Reporter', 'Reporter', 'muhabir', 'reportır', ['Der {Reporter} stellt viele Fragen.', 'Muhabir çok soru soruyor.'], { cat: 'meslek' }),
+    N('die', 'Reporterin', 'Reporterinnen', 'muhabir (kadın)', 'reportırin', ['Die {Reporterin} spricht mit vielen Menschen.', 'Muhabir birçok insanla konuşuyor.'], { cat: 'meslek' }),
+    V('recherchieren', 'recherchiert', 'hat recherchiert', 'araştırmak (bilgi)', 'reşerşiirın', ['Ich {recherchiere} im Internet.', 'İnternette araştırma yapıyorum.']),
+    N('die', 'Recherche', 'Recherchen', 'araştırma (bilgi toplama)', 'reşerşe', ['Die {Recherche} dauert lange.', 'Araştırma uzun sürüyor.']),
+    V('veröffentlichen', 'veröffentlicht', 'hat veröffentlicht', 'yayımlamak', 'feröfıntlihın', ['Die Zeitung hat den Artikel {veröffentlicht}.', 'Gazete makaleyi yayımladı.']),
+    N('die', 'Veröffentlichung', 'Veröffentlichungen', 'yayın', 'feröfıntlihung', ['Die {Veröffentlichung} ist am Montag.', 'Yayın pazartesi.']),
+    N('die', 'Auflage', 'Auflagen', 'tiraj, baskı', 'auflaage', ['Die Zeitung hat eine hohe {Auflage}.', 'Gazetenin tirajı yüksek.']),
+    N('der', 'Leser', 'Leser', 'okur', 'leezır', ['Die Zeitung hat viele {Leser}.', 'Gazetenin çok okuru var.'], { cat: 'kisi' }),
+    N('die', 'Leserin', 'Leserinnen', 'okur (kadın)', 'leezırin', ['Eine {Leserin} hat uns geschrieben.', 'Bir okur bize yazdı.'], { cat: 'kisi' }),
+  ],
+});
+
+const basin2 = vocab({
+  id: 'b2-k-basin2',
+  title: 'Basın ve yayın (2)',
+  about: 'izleyici, seyirci, köşe, okur mektubu, ifade özgürlüğü, sansür, güvenilir, tarafsız',
+  words: [
+    N('der', 'Zuschauer', 'Zuschauer', 'izleyici', 'tsuuşauır', ['Die Sendung hat viele {Zuschauer}.', 'Programın çok izleyicisi var.'], { cat: 'kisi' }),
+    N('die', 'Zuschauerin', 'Zuschauerinnen', 'izleyici (kadın)', 'tsuuşauırin', ['Eine {Zuschauerin} hat eine Frage.', 'Bir izleyicinin sorusu var.'], { cat: 'kisi' }),
+    N('das', 'Publikum', '-', 'seyirci kitlesi', 'puublikum', ['Das {Publikum} ist sehr groß.', 'Seyirci kitlesi çok büyük.']),
+    N('die', 'Rubrik', 'Rubriken', 'köşe, bölüm (gazetede)', 'rubriik', ['Ich lese gern die {Rubrik} Gesundheit.', 'Gazetenin sağlık köşesini okumayı severim.']),
+    N('der', 'Leserbrief', 'Leserbriefe', 'okur mektubu', 'leezırbriif', ['Ich schreibe einen {Leserbrief} an die Zeitung.', 'Gazeteye bir okur mektubu yazıyorum.']),
+    N('die', 'Meinungsfreiheit', '-', 'ifade özgürlüğü', 'maynungsfrayhayt', ['In Deutschland gibt es {Meinungsfreiheit}.', 'Almanya’da ifade özgürlüğü var.']),
+    N('die', 'Zensur', '-', 'sansür', 'tsenzuur', ['In der Diktatur gibt es {Zensur}.', 'Diktatörlükte sansür vardır.']),
+    V('zensieren', 'zensiert', 'hat zensiert', 'sansürlemek', 'tsenziirın', ['Die Regierung {zensiert} die Zeitungen.', 'Hükümet gazeteleri sansürlüyor.']),
+    N('die', 'Glaubwürdigkeit', '-', 'güvenilirlik (bilgi)', 'glaupvürdihkayt', ['Die {Glaubwürdigkeit} der Medien ist wichtig.', 'Medyanın güvenilirliği önemli.']),
+    A('glaubwürdig', 'inandırıcı, güvenilir', 'glaupvürdih', ['Der Bericht ist {glaubwürdig}.', 'Haber inandırıcı.']),
+    A('seriös', 'ciddi, güvenilir', 'zeriyöös', ['Das ist eine {seriöse} Zeitung.', 'Bu ciddi bir gazete.']),
+    A('sachlich', 'tarafsız, nesnel', 'zahlih', ['Bitte bleiben Sie {sachlich}.', 'Lütfen nesnel kalın.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
@@ -594,4 +716,5 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3],
   'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2],
   'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3],
+  'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2],
 };
