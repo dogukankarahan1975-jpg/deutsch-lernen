@@ -1,6 +1,6 @@
 # Testbericht
 
-**Datum:** 30.11.2026 · **Version:** 2.8.0
+**Datum:** 30.11.2026 · **Version:** 2.9.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
@@ -8,7 +8,7 @@
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
 | Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 24 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 2 733 / 2 733 |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 2 737 / 2 737 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 13 / 13 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
@@ -22,6 +22,7 @@ Für **jede** der 446 fertigen Lektionen:
 - Ablauf mit Startwerten 1, 42, 99999: mindestens 15 Übungen, Abschlusskontrolle mit ≥ 5 Aufgaben, keine doppelten Aufgaben im Block, Wortübungen nur mit bekannten Wörtern
 - Kursstruktur: 6 Stufen, alle Kapitel mit Unterkapiteln und Lektionen, eindeutige IDs
 - Wörter (seit 2.8.0): kein Wort zweimal mit derselben Bedeutung, jedes Bild (Emoji) gehört zu genau einem Wort
+- Aufbau (seit 2.9.0): keine Wortschatzlektion führt ein Gegensatzpaar oder Fast-Synonyme gleichzeitig ein (geprüfte Liste von 87 Paaren); Wortschatz- und Grammatiklektionen wechseln sich ab (höchstens 4 Wortlektionen am Stück, in B2 höchstens 7; kein Kapitel beginnt mit einer Wortlektion); A1: Satzklammer vor Inversion; Başlangıç: Grundregeln des Lesens direkt nach den ersten Wörtern
 
 Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lektion 1) wurde erkannt.
 
@@ -35,7 +36,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 - Sicherung: Export/Import ergibt denselben Stand; fremde/kaputte Dateien werden mit türkischer Meldung abgelehnt
 
 ### Aussprache (`tests/speech.test.ts`)
-- Vorlesetext für **alle 4 008 Wörter und alle Beispielsätze**: nicht leer, mit Artikel, ohne „…“, Klammern, Schrägstriche oder doppelte Leerzeichen; Sonderfälle wie „Liebe … / Lieber …“ → „Liebe, Lieber“, „zum Beispiel (z. B.)“ → „zum Beispiel“
+- Vorlesetext für **alle 4 006 Wörter und alle Beispielsätze**: nicht leer, mit Artikel, ohne „…“, Klammern, Schrägstriche oder doppelte Leerzeichen; Sonderfälle wie „Liebe … / Lieber …“ → „Liebe, Lieber“, „zum Beispiel (z. B.)“ → „zum Beispiel“
 - Stimmenwahl: nie eine nicht-deutsche Stimme; „Anna“ (de-DE) vor Spaßstimmen; verbesserte Stimmen und de-DE bevorzugt
 
 ### Browser-Tests (`e2e/app.test.cjs`, iPhone 13)
@@ -75,7 +76,10 @@ Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Fo
 
 Für 2.8.0 (Wortschatz und Leseregeln) wurden 17 neue Lektionen aus allen Stufen bei sehr großer Schrift im iPhone-Format vollständig durchgespielt – u. a. *Nasıl? (3)*, *Hareket fiilleri*, *Vücudumuz (2)*, *Televizyon*, *Şekiller ve ölçüler*, *Devlet ve siyaset*, *Din ve ibadet*, *Aile (B1+)*, *Tatlar*, *Banka ve birikim*, *Konut piyasası*, *Aşk ve evlilik*, *Nüfus ve göç*, *Deyimler (2) und (3)*, *Üniversite (1)* und die Leselektion *Yabancı kelimeler*: keine Überbreite, alle bis zum Ende, keine Fehler. Bildschirmfotos der Verb-Tabelle (*sich scheiden lassen*), der Deyim-Erklärung und einer Deyim-Lückenaufgabe wurden geprüft. Smoke-Test des Produktions-Builds: Seite lädt, Manifest, Service Worker, keine Antwort-Markierungen, keine Fehler.
 
+Für 2.9.0 (Reihenfolge und Aufbau nach Forschung) wurden die umgestellten Lektionen bei sehr großer Schrift im iPhone-Format vollständig durchgespielt: *Fiil ikinci sırada* an der neuen Stelle, *Uzun ve kısa sesliler* und *Sonda sertleşen harfler* (jetzt Kapitel 3), *Saat kaç?* und *Randevu* (mit den vorgezogenen Wörtern *zuerst, immer, manchmal, nie*), die Wortlektionen *Nasıl? (1)*, *Nerede?*, *Banka* (mit dem verschobenen Hinweis zu *Ziehen/Drücken*), *Yönler ve şehirler*, *Göç*, *Etki*, *Özet* und *Toplumsal değişim*: keine Überbreite, alle bis zum Ende, keine Fehler. Bildschirmfotos der Kapitelübersichten (Başlangıç mit *Okuma kuralları (1)* als Kapitel 3, A1 mit *Modal fiiller ve fiilin yeri*) wurden geprüft.
+
 ## Bei der Prüfung gefundene und behobene Fehler
+- **Umbau 2.9.0:** Beim gleichmäßigen Verteilen der Wortlektionen standen 28 Wortlektionen vor der Grammatiklektion, deren Wörter ihre Beispielsätze brauchen (z. B. *Ev* vor *links/rechts*) → die Abhängigkeit wird jetzt angegeben (`after`), die Lektion rückt entsprechend nach hinten. Drei A1-Lektionen kamen durch vorgezogene Wörter auf mehr als 60 Übungen → die Wörter wurden stattdessen auf das Kapitel *Zaman* verteilt.
 - **Wortschatz-Ausbau (2.8.0):** Die Inhaltsprüfung fand beim Schreiben der neuen Lektionen u. a. Beispielsätze mit Wörtern, die an dieser Stelle noch nicht eingeführt waren (z. B. *schon* in A1, *Klimawandel* vor dem Umwelt-Kapitel) → umformuliert; Wörter, die es schon gab (*bereuen, Abzug, Überstunde*), und gleiche Schreibung mit anderer Bedeutung (*Arm*/*arm*, *Folge*, *Versprechen*) → entfernt bzw. eigene ID; zwei Wörter mit demselben Bild (🧶) → Bild entfernt
 - **Wortübersicht mit Lautsprecher-Knopf (2.7.0):** Der zusätzliche Knopf machte die Spalte mit dem deutschen Wort so schmal, dass lange Wörter Buchstabe für Buchstabe untereinander standen („verwitwet“ schon bei normaler Schrift) – die Überbreiten-Prüfung meldet das nicht, gefunden auf den Bildschirmfotos → die türkische Bedeutung (und in der Zusammenfassung der Status) steht jetzt unter dem deutschen Wort, der Knopf rechts daneben
 - **GitHub-Prüflauf (2.4.0):** Der Test „jede Lektion hat 15–60 Übungen“ prüfte alle Lektionen in einem einzigen Test; mit über 140 Lektionen dauerte das lokal 4,1 s und auf GitHub länger als das Zeitlimit von 5 s → jetzt ein Test pro Lektion (lokal höchstens 85 ms)

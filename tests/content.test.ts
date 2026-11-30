@@ -310,3 +310,47 @@ describe('Wörter', () => {
     expect(dups).toEqual([]);
   });
 });
+
+// Struktur nach Forschungsergebnissen (siehe docs/CURRICULUM.md, „Forschungsgrundlage“)
+describe('Aufbau', () => {
+  // Gegensätze und Fast-Synonyme ohne gemeinsame Wortbildung stören sich, wenn beide neu sind (Tinkham 1993; Waring 1997;
+  // Nation 2000). In einer Wortschatzlektion soll höchstens eines davon neu sein. Wortfamilien (Lüge/lügen), weibliche
+  // Formen und durchsichtige Bildungen (treu/untreu, einsteigen/aussteigen) bleiben bewusst zusammen.
+  const PAIRS = `voll leer|schwer leicht|einfach schwierig|schwer schwierig|leicht einfach|dick dünn|interessant langweilig|fleißig faul|toll super|sauber schmutzig|geöffnet geschlossen|warm kühl|öffnen schließen|öffnen aufmachen|schließen zumachen|etwas nichts|alles nichts|jemand niemand|viel wenig|sache ding|männlich weiblich|vorne hinten|draußen drinnen|absender empfänger|ziehen drücken|drücken schieben|füllen leeren|erlauben verbieten|starten landen|nass trocken|hitze kälte|schwitzen frieren|norden süden|osten westen|nördlich südlich|östlich westlich|bestehen durchfallen|speichern löschen|wütend sauer|wütend böse|sauer böse|weich hart|breit schmal|herstellen produzieren|herstellung produktion|verlangen fordern|ehrenamtlich freiwillig|sieg niederlage|sieger verlierer|situation zustand|situation fall|zustand fall|service dienstleistung|einnahmen ausgaben|mehrheit minderheit|öffentlich privat|sicherheit gefahr|betreuen versorgen|entfernung abstand|wirkung einfluss|buchung reservierung|fade geschmacklos|vorübergehend dauerhaft|beschränken einschränken|sparsam verschwenderisch|möglicherweise eventuell|mittelpunkt schwerpunkt|verfahren vorgang|wettbewerb konkurrenz|insolvenz pleite|sucht abhängigkeit|anerkennen schätzen|empfindlich sensibel|täter opfer|verfassung grundgesetz|glaubwürdig seriös|ausstrahlen übertragen|armut reichtum|beleg beweis|fazit schlussfolgerung|konsequenz auswirkung|grundsätzlich insgesamt|bedeutend erheblich|pauschalreise rundreise`
+    .split('|')
+    .map((p) => p.split(' '));
+
+  it('keine Wortschatzlektion führt ein Gegensatzpaar oder Fast-Synonyme gleichzeitig ein', () => {
+    const hits: string[] = [];
+    for (const l of readyLessons.filter((x) => x.id.includes('-k-'))) {
+      const ws = l.words.map((w) => w.de.toLowerCase().replace(/^sich /, ''));
+      for (const [a, b] of PAIRS) if (ws.includes(a) && ws.includes(b)) hits.push(`${l.id}: ${a} / ${b}`);
+    }
+    expect(hits).toEqual([]);
+  });
+
+  it('Wortschatz- und Grammatiklektionen wechseln sich ab (kein langer Wortblock)', () => {
+    // Verteiltes, abwechselndes Lernen (Spacing, Interleaving). B2 hat pro Kapitel nur 2–3 Grammatiklektionen.
+    const long: string[] = [];
+    for (const lv of levels)
+      for (const ch of lv.chapters) {
+        const seq = ch.topics.flatMap((t) => t.lessons.filter(isReady).map((l) => (l.id.includes('-k-') ? 'K' : 'G'))).join('');
+        const max = Math.max(0, ...(seq.match(/K+/g) ?? []).map((r) => r.length));
+        if (max > (lv.code === 'B2' ? 7 : 4)) long.push(`${ch.id}: ${seq}`);
+        if (seq.startsWith('K')) long.push(`${ch.id} beginnt mit einer Wortlektion`);
+      }
+    expect(long).toEqual([]);
+  });
+
+  it('A1: Satzklammer (Modalverben) vor der Inversion (Verb an Position 2)', () => {
+    // Erwerbsreihenfolge im Deutschen als Zweitsprache: SEP vor INV (Clahsen, Meisel & Pienemann 1983; Pienemann 1998).
+    const pos = (id: string) => readyIndex.get(id)!;
+    expect(pos('a1-satzklammer')).toBeLessThan(pos('a1-satzbau'));
+    expect(pos('a1-koennen')).toBeLessThan(pos('a1-satzbau'));
+  });
+
+  it('Başlangıç: Grundlegende Leseregeln direkt nach den ersten Wörtern', () => {
+    const basla = levels[0].chapters.map((c) => c.id);
+    expect(basla.indexOf('b-oku1')).toBe(basla.indexOf('b2') + 1);
+  });
+});

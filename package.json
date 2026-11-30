@@ -1,7 +1,7 @@
 {
   "name": "almanca-ogreniyorum",
   "private": true,
-  "version": "2.8.0",
+  "version": "2.9.0",
   "description": "Almanca Öğreniyorum – Türkçe konuşanlar için sıfırdan Almanca öğrenme uygulaması (PWA)",
   "type": "module",
   "scripts": {
