@@ -19,6 +19,7 @@ const kisisel = vocab({
     A('männlich', 'erkek (cinsiyet)', 'menlih', ['Geschlecht: {männlich}', 'Cinsiyet: erkek']),
     A('weiblich', 'kadın (cinsiyet)', 'vayblih', ['Geschlecht: {weiblich}', 'Cinsiyet: kadın']),
     N('die', 'Muttersprache', 'Muttersprachen', 'ana dil', 'mutırşpraahe', ['Meine {Muttersprache} ist Türkisch.', 'Ana dilim Türkçe.']),
+    N('die', 'Zahl', 'Zahlen', 'sayı', 'tsaal', ['Die {Zahl} ist sehr groß.', 'Sayı çok büyük.']),
   ],
 });
 
@@ -153,6 +154,8 @@ const esya = vocab({
     N('der', 'Fernseher', 'Fernseher', 'televizyon', 'fernzeeır', ['Mein {Fernseher} ist sehr alt.', 'Televizyonum çok eski.']),
     V('mieten', 'mietet', '', 'kiralamak (kiracı olarak)', 'miitın', ['Wir {mieten} eine Wohnung.', 'Bir daire kiralıyoruz.']),
     V('vermieten', 'vermietet', '', 'kiraya vermek', 'fermiitın', ['Herr Weber {vermietet} eine Wohnung.', 'Bay Weber bir daire kiraya veriyor.']),
+    N('die', 'Sache', 'Sachen', 'şey; eşya', 'zahe', ['Wo sind meine {Sachen}?', 'Eşyalarım nerede?']),
+    N('das', 'Ding', 'Dinge', 'şey (nesne)', 'ding', ['Was ist das für ein {Ding}?', 'Bu ne biçim bir şey?']),
   ],
 });
 
@@ -209,6 +212,8 @@ const meyve = vocab({
     N('die', 'Zwiebel', 'Zwiebeln', 'soğan', 'tsviibıl', ['Ich brauche eine {Zwiebel}.', 'Bir soğana ihtiyacım var.'], { em: '🧅', cat: 'sebze' }),
     N('die', 'Karotte', 'Karotten', 'havuç', 'karote', ['Das Kind isst gern {Karotten}.', 'Çocuk havucu sever.'], { cat: 'sebze' }),
     N('die', 'Paprika', 'Paprikas', 'biber (dolmalık)', 'paprika', ['Die {Paprika} ist grün.', 'Biber yeşil.'], { em: '🫑', cat: 'sebze' }),
+    N('die', 'Pflaume', 'Pflaumen', 'erik', 'pflaume', ['Ich kaufe ein Kilo {Pflaumen}.', 'Bir kilo erik alıyorum.'], { cat: 'meyve' }),
+    N('die', 'Aprikose', 'Aprikosen', 'kayısı', 'aprikooze', ['Ich esse gern {Aprikosen}.', 'Kayısıyı severek yerim.'], { cat: 'meyve' }),
   ],
 });
 
@@ -705,6 +710,32 @@ const sifat2 = vocab({
   ],
 });
 
+const sifat3 = vocab({
+  id: 'a1-k-sifat3',
+  title: 'Nasıl? (3)',
+  about: 'aç, susamış, uyanık, fakir, tatlı, cesur gibi sıfatlar',
+  words: [
+    A('hungrig', 'aç', 'hungrih', ['Die Kinder sind {hungrig}.', 'Çocuklar aç.']),
+    A('durstig', 'susamış', 'durstih', ['Ich bin {durstig}. Ich brauche Wasser.', 'Susadım. Suya ihtiyacım var.']),
+    A('wach', 'uyanık', 'vah', ['Das Baby ist {wach}.', 'Bebek uyanık.']),
+    A('arm', 'fakir', 'arm', ['Die Familie ist sehr {arm}.', 'Aile çok fakir.'], { id: 'arm-adj' }),
+    A('lieb', 'tatlı, iyi kalpli', 'liip', ['Mein Hund ist sehr {lieb}.', 'Köpeğim çok tatlı.']),
+    A('mutig', 'cesur', 'muutih', ['Das Kind ist sehr {mutig}.', 'Çocuk çok cesur.']),
+    A('unfreundlich', 'kaba, güler yüzsüz', 'unfroyntlih', ['Der Kellner ist {unfreundlich}.', 'Garson kaba.']),
+    A('eilig', 'acele', 'aylih', ['Ich habe es {eilig}.', 'Acelem var.']),
+  ],
+  notes: [
+    {
+      title: 'Hazır kalıplar',
+      text: ['Bazı duyguları Almanca **sein** (olmak) ile söyleriz: Ich **bin** hungrig = Acıktım. `eilig` ise **haben** ile kullanılır.'],
+      examples: [
+        { de: 'Ich bin {hungrig}.', tr: 'Acıktım.' },
+        { de: 'Ich habe es {eilig}.', tr: 'Acelem var.' },
+      ],
+    },
+  ],
+});
+
 // ================================================================ Kapitel 12: İş ve meslek
 const meslek = vocab({
   id: 'a1-k-meslek',
@@ -769,6 +800,6 @@ export const A1_KELIME: Record<string, Lesson[]> = {
   'a1-8': [sehir, yol, yolculuk, koymak, iletisim, yer],
   'a1-9': [saglik],
   'a1-10': [giyim, renk],
-  'a1-11': [kurs, sifat1, sifat2],
+  'a1-11': [kurs, sifat1, sifat2, sifat3],
   'a1-12': [meslek, meslekIn],
 };

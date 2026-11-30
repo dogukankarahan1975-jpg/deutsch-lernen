@@ -631,17 +631,207 @@ const duygu2 = vocab({
   ],
 });
 
+// ================================================================ Ergänzungen: Grundwortschatz A2
+const hareket = vocab({
+  id: 'a2-k-hareket',
+  title: 'Hareket fiilleri',
+  about: 'düşmek, zıplamak, koşmak, atmak, yakalamak, çekmek, itmek, kaldırmak, tutmak',
+  words: [
+    V('fallen', 'fällt', 'ist gefallen', 'düşmek', 'falın', ['Das Glas {fällt} auf den Boden.', 'Bardak yere düşüyor.']),
+    V('springen', 'springt', 'ist gesprungen', 'zıplamak, atlamak', 'şpringın', ['Die Kinder {springen} und lachen.', 'Çocuklar zıplıyor ve gülüyor.']),
+    V('rennen', 'rennt', 'ist gerannt', 'koşmak (hızlı)', 'renın', ['Ich {renne}, der Bus kommt!', 'Koşuyorum, otobüs geliyor!']),
+    N('der', 'Ball', 'Bälle', 'top', 'bal', ['Wo ist der {Ball}?', 'Top nerede?']),
+    V('werfen', 'wirft', 'hat geworfen', 'atmak, fırlatmak', 'verfın', ['Das Kind {wirft} den Ball.', 'Çocuk topu atıyor.']),
+    V('fangen', 'fängt', 'hat gefangen', 'yakalamak', 'fangın', ['Der Hund {fängt} den Ball.', 'Köpek topu yakalıyor.']),
+    V('ziehen', 'zieht', 'hat gezogen', 'çekmek', 'tsiiın', ['Bitte {ziehen} Sie die Tür.', 'Lütfen kapıyı çekin.']),
+    V('drücken', 'drückt', 'hat gedrückt', 'basmak, itmek', 'drükın', ['{Drücken} Sie hier, bitte.', 'Lütfen buraya basın.']),
+    V('schieben', 'schiebt', 'hat geschoben', 'itmek (sürerek)', 'şiibın', ['Wir {schieben} das Auto.', 'Arabayı itiyoruz.']),
+    V('heben', 'hebt', 'hat gehoben', 'kaldırmak', 'heebın', ['Die Tasche ist schwer. Ich kann sie nicht {heben}.', 'Çanta ağır. Onu kaldıramıyorum.']),
+    V('halten', 'hält', 'hat gehalten', 'tutmak; durmak (araç)', 'haltın', ['Der Bus {hält} hier.', 'Otobüs burada duruyor.']),
+    V('setzen', 'setzt', 'hat gesetzt', 'oturtmak, koymak', 'zetsın', ['Ich {setze} das Baby auf den Stuhl.', 'Bebeği sandalyeye oturtuyorum.']),
+  ],
+  notes: [
+    {
+      title: 'Kapılardaki yazılar',
+      text: ['Almanya’da kapılarda sık sık bu iki kelimeyi görürsün: **Ziehen** = Çekiniz, **Drücken** = İtiniz.'],
+      examples: [
+        { de: '{Ziehen}', tr: 'Çekiniz' },
+        { de: '{Drücken}', tr: 'İtiniz' },
+      ],
+    },
+  ],
+});
+
+const ses = vocab({
+  id: 'a2-k-ses',
+  title: 'Ses ve uyku',
+  about: 'seslenmek, bağırmak, fısıldamak, kapıyı çalmak, uyandırmak, uykuya dalmak, arada bir',
+  words: [
+    V('rufen', 'ruft', 'hat gerufen', 'seslenmek, çağırmak', 'ruufın', ['Die Mutter {ruft} die Kinder.', 'Anne çocukları çağırıyor.']),
+    V('schreien', 'schreit', 'hat geschrien', 'bağırmak', 'şrayın', ['Das Baby {schreit} laut.', 'Bebek yüksek sesle bağırıyor.']),
+    V('flüstern', 'flüstert', 'hat geflüstert', 'fısıldamak', 'flüstırn', ['Bitte {flüstern} Sie, das Baby schläft.', 'Lütfen fısıldayın, bebek uyuyor.']),
+    V('klopfen', 'klopft', 'hat geklopft', 'kapıyı çalmak, vurmak', 'klopfın', ['Jemand {klopft} an die Tür.', 'Biri kapıyı çalıyor.']),
+    N('das', 'Geräusch', 'Geräusche', 'ses (bir şeyin çıkardığı)', 'geroyş', ['Was ist das für ein {Geräusch}?', 'Bu ne sesi?']),
+    V('wecken', 'weckt', 'hat geweckt', 'uyandırmak', 'vekın', ['Der Wecker {weckt} mich um sechs Uhr.', 'Çalar saat beni saat altıda uyandırıyor.']),
+    V('einschlafen', 'schläft ein', 'ist eingeschlafen', 'uykuya dalmak', 'aynşlaafın', ['Das Baby schläft schnell {ein}.', 'Bebek çabucak uykuya dalıyor.']),
+    V('ausschlafen', 'schläft aus', 'hat ausgeschlafen', 'doyasıya uyumak', 'ausşlaafın', ['Am Sonntag kann ich {ausschlafen}.', 'Pazar günü doyasıya uyuyabilirim.']),
+    V('gähnen', 'gähnt', 'hat gegähnt', 'esnemek', 'geenın', ['Du {gähnst}! Bist du müde?', 'Esniyorsun! Yorgun musun?']),
+    N('die', 'Mitternacht', '-', 'gece yarısı', 'mitırnaht', ['Um {Mitternacht} schlafe ich.', 'Gece yarısı uyurum.']),
+    D('zurzeit', 'şu sıralar', 'tsurtsayt', ['{Zurzeit} habe ich viel Arbeit.', 'Şu sıralar çok işim var.']),
+    P('ab und zu', 'arada bir', 'ap unt tsuu', ['Ich trinke {ab und zu} Kaffee.', 'Arada bir kahve içerim.']),
+  ],
+});
+
+const yiyecek3 = vocab({
+  id: 'a2-k-yiyecek3',
+  title: 'Yiyecekler (3)',
+  about: 'lor peyniri, lahana, ıspanak, yaş pasta, bisküvi, şekerleme, sosis, puding',
+  words: [
+    N('der', 'Quark', '-', 'lor peyniri (yumuşak beyaz peynir)', 'kvark', ['Ich esse {Quark} mit Obst.', 'Meyveli lor peyniri yiyorum.']),
+    N('der', 'Kohl', '-', 'lahana', 'kool', ['Wir kochen {Kohl} mit Fleisch.', 'Etli lahana pişiriyoruz.'], { em: '🥬', cat: 'sebze' }),
+    N('der', 'Spinat', '-', 'ıspanak', 'şpinaat', ['Die Kinder essen keinen {Spinat}.', 'Çocuklar ıspanak yemiyor.'], { cat: 'sebze' }),
+    N('die', 'Möhre', 'Möhren', 'havuç (Karotte ile aynı)', 'mööre', ['Ich kaufe ein Kilo {Möhren}.', 'Bir kilo havuç alıyorum.'], { cat: 'sebze' }),
+    N('die', 'Torte', 'Torten', 'yaş pasta', 'torte', ['Die {Torte} ist mit Erdbeeren.', 'Pasta çilekli.']),
+    N('der', 'Keks', 'Kekse', 'bisküvi, kurabiye', 'keeks', ['Die Kinder essen gern {Kekse}.', 'Çocuklar bisküviyi sever.'], { em: '🍪' }),
+    N('die', 'Süßigkeiten', '-', 'şekerlemeler, tatlılar (hep çoğul)', 'züüsihkaytın', ['Zu viele {Süßigkeiten} sind nicht gesund.', 'Çok fazla şekerleme sağlıklı değil.'], { em: '🍭' }),
+    N('das', 'Würstchen', 'Würstchen', 'sosis', 'vürsthın', ['Die {Würstchen} sind heiß.', 'Sosisler sıcak.'], { em: '🌭' }),
+    N('die', 'Bratwurst', 'Bratwürste', 'ızgara sosis', 'braatvurst', ['Eine {Bratwurst} mit Brot, bitte.', 'Ekmekle bir ızgara sosis, lütfen.']),
+    N('das', 'Steak', 'Steaks', 'biftek', 'steek', ['Ich möchte ein {Steak}, bitte.', 'Bir biftek istiyorum, lütfen.']),
+    N('der', 'Pudding', 'Puddings', 'puding', 'puding', ['Ich esse gern {Pudding} mit Schokolade.', 'Çikolatalı pudingi severek yerim.'], { em: '🍮' }),
+  ],
+});
+
+const yon = vocab({
+  id: 'a2-k-yon',
+  title: 'Yönler ve şehirler',
+  about: 'kuzey, güney, doğu, batı, başkent, büyük şehir, şehir merkezi, semt, civar, kıta',
+  words: [
+    N('der', 'Norden', '-', 'kuzey', 'nordın', ['Hamburg liegt im {Norden}.', 'Hamburg kuzeyde.']),
+    N('der', 'Süden', '-', 'güney', 'züüdın', ['Antalya liegt im {Süden} der Türkei.', 'Antalya Türkiye’nin güneyinde.']),
+    N('der', 'Osten', '-', 'doğu', 'ostın', ['Die Sonne geht im {Osten} auf.', 'Güneş doğudan doğar.']),
+    N('der', 'Westen', '-', 'batı', 'vestın', ['Köln liegt im {Westen} von Deutschland.', 'Köln Almanya’nın batısında.']),
+    N('die', 'Hauptstadt', 'Hauptstädte', 'başkent', 'hauptştat', ['Berlin ist die {Hauptstadt} von Deutschland.', 'Berlin Almanya’nın başkenti.']),
+    N('die', 'Großstadt', 'Großstädte', 'büyük şehir', 'groosştat', ['Istanbul ist eine {Großstadt}.', 'İstanbul büyük bir şehir.']),
+    N('die', 'Kleinstadt', 'Kleinstädte', 'küçük şehir, kasaba', 'klaynştat', ['Wir wohnen in einer {Kleinstadt}.', 'Küçük bir şehirde oturuyoruz.']),
+    N('die', 'Innenstadt', 'Innenstädte', 'şehir merkezi', 'inınştat', ['In der {Innenstadt} gibt es viele Geschäfte.', 'Şehir merkezinde çok mağaza var.']),
+    N('der', 'Stadtteil', 'Stadtteile', 'semt', 'ştatayl', ['Der {Stadtteil} ist sehr schön.', 'Semt çok güzel.']),
+    N('die', 'Umgebung', 'Umgebungen', 'çevre, civar', 'umgeebung', ['In der {Umgebung} gibt es einen Park.', 'Civarda bir park var.']),
+    N('das', 'Nachbarland', 'Nachbarländer', 'komşu ülke', 'nahbaarlant', ['Deutschland hat viele {Nachbarländer}.', 'Almanya’nın birçok komşu ülkesi var.']),
+    N('der', 'Kontinent', 'Kontinente', 'kıta', 'kontinent', ['Die Türkei liegt auf zwei {Kontinenten}.', 'Türkiye iki kıtada yer alır.']),
+  ],
+});
+
+const vucut = vocab({
+  id: 'a2-k-vucut',
+  title: 'Vücudumuz (2)',
+  about: 'başparmak, ayak parmağı, alın, yanak, çene, dudak, kaş, dirsek, bilek, ense, kalça, ayak bileği',
+  cat: 'vucut',
+  words: [
+    N('der', 'Daumen', 'Daumen', 'başparmak', 'daumın', ['Mein {Daumen} tut weh.', 'Başparmağım ağrıyor.']),
+    N('die', 'Zehe', 'Zehen', 'ayak parmağı', 'tsee-e', ['Meine {Zehen} sind kalt.', 'Ayak parmaklarım soğuk.']),
+    N('die', 'Stirn', 'Stirnen', 'alın', 'ştirn', ['Das Kind hat eine heiße {Stirn}.', 'Çocuğun alnı sıcak.']),
+    N('die', 'Wange', 'Wangen', 'yanak', 'vange', ['Die {Wangen} sind rot.', 'Yanaklar kırmızı.']),
+    N('das', 'Kinn', 'Kinne', 'çene', 'kin', ['Das Kind hat Schokolade am {Kinn}.', 'Çocuğun çenesinde çikolata var.']),
+    N('die', 'Lippe', 'Lippen', 'dudak', 'lipe', ['Im Winter sind meine {Lippen} trocken.', 'Kışın dudaklarım kuru.']),
+    N('die', 'Augenbraue', 'Augenbrauen', 'kaş', 'augınbraue', ['Meine {Augenbrauen} sind schwarz.', 'Kaşlarım siyah.']),
+    N('der', 'Ellbogen', 'Ellbogen', 'dirsek', 'elboogın', ['Mein {Ellbogen} tut weh.', 'Dirseğim ağrıyor.']),
+    N('das', 'Handgelenk', 'Handgelenke', 'el bileği', 'hantgelenk', ['Die Uhr ist am {Handgelenk}.', 'Saat bilekte.']),
+    N('der', 'Nacken', 'Nacken', 'ense, boyun arkası', 'nakın', ['Ich habe Schmerzen im {Nacken}.', 'Ensemde ağrı var.']),
+    N('die', 'Hüfte', 'Hüften', 'kalça', 'hüfte', ['Meine Oma hat Schmerzen in der {Hüfte}.', 'Ninemin kalçasında ağrı var.']),
+    N('der', 'Knöchel', 'Knöchel', 'ayak bileği', 'knöhıl', ['Der {Knöchel} ist dick.', 'Ayak bileği şişmiş.']),
+  ],
+});
+
+const temizlik = vocab({
+  id: 'a2-k-temizlik',
+  title: 'Temizlik ve çamaşır',
+  about: 'leke, silmek, süpürmek, süpürge, kova, bez, deterjan, asmak, kurutma makinesi',
+  words: [
+    N('der', 'Fleck', 'Flecken', 'leke', 'flek', ['Auf dem Hemd ist ein {Fleck}.', 'Gömlekte bir leke var.']),
+    V('wischen', 'wischt', 'hat gewischt', 'silmek (yer, masa)', 'vişın', ['Ich {wische} den Boden.', 'Yeri siliyorum.']),
+    V('fegen', 'fegt', 'hat gefegt', 'süpürmek (süpürgeyle)', 'feegın', ['Ich {fege} die Küche.', 'Mutfağı süpürüyorum.']),
+    N('der', 'Besen', 'Besen', 'süpürge', 'beezın', ['Wo ist der {Besen}?', 'Süpürge nerede?']),
+    N('der', 'Eimer', 'Eimer', 'kova', 'aymır', ['Der {Eimer} ist voll Wasser.', 'Kova su dolu.'], { em: '🪣' }),
+    N('der', 'Putzlappen', 'Putzlappen', 'temizlik bezi', 'putslapın', ['Ich brauche einen {Putzlappen}.', 'Bir temizlik bezine ihtiyacım var.']),
+    N('das', 'Waschmittel', 'Waschmittel', 'çamaşır deterjanı', 'vaşmitıl', ['Das {Waschmittel} ist leer.', 'Deterjan bitti.']),
+    V('aufhängen', 'hängt auf', 'hat aufgehängt', 'asmak', 'aufhengın', ['Ich hänge die Wäsche {auf}.', 'Çamaşırları asıyorum.']),
+    N('der', 'Wäscheständer', 'Wäscheständer', 'çamaşır kurutmalığı', 'veşeştendır', ['Die Wäsche ist auf dem {Wäscheständer}.', 'Çamaşırlar kurutmalıkta.']),
+    N('der', 'Trockner', 'Trockner', 'kurutma makinesi', 'troknır', ['Wir haben keinen {Trockner}.', 'Kurutma makinemiz yok.']),
+    V('füllen', 'füllt', 'hat gefüllt', 'doldurmak', 'fülın', ['Ich {fülle} den Eimer mit Wasser.', 'Kovayı suyla dolduruyorum.']),
+    V('leeren', 'leert', 'hat geleert', 'boşaltmak', 'leerın', ['Bitte {leere} den Eimer.', 'Lütfen kovayı boşalt.']),
+  ],
+});
+
+const alet = vocab({
+  id: 'a2-k-alet',
+  title: 'Küçük eşyalar ve aletler',
+  about: 'makas, yapıştırıcı, bant, iğne, iplik, pil, fiş, el feneri, çakmak, tornavida, pense',
+  words: [
+    N('die', 'Schere', 'Scheren', 'makas', 'şeere', ['Hast du eine {Schere}?', 'Makasın var mı?'], { em: '✂️' }),
+    N('der', 'Kleber', 'Kleber', 'yapıştırıcı', 'kleebır', ['Der {Kleber} ist im Schrank.', 'Yapıştırıcı dolapta.']),
+    N('das', 'Klebeband', 'Klebebänder', 'yapışkan bant', 'kleebebant', ['Ich mache das Paket mit {Klebeband} zu.', 'Paketi bantla kapatıyorum.']),
+    N('die', 'Nadel', 'Nadeln', 'iğne', 'naadıl', ['Ich brauche eine {Nadel}.', 'Bir iğneye ihtiyacım var.'], { em: '🪡' }),
+    N('der', 'Faden', 'Fäden', 'iplik', 'faadın', ['Der {Faden} ist rot.', 'İplik kırmızı.'], { em: '🧵' }),
+    N('die', 'Batterie', 'Batterien', 'pil', 'bateri', ['Die {Batterie} ist leer.', 'Pil bitti.'], { em: '🔋' }),
+    N('der', 'Stecker', 'Stecker', 'fiş (elektrik)', 'ştekır', ['Der {Stecker} ist kaputt.', 'Fiş bozuk.']),
+    V('stecken', 'steckt', 'hat gesteckt', 'sokmak, takmak', 'ştekın', ['Ich {stecke} den Schlüssel in die Tasche.', 'Anahtarı çantaya koyuyorum.']),
+    N('die', 'Taschenlampe', 'Taschenlampen', 'el feneri', 'taşınlampe', ['Im Keller brauche ich eine {Taschenlampe}.', 'Bodrumda el fenerine ihtiyacım var.'], { em: '🔦' }),
+    N('das', 'Feuerzeug', 'Feuerzeuge', 'çakmak', 'foyırtsoyk', ['Hast du ein {Feuerzeug}?', 'Çakmağın var mı?']),
+    N('der', 'Schraubenzieher', 'Schraubenzieher', 'tornavida', 'şraubıntsiiır', ['Mit dem {Schraubenzieher} repariere ich den Stuhl.', 'Tornavidayla sandalyeyi tamir ediyorum.'], { em: '🪛' }),
+    N('die', 'Zange', 'Zangen', 'pense', 'tsange', ['Die {Zange} ist neu.', 'Pense yeni.']),
+  ],
+});
+
+const tv = vocab({
+  id: 'a2-k-tv',
+  title: 'Televizyon',
+  about: 'dizi, polisiye, sinema filmi, çizgi film, sohbet programı, kanal, belgesel, kumanda',
+  known: ['welchem'],
+  words: [
+    N('die', 'Serie', 'Serien', 'dizi', 'zeeriye', ['Meine Mutter sieht gern {Serien}.', 'Annem dizi izlemeyi sever.']),
+    N('die', 'Folge', 'Folgen', 'bölüm (dizi)', 'folge', ['Heute kommt die neue {Folge}.', 'Bugün yeni bölüm geliyor.'], { id: 'folge-serie' }),
+    N('der', 'Krimi', 'Krimis', 'polisiye (film, kitap)', 'krimi', ['Am Sonntag sehen wir einen {Krimi}.', 'Pazar günü bir polisiye izliyoruz.'], { em: '🕵️' }),
+    N('der', 'Spielfilm', 'Spielfilme', 'sinema filmi (uzun film)', 'şpiilfilm', ['Um acht Uhr kommt ein {Spielfilm}.', 'Saat sekizde bir film var.']),
+    N('der', 'Zeichentrickfilm', 'Zeichentrickfilme', 'çizgi film', 'tsayhıntrikfilm', ['Die Kinder sehen einen {Zeichentrickfilm}.', 'Çocuklar çizgi film izliyor.']),
+    N('die', 'Talkshow', 'Talkshows', 'sohbet programı', 'tookşoo', ['Ich mag keine {Talkshows}.', 'Sohbet programlarını sevmem.']),
+    N('der', 'Kanal', 'Kanäle', 'kanal', 'kanaal', ['Auf welchem {Kanal} kommt das Spiel?', 'Maç hangi kanalda?']),
+    N('die', 'Dokumentation', 'Dokumentationen', 'belgesel', 'dokumentatsyoon', ['Ich sehe eine {Dokumentation} über Tiere.', 'Hayvanlar hakkında bir belgesel izliyorum.']),
+    N('die', 'Fernbedienung', 'Fernbedienungen', 'kumanda', 'fernbediinung', ['Wo ist die {Fernbedienung}?', 'Kumanda nerede?']),
+    V('umschalten', 'schaltet um', 'hat umgeschaltet', 'kanal değiştirmek', 'umşaltın', ['Bitte schalte {um}, der Film ist langweilig.', 'Lütfen kanalı değiştir, film sıkıcı.']),
+  ],
+});
+
+const hobi = vocab({
+  id: 'a2-k-hobi',
+  title: 'Hobiler (2)',
+  about: 'el işi yapmak, örgü örmek, resim çizmek, ata binmek, balık tutmak, tırmanmak, dalmak',
+  words: [
+    V('basteln', 'bastelt', 'hat gebastelt', 'el işi yapmak', 'bastıln', ['Die Kinder {basteln} Sterne aus Papier.', 'Çocuklar kâğıttan yıldız yapıyor.']),
+    V('stricken', 'strickt', 'hat gestrickt', 'örgü örmek', 'ştrikın', ['Meine Mutter {strickt} einen Pullover.', 'Annem bir kazak örüyor.']),
+    V('zeichnen', 'zeichnet', 'hat gezeichnet', 'resim çizmek', 'tsayhnın', ['Mein Sohn {zeichnet} gern Tiere.', 'Oğlum hayvan çizmeyi sever.']),
+    V('reiten', 'reitet', 'ist geritten', 'ata binmek', 'raytın', ['Meine Tochter {reitet} jeden Samstag.', 'Kızım her cumartesi ata biner.']),
+    V('angeln', 'angelt', 'hat geangelt', 'balık tutmak (oltayla)', 'angıln', ['Mein Mann {angelt} am See.', 'Kocam gölde balık tutuyor.'], { em: '🎣' }),
+    V('klettern', 'klettert', 'ist geklettert', 'tırmanmak', 'kletırn', ['Die Kinder {klettern} auf den Baum.', 'Çocuklar ağaca tırmanıyor.'], { em: '🧗' }),
+    V('segeln', 'segelt', 'ist gesegelt', 'yelkenliyle gezmek', 'zeegıln', ['Im Sommer {segeln} wir auf dem Meer.', 'Yazın denizde yelkenliyle geziyoruz.'], { em: '⛵' }),
+    V('tauchen', 'taucht', 'ist getaucht', 'dalmak (suya)', 'tauhın', ['In Antalya {tauchen} wir im Meer.', 'Antalya’da denizde dalıyoruz.'], { em: '🤿' }),
+    N('die', 'Gartenarbeit', '-', 'bahçe işi', 'gartınarbayt', ['Ich mache gern {Gartenarbeit}.', 'Bahçe işi yapmayı severim.']),
+    N('das', 'Fitnessstudio', 'Fitnessstudios', 'spor salonu', 'fitnısştuudyo', ['Ich gehe zweimal pro Woche ins {Fitnessstudio}.', 'Haftada iki kez spor salonuna gidiyorum.'], { em: '🏋️' }),
+    N('das', 'Stadion', 'Stadien', 'stadyum', 'ştaadyon', ['Das Spiel ist im {Stadion}.', 'Maç stadyumda.'], { em: '🏟️' }),
+    N('der', 'Trainer', 'Trainer', 'antrenör', 'treenır', ['Der {Trainer} ist sehr nett.', 'Antrenör çok iyi biri.'], { cat: 'kisi' }),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const A2_KELIME: Record<string, Lesson[]> = {
   'a2-1': [gecmis, aile2, hayat],
-  'a2-2': [donuslu, ayrilan1, ayrilan2, esya2],
-  'a2-3': [dativ, yiyecek2, mutfak2, alisveris2],
+  'a2-2': [donuslu, ayrilan1, ayrilan2, esya2, hareket, ses],
+  'a2-3': [dativ, yiyecek2, mutfak2, alisveris2, yiyecek3],
   'a2-4': [yolculuk, trafik],
-  'a2-5': [baglac, hava2, dunya],
-  'a2-6': [doktor, saglikli],
+  'a2-5': [baglac, hava2, dunya, yon],
+  'a2-6': [doktor, saglikli, vucut],
   'a2-7': [amt, banka],
   'a2-8': [isyeri, okul],
-  'a2-9': [apartman, evisi],
-  'a2-10': [bilgisayar, haber],
-  'a2-11': [spor, tatil, ciftlik, duygu1, duygu2],
+  'a2-9': [apartman, evisi, temizlik, alet],
+  'a2-10': [bilgisayar, haber, tv],
+  'a2-11': [spor, hobi, tatil, ciftlik, duygu1, duygu2],
 };
