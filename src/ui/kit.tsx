@@ -2,7 +2,7 @@
 import { useEffect, useRef, type ReactNode } from 'react';
 import { Icon, type IconName } from './Icon';
 import { href, navigate, paths } from '../router';
-import { splitMarks } from '../engine/text';
+import { ROLES, splitMarks, splitRoles, type Role } from '../engine/text';
 import type { Article } from '../content/types';
 import type { ItemStatus } from '../engine/srs';
 import { STATUS_LABEL } from '../engine/srs';
@@ -139,11 +139,28 @@ export function Pill({ children, tone = 'sand', className }: { children: ReactNo
 
 // ---------------- Texte ----------------
 
-/** Deutscher Text (Lernsprache) mit farbigen Markierungen {…} und Lücken ___. */
+/** Deutscher Text (Lernsprache) mit farbigen Markierungen {…}, Farbrollen [v:…] und Lücken ___. */
 export function De({ children, className }: { children: string; className?: string }) {
-  const parts = splitMarks(children);
+  const parts = splitRoles(children);
   return (
     <span lang="de" className={className}>
+      {parts.map((r, i) =>
+        r.role ? (
+          <span key={i} className={`role role-${r.role}`}>
+            <Marks text={r.text} />
+          </span>
+        ) : (
+          <Marks key={i} text={r.text} />
+        ),
+      )}
+    </span>
+  );
+}
+
+function Marks({ text }: { text: string }) {
+  const parts = splitMarks(text);
+  return (
+    <>
       {parts.map((p, i) =>
         p.mark ? (
           <span key={i} className="mark-de">
@@ -153,7 +170,36 @@ export function De({ children, className }: { children: string; className?: stri
           <Gaps key={i} text={p.text} />
         ),
       )}
-    </span>
+    </>
+  );
+}
+
+/** Türkische Namen der Farbrollen (Konu anlatımı). */
+export const ROLE_LABEL: Record<Role, string> = {
+  v: 'fiil',
+  s: 'özne (kim? ne?)',
+  a: 'nesne – Akkusativ (kimi? neyi?)',
+  d: 'Dativ (kime?)',
+  g: 'Genitiv (kimin?)',
+  t: 'zaman, yer, nasıl',
+  k: 'bağlaç, soru kelimesi',
+  n: 'olumsuzluk',
+};
+
+/** Farbschlüssel: welche Farbe bedeutet was? */
+export function RoleLegend({ roles, className }: { roles: Role[]; className?: string }) {
+  if (!roles.length) return null;
+  return (
+    <div className={cx('rounded-2xl border border-line bg-surface p-3 shadow-card', className)} data-testid="role-legend">
+      <div className="mb-2 text-sm font-bold text-muted">Renklerin anlamı</div>
+      <div className="flex flex-wrap gap-2">
+        {ROLES.filter((r) => roles.includes(r)).map((r) => (
+          <span key={r} className={`role role-${r} text-sm`}>
+            {ROLE_LABEL[r]}
+          </span>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -182,7 +228,13 @@ export function Tr({ children, className }: { children: string; className?: stri
   return (
     <span className={className}>
       {tokens.map((t, i) => {
-        if (t.startsWith('**') && t.endsWith('**')) return <strong key={i}>{t.slice(2, -2)}</strong>;
+        // Fett darf deutsche Stellen enthalten: **`doch`** → fett und deutsch formatiert.
+        if (t.startsWith('**') && t.endsWith('**'))
+          return (
+            <strong key={i}>
+              <Tr>{t.slice(2, -2)}</Tr>
+            </strong>
+          );
         if (t.startsWith('`') && t.endsWith('`'))
           return (
             <span key={i} lang="de" className="rounded-md bg-petrol-soft px-1 font-semibold text-petrol-dark">

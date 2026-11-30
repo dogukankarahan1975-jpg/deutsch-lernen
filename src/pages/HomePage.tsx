@@ -133,6 +133,13 @@ export function HomePage() {
             testId="menu-test"
           />
           <MenuCard
+            to={paths.theory()}
+            icon="bulb"
+            title="Konu anlatımı"
+            text="Bütün dilbilgisi konuları – ayrıntılı ve renkli"
+            testId="menu-theory"
+          />
+          <MenuCard
             to={paths.learned()}
             icon="star"
             title="Öğrendiklerim"

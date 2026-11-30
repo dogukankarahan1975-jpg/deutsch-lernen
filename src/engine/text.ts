@@ -1,8 +1,37 @@
 // Text-Hilfen: Markierungen entfernen, Wörter zerlegen, Antworten vergleichen.
 
 /** Entfernt Hervorhebungs-Klammern {…} aus deutschem Text. */
+/**
+ * Farbrollen in deutschen Beispielen (Konu anlatımı): [v:…] Fiil, [s:…] özne, [a:…] Akkusativ, [d:…] Dativ,
+ * [g:…] Genitiv, [t:…] zaman/yer/nasıl, [k:…] bağlaç/soru kelimesi, [n:…] olumsuzluk.
+ */
+export type Role = 'v' | 's' | 'a' | 'd' | 'g' | 't' | 'k' | 'n';
+export const ROLES: Role[] = ['v', 's', 'a', 'd', 'g', 't', 'k', 'n'];
+const ROLE_SRC = String.raw`\[([vsadgtkn]):([^\]]*)\]`;
+
+/** Entfernt Markierungen ({…} und Farbrollen [v:…]) aus deutschem Text. */
 export function stripMarks(s: string): string {
-  return s.replace(/[{}]/g, '');
+  return s.replace(new RegExp(ROLE_SRC, 'g'), '$2').replace(/[{}]/g, '');
+}
+
+/** Zerlegt deutschen Text in Teile mit und ohne Farbrolle. */
+export function splitRoles(s: string): { text: string; role?: Role }[] {
+  const out: { text: string; role?: Role }[] = [];
+  const re = new RegExp(ROLE_SRC, 'g');
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(s))) {
+    if (m.index > last) out.push({ text: s.slice(last, m.index) });
+    out.push({ text: m[2], role: m[1] as Role });
+    last = m.index + m[0].length;
+  }
+  if (last < s.length) out.push({ text: s.slice(last) });
+  return out;
+}
+
+/** Welche Farbrollen kommen im Text vor? */
+export function rolesIn(s: string): Role[] {
+  return [...new Set(splitRoles(s).flatMap((p) => (p.role ? [p.role] : [])))];
 }
 
 /** Zerlegt deutschen Text in Teile: normale Teile und hervorgehobene Teile. */

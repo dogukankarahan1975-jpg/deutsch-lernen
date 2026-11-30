@@ -13,6 +13,7 @@ export const SPEECH_RATE = { normal: 0.9, yavas: 0.6 } as const;
  */
 export function speechText(de: string, art?: string): string {
   return (art ? `${art} ${de}` : de)
+    .replace(/\[[vsadgtkn]:([^\]]*)\]/g, '$1')
     .replace(/[{}*`]/g, '')
     .replace(/\([^)]*\)/g, ' ')
     .replace(/…|\.{3}/g, ' ')

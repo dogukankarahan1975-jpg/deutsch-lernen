@@ -5,6 +5,7 @@
 // als Satz aus beschrifteten Bausteinen.
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ExplainTable as TableData } from '../content/types';
+import { splitRoles, type Role } from '../engine/text';
 import { cx, De } from '../ui/kit';
 
 export function ExplainTable({ table }: { table: TableData }) {
@@ -113,26 +114,44 @@ function FitTable({ table }: { table: TableData }) {
   );
 }
 
-/** Jede Zeile ist ein Satz; jede Spalte ein beschrifteter Baustein. `hl` hebt Spalten hervor (z. B. die Verben). */
+/** Farbrolle eines Bausteins, der ganz in einer Rolle steht („[s:Ich]“, auch mit Satzzeichen danach). */
+function slotRole(c: string): { role: Role; text: string } | undefined {
+  const parts = splitRoles(c);
+  const marked = parts.filter((p) => p.role);
+  if (marked.length !== 1) return undefined;
+  const rest = parts.filter((p) => !p.role).map((p) => p.text).join('');
+  return /^[\s.,!?;:…]*$/.test(rest) ? { role: marked[0].role!, text: parts.map((p) => p.text).join('') } : undefined;
+}
+
+/**
+ * Jede Zeile ist ein Satz; jede Spalte ein beschrifteter Baustein. `hl` hebt Spalten hervor (z. B. die Verben).
+ * Hat ein Baustein eine Farbrolle (Konu anlatımı), bekommt der ganze Baustein diese Farbe.
+ */
 function SlotTable({ table }: { table: TableData }) {
   return (
     <div className="flex flex-col gap-2" data-testid="explain-table" data-layout="slots">
       {table.rows.map((r, i) => (
         <div key={i} className="rounded-2xl border border-line bg-surface px-3 py-3 shadow-card">
           <div className="flex flex-wrap items-start gap-x-1.5 gap-y-2">
-            {r.map((c, j) => (
-              <div key={j} className="flex flex-col items-center">
-                <span
-                  className={cx(
-                    'rounded-xl px-2.5 py-1 text-lg font-semibold',
-                    table.hl?.includes(j) ? 'bg-petrol text-white' : 'bg-sand text-ink',
-                  )}
-                >
-                  {table.deCols?.includes(j) ? <span lang="de">{c}</span> : c}
-                </span>
-                <span className="mt-1 text-xs font-semibold text-muted">{table.head[j]}</span>
-              </div>
-            ))}
+            {r.map((c, j) => {
+              const de = table.deCols?.includes(j);
+              const hl = table.hl?.includes(j);
+              const rr = de ? slotRole(c) : undefined;
+              return (
+                <div key={j} className="flex flex-col items-center">
+                  <span
+                    className={cx(
+                      'rounded-xl px-2.5 py-1 text-lg font-semibold',
+                      rr ? `role-${rr.role} font-bold` : hl ? 'bg-petrol text-white' : 'bg-sand text-ink',
+                      rr && hl && 'ring-2 ring-current',
+                    )}
+                  >
+                    {de ? <De>{rr ? rr.text : c}</De> : c}
+                  </span>
+                  <span className="mt-1 text-xs font-semibold text-muted">{table.head[j]}</span>
+                </div>
+              );
+            })}
           </div>
         </div>
       ))}

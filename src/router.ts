@@ -56,6 +56,9 @@ export const paths = {
   test: () => '/test',
   testSession: () => '/test/oturum',
   testResult: (id: string) => `/test/sonuc/${encodeURIComponent(id)}`,
+  theory: () => '/konular',
+  /** Themenseite; `fromLesson`: aus welcher Lektion man kommt (Zurück führt dorthin). */
+  theoryTopic: (id: string, fromLesson?: string) => `/konular/${encodeURIComponent(id)}${fromLesson ? `?ders=${encodeURIComponent(fromLesson)}` : ''}`,
   learned: () => '/ogrendiklerim',
   words: () => '/ogrendiklerim/kelimeler',
   settings: () => '/ayarlar',

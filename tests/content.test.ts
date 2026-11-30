@@ -8,15 +8,7 @@ import { meaningsOverlap, orderTiles, wordTokens, stripMarks } from '../src/engi
 import { buildLessonPlan, countExercises } from '../src/engine/lessonPlan';
 
 /** Eigennamen, die überall vorkommen dürfen (Personen, Städte). */
-export const NAMES = new Set(
-  [
-    'Ayşe', 'Ali', 'Mehmet', 'Fatma', 'Emre', 'Elif', 'Zeynep', 'Murat', 'Hasan', 'Leyla', 'Can', 'Deniz', 'Selin', 'Yusuf', 'Hatice', 'Ahmet',
-    'Anna', 'Peter', 'Maria', 'Tom', 'Lisa', 'Paul', 'Lena', 'Max', 'Sophie', 'Jonas', 'Klaus', 'Sabine', 'Thomas', 'Julia', 'Eva', 'Ben',
-    'Müller', 'Schmidt', 'Schneider', 'Fischer', 'Weber', 'Wagner', 'Becker', 'Koch', 'Yılmaz', 'Kaya', 'Demir', 'Şahin', 'Öztürk', 'Aydın',
-    'Berlin', 'Köln', 'Hamburg', 'München', 'Frankfurt', 'Stuttgart', 'Bremen', 'Istanbul', 'Ankara', 'Izmir', 'Antalya', 'Bursa', 'Dortmund',
-    'Goethestraße', 'Hauptstraße', 'Bahnhofstraße', 'Schillerstraße', 'Gartenstraße', 'Lindenstraße',
-  ].map((n) => n.toLowerCase()),
-);
+import { NAMES } from './names';
 
 /** Zusammengesetzte Zahlen (21–99) gelten als bekannt, sobald die Zahlen-Lektion bis 100 gelernt ist. */
 const NUMBER_COMPOUND = /^(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)$/;

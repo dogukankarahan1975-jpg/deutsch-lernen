@@ -148,6 +148,57 @@ select {
   padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
 }
 
+/* Farbrollen in deutschen Beispielen (Konu anlatımı): gleiche Farbe = gleiche Aufgabe im Satz.
+   Dunkle Schrift auf heller Fläche, gut lesbar; Unterstreichung zusätzlich für „olumsuzluk“. */
+.role {
+  border-radius: 0.35em;
+  padding: 0 0.18em;
+  font-weight: 700;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.role-v {
+  color: #a3400b;
+  background: #fde3d1;
+}
+.role-s {
+  color: #1d5592;
+  background: #e2ecf9;
+}
+.role-a {
+  color: #1d6a3b;
+  background: #dcf0e3;
+}
+.role-d {
+  color: #683a9a;
+  background: #eee2f8;
+}
+.role-g {
+  color: #76461b;
+  background: #f1e3d2;
+}
+.role-t {
+  color: #775300;
+  background: #fbedc6;
+}
+.role-k {
+  color: #9a1d58;
+  background: #fbe1ee;
+}
+.role-n {
+  color: #b3261e;
+  background: #fde4e1;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+.role .mark-de {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
 /* Hervorgehobene Teile in deutschen Beispielen (z. B. Endungen). */
 .mark-de {
   color: var(--color-petrol);
