@@ -1,7 +1,8 @@
 // Yardım: Bedienung, Installation auf dem iPhone, Bedeutung der Status.
 import type { ReactNode } from 'react';
 import { paths } from '../router';
-import { Card, InfoBox, Page, StatusPill, TopBar } from '../ui/kit';
+import { Card, InfoBox, Page, RoleLegend, StatusPill, TopBar } from '../ui/kit';
+import { ROLES } from '../engine/text';
 import { Icon } from '../ui/Icon';
 
 function Q({ title, children }: { title: string; children: ReactNode }) {
@@ -31,6 +32,18 @@ export function HelpPage() {
             <li><strong>Özet:</strong> Ne öğrendin, neyi tekrar etmelisin?</li>
           </ol>
           <p>Yanlış cevap sorun değil: aynı soru biraz sonra tekrar gelir.</p>
+        </Q>
+        <Q title="Konu anlatımı nedir?">
+          <p>
+            Ana sayfadaki <strong>“Konu anlatımı”</strong> bölümünde bütün dilbilgisi konuları gruplar hâlinde listelenir: cümle yapısı, zamanlar, sorular, fiiller, hâller, edatlar
+            ve daha fazlası. Bir konuya dokununca ayrıntılı açıklama açılır: nasıl kurulur, ne zaman kullanılır, Türkçeden farkı, sık yapılan hatalar ve karıştırılan konular.
+          </p>
+          <p>
+            Arama kutusuna bir kelime yazarsan (örneğin <span lang="de" className="font-semibold">Perfekt</span> ya da “soru”) konu hemen bulunur. Derslerde de konuya giden
+            kısayollar var; okuduktan sonra <strong>“Derse dön”</strong> ile kaldığın yere dönersin.
+          </p>
+          <p>Örneklerdeki renkler kelimenin cümledeki görevini gösterir:</p>
+          <RoleLegend roles={ROLES} />
         </Q>
         <Q title="Kaldığım yer kaybolur mu?">
           <p>Hayır. Her cevap hemen kaydedilir. Uygulamayı kapatsan da ana sayfadaki <strong>“Dersime devam et”</strong> düğmesi seni kaldığın yere götürür.</p>

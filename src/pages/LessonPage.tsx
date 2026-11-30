@@ -35,6 +35,7 @@ import { Icon } from '../ui/Icon';
 import { SpeakButton } from '../ui/Speak';
 import { speechText } from '../ui/speech';
 import { NotFound } from './NotFound';
+import { TheoryLinks } from './TheoryPages';
 
 export function LessonPage({ lessonId }: { lessonId: string }) {
   const loc = entryById.get(lessonId);
@@ -281,6 +282,7 @@ function IntroStep({ lesson, plan, run }: { lesson: Lesson; plan: LessonPlan; ru
           <div className="text-ink-soft">alıştırma</div>
         </div>
       </div>
+      <TheoryLinks lessonId={lesson.id} className="mt-6" />
       {lp?.status === 'completed' && (
         <div className="mt-5">
           <InfoBox tone="good" icon="check" title="Bu dersi daha önce tamamladın">
@@ -669,6 +671,8 @@ function SummaryStep({ lesson, loc, plan, run, go }: { lesson: Lesson; loc: Less
           </li>
         ))}
       </ul>
+
+      <TheoryLinks lessonId={lesson.id} className="mb-6" />
 
       {(wrongWords.length > 0 || wrongSkills.length > 0) && (
         <>
