@@ -1115,6 +1115,237 @@ const cocuk2 = vocab({
   ],
 });
 
+const ariza = vocab({
+  id: 'b2-k-ariza',
+  title: 'Evde arıza ve enerji',
+  about: 'ev aletleri, tıkalı gider, damlayan musluk, havalandırmak, ısınma masrafları, ampul, sigorta',
+  words: [
+    N('das', 'Haushaltsgerät', 'Haushaltsgeräte', 'ev aleti', 'haushaltsgereet', ['Viele {Haushaltsgeräte} brauchen viel Strom.', 'Birçok ev aleti çok elektrik harcıyor.']),
+    N('der', 'Abfluss', 'Abflüsse', 'gider (lavabo)', 'apflus', ['Der {Abfluss} ist verstopft.', 'Gider tıkalı.']),
+    A('verstopft', 'tıkalı', 'ferştopft', ['Die Toilette ist {verstopft}.', 'Tuvalet tıkalı.']),
+    V('tropfen', 'tropft', 'hat getropft', 'damlamak', 'tropfın', ['Der Wasserhahn {tropft}.', 'Musluk damlatıyor.'], { ich: '–', id: 'tropfen-v' }),
+    V('lüften', 'lüftet', 'hat gelüftet', 'havalandırmak', 'lüftın', ['Bitte {lüften} Sie das Zimmer.', 'Lütfen odayı havalandırın.']),
+    V('heizen', 'heizt', 'hat geheizt', 'ısıtmak', 'haytsın', ['Im Winter {heizen} wir viel.', 'Kışın çok ısıtıyoruz.']),
+    N('die', 'Heizkosten', '-', 'ısınma masrafları (hep çoğul)', 'haytskostın', ['Die {Heizkosten} sind sehr hoch.', 'Isınma masrafları çok yüksek.']),
+    N('der', 'Stromverbrauch', '-', 'elektrik tüketimi', 'ştroomferbrauh', ['Wir wollen den {Stromverbrauch} senken.', 'Elektrik tüketimini düşürmek istiyoruz.']),
+    N('die', 'Glühbirne', 'Glühbirnen', 'ampul', 'glüübirne', ['Die {Glühbirne} ist kaputt.', 'Ampul bozuk.']),
+    N('die', 'Sicherung', 'Sicherungen', 'sigorta (elektrik)', 'zihırung', ['Wo ist die {Sicherung}?', 'Sigorta nerede?']),
+    N('der', 'Rauchmelder', 'Rauchmelder', 'duman dedektörü', 'rauhmeldır', ['Der {Rauchmelder} hängt an der Decke.', 'Duman dedektörü tavanda asılı.']),
+    N('der', 'Feuerlöscher', 'Feuerlöscher', 'yangın söndürücü', 'foyırlöşır', ['Der {Feuerlöscher} steht in der Küche.', 'Yangın söndürücü mutfakta duruyor.'], { em: '🧯' }),
+  ],
+});
+
+const tamir = vocab({
+  id: 'b2-k-tamir',
+  title: 'Tamir ve tadilat',
+  about: 'alet çantası, çekiç, çivi, vida, matkap, fırça, duvar kâğıdı, fayans',
+  words: [
+    N('der', 'Werkzeugkasten', 'Werkzeugkästen', 'alet çantası', 'verktsoykkastın', ['Der {Werkzeugkasten} ist im Keller.', 'Alet çantası bodrumda.'], { em: '🧰' }),
+    N('der', 'Hammer', 'Hämmer', 'çekiç', 'hamır', ['Ich brauche einen {Hammer}.', 'Bir çekice ihtiyacım var.'], { em: '🔨' }),
+    N('der', 'Nagel', 'Nägel', 'çivi', 'naagıl', ['Der {Nagel} ist in der Wand.', 'Çivi duvarda.']),
+    N('die', 'Schraube', 'Schrauben', 'vida', 'şraube', ['Hier fehlt eine {Schraube}.', 'Burada bir vida eksik.'], { em: '🔩' }),
+    N('der', 'Bohrer', 'Bohrer', 'matkap', 'boorır', ['Kannst du mir deinen {Bohrer} leihen?', 'Matkabını bana ödünç verebilir misin?']),
+    V('bohren', 'bohrt', 'hat gebohrt', 'delmek (matkapla)', 'boorın', ['Am Sonntag darf man nicht {bohren}.', 'Pazar günü matkap kullanmak yasak.']),
+    N('der', 'Pinsel', 'Pinsel', 'boya fırçası', 'pinzıl', ['Ich streiche die Wand mit einem {Pinsel}.', 'Duvarı fırçayla boyuyorum.']),
+    V('tapezieren', 'tapeziert', 'hat tapeziert', 'duvar kâğıdı kaplamak', 'tapetsiirın', ['Wir {tapezieren} das Wohnzimmer.', 'Oturma odasına duvar kâğıdı yapıştırıyoruz.']),
+    N('die', 'Tapete', 'Tapeten', 'duvar kâğıdı', 'tapeete', ['Die {Tapete} ist sehr alt.', 'Duvar kâğıdı çok eski.']),
+    N('der', 'Fußboden', 'Fußböden', 'yer döşemesi', 'fuusboodın', ['Der {Fußboden} ist aus Holz.', 'Zemin ahşap.']),
+    N('die', 'Fliese', 'Fliesen', 'fayans', 'fliize', ['Im Bad sind neue {Fliesen}.', 'Banyoda yeni fayanslar var.']),
+    N('der', 'Dachboden', 'Dachböden', 'tavan arası', 'dahboodın', ['Auf dem {Dachboden} ist es warm.', 'Tavan arasında hava sıcak.']),
+  ],
+});
+
+const ulasim = vocab({
+  id: 'b2-k-ulasim',
+  title: 'Ulaşım (B2)',
+  about: 'indirim, aktarma, tren iptali, işe gidip gelmek, araç paylaşımı, elektrikli araba, hız sınırı',
+  words: [
+    N('die', 'Ermäßigung', 'Ermäßigungen', 'indirim (bilet)', 'ermeesigung', ['Für Rentner gibt es eine {Ermäßigung}.', 'Emekliler için indirim var.']),
+    N('der', 'Anschluss', 'Anschlüsse', 'aktarma bağlantısı; bağlantı', 'anşlus', ['Ich habe meinen {Anschluss} verpasst.', 'Aktarma trenimi kaçırdım.']),
+    N('der', 'Zugausfall', 'Zugausfälle', 'tren seferinin iptali', 'tsuukausfal', ['Wegen eines {Zugausfalls} komme ich später.', 'Bir tren iptali yüzünden daha geç geleceğim.']),
+    N('der', 'Ersatzverkehr', '-', 'yedek ulaşım (otobüsle)', 'erzatsferkeer', ['Der Zug fällt aus. Es gibt einen {Ersatzverkehr}.', 'Tren iptal. Yedek ulaşım var.']),
+    N('der', 'Pendler', 'Pendler', 'işe her gün gidip gelen kişi', 'pendlır', ['Viele {Pendler} fahren mit dem Zug.', 'İşe gidip gelen birçok kişi trenle gidiyor.'], { cat: 'kisi' }),
+    V('pendeln', 'pendelt', 'ist gependelt', 'işe her gün gidip gelmek', 'pendıln', ['Ich {pendle} jeden Tag nach Köln.', 'Her gün Köln’e gidip geliyorum.']),
+    N('die', 'Fahrgemeinschaft', 'Fahrgemeinschaften', 'araç paylaşımı', 'faargemaynşaft', ['Wir fahren in einer {Fahrgemeinschaft} zur Arbeit.', 'İşe araç paylaşımıyla gidiyoruz.']),
+    N('das', 'Elektroauto', 'Elektroautos', 'elektrikli araba', 'elektroauto', ['Mein Sohn fährt ein {Elektroauto}.', 'Oğlum elektrikli araba kullanıyor.'], { cat: 'tasit' }),
+    N('die', 'Ladestation', 'Ladestationen', 'şarj istasyonu', 'laadeştatsyoon', ['Wo ist die nächste {Ladestation}?', 'En yakın şarj istasyonu nerede?']),
+    N('das', 'Tempolimit', 'Tempolimits', 'hız sınırı', 'tempolimit', ['Auf der Autobahn gibt es kein {Tempolimit}.', 'Otoyolda hız sınırı yok.']),
+    N('der', 'Berufsverkehr', '-', 'iş saati trafiği', 'beruufsferkeer', ['Im {Berufsverkehr} gibt es viel Stau.', 'İş saati trafiğinde çok sıkışıklık oluyor.']),
+    N('die', 'Umweltzone', 'Umweltzonen', 'çevre bölgesi (araç kısıtlaması)', 'umvelttsoone', ['In die {Umweltzone} dürfen nur saubere Autos.', 'Çevre bölgesine sadece temiz arabalar girebilir.']),
+  ],
+});
+
+const toplumsal = vocab({
+  id: 'b2-k-toplumsal',
+  title: 'Toplumsal değişim',
+  about: 'kaldırmak, getirmek, genişletmek, çaba göstermek, kabul görmek, uyum sağlamak',
+  words: [
+    V('abschaffen', 'schafft ab', 'hat abgeschafft', 'kaldırmak (kural vb.)', 'apşafın', ['Die Regierung schafft die Gebühr {ab}.', 'Hükümet harcı kaldırıyor.']),
+    V('einführen', 'führt ein', 'hat eingeführt', 'getirmek (yeni kural vb.)', 'aynfüürın', ['Die Schule führt eine neue Regel {ein}.', 'Okul yeni bir kural getiriyor.']),
+    V('ausbauen', 'baut aus', 'hat ausgebaut', 'genişletmek', 'ausbauın', ['Die Firma baut den Vertrieb {aus}.', 'Firma satış bölümünü genişletiyor.']),
+    V('einsetzen', 'setzt ein', 'hat eingesetzt', 'kullanmak, görevlendirmek', 'aynzetsın', ['Die Firma setzt Roboter {ein}.', 'Firma robot kullanıyor.']),
+    V('sich einsetzen', 'setzt sich ein', 'hat sich eingesetzt', 'çaba göstermek (für)', 'zih aynzetsın', ['Sie setzt sich für Kinder {ein}.', 'Çocuklar için çaba gösteriyor.']),
+    V('sich durchsetzen', 'setzt sich durch', 'hat sich durchgesetzt', 'kabul görmek', 'zih durhzetsın', ['Das Elektroauto setzt sich langsam {durch}.', 'Elektrikli araba yavaş yavaş kabul görüyor.']),
+    V('durchsetzen', 'setzt durch', 'hat durchgesetzt', 'uygulatmak', 'durhzetsın', ['Die Regierung setzt das Gesetz {durch}.', 'Hükümet yasayı uyguluyor.']),
+    V('sich anpassen', 'passt sich an', 'hat sich angepasst', 'uyum sağlamak', 'zih anpasın', ['Die Kinder passen sich schnell {an}.', 'Çocuklar çabuk uyum sağlıyor.']),
+    V('anpassen', 'passt an', 'hat angepasst', 'uyarlamak', 'anpasın', ['Wir passen die Preise {an}.', 'Fiyatları uyarlıyoruz.']),
+    N('die', 'Einführung', 'Einführungen', 'getirilme; tanıtım', 'aynfüürung', ['Die {Einführung} ist am Montag.', 'Tanıtım pazartesi.']),
+  ],
+});
+
+const sifat1 = vocab({
+  id: 'b2-k-sifat1',
+  title: 'Sıfatlar (B2-1)',
+  about: 'makul, zahmetli, ayrıntılı, önemli, sınırlı, bilinçli, etkili, belirleyici, şaşırtıcı',
+  words: [
+    A('angemessen', 'makul, uygun', 'angemesın', ['Der Preis ist {angemessen}.', 'Fiyat makul.']),
+    A('anspruchsvoll', 'zorlu, yüksek beklentili', 'anşpruhsfol', ['Die Arbeit ist sehr {anspruchsvoll}.', 'İş çok zorlu.']),
+    A('aufwendig', 'zahmetli, masraflı', 'aufvendih', ['Das Essen ist sehr {aufwendig}.', 'Yemek çok zahmetli.']),
+    A('ausführlich', 'ayrıntılı', 'ausfüürlih', ['Bitte beschreiben Sie das {ausführlich}.', 'Lütfen bunu ayrıntılı anlatın.']),
+    A('bedeutend', 'önemli, ünlü', 'bedoytınt', ['Das ist ein {bedeutender} Tag für uns.', 'Bu bizim için önemli bir gün.']),
+    A('begrenzt', 'sınırlı', 'begrentst', ['Die Plätze sind {begrenzt}.', 'Yerler sınırlı.']),
+    A('bewusst', 'bilinçli', 'bevust', ['Ich ernähre mich {bewusst}.', 'Bilinçli besleniyorum.']),
+    A('effektiv', 'etkili', 'efektiif', ['Die Methode ist sehr {effektiv}.', 'Yöntem çok etkili.']),
+    A('eigenständig', 'kendi başına', 'aygınştendih', ['Mein Sohn arbeitet {eigenständig}.', 'Oğlum kendi başına çalışıyor.']),
+    A('entscheidend', 'belirleyici', 'entşaydınt', ['Das ist der {entscheidende} Punkt.', 'Belirleyici nokta bu.']),
+    A('erheblich', 'önemli ölçüde', 'erheeplih', ['Der Unterschied ist {erheblich}.', 'Fark önemli ölçüde büyük.']),
+    A('erstaunlich', 'şaşırtıcı', 'erştaunlih', ['Das ist {erstaunlich}!', 'Bu şaşırtıcı!']),
+  ],
+});
+
+const sifat2 = vocab({
+  id: 'b2-k-sifat2',
+  title: 'Sıfatlar (B2-2)',
+  about: 'ilerici, toplumsal, titiz, yararlı, yoğun, kısıtlı, karmaşık, uzun ve kısa vadeli',
+  words: [
+    A('fortschrittlich', 'ilerici, modern', 'fortşritlih', ['Die Firma ist sehr {fortschrittlich}.', 'Firma çok ilerici.']),
+    A('gesellschaftlich', 'toplumsal', 'gezelşaftlih', ['Das ist ein {gesellschaftliches} Problem.', 'Bu toplumsal bir sorun.']),
+    A('gezielt', 'hedefli', 'getsiilt', ['Wir helfen {gezielt}.', 'Hedefli yardım ediyoruz.']),
+    A('gründlich', 'titiz, iyice', 'grüntlih', ['Bitte lesen Sie den Vertrag {gründlich}.', 'Lütfen sözleşmeyi iyice okuyun.']),
+    A('hilfreich', 'yararlı', 'hilfrayh', ['Ihr Tipp war sehr {hilfreich}.', 'Tavsiyeniz çok yararlıydı.']),
+    A('intensiv', 'yoğun', 'intenziif', ['Ich mache einen {intensiven} Deutschkurs.', 'Yoğun bir Almanca kursuna gidiyorum.']),
+    A('knapp', 'kıt, kısıtlı', 'knap', ['Die Zeit ist {knapp}.', 'Zaman kısıtlı.']),
+    A('komplex', 'karmaşık', 'kompleks', ['Das Thema ist sehr {komplex}.', 'Konu çok karmaşık.']),
+    A('langfristig', 'uzun vadeli', 'langfristih', ['Wir brauchen eine {langfristige} Lösung.', 'Uzun vadeli bir çözüme ihtiyacımız var.']),
+    A('kurzfristig', 'kısa vadeli; son dakika', 'kurtsfristih', ['Der Termin wurde {kurzfristig} abgesagt.', 'Randevu son dakika iptal edildi.']),
+    A('maßgeblich', 'belirleyici', 'maasgeeplih', ['Seine Hilfe war {maßgeblich}.', 'Yardımı belirleyiciydi.']),
+    A('nachvollziehbar', 'anlaşılır', 'naahfoltsiibaar', ['Ihre Entscheidung ist {nachvollziehbar}.', 'Kararınız anlaşılır.']),
+  ],
+});
+
+const sifat3 = vocab({
+  id: 'b2-k-sifat3',
+  title: 'Sıfatlar (B2-3)',
+  about: 'siyasi, hukukî, anlamsız, özenli, kapsamlı, kaçınılmaz, çok çeşitli, dikkatli, ekonomik',
+  words: [
+    A('politisch', 'siyasi', 'politiş', ['Das ist eine {politische} Frage.', 'Bu siyasi bir soru.']),
+    A('rechtlich', 'hukukî', 'rehtlih', ['Das ist {rechtlich} nicht erlaubt.', 'Bu hukuken yasak.']),
+    A('relevant', 'konuyla ilgili, önemli', 'relevant', ['Das ist nicht {relevant}.', 'Bu konuyla ilgili değil.']),
+    A('sinnlos', 'anlamsız', 'zinloos', ['Das ist {sinnlos}.', 'Bu anlamsız.']),
+    A('sorgfältig', 'özenli', 'zorkfeltih', ['Sie arbeitet sehr {sorgfältig}.', 'Çok özenli çalışıyor.']),
+    A('umfangreich', 'kapsamlı', 'umfangrayh', ['Das Buch ist sehr {umfangreich}.', 'Kitap çok kapsamlı.']),
+    A('unvermeidlich', 'kaçınılmaz', 'unfermaydlih', ['Das war {unvermeidlich}.', 'Bu kaçınılmazdı.']),
+    A('vergleichbar', 'karşılaştırılabilir, benzer', 'ferglayhbaar', ['Die Preise sind {vergleichbar}.', 'Fiyatlar benzer.']),
+    A('vielfältig', 'çok çeşitli', 'fiilfeltih', ['Das Angebot ist sehr {vielfältig}.', 'Seçenekler çok çeşitli.']),
+    A('vorsichtig', 'dikkatli', 'foorzihtih', ['Bitte fahren Sie {vorsichtig}.', 'Lütfen dikkatli sürün.']),
+    A('wirtschaftlich', 'ekonomik', 'virtşaftlih', ['Die {wirtschaftliche} Lage ist schwierig.', 'Ekonomik durum zor.']),
+    A('zahlreich', 'çok sayıda', 'tsaalrayh', ['Es gab {zahlreiche} Fragen.', 'Çok sayıda soru vardı.']),
+  ],
+});
+
+const sifat4 = vocab({
+  id: 'b2-k-sifat4',
+  title: 'Sıfatlar (B2-4)',
+  about: 'mükemmel, tek tip, ciddi, uygun, muazzam, şiddetli, somut, kusurlu, insani, yararlı',
+  words: [
+    A('zwangsläufig', 'kaçınılmaz olarak', 'tsvangsloyfih', ['Das ist {zwangsläufig} so.', 'Bu kaçınılmaz olarak böyle.']),
+    A('ausgezeichnet', 'mükemmel', 'ausgetsayhnıt', ['Das Essen ist {ausgezeichnet}.', 'Yemek mükemmel.']),
+    A('beträchtlich', 'hatırı sayılır', 'betrehtlih', ['Der Schaden ist {beträchtlich}.', 'Hasar hatırı sayılır.']),
+    A('einheitlich', 'tek tip', 'aynhaytlih', ['Alle tragen {einheitliche} Kleidung.', 'Herkes tek tip kıyafet giyiyor.']),
+    A('ernsthaft', 'ciddi', 'ernsthaft', ['Wir müssen {ernsthaft} sprechen.', 'Ciddi konuşmamız lazım.']),
+    A('geeignet', 'uygun', 'geaygnıt', ['Der Film ist nicht für Kinder {geeignet}.', 'Film çocuklar için uygun değil.']),
+    A('gewaltig', 'muazzam', 'gevaltih', ['Der Unterschied ist {gewaltig}.', 'Fark muazzam.']),
+    A('heftig', 'şiddetli', 'heftih', ['Es gab einen {heftigen} Sturm.', 'Şiddetli bir fırtına oldu.']),
+    A('konkret', 'somut', 'konkreet', ['Haben Sie ein {konkretes} Beispiel?', 'Somut bir örneğiniz var mı?']),
+    A('mangelhaft', 'yetersiz, kusurlu', 'mangılhaft', ['Die Qualität ist {mangelhaft}.', 'Kalite yetersiz.']),
+    A('menschlich', 'insani', 'menşlih', ['Das ist ganz {menschlich}.', 'Bu çok insani.']),
+    A('nützlich', 'yararlı', 'nütslih', ['Das Wörterbuch ist sehr {nützlich}.', 'Sözlük çok yararlı.']),
+  ],
+});
+
+const sifat5 = vocab({
+  id: 'b2-k-sifat5',
+  title: 'Sıfatlar (B2-5)',
+  about: 'kocaman, korkunç, sosyal, istikrarlı, beklenmedik, alışılmadık, sayısız, değerli',
+  words: [
+    A('riesig', 'kocaman', 'riizih', ['Das Haus ist {riesig}.', 'Ev kocaman.']),
+    A('schrecklich', 'korkunç', 'şreklih', ['Das Wetter ist {schrecklich}.', 'Hava korkunç.']),
+    A('sozial', 'sosyal', 'zotsyaal', ['Sie arbeitet in einem {sozialen} Beruf.', 'Sosyal bir meslekte çalışıyor.']),
+    A('stabil', 'istikrarlı, sağlam', 'ştabiil', ['Die Lage ist {stabil}.', 'Durum istikrarlı.']),
+    A('unerwartet', 'beklenmedik', 'unervartıt', ['Das kam {unerwartet}.', 'Bu beklenmedik oldu.']),
+    A('ungewöhnlich', 'alışılmadık', 'ungevöönlih', ['Das ist sehr {ungewöhnlich}.', 'Bu çok alışılmadık.']),
+    A('unzählig', 'sayısız', 'untseelih', ['Es gibt {unzählige} Möglichkeiten.', 'Sayısız olasılık var.']),
+    A('wertvoll', 'değerli', 'veertfol', ['Der Ring ist sehr {wertvoll}.', 'Yüzük çok değerli.']),
+  ],
+});
+
+const online1 = vocab({
+  id: 'b2-k-online1',
+  title: 'İnternetten alışveriş (1)',
+  about: 'teslim süresi, kargo, iade, müşteri hesabı, sipariş onayı, ödeme şekli, sepet',
+  words: [
+    N('die', 'Lieferzeit', 'Lieferzeiten', 'teslim süresi', 'liifırtsayt', ['Die {Lieferzeit} ist drei Tage.', 'Teslim süresi üç gün.']),
+    N('der', 'Versand', '-', 'gönderim, kargo', 'ferzant', ['Der {Versand} ist schnell.', 'Kargo hızlı.']),
+    N('die', 'Versandkosten', '-', 'kargo ücreti (hep çoğul)', 'ferzantkostın', ['Die {Versandkosten} sind fünf Euro.', 'Kargo ücreti beş euro.']),
+    N('die', 'Retoure', 'Retouren', 'iade paketi', 'retuure', ['Ich schicke die Hose als {Retoure} zurück.', 'Pantolonu iade paketi olarak geri gönderiyorum.']),
+    N('das', 'Kundenkonto', 'Kundenkonten', 'müşteri hesabı', 'kundınkonto', ['Ich melde mich in meinem {Kundenkonto} an.', 'Müşteri hesabıma giriş yapıyorum.']),
+    N('die', 'Bestellbestätigung', 'Bestellbestätigungen', 'sipariş onayı', 'beştelbeşteetigung', ['Ich warte auf die {Bestellbestätigung}.', 'Sipariş onayını bekliyorum.']),
+    N('die', 'Lieferadresse', 'Lieferadressen', 'teslimat adresi', 'liifıradrese', ['Bitte geben Sie die {Lieferadresse} ein.', 'Lütfen teslimat adresini girin.']),
+    N('die', 'Zahlungsart', 'Zahlungsarten', 'ödeme şekli', 'tsaalungsaart', ['Welche {Zahlungsart} möchten Sie?', 'Hangi ödeme şeklini istersiniz?']),
+    N('der', 'Warenkorb', 'Warenkörbe', 'alışveriş sepeti (internet)', 'vaarınkorp', ['Die Jacke liegt im {Warenkorb}.', 'Ceket sepette.']),
+    V('stornieren', 'storniert', 'hat storniert', 'iptal etmek (sipariş)', 'ştorniirın', ['Ich möchte die Bestellung {stornieren}.', 'Siparişi iptal etmek istiyorum.']),
+    N('die', 'Stornierung', 'Stornierungen', 'iptal (sipariş)', 'ştorniirung', ['Die {Stornierung} ist kostenlos.', 'İptal ücretsiz.']),
+    N('die', 'Bewertung', 'Bewertungen', 'değerlendirme (yorum)', 'beveertung', ['Das Produkt hat gute {Bewertungen}.', 'Ürünün iyi değerlendirmeleri var.']),
+  ],
+});
+
+const online2 = vocab({
+  id: 'b2-k-online2',
+  title: 'İnternetten alışveriş (2)',
+  about: 'tükendi, stokta, kargo ücretsiz, indirim kodu, peşin ödeme, kapıda ödeme, fatura adresi',
+  words: [
+    A('ausverkauft', 'tükenmiş', 'ausferkauft', ['Die Schuhe sind {ausverkauft}.', 'Ayakkabılar tükendi.']),
+    A('lieferbar', 'teslim edilebilir', 'liifırbaar', ['Die Jacke ist sofort {lieferbar}.', 'Ceket hemen teslim edilebilir.']),
+    A('versandkostenfrei', 'kargo ücretsiz', 'ferzantkostınfray', ['Ab 50 Euro ist die Lieferung {versandkostenfrei}.', '50 eurodan itibaren kargo ücretsiz.']),
+    N('der', 'Gutscheincode', 'Gutscheincodes', 'indirim kodu', 'guutşaynkoot', ['Ich gebe den {Gutscheincode} ein.', 'İndirim kodunu giriyorum.']),
+    N('die', 'Rabattaktion', 'Rabattaktionen', 'indirim kampanyası', 'rabataktsyoon', ['Die {Rabattaktion} gilt nur heute.', 'İndirim kampanyası sadece bugün geçerli.']),
+    N('die', 'Vorkasse', '-', 'önceden ödeme', 'foorkase', ['Bei {Vorkasse} bezahlen Sie vor der Lieferung.', 'Önceden ödemede teslimattan önce ödersiniz.']),
+    N('die', 'Nachnahme', '-', 'kapıda ödeme', 'naahnaame', ['Bei {Nachnahme} bezahlen Sie an der Tür.', 'Kapıda ödemede ödemeyi kapıda yaparsınız.']),
+    N('die', 'Rechnungsadresse', 'Rechnungsadressen', 'fatura adresi', 'rehnungsadrese', ['Die {Rechnungsadresse} ist anders als die Lieferadresse.', 'Fatura adresi teslimat adresinden farklı.']),
+  ],
+});
+
+const seyahat = vocab({
+  id: 'b2-k-seyahat',
+  title: 'Seyahat (B2)',
+  about: 'seyahat sigortası, paket tur, gemi turu, tur şirketi, tatil evi, kamp alanı, sezon',
+  known: ['teurer'],
+  words: [
+    N('die', 'Reiseversicherung', 'Reiseversicherungen', 'seyahat sigortası', 'rayzeferzihırung', ['Haben Sie eine {Reiseversicherung}?', 'Seyahat sigortanız var mı?']),
+    N('die', 'Pauschalreise', 'Pauschalreisen', 'paket tur', 'pauşaalrayze', ['Wir buchen eine {Pauschalreise} nach Antalya.', 'Antalya’ya paket tur alıyoruz.']),
+    N('die', 'Rundreise', 'Rundreisen', 'tur (gezi)', 'runtrayze', ['Wir machen eine {Rundreise} durch die Türkei.', 'Türkiye’de bir tur yapıyoruz.']),
+    N('die', 'Kreuzfahrt', 'Kreuzfahrten', 'gemi turu', 'kroytsfaart', ['Meine Eltern machen eine {Kreuzfahrt}.', 'Annemle babam gemi turuna çıkıyor.']),
+    N('der', 'Reiseveranstalter', 'Reiseveranstalter', 'tur şirketi', 'rayzeferanştaltır', ['Der {Reiseveranstalter} hat die Reise abgesagt.', 'Tur şirketi yolculuğu iptal etti.']),
+    N('das', 'Reiseziel', 'Reiseziele', 'seyahat hedefi', 'rayzetsiil', ['Was ist Ihr {Reiseziel}?', 'Seyahat hedefiniz neresi?']),
+    N('das', 'Ferienhaus', 'Ferienhäuser', 'tatil evi', 'feeriyınhaus', ['Wir mieten ein {Ferienhaus} am Meer.', 'Deniz kenarında bir tatil evi kiralıyoruz.']),
+    N('der', 'Campingplatz', 'Campingplätze', 'kamp alanı', 'kempingplats', ['Der {Campingplatz} ist direkt am See.', 'Kamp alanı gölün hemen yanında.']),
+    N('die', 'Jugendherberge', 'Jugendherbergen', 'gençlik hosteli', 'yuugıntherberge', ['Die Schüler übernachten in der {Jugendherberge}.', 'Öğrenciler gençlik hostelinde kalıyor.']),
+    N('die', 'Hauptsaison', 'Hauptsaisons', 'yüksek sezon', 'hauptzezong', ['In der {Hauptsaison} ist alles teurer.', 'Yüksek sezonda her şey daha pahalı.']),
+    N('die', 'Nebensaison', 'Nebensaisons', 'düşük sezon', 'neebınzezong', ['In der {Nebensaison} ist es ruhig.', 'Düşük sezonda ortalık sakin.']),
+    N('das', 'Handgepäck', '-', 'el bagajı', 'hantgepek', ['Ich habe nur {Handgepäck}.', 'Sadece el bagajım var.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
@@ -1122,8 +1353,8 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-3': [tahmin1, tahmin2, kavram2, kavram3],
   'b2-4': [calisma1, calisma2, ekonomi1, ekonomi2, basvuru1, basvuru2, basvuru3, degisim],
   'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2, kisilik1, kisilik2, cocuk1, cocuk2],
-  'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3],
-  'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2],
-  'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4],
-  'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2],
+  'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3, ariza, tamir, ulasim],
+  'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2, toplumsal],
+  'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4, sifat1, sifat2, sifat3],
+  'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat],
 };
