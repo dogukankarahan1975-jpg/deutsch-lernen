@@ -36,7 +36,6 @@ const fiil3 = vocab({
     V('unterrichten', 'unterrichtet', 'hat unterrichtet', 'ders vermek', 'untırrihtın', ['Meine Tochter {unterrichtet} an einer Schule.', 'Kızım bir okulda ders veriyor.']),
     V('beibringen', 'bringt bei', 'hat beigebracht', 'öğretmek', 'baybringın', ['Meine Mutter hat mir Kochen {beigebracht}.', 'Annem bana yemek yapmayı öğretti.']),
     V('betreuen', 'betreut', 'hat betreut', 'bakmak, ilgilenmek', 'betroyın', ['Die Oma {betreut} die Kinder.', 'Büyükanne çocuklara bakıyor.']),
-    V('versorgen', 'versorgt', 'hat versorgt', 'bakmak, ihtiyacını karşılamak', 'ferzorgın', ['Ich {versorge} meine Mutter.', 'Anneme bakıyorum.']),
     V('pflegen', 'pflegt', 'hat gepflegt', 'bakım yapmak (hasta, bahçe)', 'pfleegın', ['Ich {pflege} meinen Garten.', 'Bahçeme bakıyorum.']),
     V('geschehen', 'geschieht', 'ist geschehen', 'olmak, meydana gelmek', 'geşeeın', ['Was ist {geschehen}?', 'Ne oldu?'], { ich: '–' }),
     V('erfahren', 'erfährt', 'hat erfahren', 'öğrenmek (haber almak)', 'erfaarın', ['Wann hast du das {erfahren}?', 'Bunu ne zaman öğrendin?']),
@@ -97,6 +96,7 @@ const sifat3 = vocab({
     A('fair', 'adil (oyunda)', 'feer', ['Das Spiel war {fair}.', 'Oyun adildi.']),
     A('ehemalig', 'eski (önceki)', 'eeemaalih', ['Das ist mein {ehemaliger} Chef.', 'Bu benim eski şefim.']),
     A('zukünftig', 'gelecekteki', 'tsuukünftih', ['Was sind Ihre {zukünftigen} Pläne?', 'Gelecekteki planlarınız neler?']),
+    A('geschmacklos', 'tatsız; zevksiz', 'geşmaklos', ['Die Tomaten sind {geschmacklos}.', 'Domatesler tatsız.']),
   ],
 });
 
@@ -116,7 +116,6 @@ const olcu = vocab({
     N('die', 'Weise', 'Weisen', 'tarz, şekil', 'vayze', ['Das mache ich auf meine {Weise}.', 'Bunu kendi tarzımda yaparım.']),
     N('das', 'Verhältnis', 'Verhältnisse', 'ilişki; oran', 'ferheltnis', ['Ich habe ein gutes {Verhältnis} zu meinem Chef.', 'Şefimle iyi bir ilişkim var.']),
     N('die', 'Entfernung', 'Entfernungen', 'mesafe, uzaklık', 'entfernung', ['Die {Entfernung} ist nicht groß.', 'Mesafe büyük değil.']),
-    N('der', 'Abstand', 'Abstände', 'aralık, mesafe', 'apştant', ['Bitte halten Sie {Abstand}!', 'Lütfen mesafe bırakın!']),
     N('der', 'Rand', 'Ränder', 'kenar', 'rant', ['Das Haus steht am {Rand} der Stadt.', 'Ev şehrin kenarında.']),
   ],
 });
@@ -128,10 +127,11 @@ const etki = vocab({
   words: [
     N('die', 'Verantwortung', '-', 'sorumluluk', 'ferantvortung', ['Ich trage die {Verantwortung}.', 'Sorumluluk bende.']),
     N('die', 'Wirkung', 'Wirkungen', 'etki (ilaç vb.)', 'virkung', ['Das Medikament hat eine schnelle {Wirkung}.', 'İlacın etkisi hızlı.']),
-    N('der', 'Einfluss', 'Einflüsse', 'etki, nüfuz', 'aynflus', ['Das Wetter hat {Einfluss} auf meine Laune.', 'Hava ruh hâlimi etkiliyor.']),
     N('der', 'Nutzen', '-', 'fayda', 'nutsın', ['Der {Nutzen} ist groß.', 'Faydası büyük.']),
     N('die', 'Wirklichkeit', '-', 'gerçeklik', 'virklihkayt', ['In {Wirklichkeit} ist alles anders.', 'Gerçekte her şey farklı.']),
     N('das', 'Mittel', 'Mittel', 'araç; ilaç', 'mitıl', ['Haben Sie ein {Mittel} gegen Husten?', 'Öksürüğe karşı bir ilacınız var mı?']),
+    V('versorgen', 'versorgt', 'hat versorgt', 'bakmak, ihtiyacını karşılamak', 'ferzorgın', ['Ich {versorge} meine Mutter.', 'Anneme bakıyorum.']),
+    N('der', 'Abstand', 'Abstände', 'aralık, mesafe', 'apştant', ['Bitte halten Sie {Abstand}!', 'Lütfen mesafe bırakın!']),
   ],
 });
 
@@ -189,6 +189,7 @@ const anlasmazlik = vocab({
     V('verzeihen', 'verzeiht', 'hat verziehen', 'affetmek', 'fertsayın', ['Bitte {verzeihen} Sie mir.', 'Lütfen beni affedin.']),
     N('das', 'Verständnis', '-', 'anlayış', 'ferştentnis', ['Danke für Ihr {Verständnis}.', 'Anlayışınız için teşekkürler.']),
     N('die', 'Ordnung', '-', 'düzen', 'ordnung', ['Alles ist in {Ordnung}.', 'Her şey yolunda.']),
+    N('der', 'Einfluss', 'Einflüsse', 'etki, nüfuz', 'aynflus', ['Das Wetter hat {Einfluss} auf meine Laune.', 'Hava ruh hâlimi etkiliyor.']),
   ],
 });
 
@@ -200,7 +201,6 @@ const seyahat = vocab({
   words: [
     N('die', 'Unterkunft', 'Unterkünfte', 'konaklama yeri', 'untırkunft', ['Wir suchen eine {Unterkunft}.', 'Bir konaklama yeri arıyoruz.']),
     N('die', 'Buchung', 'Buchungen', 'rezervasyon (kayıt)', 'buuhung', ['Ihre {Buchung} ist bestätigt.', 'Rezervasyonunuz onaylandı.']),
-    N('die', 'Reservierung', 'Reservierungen', 'rezervasyon (yer ayırtma)', 'rezerviirung', ['Haben Sie eine {Reservierung}?', 'Rezervasyonunuz var mı?']),
     V('reservieren', 'reserviert', 'hat reserviert', 'yer ayırtmak', 'rezerviirın', ['Ich möchte einen Tisch {reservieren}.', 'Bir masa ayırtmak istiyorum.']),
     N('die', 'Sehenswürdigkeit', 'Sehenswürdigkeiten', 'görülmeye değer yer', 'zeeınsvürdihkayt', ['Köln hat viele {Sehenswürdigkeiten}.', 'Köln’de görülecek birçok yer var.']),
     N('die', 'Stadtrundfahrt', 'Stadtrundfahrten', 'şehir turu', 'ştatruntfaart', ['Wir machen eine {Stadtrundfahrt}.', 'Şehir turu yapıyoruz.']),
@@ -358,7 +358,7 @@ const mutfak2 = vocab({
 const tat = vocab({
   id: 'b1p-k-tat',
   title: 'Tatlar',
-  about: 'tat, yağlı, acı, baharatlı, nefis, yavan, çıtır, sulu, yumuşak, hafif, tatsız',
+  about: 'tat, yağlı, acı, baharatlı, nefis, yavan, çıtır, sulu, yumuşak, hafif',
   words: [
     N('der', 'Geschmack', 'Geschmäcker', 'tat; zevk', 'geşmak', ['Die Suppe hat einen guten {Geschmack}.', 'Çorbanın tadı güzel.']),
     A('fettig', 'yağlı', 'fetih', ['Die Pommes sind zu {fettig}.', 'Patates kızartması çok yağlı.']),
@@ -370,7 +370,7 @@ const tat = vocab({
     A('saftig', 'sulu', 'zaftih', ['Die Orangen sind sehr {saftig}.', 'Portakallar çok sulu.']),
     A('zart', 'yumuşak (et); narin', 'tsaart', ['Das Fleisch ist sehr {zart}.', 'Et çok yumuşak.']),
     A('mild', 'hafif (acı değil)', 'milt', ['Der Käse ist {mild}.', 'Peynir hafif.']),
-    A('geschmacklos', 'tatsız; zevksiz', 'geşmaklos', ['Die Tomaten sind {geschmacklos}.', 'Domatesler tatsız.']),
+    N('die', 'Reservierung', 'Reservierungen', 'rezervasyon (yer ayırtma)', 'rezerviirung', ['Haben Sie eine {Reservierung}?', 'Rezervasyonunuz var mı?']),
   ],
 });
 

@@ -240,7 +240,7 @@ const malzeme = vocab({
     N('das', 'Gold', '-', 'altın', 'golt', ['Der Ring ist aus {Gold}.', 'Yüzük altından.']),
     N('das', 'Silber', '-', 'gümüş', 'zilbır', ['Die Kette ist aus {Silber}.', 'Kolye gümüşten.']),
     A('weich', 'yumuşak', 'vayh', ['Das Kissen ist sehr {weich}.', 'Yastık çok yumuşak.']),
-    A('hart', 'sert', 'hart', ['Das Brot ist {hart}.', 'Ekmek sert.']),
+    A('schmal', 'dar, ince', 'şmaal', ['Der Weg ist sehr {schmal}.', 'Yol çok dar.']),
   ],
   notes: [
     {
@@ -268,9 +268,9 @@ const sekil = vocab({
     A('flach', 'düz, yassı', 'flah', ['Das Land ist hier sehr {flach}.', 'Arazi burada çok düz.']),
     A('spitz', 'sivri', 'şpits', ['Das Messer ist sehr {spitz}.', 'Bıçak çok sivri.']),
     A('breit', 'geniş', 'brayt', ['Die Straße ist sehr {breit}.', 'Cadde çok geniş.']),
-    A('schmal', 'dar, ince', 'şmaal', ['Der Weg ist sehr {schmal}.', 'Yol çok dar.']),
     A('tief', 'derin', 'tiif', ['Der See ist sehr {tief}.', 'Göl çok derin.']),
     A('niedrig', 'alçak, düşük', 'niidrih', ['Die Decke ist sehr {niedrig}.', 'Tavan çok alçak.']),
+    A('hart', 'sert', 'hart', ['Das Brot ist {hart}.', 'Ekmek sert.']),
   ],
 });
 
@@ -282,9 +282,7 @@ const uretim = vocab({
   words: [
     V('herstellen', 'stellt her', 'hat hergestellt', 'üretmek, imal etmek', 'heerştelın', ['Hier werden Autos {hergestellt}.', 'Burada arabalar üretiliyor.']),
     N('die', 'Herstellung', '-', 'imalat, üretim', 'heerştelung', ['Die {Herstellung} dauert drei Tage.', 'Üretim üç gün sürüyor.']),
-    V('produzieren', 'produziert', 'hat produziert', 'üretmek', 'produtsiirın', ['Die Firma {produziert} Möbel.', 'Firma mobilya üretiyor.']),
     N('das', 'Produkt', 'Produkte', 'ürün', 'produkt', ['Das {Produkt} ist sehr gut.', 'Ürün çok iyi.']),
-    N('die', 'Produktion', 'Produktionen', 'üretim', 'produktsyoon', ['Ich arbeite in der {Produktion}.', 'Üretimde çalışıyorum.']),
     N('die', 'Maschine', 'Maschinen', 'makine', 'maşiine', ['Die {Maschine} ist kaputt.', 'Makine bozuk.']),
     N('das', 'Material', 'Materialien', 'malzeme', 'materiyaal', ['Das {Material} ist sehr gut.', 'Malzeme çok iyi.']),
     N('die', 'Industrie', 'Industrien', 'sanayi', 'industrii', ['In der Stadt gibt es viel {Industrie}.', 'Şehirde çok sanayi var.']),
@@ -380,7 +378,6 @@ const fiil = vocab({
     V('verbessern', 'verbessert', 'hat verbessert', 'geliştirmek, düzeltmek', 'ferbesırn', ['Ich möchte mein Deutsch {verbessern}.', 'Almancamı geliştirmek istiyorum.']),
     V('beschreiben', 'beschreibt', 'hat beschrieben', 'tarif etmek, anlatmak', 'beşraybın', ['Können Sie den Mann {beschreiben}?', 'Adamı tarif edebilir misiniz?']),
     V('verlangen', 'verlangt', 'hat verlangt', 'istemek, talep etmek', 'ferlangın', ['Der Vermieter {verlangt} mehr Geld.', 'Ev sahibi daha fazla para istiyor.']),
-    V('fordern', 'fordert', 'hat gefordert', 'talep etmek', 'fordırn', ['Die Arbeitnehmer {fordern} mehr Lohn.', 'Çalışanlar daha fazla ücret talep ediyor.']),
     V('verhindern', 'verhindert', 'hat verhindert', 'önlemek, engellemek', 'ferhindırn', ['Wir wollen einen Unfall {verhindern}.', 'Bir kazayı önlemek istiyoruz.']),
     V('zweifeln', 'zweifelt', 'hat gezweifelt', 'şüphe etmek (an)', 'tsvayfıln', ['Ich {zweifle} daran.', 'Bundan şüpheliyim.']),
     V('verzichten', 'verzichtet', 'hat verzichtet', 'vazgeçmek (auf)', 'fertsihtın', ['Ich {verzichte} auf Zucker.', 'Şekerden vazgeçiyorum.']),
@@ -397,7 +394,6 @@ const gonullu = vocab({
   about: 'gönüllü çalışmak, üyelik, bağış, kuruluş, katılım, proje, destek',
   words: [
     A('ehrenamtlich', 'gönüllü (karşılıksız)', 'eerınamtlih', ['Ich arbeite {ehrenamtlich} in einem Verein.', 'Bir dernekte gönüllü çalışıyorum.']),
-    A('freiwillig', 'isteğe bağlı, gönüllü', 'frayvilih', ['Die Teilnahme ist {freiwillig}.', 'Katılım isteğe bağlı.']),
     N('die', 'Mitgliedschaft', 'Mitgliedschaften', 'üyelik', 'mitgliitşaft', ['Die {Mitgliedschaft} kostet 20 Euro im Jahr.', 'Üyelik yılda 20 euro.']),
     N('die', 'Spende', 'Spenden', 'bağış', 'şpende', ['Danke für Ihre {Spende}!', 'Bağışınız için teşekkürler!']),
     V('spenden', 'spendet', 'hat gespendet', 'bağışlamak', 'şpendın', ['Wir {spenden} Kleidung für Kinder.', 'Çocuklar için kıyafet bağışlıyoruz.']),
@@ -461,10 +457,9 @@ const durum = vocab({
     N('das', 'Ergebnis', 'Ergebnisse', 'sonuç', 'ergeepnis', ['Das {Ergebnis} der Prüfung ist gut.', 'Sınav sonucu iyi.']),
     N('die', 'Bedeutung', 'Bedeutungen', 'anlam; önem', 'bedoytung', ['Ich kenne die {Bedeutung} nicht.', 'Anlamını bilmiyorum.']),
     N('die', 'Situation', 'Situationen', 'durum', 'zituatsyoon', ['Die {Situation} ist schwierig.', 'Durum zor.']),
-    N('der', 'Zustand', 'Zustände', 'durum, hâl', 'tsuuştant', ['Das Auto ist in einem guten {Zustand}.', 'Araba iyi durumda.']),
-    N('der', 'Fall', 'Fälle', 'durum, vaka', 'fal', ['Das ist ein schwieriger {Fall}.', 'Bu zor bir durum.']),
     N('die', 'Rolle', 'Rollen', 'rol', 'role', ['Das spielt keine {Rolle}.', 'Bunun önemi yok.']),
     N('das', 'Thema', 'Themen', 'konu', 'teema', ['Das {Thema} ist sehr interessant.', 'Konu çok ilginç.']),
+    N('der', 'Verlierer', 'Verlierer', 'kaybeden', 'ferliirır', ['Der {Verlierer} ist traurig.', 'Kaybeden üzgün.'], { cat: 'kisi' }),
   ],
 });
 
@@ -482,6 +477,7 @@ const kalip = vocab({
     P('ehrlich gesagt', 'açıkçası', 'eerlih gezaakt', ['{Ehrlich gesagt} habe ich keine Lust.', 'Açıkçası hevesim yok.']),
     P('zum Glück', 'neyse ki', 'tsum glük', ['{Zum Glück} ist nichts passiert.', 'Neyse ki bir şey olmadı.']),
     A('einverstanden', 'kabul, tamam', 'aynferştandın', ['Sind Sie {einverstanden}?', 'Kabul ediyor musunuz?']),
+    N('die', 'Gefahr', 'Gefahren', 'tehlike', 'gefaar', ['Das ist eine große {Gefahr}.', 'Bu büyük bir tehlike.']),
   ],
 });
 
@@ -520,6 +516,8 @@ const formular = vocab({
     A('zuständig', 'yetkili, sorumlu', 'tsuuştendih', ['Wer ist hier {zuständig}?', 'Burada kim yetkili?']),
     A('offiziell', 'resmî', 'ofitsyel', ['Das ist ein {offizielles} Dokument.', 'Bu resmî bir belge.']),
     A('einzeln', 'tek tek', 'ayntsıln', ['Bitte kommen Sie {einzeln}.', 'Lütfen tek tek gelin.']),
+    V('fordern', 'fordert', 'hat gefordert', 'talep etmek', 'fordırn', ['Die Arbeitnehmer {fordern} mehr Lohn.', 'Çalışanlar daha fazla ücret talep ediyor.']),
+    N('der', 'Fall', 'Fälle', 'durum, vaka', 'fal', ['Das ist ein schwieriger {Fall}.', 'Bu zor bir durum.']),
   ],
 });
 
@@ -602,7 +600,6 @@ const meslekB1 = vocab({
     N('der', 'Bewerber', 'Bewerber', 'aday (iş)', 'beverbır', ['Es gibt viele {Bewerber} für die Stelle.', 'Bu iş için birçok aday var.'], { cat: 'kisi' }),
     N('die', 'Arbeitslosigkeit', '-', 'işsizlik', 'arbaytsloozihkayt', ['Die {Arbeitslosigkeit} ist hoch.', 'İşsizlik yüksek.']),
     N('der', 'Service', '-', 'servis, hizmet', 'zöörvis', ['Der {Service} im Hotel ist sehr gut.', 'Oteldeki hizmet çok iyi.']),
-    N('die', 'Dienstleistung', 'Dienstleistungen', 'hizmet (sektör)', 'diinstlaystung', ['Die Firma bietet viele {Dienstleistungen} an.', 'Firma birçok hizmet sunuyor.']),
     N('die', 'Agentur', 'Agenturen', 'ajans, kurum', 'agentuur', ['Ich gehe zur {Agentur} für Arbeit.', 'İş ajansına gidiyorum.']),
   ],
 });
@@ -621,7 +618,6 @@ const para = vocab({
     N('die', 'Ersparnisse', '-', 'birikim (hep çoğul)', 'erşpaarnise', ['Wir haben {Ersparnisse} für den Urlaub.', 'Tatil için birikimimiz var.']),
     N('das', 'Einkommen', 'Einkommen', 'gelir', 'aynkomın', ['Unser {Einkommen} ist nicht hoch.', 'Gelirimiz yüksek değil.']),
     N('die', 'Ausgaben', '-', 'harcamalar (hep çoğul)', 'ausgaabın', ['Ich schreibe alle {Ausgaben} auf.', 'Bütün harcamaları not ediyorum.']),
-    N('die', 'Einnahmen', '-', 'gelirler (hep çoğul)', 'aynnaamın', ['Die {Einnahmen} sind höher als die Ausgaben.', 'Gelirler giderlerden yüksek.']),
     N('das', 'Bargeld', '-', 'nakit para', 'baargelt', ['Ich habe kein {Bargeld}.', 'Nakit param yok.']),
     N('die', 'Lastschrift', 'Lastschriften', 'otomatik ödeme', 'lastşrift', ['Ich bezahle die Miete mit {Lastschrift}.', 'Kirayı otomatik ödemeyle ödüyorum.']),
   ],
@@ -643,6 +639,8 @@ const resmi = vocab({
     N('die', 'Einbürgerung', 'Einbürgerungen', 'vatandaşlığa geçiş', 'aynbürgırung', ['Ich möchte die {Einbürgerung} beantragen.', 'Vatandaşlığa geçiş için başvurmak istiyorum.']),
     N('die', 'Bescheinigung', 'Bescheinigungen', 'resmî belge', 'beşaynigung', ['Ich brauche eine {Bescheinigung} vom Arbeitgeber.', 'İşverenden bir belgeye ihtiyacım var.']),
     V('nachweisen', 'weist nach', 'hat nachgewiesen', 'belgelemek, kanıtlamak', 'naahvayzın', ['Sie müssen Ihr Einkommen {nachweisen}.', 'Gelirinizi belgelemeniz gerekiyor.']),
+    A('freiwillig', 'isteğe bağlı, gönüllü', 'frayvilih', ['Die Teilnahme ist {freiwillig}.', 'Katılım isteğe bağlı.']),
+    N('der', 'Zustand', 'Zustände', 'durum, hâl', 'tsuuştant', ['Das Auto ist in einem guten {Zustand}.', 'Araba iyi durumda.']),
   ],
 });
 
@@ -650,7 +648,7 @@ const resmi = vocab({
 const toplum = vocab({
   id: 'b1-k-toplum',
   title: 'Toplum ve devlet',
-  about: 'siyaset, devlet, eyalet, hak, görev, çoğunluk, azınlık, nüfus, oy vermek',
+  about: 'siyaset, devlet, eyalet, hak, görev, çoğunluk, nüfus, oy vermek',
   words: [
     N('die', 'Politik', '-', 'siyaset, politika', 'politiik', ['Ich interessiere mich für {Politik}.', 'Siyasetle ilgileniyorum.']),
     N('der', 'Staat', 'Staaten', 'devlet', 'ştaat', ['Der {Staat} braucht Steuern.', 'Devletin vergilere ihtiyacı var.']),
@@ -659,10 +657,8 @@ const toplum = vocab({
     N('die', 'Pflicht', 'Pflichten', 'görev, zorunluluk', 'pfliht', ['Schule ist in Deutschland {Pflicht}.', 'Almanya’da okul zorunludur.']),
     N('die', 'Bürgerin', 'Bürgerinnen', 'vatandaş (kadın)', 'bürgırin', ['Sie ist {Bürgerin} von Köln.', 'O, Köln vatandaşı.'], { cat: 'kisi' }),
     N('die', 'Mehrheit', 'Mehrheiten', 'çoğunluk', 'meerhayt', ['Die {Mehrheit} ist dafür.', 'Çoğunluk bundan yana.']),
-    N('die', 'Minderheit', 'Minderheiten', 'azınlık', 'mindırhayt', ['Die {Minderheit} ist dagegen.', 'Azınlık buna karşı.']),
     N('die', 'Bevölkerung', 'Bevölkerungen', 'nüfus, halk', 'bevölkırung', ['Die {Bevölkerung} wächst.', 'Nüfus artıyor.']),
     A('öffentlich', 'halka açık, kamu', 'öfıntlih', ['Das ist ein {öffentlicher} Park.', 'Bu halka açık bir park.']),
-    A('privat', 'özel', 'privaat', ['Das ist {privat}!', 'Bu özel!']),
     V('wählen', 'wählt', 'hat gewählt', 'seçmek; oy vermek', 'veelın', ['Am Sonntag {wählen} wir.', 'Pazar günü oy veriyoruz.']),
   ],
 });
@@ -683,6 +679,7 @@ const medya = vocab({
     N('die', 'Umfrage', 'Umfragen', 'anket', 'umfraage', ['Die {Umfrage} ist sehr interessant.', 'Anket çok ilginç.']),
     N('die', 'Statistik', 'Statistiken', 'istatistik', 'ştatistik', ['Die {Statistik} zeigt: Die Bevölkerung wächst.', 'İstatistik gösteriyor: Nüfus artıyor.']),
     N('der', 'Sender', 'Sender', 'kanal (TV), istasyon', 'zendır', ['Der {Sender} zeigt heute einen Film.', 'Kanal bugün bir film gösteriyor.']),
+    N('die', 'Niederlage', 'Niederlagen', 'yenilgi', 'niidırlaage', ['Nach der {Niederlage} sind alle traurig.', 'Yenilgiden sonra herkes üzgün.']),
   ],
 });
 
@@ -729,7 +726,7 @@ const din = vocab({
 const goc = vocab({
   id: 'b1-k-goc',
   title: 'Göç ve sınır',
-  about: 'göç, mülteci, sığınma, sınır, gümrük, güvenlik, tehlike, köken',
+  about: 'göç, mülteci, sığınma, sınır, gümrük, güvenlik, köken, azınlık',
   words: [
     N('die', 'Migration', '-', 'göç', 'migratsyoon', ['Viele Menschen kommen durch {Migration} nach Deutschland.', 'Birçok insan göç yoluyla Almanya’ya geliyor.']),
     N('der', 'Flüchtling', 'Flüchtlinge', 'mülteci', 'flühtling', ['Viele {Flüchtlinge} lernen Deutsch.', 'Birçok mülteci Almanca öğreniyor.'], { cat: 'kisi' }),
@@ -737,8 +734,11 @@ const goc = vocab({
     N('die', 'Grenze', 'Grenzen', 'sınır', 'grentse', ['Wir fahren über die {Grenze}.', 'Sınırı geçiyoruz.']),
     N('der', 'Zoll', 'Zölle', 'gümrük', 'tsol', ['Beim {Zoll} müssen wir warten.', 'Gümrükte beklememiz gerekiyor.']),
     N('die', 'Sicherheit', 'Sicherheiten', 'güvenlik', 'zihırhayt', ['Die {Sicherheit} der Kinder ist wichtig.', 'Çocukların güvenliği önemli.']),
-    N('die', 'Gefahr', 'Gefahren', 'tehlike', 'gefaar', ['Das ist eine große {Gefahr}.', 'Bu büyük bir tehlike.']),
     N('die', 'Herkunft', '-', 'köken', 'heerkunft', ['Die {Herkunft} spielt keine Rolle.', 'Kökenin önemi yok.']),
+    A('südlich', 'güneyinde', 'züütlih', ['München liegt {südlich} von Frankfurt.', 'Münih Frankfurt’un güneyinde.']),
+    A('westlich', 'batısında', 'vestlih', ['Köln liegt {westlich} von Berlin.', 'Köln Berlin’in batısında.']),
+    N('die', 'Minderheit', 'Minderheiten', 'azınlık', 'mindırhayt', ['Die {Minderheit} ist dagegen.', 'Azınlık buna karşı.']),
+    A('privat', 'özel', 'privaat', ['Das ist {privat}!', 'Bu özel!']),
   ],
 });
 
@@ -818,13 +818,15 @@ const cop = vocab({
     N('der', 'Altglascontainer', 'Altglascontainer', 'cam atık konteyneri', 'altglaaskonteenır', ['Die leeren Flaschen bringe ich zum {Altglascontainer}.', 'Boş şişeleri cam konteynerine götürüyorum.']),
     N('die', 'Pfandflasche', 'Pfandflaschen', 'depozitolu şişe', 'pfantflaşe', ['{Pfandflaschen} bringe ich zurück in den Supermarkt.', 'Depozitolu şişeleri süpermarkete geri götürüyorum.']),
     V('ausmisten', 'mistet aus', 'hat ausgemistet', 'gereksiz eşyaları ayıklamak', 'ausmistın', ['Am Wochenende miste ich den Keller {aus}.', 'Hafta sonu bodrumdaki gereksiz eşyaları ayıklıyorum.']),
+    V('produzieren', 'produziert', 'hat produziert', 'üretmek', 'produtsiirın', ['Die Firma {produziert} Möbel.', 'Firma mobilya üretiyor.']),
+    N('die', 'Produktion', 'Produktionen', 'üretim', 'produktsyoon', ['Ich arbeite in der {Produktion}.', 'Üretimde çalışıyorum.']),
   ],
 });
 
 const cografya = vocab({
   id: 'b1-k-cografya',
   title: 'Coğrafya',
-  about: 'sahil, kıyı, tepe, vadi, çöl, okyanus, bölge, kırsal, kuzeyinde, güneyinde, doğusunda, batısında',
+  about: 'sahil, kıyı, tepe, vadi, çöl, okyanus, bölge, kırsal, kuzeyinde, doğusunda',
   words: [
     N('die', 'Küste', 'Küsten', 'sahil (deniz kıyısı)', 'küste', ['Wir machen Urlaub an der {Küste}.', 'Sahilde tatil yapıyoruz.']),
     N('das', 'Ufer', 'Ufer', 'kıyı (göl, nehir)', 'uufır', ['Wir sitzen am {Ufer} vom See.', 'Göl kıyısında oturuyoruz.']),
@@ -835,9 +837,7 @@ const cografya = vocab({
     N('die', 'Region', 'Regionen', 'bölge', 'regyoon', ['In der {Region} gibt es viel Wald.', 'Bölgede çok orman var.']),
     A('ländlich', 'kırsal', 'lentlih', ['Wir wohnen sehr {ländlich}.', 'Çok kırsal bir yerde oturuyoruz.']),
     A('nördlich', 'kuzeyinde', 'nördlih', ['Hamburg liegt {nördlich} von Köln.', 'Hamburg Köln’ün kuzeyinde.']),
-    A('südlich', 'güneyinde', 'züütlih', ['München liegt {südlich} von Frankfurt.', 'Münih Frankfurt’un güneyinde.']),
     A('östlich', 'doğusunda', 'östlih', ['Berlin liegt {östlich} von Hamburg.', 'Berlin Hamburg’un doğusunda.']),
-    A('westlich', 'batısında', 'vestlih', ['Köln liegt {westlich} von Berlin.', 'Köln Berlin’in batısında.']),
   ],
 });
 
@@ -864,16 +864,14 @@ const fiil2 = vocab({
 const yarisma = vocab({
   id: 'b1-k-yarisma',
   title: 'Spor müsabakaları',
-  about: 'yarışma, şampiyona, turnuva, hakem, galibiyet, yenilgi, kazanan, kaybeden, berabere, gol, devre, rakip',
+  about: 'yarışma, şampiyona, turnuva, hakem, galibiyet, kazanan, berabere, gol, devre, rakip',
   words: [
     N('der', 'Wettkampf', 'Wettkämpfe', 'yarışma (spor)', 'vetkampf', ['Am Samstag hat mein Sohn einen {Wettkampf}.', 'Cumartesi günü oğlumun bir yarışması var.']),
     N('die', 'Meisterschaft', 'Meisterschaften', 'şampiyona', 'maystırşaft', ['Unsere Mannschaft hat die {Meisterschaft} gewonnen.', 'Takımımız şampiyonayı kazandı.']),
     N('das', 'Turnier', 'Turniere', 'turnuva', 'turniir', ['Im Sommer gibt es ein {Turnier} für Kinder.', 'Yazın çocuklar için bir turnuva var.']),
     N('der', 'Schiedsrichter', 'Schiedsrichter', 'hakem', 'şiitsrihtır', ['Der {Schiedsrichter} war nicht gut.', 'Hakem iyi değildi.'], { cat: 'kisi' }),
     N('der', 'Sieg', 'Siege', 'galibiyet, zafer', 'ziik', ['Wir feiern den {Sieg}!', 'Galibiyeti kutluyoruz!'], { em: '🏆' }),
-    N('die', 'Niederlage', 'Niederlagen', 'yenilgi', 'niidırlaage', ['Nach der {Niederlage} sind alle traurig.', 'Yenilgiden sonra herkes üzgün.']),
     N('der', 'Sieger', 'Sieger', 'kazanan', 'ziigır', ['Der {Sieger} bekommt einen Preis.', 'Kazanan bir ödül alıyor.'], { cat: 'kisi' }),
-    N('der', 'Verlierer', 'Verlierer', 'kaybeden', 'ferliirır', ['Der {Verlierer} ist traurig.', 'Kaybeden üzgün.'], { cat: 'kisi' }),
     A('unentschieden', 'berabere', 'unentşiidın', ['Das Spiel ist {unentschieden}.', 'Maç berabere.']),
     N('das', 'Tor', 'Tore', 'gol; kale; büyük kapı', 'toor', ['Unsere Mannschaft macht ein {Tor}!', 'Takımımız gol atıyor!']),
     N('die', 'Halbzeit', 'Halbzeiten', 'devre (maçta)', 'halptsayt', ['In der {Halbzeit} trinken die Spieler Wasser.', 'Devre arasında oyuncular su içiyor.']),
@@ -935,6 +933,8 @@ const devlet = vocab({
     N('die', 'EU', '-', 'Avrupa Birliği (AB)', 'ee-uu', ['Deutschland ist in der {EU}.', 'Almanya AB’de.']),
     N('der', 'Staatsbürger', 'Staatsbürger', 'vatandaş (bir devletin)', 'ştaatsbürgır', ['Alle {Staatsbürger} dürfen wählen.', 'Bütün vatandaşlar oy kullanabilir.'], { cat: 'kisi' }),
     N('die', 'Stadtverwaltung', 'Stadtverwaltungen', 'belediye idaresi', 'ştatfervaltung', ['Die {Stadtverwaltung} ist im Rathaus.', 'Belediye idaresi belediye binasında.']),
+    N('die', 'Dienstleistung', 'Dienstleistungen', 'hizmet (sektör)', 'diinstlaystung', ['Die Firma bietet viele {Dienstleistungen} an.', 'Firma birçok hizmet sunuyor.']),
+    N('die', 'Einnahmen', '-', 'gelirler (hep çoğul)', 'aynnaamın', ['Die {Einnahmen} sind höher als die Ausgaben.', 'Gelirler giderlerden yüksek.']),
   ],
 });
 

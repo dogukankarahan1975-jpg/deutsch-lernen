@@ -16,9 +16,8 @@ const kisisel = vocab({
     N('die', 'Postleitzahl', 'Postleitzahlen', 'posta kodu', 'postlaytsaal', ['Die {Postleitzahl} ist 50667.', 'Posta kodu 50667.']),
     N('das', 'Alter', '-', 'yaş', 'altır', ['Mein {Alter}? Ich bin 52 Jahre alt.', 'Yaşım mı? 52 yaşındayım.']),
     N('der', 'Geburtsort', 'Geburtsorte', 'doğum yeri', 'gebuurtsort', ['Mein {Geburtsort} ist Izmir.', 'Doğum yerim İzmir.']),
-    N('das', 'Geschlecht', 'Geschlechter', 'cinsiyet', 'geşleht', ['{Geschlecht}: männlich oder weiblich?', 'Cinsiyet: erkek mi, kadın mı?']),
+    N('das', 'Geschlecht', 'Geschlechter', 'cinsiyet', 'geşleht', ['{Geschlecht}: männlich', 'Cinsiyet: erkek']),
     A('männlich', 'erkek (cinsiyet)', 'menlih', ['Geschlecht: {männlich}', 'Cinsiyet: erkek']),
-    A('weiblich', 'kadın (cinsiyet)', 'vayblih', ['Geschlecht: {weiblich}', 'Cinsiyet: kadın']),
     N('die', 'Muttersprache', 'Muttersprachen', 'ana dil', 'mutırşpraahe', ['Meine {Muttersprache} ist Türkisch.', 'Ana dilim Türkçe.']),
     N('die', 'Zahl', 'Zahlen', 'sayı', 'tsaal', ['Die {Zahl} ist sehr groß.', 'Sayı çok büyük.']),
   ],
@@ -42,6 +41,7 @@ const tanisma = vocab({
     N('die', 'Nummer', 'Nummern', 'numara', 'numır', ['Meine {Nummer} ist 0176 123456.', 'Numaram 0176 123456.']),
     N('das', 'Land', 'Länder', 'ülke; kırsal (auf dem Land)', 'lant', ['Mein {Land} ist die Türkei.', 'Ülkem Türkiye.']),
     V('buchstabieren', 'buchstabiert', '', 'harf harf söylemek', 'buuhştabiirın', ['Bitte {buchstabieren} Sie!', 'Lütfen harf harf söyleyin!']),
+    A('weiblich', 'kadın (cinsiyet)', 'vayblih', ['Geschlecht: {weiblich}', 'Cinsiyet: kadın']),
   ],
 });
 
@@ -50,20 +50,19 @@ const kucuk1 = vocab({
   id: 'a1-k-kucuk1',
   after: 'a1-nicht-kein',
   title: 'Soru kelimeleri ve küçük kelimeler',
-  about: '“ne?”, “kaç?”, “her şey”, “hiç kimse” gibi küçük ama çok kullanılan kelimeler',
+  about: '“ne?”, “kaç?”, “bir şey”, “her şey”, “yine” gibi küçük ama çok kullanılan kelimeler',
   words: [
     O('was', 'ne', 'vas', ['{Was} machst du?', 'Ne yapıyorsun?'], { cat: 'soru' }),
     P('wie viel', 'ne kadar, kaç', 'vii fiil', ['{Wie viel} Zeit haben Sie?', 'Ne kadar vaktiniz var?'], { id: 'wie-viel-adv' }),
     P('wie viele', 'kaç tane', 'vii fiile', ['{Wie viele} Kinder haben Sie?', 'Kaç çocuğunuz var?']),
     P('wie lange', 'ne kadar süre', 'vii lange', ['{Wie lange} wohnen Sie in Köln?', 'Ne zamandır Köln’de oturuyorsunuz?']),
     O('etwas', 'bir şey; biraz', 'etvas', ['Haben Sie {etwas} Zeit?', 'Biraz vaktiniz var mı?']),
-    O('nichts', 'hiçbir şey', 'nihts', ['Danke, ich brauche {nichts}.', 'Teşekkürler, hiçbir şeye ihtiyacım yok.']),
     O('alles', 'her şey', 'ales', ['Ist {alles} gut?', 'Her şey yolunda mı?']),
     O('jemand', 'biri, birisi', 'yeemant', ['Ist {jemand} zu Hause?', 'Evde biri var mı?']),
-    O('niemand', 'hiç kimse', 'niimant', ['Hier wohnt {niemand}.', 'Burada kimse oturmuyor.']),
     O('doch', 'tabii ki (olumsuz soruya olumlu cevap)', 'doh', ['Kommst du nicht? – {Doch}, ich komme!', 'Gelmiyor musun? – Gelirim tabii!']),
     D('nur', 'sadece', 'nuur', ['Ich trinke {nur} Wasser.', 'Sadece su içerim.']),
     D('mehr', 'daha çok, daha fazla', 'meer', ['Ich brauche {mehr} Zeit.', 'Daha fazla zamana ihtiyacım var.']),
+    D('wieder', 'yine, tekrar', 'viidır', ['Morgen komme ich {wieder}.', 'Yarın yine geliyorum.']),
   ],
   notes: [
     {
@@ -80,20 +79,19 @@ const kucuk1 = vocab({
 const kucuk2 = vocab({
   id: 'a1-k-kucuk2',
   title: 'Küçük ama önemli kelimeler',
-  about: '“ile”, “için”, “hâlâ”, “yine”, “çok”, “az” gibi her gün kullanılan kelimeler',
+  about: '“ile”, “için”, “hâlâ”, “çok”, “hiçbir şey” gibi her gün kullanılan kelimeler',
   words: [
     O('mit', 'ile', 'mit', ['Ich trinke Kaffee {mit} Milch.', 'Sütlü kahve içiyorum.']),
     O('für', 'için', 'füür', ['Der Kaffee ist {für} Anna.', 'Kahve Anna için.']),
     D('noch', 'hâlâ; daha', 'noh', ['Ich lerne {noch} Deutsch.', 'Hâlâ Almanca öğreniyorum.']),
     D('erst', 'daha (yeni), ancak', 'eerst', ['Das Baby ist {erst} ein Jahr alt.', 'Bebek daha bir yaşında.']),
     O('bis', '-e kadar', 'bis', ['Ich arbeite {bis} fünf Uhr.', 'Saat beşe kadar çalışıyorum.']),
-    D('wieder', 'yine, tekrar', 'viidır', ['Morgen komme ich {wieder}.', 'Yarın yine geliyorum.']),
     D('ungefähr', 'yaklaşık', 'ungefeer', ['Das Kind ist {ungefähr} zehn Jahre alt.', 'Çocuk yaklaşık on yaşında.']),
     D('viel', 'çok (miktar)', 'fiil', ['Ich trinke {viel} Wasser.', 'Çok su içiyorum.']),
-    D('wenig', 'az', 'veenih', ['Ich habe {wenig} Zeit.', 'Az vaktim var.']),
     O('alle', 'hepsi, hepimiz', 'ale', ['Wir sind {alle} müde.', 'Hepimiz yorgunuz.']),
     O('jeder', 'her, herkes', 'yeedır', ['Hier hat {jeder} ein Handy.', 'Burada herkesin bir cep telefonu var.']),
     O('beide', 'ikisi de', 'bayde', ['Anna und Lisa sind {beide} müde.', 'Anna ve Lisa ikisi de yorgun.']),
+    O('nichts', 'hiçbir şey', 'nihts', ['Danke, ich brauche {nichts}.', 'Teşekkürler, hiçbir şeye ihtiyacım yok.']),
   ],
 });
 
@@ -158,23 +156,22 @@ const esya = vocab({
     V('mieten', 'mietet', '', 'kiralamak (kiracı olarak)', 'miitın', ['Wir {mieten} eine Wohnung.', 'Bir daire kiralıyoruz.']),
     V('vermieten', 'vermietet', '', 'kiraya vermek', 'fermiitın', ['Herr Weber {vermietet} eine Wohnung.', 'Bay Weber bir daire kiraya veriyor.']),
     N('die', 'Sache', 'Sachen', 'şey; eşya', 'zahe', ['Wo sind meine {Sachen}?', 'Eşyalarım nerede?']),
-    N('das', 'Ding', 'Dinge', 'şey (nesne)', 'ding', ['Was ist das für ein {Ding}?', 'Bu ne biçim bir şey?']),
   ],
 });
 
 const evNasil = vocab({
   id: 'a1-k-ev-nasil',
   title: 'Evim nasıl?',
-  about: 'temiz, kirli, rahat, bozuk gibi evi anlatan kelimeler',
+  about: 'temiz, rahat, bozuk, pratik gibi evi anlatan kelimeler',
   words: [
     A('sauber', 'temiz', 'zaubır', ['Die Küche ist {sauber}.', 'Mutfak temiz.']),
-    A('schmutzig', 'kirli', 'şmutsih', ['Das Bad ist {schmutzig}.', 'Banyo kirli.']),
     A('kaputt', 'bozuk', 'kaput', ['Die Lampe ist {kaputt}.', 'Lamba bozuk.']),
     A('bequem', 'rahat', 'bekveem', ['Das Sofa ist sehr {bequem}.', 'Kanepe çok rahat.']),
     A('gemütlich', 'sıcak, huzurlu (ortam)', 'gemüütlih', ['Das Wohnzimmer ist {gemütlich}.', 'Oturma odası sıcacık.']),
     A('praktisch', 'kullanışlı, pratik', 'praktiş', ['Die Küche ist klein, aber {praktisch}.', 'Mutfak küçük ama kullanışlı.']),
     A('hässlich', 'çirkin', 'heslih', ['Das Bild ist {hässlich}.', 'Resim çirkin.']),
     A('laut', 'gürültülü, yüksek sesli', 'laut', ['Die Straße ist sehr {laut}.', 'Cadde çok gürültülü.']),
+    N('das', 'Ding', 'Dinge', 'şey (nesne)', 'ding', ['Was ist das für ein {Ding}?', 'Bu ne biçim bir şey?']),
   ],
 });
 
@@ -303,7 +300,6 @@ const dukkan = vocab({
     N('die', 'Kundin', 'Kundinnen', 'müşteri (kadın)', 'kundin', ['Die {Kundin} möchte Brot.', 'Kadın müşteri ekmek istiyor.'], { cat: 'kisi' }),
     N('die', 'Öffnungszeit', 'Öffnungszeiten', 'çalışma saati (dükkân vb.)', 'öfnungstsayt', ['Wie sind die {Öffnungszeiten}?', 'Çalışma saatleri nasıl?']),
     A('geöffnet', 'açık (dükkân vb.)', 'geöfnıt', ['Die Bäckerei ist {geöffnet}.', 'Fırın açık.']),
-    A('geschlossen', 'kapalı', 'geşlosın', ['Der Supermarkt ist {geschlossen}.', 'Süpermarket kapalı.']),
   ],
 });
 
@@ -312,7 +308,7 @@ const hava = vocab({
   id: 'a1-k-hava',
   after: 'a1-monate',
   title: 'Hava durumu',
-  about: 'yağmur, kar, rüzgâr, sıcak ve soğuk',
+  about: 'yağmur, kar, rüzgâr, sıcak, mevsim ve içeride',
   cat: 'hava',
   words: [
     N('das', 'Wetter', '-', 'hava (durumu)', 'vetır', ['Das {Wetter} ist heute schön.', 'Bugün hava güzel.']),
@@ -322,11 +318,11 @@ const hava = vocab({
     V('schneien', 'schneit', '', 'kar yağmak', 'şnayın', ['Im Winter {schneit} es.', 'Kışın kar yağar.'], { ich: '–' }),
     N('der', 'Wind', 'Winde', 'rüzgâr', 'vint', ['Der {Wind} ist kalt.', 'Rüzgâr soğuk.'], { em: '🌬️' }),
     N('die', 'Wolke', 'Wolken', 'bulut', 'volke', ['Die {Wolken} sind grau.', 'Bulutlar gri.'], { em: '☁️' }),
-    N('der', 'Himmel', 'Himmel', 'gökyüzü', 'himıl', ['Der {Himmel} ist blau.', 'Gökyüzü mavi.']),
     N('der', 'Grad', 'Grad', 'derece', 'graat', ['Heute sind es 30 {Grad}.', 'Bugün hava 30 derece.']),
     A('warm', 'ılık, sıcak', 'varm', ['Der Tee ist {warm}.', 'Çay ılık.']),
-    A('kühl', 'serin', 'küül', ['Am Abend ist es {kühl}.', 'Akşam hava serin.']),
     A('sonnig', 'güneşli', 'zonih', ['Heute ist es {sonnig}.', 'Bugün hava güneşli.']),
+    N('die', 'Jahreszeit', 'Jahreszeiten', 'mevsim', 'yaarestsayt', ['Das Jahr hat vier {Jahreszeiten}.', 'Yılın dört mevsimi var.']),
+    D('drinnen', 'içeride', 'drinın', ['Es ist kalt. Wir sind {drinnen}.', 'Hava soğuk. İçerideyiz.']),
   ],
 });
 
@@ -343,11 +339,11 @@ const mevsim = vocab({
     N('die', 'Ferien', '-', 'okul tatili (hep çoğul)', 'feeriyın', ['Im Sommer haben die Kinder {Ferien}.', 'Yazın çocukların okulu tatil.']),
     D('übermorgen', 'öbür gün', 'üübırmorgın', ['Ich habe {übermorgen} einen Termin.', 'Öbür gün bir randevum var.']),
     N('der', 'Geburtstag', 'Geburtstage', 'doğum günü', 'geburtstaak', ['Heute ist mein {Geburtstag}.', 'Bugün benim doğum günüm.']),
-    N('die', 'Jahreszeit', 'Jahreszeiten', 'mevsim', 'yaarestsayt', ['Das Jahr hat vier {Jahreszeiten}.', 'Yılın dört mevsimi var.']),
     N('der', 'Frühling', 'Frühlinge', 'ilkbahar', 'früüling', ['Im {Frühling} ist es warm.', 'İlkbaharda hava ılıktır.'], { em: '🌷', cat: 'mevsim' }),
     N('der', 'Sommer', 'Sommer', 'yaz', 'zomır', ['Im {Sommer} ist es heiß.', 'Yazın hava sıcaktır.'], { cat: 'mevsim' }),
     N('der', 'Herbst', 'Herbste', 'sonbahar', 'herpst', ['Im {Herbst} ist es kühl.', 'Sonbaharda hava serindir.'], { em: '🍂', cat: 'mevsim' }),
     N('der', 'Winter', 'Winter', 'kış', 'vintır', ['Im {Winter} ist es sehr kalt.', 'Kışın hava çok soğuktur.'], { em: '⛄', cat: 'mevsim' }),
+    A('kühl', 'serin', 'küül', ['Am Abend ist es {kühl}.', 'Akşam hava serin.']),
   ],
 });
 
@@ -511,6 +507,8 @@ const yolculuk = vocab({
     V('mitnehmen', 'nimmt mit', '', 'yanına almak, götürmek', 'mitneemın', ['Ich nehme die Kinder {mit}.', 'Çocukları da yanıma alıyorum.']),
     V('mitbringen', 'bringt mit', '', 'yanında getirmek', 'mitbringın', ['Ich bringe einen Kuchen {mit}.', 'Bir pasta getiriyorum.']),
     P('hin und zurück', 'gidiş dönüş', 'hin unt tsurük', ['Eine Fahrkarte nach Berlin, {hin und zurück}, bitte.', 'Berlin’e gidiş dönüş bir bilet, lütfen.']),
+    V('schließen', 'schließt', '', 'kapatmak', 'şliisın', ['Bitte {schließen} Sie die Tür.', 'Lütfen kapıyı kapatın.']),
+    D('hinten', 'arkada', 'hintın', ['Die Kinder sind {hinten}.', 'Çocuklar arkada.']),
   ],
   notes: [
     {
@@ -530,8 +528,8 @@ const yolculuk = vocab({
 const koymak = vocab({
   id: 'a1-k-koymak',
   after: 'a1-praep',
-  title: 'Koymak, vermek, açmak, kapatmak',
-  about: 'eşyaları koymak, durmak, vermek, açmak ve kapatmak',
+  title: 'Koymak, vermek, açmak',
+  about: 'eşyaları koymak, durmak, vermek, açmak ve kullanmak',
   words: [
     V('legen', 'legt', '', '(yatırarak) koymak', 'leegın', ['Ich {lege} das Buch auf den Tisch.', 'Kitabı masaya koyuyorum.'], { forms: ['gelegt'] }),
     V('liegen', 'liegt', '', '(yatay) durmak, bulunmak', 'liigın', ['Das Buch {liegt} auf dem Tisch.', 'Kitap masanın üstünde duruyor.'], { forms: ['gelegen'] }),
@@ -541,9 +539,6 @@ const koymak = vocab({
     V('holen', 'holt', '', 'gidip getirmek, almak', 'hoolın', ['Ich {hole} Brot.', 'Gidip ekmek alıyorum.']),
     V('geben', 'gibt', '', 'vermek', 'geebın', ['Ich {gebe} dem Kind einen Apfel.', 'Çocuğa bir elma veriyorum.'], { forms: ['gegeben'] }),
     V('öffnen', 'öffnet', '', 'açmak', 'öfnın', ['Ich {öffne} das Fenster.', 'Pencereyi açıyorum.']),
-    V('schließen', 'schließt', '', 'kapatmak', 'şliisın', ['Bitte {schließen} Sie die Tür.', 'Lütfen kapıyı kapatın.']),
-    V('aufmachen', 'macht auf', '', 'açmak (günlük dil)', 'aufmahın', ['Ich mache die Tür {auf}.', 'Kapıyı açıyorum.']),
-    V('zumachen', 'macht zu', '', 'kapatmak (günlük dil)', 'tsuumahın', ['Ich mache das Fenster {zu}.', 'Pencereyi kapatıyorum.']),
     V('benutzen', 'benutzt', '', 'kullanmak', 'benutsın', ['Ich {benutze} oft das Fahrrad.', 'Sık sık bisiklet kullanırım.']),
   ],
   notes: [
@@ -578,24 +573,26 @@ const iletisim = vocab({
     N('das', 'Paket', 'Pakete', 'paket, koli', 'pakeet', ['Das {Paket} ist für Sie.', 'Paket sizin için.']),
     N('der', 'Umschlag', 'Umschläge', 'zarf', 'umşlaak', ['Der Brief ist im {Umschlag}.', 'Mektup zarfın içinde.']),
     N('der', 'Absender', 'Absender', 'gönderen', 'apzendır', ['Wer ist der {Absender}?', 'Gönderen kim?']),
-    N('der', 'Empfänger', 'Empfänger', 'alıcı', 'empfengır', ['Der {Empfänger} wohnt in Berlin.', 'Alıcı Berlin’de oturuyor.']),
   ],
 });
 
 const yer = vocab({
   id: 'a1-k-yer',
   title: 'Nerede?',
-  about: 'önde, arkada, dışarıda, içeride, her yerde gibi yer bildiren kelimeler',
+  about: 'orada, önde, dışarıda, her yerde, bir yerde gibi yer bildiren kelimeler',
   words: [
     D('dort', 'orada', 'dort', ['Die Post ist {dort}.', 'Postane orada.']),
     D('vorne', 'önde', 'forne', ['Im Bus ist {vorne} noch Platz.', 'Otobüste önde hâlâ yer var.']),
-    D('hinten', 'arkada', 'hintın', ['Die Kinder sind {hinten}.', 'Çocuklar arkada.']),
     D('draußen', 'dışarıda', 'drausın', ['Die Kinder spielen {draußen}.', 'Çocuklar dışarıda oynuyor.']),
-    D('drinnen', 'içeride', 'drinın', ['Es ist kalt. Wir sind {drinnen}.', 'Hava soğuk. İçerideyiz.']),
     D('überall', 'her yerde', 'üübıral', ['Hier gibt es {überall} Parkplätze.', 'Burada her yerde park yeri var.']),
     O('über', 'üstünde (değmeden)', 'üübır', ['Die Lampe hängt {über} dem Tisch.', 'Lamba masanın üstünde asılı.']),
     N('die', 'Mitte', '-', 'orta', 'mite', ['Der Tisch steht in der {Mitte}.', 'Masa ortada duruyor.']),
     D('irgendwo', 'bir yerde', 'irgıntvoo', ['Mein Schlüssel ist {irgendwo} hier.', 'Anahtarım burada bir yerde.']),
+    O('niemand', 'hiç kimse', 'niimant', ['Hier wohnt {niemand}.', 'Burada kimse oturmuyor.']),
+    A('geschlossen', 'kapalı', 'geşlosın', ['Der Supermarkt ist {geschlossen}.', 'Süpermarket kapalı.']),
+    N('der', 'Himmel', 'Himmel', 'gökyüzü', 'himıl', ['Der {Himmel} ist blau.', 'Gökyüzü mavi.']),
+    V('aufmachen', 'macht auf', '', 'açmak (günlük dil)', 'aufmahın', ['Ich mache die Tür {auf}.', 'Kapıyı açıyorum.']),
+    V('zumachen', 'macht zu', '', 'kapatmak (günlük dil)', 'tsuumahın', ['Ich mache das Fenster {zu}.', 'Pencereyi kapatıyorum.']),
   ],
 });
 
@@ -658,6 +655,7 @@ const renk = vocab({
     N('die', 'Umkleidekabine', 'Umkleidekabinen', 'deneme kabini', 'umklaydekabiine', ['Wo ist die {Umkleidekabine}?', 'Deneme kabini nerede?']),
     N('die', 'Unterwäsche', '-', 'iç çamaşırı', 'untırveşe', ['Die {Unterwäsche} ist im Schrank.', 'İç çamaşırları dolapta.'], { cat: 'giyim' }),
     N('der', 'Badeanzug', 'Badeanzüge', 'mayo', 'baadeantsuuk', ['Im Sommer brauche ich einen {Badeanzug}.', 'Yazın mayoya ihtiyacım var.'], { em: '👙', cat: 'giyim' }),
+    A('schmutzig', 'kirli', 'şmutsih', ['Das Bad ist {schmutzig}.', 'Banyo kirli.']),
   ],
 });
 
@@ -665,7 +663,7 @@ const renk = vocab({
 const kurs = vocab({
   id: 'a1-k-kurs',
   title: 'Kursta',
-  about: 'ders, defter, kalem, sayfa, alıştırma, ödev, hata',
+  about: 'ders, defter, kalem, sayfa, alıştırma, ödev, hata, zor',
   cat: 'okul',
   words: [
     N('der', 'Unterricht', '-', 'ders (okulda, kursta)', 'untırriht', ['Der {Unterricht} beginnt um neun Uhr.', 'Ders saat dokuzda başlıyor.']),
@@ -681,54 +679,51 @@ const kurs = vocab({
     N('der', 'Fehler', 'Fehler', 'hata', 'feelır', ['Das ist ein {Fehler}.', 'Bu bir hata.']),
     N('das', 'Wörterbuch', 'Wörterbücher', 'sözlük', 'vörtırbuuh', ['Mein {Wörterbuch} ist sehr gut.', 'Sözlüğüm çok iyi.']),
     N('der', 'Buchstabe', 'Buchstaben', 'harf', 'buuhştaabe', ['Das Alphabet hat 26 {Buchstaben}.', 'Alfabede 26 harf var.']),
-    N('das', 'Beispiel', 'Beispiele', 'örnek', 'bayşpiil', ['Hier ist ein {Beispiel}.', 'İşte bir örnek.']),
+    A('schwierig', 'zor', 'şviirih', ['Die Hausaufgabe ist {schwierig}.', 'Ev ödevi zor.']),
   ],
 });
 
 const sifat1 = vocab({
   id: 'a1-k-sifat1',
   title: 'Nasıl? (1)',
-  about: 'kolay, zor, ağır, ilginç, sıkıcı gibi sıfatlar',
+  about: 'ağır, kalın, sessiz, ilginç, boş gibi sıfatlar',
   words: [
     A('schwer', 'zor; ağır', 'şveer', ['Die Tasche ist sehr {schwer}.', 'Çanta çok ağır.']),
-    A('leicht', 'kolay; hafif', 'layht', ['Deutsch ist nicht {leicht}.', 'Almanca kolay değil.']),
-    A('einfach', 'basit, kolay', 'aynfah', ['Die Übung ist sehr {einfach}.', 'Alıştırma çok basit.']),
-    A('schwierig', 'zor', 'şviirih', ['Die Hausaufgabe ist {schwierig}.', 'Ev ödevi zor.']),
     A('dick', 'şişman; kalın', 'dik', ['Der Hund ist zu {dick}.', 'Köpek fazla şişman.']),
-    A('dünn', 'zayıf; ince', 'dün', ['Das Heft ist {dünn}.', 'Defter ince.']),
     A('leise', 'sessiz, alçak sesle', 'layze', ['Bitte sprechen Sie {leise}.', 'Lütfen alçak sesle konuşun.']),
     A('interessant', 'ilginç', 'interesant', ['Der Film ist sehr {interessant}.', 'Film çok ilginç.']),
-    A('langweilig', 'sıkıcı', 'langvaylih', ['Der Kurs ist {langweilig}.', 'Kurs sıkıcı.']),
     A('lustig', 'komik, eğlenceli', 'lustih', ['Mein Onkel ist sehr {lustig}.', 'Amcam çok komik.']),
     A('fleißig', 'çalışkan', 'flaysih', ['Meine Tochter ist sehr {fleißig}.', 'Kızım çok çalışkan.']),
-    A('faul', 'tembel', 'faul', ['Heute bin ich {faul}.', 'Bugün tembelim.']),
+    N('das', 'Beispiel', 'Beispiele', 'örnek', 'bayşpiil', ['Hier ist ein {Beispiel}.', 'İşte bir örnek.']),
+    A('leer', 'boş', 'leer', ['Die Flasche ist {leer}.', 'Şişe boş.']),
+    A('super', 'süper', 'zuupır', ['Das Wetter ist {super}.', 'Hava süper.'], { syn: 'toll' }),
   ],
 });
 
 const sifat2 = vocab({
   id: 'a1-k-sifat2',
   title: 'Nasıl? (2)',
-  about: 'dolu, boş, açık, hazır, harika, kibar gibi sıfatlar',
+  about: 'dolu, açık, hazır, harika, kolay, kibar gibi sıfatlar',
   words: [
     A('nett', 'kibar, iyi, hoş', 'net', ['Der Arzt ist sehr {nett}.', 'Doktor çok kibar.']),
     A('voll', 'dolu', 'fol', ['Der Bus ist {voll}.', 'Otobüs dolu.']),
-    A('leer', 'boş', 'leer', ['Die Flasche ist {leer}.', 'Şişe boş.']),
     A('offen', 'açık', 'ofın', ['Das Fenster ist {offen}.', 'Pencere açık.']),
     A('fertig', 'hazır; bitmiş', 'fertih', ['Das Essen ist {fertig}.', 'Yemek hazır.']),
     A('toll', 'harika', 'tol', ['Das Konzert ist {toll}!', 'Konser harika!'], { syn: 'toll' }),
-    A('super', 'süper', 'zuupır', ['Das Wetter ist {super}.', 'Hava süper.'], { syn: 'toll' }),
     A('egal', 'fark etmez', 'egaal', ['Tee oder Kaffee? Das ist mir {egal}.', 'Çay mı, kahve mi? Bana fark etmez.']),
     A('klar', 'açık, anlaşılır; tamam', 'klaar', ['Alles {klar}!', 'Her şey tamam!']),
     A('verschieden', 'farklı, çeşitli', 'ferşiidın', ['Die Kinder sind sehr {verschieden}.', 'Çocuklar birbirinden çok farklı.']),
     A('wahr', 'doğru, gerçek', 'vaar', ['Das ist nicht {wahr}!', 'Bu doğru değil!']),
     A('ganz', 'bütün; tamamen', 'gants', ['Ich arbeite den {ganzen} Tag.', 'Bütün gün çalışıyorum.']),
+    A('einfach', 'basit, kolay', 'aynfah', ['Die Übung ist sehr {einfach}.', 'Alıştırma çok basit.']),
+    A('faul', 'tembel', 'faul', ['Heute bin ich {faul}.', 'Bugün tembelim.']),
   ],
 });
 
 const sifat3 = vocab({
   id: 'a1-k-sifat3',
   title: 'Nasıl? (3)',
-  about: 'aç, susamış, uyanık, fakir, tatlı, cesur gibi sıfatlar',
+  about: 'aç, susamış, uyanık, fakir, cesur, hafif, sıkıcı gibi sıfatlar',
   words: [
     A('hungrig', 'aç', 'hungrih', ['Die Kinder sind {hungrig}.', 'Çocuklar aç.']),
     A('durstig', 'susamış', 'durstih', ['Ich bin {durstig}. Ich brauche Wasser.', 'Susadım. Suya ihtiyacım var.']),
@@ -738,6 +733,10 @@ const sifat3 = vocab({
     A('mutig', 'cesur', 'muutih', ['Das Kind ist sehr {mutig}.', 'Çocuk çok cesur.']),
     A('unfreundlich', 'kaba, güler yüzsüz', 'unfroyntlih', ['Der Kellner ist {unfreundlich}.', 'Garson kaba.']),
     A('eilig', 'acele', 'aylih', ['Ich habe es {eilig}.', 'Acelem var.']),
+    D('wenig', 'az', 'veenih', ['Ich habe {wenig} Zeit.', 'Az vaktim var.']),
+    A('leicht', 'kolay; hafif', 'layht', ['Deutsch ist nicht {leicht}.', 'Almanca kolay değil.']),
+    A('dünn', 'zayıf; ince', 'dün', ['Das Heft ist {dünn}.', 'Defter ince.']),
+    A('langweilig', 'sıkıcı', 'langvaylih', ['Der Kurs ist {langweilig}.', 'Kurs sıkıcı.']),
   ],
   notes: [
     {
