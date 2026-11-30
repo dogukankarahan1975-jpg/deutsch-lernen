@@ -1604,14 +1604,154 @@ const ekonomi3 = vocab({
   ],
 });
 
+// ================================================================ Teil 10: Krankenhaus, Liebe und Ehe, Gesprächsverhalten, Wetter, Ökosysteme, Einstellungen, Forschung
+const saglik3 = vocab({
+  id: 'b2-k-saglik3',
+  title: 'Hastanede',
+  about: 'kan tahlili, ultrason, röntgen, narkoz, hastanede kalış, taburcu olma, yoğun bakım, bekleme süresi, bulaşıcı, acil doktoru',
+  words: [
+    N('die', 'Blutuntersuchung', 'Blutuntersuchungen', 'kan tahlili', 'bluutuntırzuhung', ['Morgen habe ich eine {Blutuntersuchung}.', 'Yarın kan tahlilim var.']),
+    N('der', 'Ultraschall', '-', 'ultrason', 'ultraşal', ['Die Ärztin macht einen {Ultraschall}.', 'Doktor ultrason yapıyor.']),
+    V('röntgen', 'röntgt', 'hat geröntgt', 'röntgen çekmek', 'röntgın', ['Der Arzt {röntgt} das Bein.', 'Doktor bacağın röntgenini çekiyor.']),
+    N('die', 'Narkose', 'Narkosen', 'narkoz', 'narkooze', ['Die Operation ist unter {Narkose}.', 'Ameliyat narkozla yapılıyor.']),
+    N('der', 'Krankenhausaufenthalt', 'Krankenhausaufenthalte', 'hastanede kalış', 'krankınhausaufenthalt', ['Der {Krankenhausaufenthalt} dauert eine Woche.', 'Hastanede kalış bir hafta sürüyor.']),
+    N('die', 'Entlassung', 'Entlassungen', 'taburcu olma; işten çıkarılma', 'entlasung', ['Nach der {Entlassung} muss ich mich ausruhen.', 'Taburcu olduktan sonra dinlenmem lazım.']),
+    N('die', 'Intensivstation', 'Intensivstationen', 'yoğun bakım', 'intenziifştatsyoon', ['Der Patient liegt auf der {Intensivstation}.', 'Hasta yoğun bakımda yatıyor.']),
+    N('die', 'Wartezeit', 'Wartezeiten', 'bekleme süresi', 'vartetsayt', ['Die {Wartezeit} beim Arzt ist lang.', 'Doktorda bekleme süresi uzun.']),
+    N('der', 'Hausbesuch', 'Hausbesuche', 'ev ziyareti (doktorun)', 'hausbezuuh', ['Der Arzt macht einen {Hausbesuch}.', 'Doktor hastayı evde ziyaret ediyor.']),
+    A('ansteckend', 'bulaşıcı', 'anştekınt', ['Die Grippe ist sehr {ansteckend}.', 'Grip çok bulaşıcı.']),
+    V('sich anstecken', 'steckt sich an', 'hat sich angesteckt', 'hastalık kapmak', 'zih anştekın', ['Ich habe mich bei meinem Sohn {angesteckt}.', 'Hastalığı oğlumdan kaptım.']),
+    N('der', 'Notarzt', 'Notärzte', 'acil doktoru', 'nootartst', ['Wir rufen den {Notarzt}.', 'Acil doktorunu çağırıyoruz.'], { cat: 'meslek' }),
+  ],
+});
+
+const ask = vocab({
+  id: 'b2-k-ask',
+  title: 'Aşk ve evlilik',
+  about: 'tanışıklık, sadakat, sadık, aldatan, aşk acısı, evlilik krizi, nikâh, nişanlanmak, evlilik yıl dönümü, balayı, flört',
+  words: [
+    N('die', 'Bekanntschaft', 'Bekanntschaften', 'tanışıklık; tanıdık', 'bekantşaft', ['Wir haben im Urlaub eine nette {Bekanntschaft} gemacht.', 'Tatilde hoş biriyle tanıştık.']),
+    N('die', 'Treue', '-', 'sadakat', 'troye', ['In der Ehe ist {Treue} wichtig.', 'Evlilikte sadakat önemli.']),
+    A('treu', 'sadık', 'troy', ['Mein Hund ist sehr {treu}.', 'Köpeğim çok sadık.']),
+    A('untreu', 'sadakatsiz, aldatan', 'untroy', ['Sie glaubt, ihr Mann ist {untreu}.', 'Kocasının onu aldattığını düşünüyor.']),
+    N('der', 'Liebeskummer', '-', 'aşk acısı', 'liibeskumır', ['Meine Tochter hat {Liebeskummer}.', 'Kızımın aşk acısı var.']),
+    N('die', 'Ehekrise', 'Ehekrisen', 'evlilik krizi', 'ee-ekriize', ['Das Paar ist in einer {Ehekrise}.', 'Çift evlilik krizi yaşıyor.']),
+    N('die', 'Trauung', 'Trauungen', 'nikâh (töreni)', 'trauung', ['Die {Trauung} ist im Standesamt.', 'Nikâh nikâh dairesinde.']),
+    V('sich verloben', 'verlobt sich', 'hat sich verlobt', 'nişanlanmak', 'zih ferloobın', ['Meine Tochter {verlobt} sich im Mai.', 'Kızım mayısta nişanlanıyor.']),
+    N('der', 'Hochzeitstag', 'Hochzeitstage', 'evlilik yıl dönümü; düğün günü', 'hohtsaytstaak', ['Heute ist unser {Hochzeitstag}.', 'Bugün evlilik yıl dönümümüz.']),
+    N('die', 'Flitterwochen', '-', 'balayı (hep çoğul)', 'flitırvohın', ['In den {Flitterwochen} fahren wir nach Antalya.', 'Balayında Antalya’ya gidiyoruz.']),
+    V('flirten', 'flirtet', 'hat geflirtet', 'flört etmek', 'flörtın', ['Er {flirtet} mit der Kellnerin.', 'Garson kızla flört ediyor.']),
+    P('Liebe auf den ersten Blick', 'ilk görüşte aşk', 'liibe auf deen eerstın blik', ['Bei uns war es {Liebe auf den ersten Blick}.', 'Bizimki ilk görüşte aşktı.']),
+  ],
+});
+
+const iletisim3 = vocab({
+  id: 'b2-k-iletisim3',
+  title: 'Konuşurken (B2)',
+  about: 'söz kesmek, sorup öğrenmek, yanlış anlamak, ikna etmek, bahane, yalan, söylenti, sır, ele vermek, söz, cesaretlendirmek',
+  words: [
+    V('unterbrechen', 'unterbricht', 'hat unterbrochen', 'sözünü kesmek; ara vermek', 'untırbrehın', ['Er {unterbricht} mich immer.', 'Hep sözümü kesiyor.']),
+    V('nachfragen', 'fragt nach', 'hat nachgefragt', 'sorup öğrenmek, tekrar sormak', 'naahfraagın', ['Ich frage beim Amt {nach}.', 'Daireye sorup öğreneceğim.']),
+    V('missverstehen', 'missversteht', 'hat missverstanden', 'yanlış anlamak', 'misferşteeın', ['Sie haben mich {missverstanden}.', 'Beni yanlış anladınız.']),
+    V('überreden', 'überredet', 'hat überredet', 'ikna etmek (dil dökerek)', 'üübırreedın', ['Er hat mich {überredet}.', 'Beni ikna etti.']),
+    N('die', 'Ausrede', 'Ausreden', 'bahane', 'ausreede', ['Er hat immer eine {Ausrede}.', 'Onun hep bir bahanesi var.']),
+    N('die', 'Lüge', 'Lügen', 'yalan', 'lüüge', ['Das ist eine {Lüge}!', 'Bu bir yalan!']),
+    V('lügen', 'lügt', 'hat gelogen', 'yalan söylemek', 'lüügın', ['Du {lügst}!', 'Yalan söylüyorsun!']),
+    N('das', 'Gerücht', 'Gerüchte', 'söylenti, dedikodu', 'gerüht', ['Im Dorf gibt es ein {Gerücht}.', 'Köyde bir söylenti var.']),
+    N('das', 'Geheimnis', 'Geheimnisse', 'sır', 'gehaymnis', ['Das bleibt unser {Geheimnis}.', 'Bu bizim sırrımız olarak kalsın.']),
+    V('verraten', 'verrät', 'hat verraten', 'ele vermek; (sırrı) söylemek', 'ferraatın', ['Ich {verrate} nichts.', 'Hiçbir şey söylemem.']),
+    N('das', 'Versprechen', 'Versprechen', 'söz, vaat', 'ferşprehın', ['Er hält sein {Versprechen}.', 'Sözünü tutuyor.'], { id: 'versprechen-n' }),
+    V('ermutigen', 'ermutigt', 'hat ermutigt', 'cesaretlendirmek', 'ermuutigın', ['Meine Lehrerin {ermutigt} mich.', 'Öğretmenim beni cesaretlendiriyor.']),
+  ],
+});
+
+const hava3 = vocab({
+  id: 'b2-k-hava3',
+  title: 'Hava durumu (B2)',
+  about: 'yağış, nem, sıcak hava dalgası, buzlanma, dolu, kötü hava, hava tahmini, donma noktası, erimek, kasırga, çığ',
+  words: [
+    N('der', 'Niederschlag', 'Niederschläge', 'yağış', 'niidırşlaak', ['Morgen gibt es viel {Niederschlag}.', 'Yarın bol yağış var.']),
+    N('die', 'Luftfeuchtigkeit', '-', 'nem (havada)', 'luftfoyhtihkayt', ['Die {Luftfeuchtigkeit} ist heute hoch.', 'Bugün nem yüksek.']),
+    N('die', 'Hitzewelle', 'Hitzewellen', 'sıcak hava dalgası', 'hitsevele', ['Im Sommer gab es eine {Hitzewelle}.', 'Yazın sıcak hava dalgası vardı.']),
+    N('das', 'Glatteis', '-', 'buzlanma (yolda)', 'glatays', ['Auf der Straße ist {Glatteis}.', 'Yolda buzlanma var.']),
+    N('der', 'Hagel', '-', 'dolu (yağış)', 'haagıl', ['Heute Nachmittag gab es {Hagel}.', 'Bugün öğleden sonra dolu yağdı.']),
+    N('das', 'Unwetter', 'Unwetter', 'şiddetli kötü hava', 'unvetır', ['Wegen des {Unwetters} fällt der Zug aus.', 'Kötü hava yüzünden tren iptal.']),
+    N('die', 'Wettervorhersage', 'Wettervorhersagen', 'hava tahmini', 'vetırfoorzaage', ['Laut {Wettervorhersage} regnet es morgen.', 'Hava tahminine göre yarın yağmur yağacak.']),
+    N('die', 'Prognose', 'Prognosen', 'tahmin (bilimsel)', 'prognooze', ['Die {Prognose} für die Wirtschaft ist gut.', 'Ekonomi için tahmin iyi.']),
+    N('der', 'Gefrierpunkt', '-', 'donma noktası', 'gefriirpunkt', ['Die Temperatur liegt unter dem {Gefrierpunkt}.', 'Sıcaklık donma noktasının altında.']),
+    V('schmelzen', 'schmilzt', 'ist geschmolzen', 'erimek', 'şmeltsın', ['Der Schnee {schmilzt}.', 'Kar eriyor.']),
+    N('der', 'Orkan', 'Orkane', 'kasırga', 'orkaan', ['Ein {Orkan} zerstört viele Bäume.', 'Bir kasırga birçok ağacı yıkıyor.'], { em: '🌪️' }),
+    N('die', 'Lawine', 'Lawinen', 'çığ', 'laviine', ['In den Bergen gibt es {Lawinen}.', 'Dağlarda çığlar düşüyor.']),
+  ],
+});
+
+const ekosistem = vocab({
+  id: 'b2-k-ekosistem',
+  title: 'Doğa ve ekosistem',
+  about: 'ekosistem, yaşam alanı, hayvan türü, nesli tükenmek, biyolojik çeşitlilik, yağmur ormanı, buzul, yanardağ, tsunami',
+  words: [
+    N('das', 'Ökosystem', 'Ökosysteme', 'ekosistem', 'öökozüsteem', ['Der Wald ist ein {Ökosystem}.', 'Orman bir ekosistemdir.']),
+    N('der', 'Lebensraum', 'Lebensräume', 'yaşam alanı', 'leebınsraum', ['Viele Tiere verlieren ihren {Lebensraum}.', 'Birçok hayvan yaşam alanını kaybediyor.']),
+    N('die', 'Tierart', 'Tierarten', 'hayvan türü', 'tiiraart', ['Viele {Tierarten} sterben aus.', 'Birçok hayvan türünün nesli tükeniyor.']),
+    V('aussterben', 'stirbt aus', 'ist ausgestorben', 'nesli tükenmek', 'ausşterbın', ['Der Vogel ist {ausgestorben}.', 'Kuşun nesli tükendi.']),
+    N('die', 'Artenvielfalt', '-', 'biyolojik çeşitlilik', 'artınfiilfalt', ['Wir müssen die {Artenvielfalt} schützen.', 'Biyolojik çeşitliliği korumalıyız.']),
+    N('der', 'Regenwald', 'Regenwälder', 'yağmur ormanı', 'reegınvalt', ['Der {Regenwald} ist sehr wichtig für das Klima.', 'Yağmur ormanı iklim için çok önemli.']),
+    N('der', 'Gletscher', 'Gletscher', 'buzul', 'gleçır', ['Die {Gletscher} schmelzen.', 'Buzullar eriyor.'], { em: '🏔️' }),
+    N('der', 'Vulkan', 'Vulkane', 'yanardağ', 'vulkaan', ['Der {Vulkan} ist sehr hoch.', 'Yanardağ çok yüksek.'], { em: '🌋' }),
+    N('die', 'Tierwelt', '-', 'hayvanlar âlemi', 'tiirvelt', ['Die {Tierwelt} im Meer ist sehr reich.', 'Denizdeki hayvanlar âlemi çok zengin.']),
+    N('die', 'Pflanzenwelt', '-', 'bitki örtüsü', 'pflantsınvelt', ['Die {Pflanzenwelt} in den Bergen ist schön.', 'Dağlardaki bitki örtüsü güzel.']),
+    N('der', 'Tsunami', 'Tsunamis', 'tsunami', 'tsunaami', ['Nach dem Erdbeben kam ein {Tsunami}.', 'Depremden sonra bir tsunami geldi.']),
+  ],
+});
+
+const ayarlar = vocab({
+  id: 'b2-k-ayarlar',
+  title: 'Telefon ve uygulama ayarları',
+  about: 'arayüz, ayarlar, ayarlamak, özellik, abonelik, abone olmak, bildirim, depolama alanı, bulut, eşitlemek, profil, oturumu kapatmak',
+  words: [
+    N('die', 'Benutzeroberfläche', 'Benutzeroberflächen', 'kullanıcı arayüzü', 'benutsıroobırflehe', ['Die {Benutzeroberfläche} ist einfach.', 'Kullanıcı arayüzü basit.']),
+    N('die', 'Einstellung', 'Einstellungen', 'ayar; tutum', 'aynştelung', ['Die Sprache ändern Sie in den {Einstellungen}.', 'Dili ayarlardan değiştirirsiniz.']),
+    V('einstellen', 'stellt ein', 'hat eingestellt', 'ayarlamak; işe almak', 'aynştelın', ['Ich stelle den Wecker auf sechs Uhr {ein}.', 'Çalar saati altıya kuruyorum.']),
+    N('die', 'Funktion', 'Funktionen', 'işlev, özellik', 'funktsyoon', ['Das Handy hat viele {Funktionen}.', 'Telefonun birçok özelliği var.']),
+    N('das', 'Abonnement', 'Abonnements', 'abonelik', 'abonımaang', ['Ich kündige mein {Abonnement}.', 'Aboneliğimi iptal ediyorum.']),
+    V('abonnieren', 'abonniert', 'hat abonniert', 'abone olmak', 'aboniirın', ['Ich {abonniere} den Kanal.', 'Kanala abone oluyorum.']),
+    N('die', 'Benachrichtigung', 'Benachrichtigungen', 'bildirim', 'benaahrihtigung', ['Ich bekomme zu viele {Benachrichtigungen}.', 'Çok fazla bildirim alıyorum.']),
+    N('der', 'Speicherplatz', '-', 'depolama alanı', 'şpayhırplats', ['Das Handy hat keinen {Speicherplatz} mehr.', 'Telefonda yer kalmadı.']),
+    N('die', 'Cloud', 'Clouds', 'bulut (internette depolama)', 'klaut', ['Meine Fotos sind in der {Cloud}.', 'Fotoğraflarım bulutta.']),
+    V('synchronisieren', 'synchronisiert', 'hat synchronisiert', 'eşitlemek', 'zünkroniziirın', ['Das Handy {synchronisiert} die Fotos.', 'Telefon fotoğrafları eşitliyor.']),
+    N('das', 'Profil', 'Profile', 'profil', 'profiil', ['Ich muss mein {Profil} ändern.', 'Profilimi değiştirmem lazım.']),
+    V('sich abmelden', 'meldet sich ab', 'hat sich abgemeldet', 'oturumu kapatmak; kaydını sildirmek', 'zih apmeldın', ['Ich melde mich jetzt {ab}.', 'Şimdi oturumu kapatıyorum.']),
+  ],
+});
+
+const arastirma = vocab({
+  id: 'b2-k-arastirma',
+  title: 'Araştırma',
+  about: 'araştırmacı, araştırma, analiz, anket, ortalama, pay, çürütmek, teori, teorik, laboratuvar',
+  words: [
+    N('der', 'Forscher', 'Forscher', 'araştırmacı', 'forşır', ['Die {Forscher} arbeiten im Labor.', 'Araştırmacılar laboratuvarda çalışıyor.'], { cat: 'meslek' }),
+    N('die', 'Studie', 'Studien', 'araştırma (çalışma)', 'ştuudiye', ['Eine neue {Studie} zeigt: Schlaf ist wichtig.', 'Yeni bir araştırma gösteriyor: Uyku önemli.']),
+    N('die', 'Analyse', 'Analysen', 'analiz', 'analüüze', ['Die {Analyse} dauert zwei Wochen.', 'Analiz iki hafta sürüyor.']),
+    V('analysieren', 'analysiert', 'hat analysiert', 'analiz etmek', 'analüziirın', ['Wir {analysieren} die Daten.', 'Verileri analiz ediyoruz.']),
+    N('die', 'Befragung', 'Befragungen', 'anket; sorgu', 'befraagung', ['An der {Befragung} nehmen 1000 Menschen teil.', 'Ankete 1000 kişi katılıyor.']),
+    N('der', 'Durchschnitt', 'Durchschnitte', 'ortalama', 'durhşnit', ['Im {Durchschnitt} schlafen wir sieben Stunden.', 'Ortalama yedi saat uyuyoruz.']),
+    A('durchschnittlich', 'ortalama olarak', 'durhşnitlih', ['Ich arbeite {durchschnittlich} acht Stunden.', 'Ortalama sekiz saat çalışıyorum.']),
+    N('der', 'Anteil', 'Anteile', 'pay, oran', 'antayl', ['Der {Anteil} der Frauen ist gestiegen.', 'Kadınların oranı arttı.']),
+    V('widerlegen', 'widerlegt', 'hat widerlegt', 'çürütmek (iddiayı)', 'viidırleegın', ['Die Studie {widerlegt} die Theorie.', 'Araştırma teoriyi çürütüyor.']),
+    N('die', 'Theorie', 'Theorien', 'teori', 'teorii', ['Das ist nur eine {Theorie}.', 'Bu sadece bir teori.']),
+    A('theoretisch', 'teorik olarak', 'teoreetiş', ['{Theoretisch} ist das möglich.', 'Teorik olarak bu mümkün.']),
+    N('das', 'Labor', 'Labore', 'laboratuvar', 'laboor', ['Das Blut geht ins {Labor}.', 'Kan laboratuvara gidiyor.'], { em: '🧪' }),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2, fiil4],
   'b2-2': [resmi1, resmi2, resmi3, edat, kalip1, kalip2, fiil5, finans1, finans2, konut3],
   'b2-3': [tahmin1, tahmin2, kavram2, kavram3, fiil6, duygu3, duygu4],
   'b2-4': [calisma1, calisma2, isyasam3, ekonomi1, ekonomi2, ekonomi3, basvuru1, basvuru2, basvuru3, degisim, proje1, proje2],
-  'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2, kisilik1, kisilik2, cocuk1, cocuk2],
-  'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3, ariza, tamir, ulasim],
+  'b2-5': [saglik1, saglik2, saglik3, ruh, birlikte1, birlikte2, ask, iletisim3, kisilik1, kisilik2, cocuk1, cocuk2],
+  'b2-6': [bilim, arastirma, dijital1, dijital2, ayarlar, cevre1, cevre2, cevre3, hava3, ekosistem, ariza, tamir, ulasim],
   'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2, toplumsal],
   'b2-8': [arguman1, arguman2, arguman3, ozet, fiil1, fiil2, fiil3, kavram1, kavram4, sifat1, sifat2, sifat3],
   'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2, sifat4, sifat5, online1, online2, seyahat],
