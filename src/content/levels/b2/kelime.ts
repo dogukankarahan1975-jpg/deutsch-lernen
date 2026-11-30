@@ -708,6 +708,176 @@ const basin2 = vocab({
   ],
 });
 
+// ================================================================ Kapitel 8: Argumentieren
+const arguman1 = vocab({
+  id: 'b2-k-arguman1',
+  title: 'Argüman ve kanıt',
+  about: 'karşı argüman, tez, kanıt, kanıtlamak, gerekçe, ikna edici, itiraz',
+  words: [
+    N('das', 'Gegenargument', 'Gegenargumente', 'karşı argüman', 'geegınargument', ['Gibt es ein {Gegenargument}?', 'Karşı bir argüman var mı?']),
+    N('die', 'These', 'Thesen', 'tez', 'teeze', ['Das ist eine interessante {These}.', 'Bu ilginç bir tez.']),
+    N('der', 'Beleg', 'Belege', 'kanıt; makbuz', 'beleek', ['Haben Sie einen {Beleg} dafür?', 'Bunun için bir kanıtınız var mı?']),
+    N('der', 'Beweis', 'Beweise', 'delil, kanıt', 'bevays', ['Die Polizei hat keine {Beweise}.', 'Polisin delili yok.']),
+    V('beweisen', 'beweist', 'hat bewiesen', 'kanıtlamak', 'bevayzın', ['Können Sie das {beweisen}?', 'Bunu kanıtlayabilir misiniz?']),
+    V('belegen', 'belegt', 'hat belegt', 'belgelemek', 'beleegın', ['Die Statistik {belegt} das.', 'İstatistik bunu belgeliyor.']),
+    V('begründen', 'begründet', 'hat begründet', 'gerekçelendirmek', 'begründın', ['Bitte {begründen} Sie Ihre Meinung.', 'Lütfen görüşünüzü gerekçelendirin.']),
+    N('die', 'Begründung', 'Begründungen', 'gerekçe', 'begründung', ['Die {Begründung} ist logisch.', 'Gerekçe mantıklı.']),
+    A('überzeugend', 'ikna edici', 'üübırtsoygınt', ['Das Argument ist sehr {überzeugend}.', 'Argüman çok ikna edici.']),
+    N('die', 'Überzeugung', 'Überzeugungen', 'kanaat, inanç', 'üübırtsoygung', ['Das ist meine {Überzeugung}.', 'Bu benim kanaatim.']),
+    N('der', 'Einwand', 'Einwände', 'itiraz (görüş)', 'aynvant', ['Haben Sie einen {Einwand}?', 'Bir itirazınız var mı?']),
+    V('einwenden', 'wendet ein', 'hat eingewendet', 'itiraz etmek (söz ile)', 'aynvendın', ['Er wendet {ein}, dass es zu teuer ist.', 'Çok pahalı olduğunu söyleyerek itiraz ediyor.']),
+  ],
+});
+
+const arguman2 = vocab({
+  id: 'b2-k-arguman2',
+  title: 'Sonuç ve etkiler',
+  about: 'onay, ret, tartmak, sonuç çıkarmak, yön, etken, etki, sonuç',
+  words: [
+    N('die', 'Zustimmung', 'Zustimmungen', 'onay, destek', 'tsuuştimung', ['Der Plan findet viel {Zustimmung}.', 'Plan çok destek görüyor.']),
+    N('die', 'Ablehnung', 'Ablehnungen', 'ret', 'apleenung', ['Ich habe eine {Ablehnung} bekommen.', 'Bir ret cevabı aldım.']),
+    V('abwägen', 'wägt ab', 'hat abgewogen', 'tartmak, değerlendirmek', 'apveegın', ['Wir müssen die Vor- und Nachteile {abwägen}.', 'Avantajları ve dezavantajları tartmalıyız.']),
+    N('die', 'Schlussfolgerung', 'Schlussfolgerungen', 'çıkarım, varılan sonuç', 'şlusfolgırung', ['Was ist Ihre {Schlussfolgerung}?', 'Vardığınız sonuç nedir?']),
+    V('folgern', 'folgert', 'hat gefolgert', 'sonuç çıkarmak', 'folgırn', ['Ich {folgere}, dass er recht hat.', 'Onun haklı olduğu sonucunu çıkarıyorum.']),
+    N('das', 'Fazit', 'Fazite', 'sonuç (özet)', 'faatsit', ['Mein {Fazit}: Das Buch ist sehr gut.', 'Vardığım sonuç: Kitap çok iyi.']),
+    N('der', 'Aspekt', 'Aspekte', 'yön, boyut', 'aspekt', ['Das ist ein wichtiger {Aspekt}.', 'Bu önemli bir yön.']),
+    N('der', 'Gesichtspunkt', 'Gesichtspunkte', 'bakış açısı', 'gezihtspunkt', ['Das ist ein neuer {Gesichtspunkt}.', 'Bu yeni bir bakış açısı.']),
+    N('die', 'Hinsicht', '-', 'bakım, açı', 'hinziht', ['In jeder {Hinsicht} ist das gut.', 'Bu her bakımdan iyi.']),
+    N('der', 'Faktor', 'Faktoren', 'etken', 'faktor', ['Geld ist ein wichtiger {Faktor}.', 'Para önemli bir etken.']),
+    N('die', 'Auswirkung', 'Auswirkungen', 'etki, sonuç', 'ausvirkung', ['Die {Auswirkungen} auf die Umwelt sind groß.', 'Çevreye etkileri büyük.']),
+    N('die', 'Konsequenz', 'Konsequenzen', 'sonuç (davranışın)', 'konzekvents', ['Das hat {Konsequenzen}!', 'Bunun sonuçları olacak!']),
+  ],
+});
+
+const arguman3 = vocab({
+  id: 'b2-k-arguman3',
+  title: 'Değerlendirme (B2)',
+  about: 'çözüm önerisi, önlem, eleştirel, nesnel, öznel, tartışmalı, apaçık, şüphesiz',
+  words: [
+    N('der', 'Lösungsvorschlag', 'Lösungsvorschläge', 'çözüm önerisi', 'löözungsfoorşlaak', ['Haben Sie einen {Lösungsvorschlag}?', 'Bir çözüm öneriniz var mı?']),
+    N('die', 'Maßnahme', 'Maßnahmen', 'önlem', 'maasnaame', ['Die Stadt plant neue {Maßnahmen}.', 'Şehir yeni önlemler planlıyor.']),
+    A('kritisch', 'eleştirel', 'kritiş', ['Er sieht das sehr {kritisch}.', 'O buna çok eleştirel bakıyor.']),
+    A('objektiv', 'nesnel', 'opyektiif', ['Der Bericht ist {objektiv}.', 'Haber nesnel.']),
+    A('subjektiv', 'öznel', 'zupyektiif', ['Das ist meine {subjektive} Meinung.', 'Bu benim öznel görüşüm.']),
+    A('berechtigt', 'yerinde, haklı', 'berehtiht', ['Ihre Kritik ist {berechtigt}.', 'Eleştiriniz yerinde.']),
+    A('fraglich', 'belirsiz, şüpheli', 'fraaklih', ['Es ist {fraglich}, ob er kommt.', 'Gelip gelmeyeceği belirsiz.']),
+    A('umstritten', 'tartışmalı', 'umştritın', ['Das Gesetz ist sehr {umstritten}.', 'Yasa çok tartışmalı.']),
+    A('offensichtlich', 'apaçık', 'ofınzihtlih', ['Das ist {offensichtlich} falsch.', 'Bu apaçık yanlış.']),
+    D('zweifellos', 'şüphesiz', 'tsvayfıllos', ['Das ist {zweifellos} richtig.', 'Bu şüphesiz doğru.']),
+    D('keineswegs', 'hiç de değil', 'kaynısveeks', ['Das ist {keineswegs} einfach.', 'Bu hiç de kolay değil.']),
+    D('durchaus', 'pekâlâ', 'durhaus', ['Das ist {durchaus} möglich.', 'Bu pekâlâ mümkün.']),
+  ],
+});
+
+const ozet = vocab({
+  id: 'b2-k-ozet',
+  title: 'Özetlemek',
+  about: 'temelde, prensipte, aslında, genel olarak, sonuçta, ilk olarak',
+  words: [
+    D('grundsätzlich', 'temelde, genel olarak', 'gruntzetslih', ['Ich bin {grundsätzlich} dafür.', 'Temelde bundan yanayım.']),
+    D('prinzipiell', 'prensip olarak', 'printsipyel', ['Das ist {prinzipiell} möglich.', 'Bu prensip olarak mümkün.']),
+    P('im Grunde', 'esasen', 'im grunde', ['{Im Grunde} hast du recht.', 'Esasen haklısın.']),
+    D('insgesamt', 'genel olarak; toplamda', 'insgezamt', ['Es war {insgesamt} ein guter Tag.', 'Genel olarak iyi bir gündü.']),
+    D('letztendlich', 'sonuçta', 'letstendlih', ['Er hat sich {letztendlich} entschieden.', 'Sonunda karar verdi.']),
+    D('zunächst', 'önce, ilk olarak', 'tsuuneekst', ['Ich möchte mich {zunächst} vorstellen.', 'Önce kendimi tanıtmak istiyorum.']),
+  ],
+});
+
+// ================================================================ Kapitel 9: Kultur, Bildung, Verbraucher
+const sanat = vocab({
+  id: 'b2-k-sanat',
+  title: 'Edebiyat ve sanat',
+  about: 'edebiyat, roman, şiir, yazar, yayınevi, sanat, sanatçı, tiyatro oyunu, sahne',
+  words: [
+    N('die', 'Literatur', 'Literaturen', 'edebiyat', 'literatuur', ['Ich interessiere mich für {Literatur}.', 'Edebiyatla ilgileniyorum.']),
+    N('der', 'Roman', 'Romane', 'roman', 'romaan', ['Ich lese einen spannenden {Roman}.', 'Sürükleyici bir roman okuyorum.']),
+    N('das', 'Gedicht', 'Gedichte', 'şiir', 'gediht', ['Das Kind lernt ein {Gedicht}.', 'Çocuk bir şiir öğreniyor.']),
+    N('der', 'Schriftsteller', 'Schriftsteller', 'yazar', 'şriftştelır', ['Der {Schriftsteller} schreibt einen neuen Roman.', 'Yazar yeni bir roman yazıyor.'], { cat: 'meslek' }),
+    N('die', 'Schriftstellerin', 'Schriftstellerinnen', 'yazar (kadın)', 'şriftştelırin', ['Die {Schriftstellerin} kommt aus der Türkei.', 'Yazar Türkiye’den geliyor.'], { cat: 'meslek' }),
+    N('der', 'Verlag', 'Verlage', 'yayınevi', 'ferlaak', ['Der {Verlag} ist in Berlin.', 'Yayınevi Berlin’de.']),
+    N('die', 'Kunst', 'Künste', 'sanat', 'kunst', ['Das Museum zeigt {Kunst} aus der Türkei.', 'Müze Türkiye’den sanat eserleri sergiliyor.']),
+    N('der', 'Künstler', 'Künstler', 'sanatçı', 'künstlır', ['Der {Künstler} malt ein Bild.', 'Sanatçı bir resim yapıyor.'], { cat: 'meslek' }),
+    N('die', 'Künstlerin', 'Künstlerinnen', 'sanatçı (kadın)', 'künstlırin', ['Die {Künstlerin} hat eine Ausstellung.', 'Sanatçının bir sergisi var.'], { cat: 'meslek' }),
+    N('das', 'Theaterstück', 'Theaterstücke', 'tiyatro oyunu', 'teaatırştük', ['Wir sehen ein {Theaterstück}.', 'Bir tiyatro oyunu izliyoruz.']),
+    N('die', 'Aufführung', 'Aufführungen', 'temsil, gösteri', 'auffüürung', ['Die {Aufführung} beginnt um 20 Uhr.', 'Temsil saat 20’de başlıyor.']),
+    N('die', 'Bühne', 'Bühnen', 'sahne', 'büüne', ['Auf der {Bühne} singt eine Frau.', 'Sahnede bir kadın şarkı söylüyor.']),
+  ],
+});
+
+const sahne = vocab({
+  id: 'b2-k-sahne',
+  title: 'Sahne ve müzik',
+  about: 'oyuncu, orkestra, eleştirmen, yönetmen, şarkıcı, müzik grubu, miras, anıt',
+  words: [
+    N('der', 'Schauspieler', 'Schauspieler', 'aktör', 'şauşpiilır', ['Der {Schauspieler} ist sehr bekannt.', 'Aktör çok tanınıyor.'], { cat: 'meslek' }),
+    N('die', 'Schauspielerin', 'Schauspielerinnen', 'aktris', 'şauşpiilırin', ['Die {Schauspielerin} spielt sehr gut.', 'Aktris çok iyi oynuyor.'], { cat: 'meslek' }),
+    N('das', 'Orchester', 'Orchester', 'orkestra', 'orkestır', ['Das {Orchester} spielt heute Abend.', 'Orkestra bu akşam çalıyor.']),
+    N('der', 'Kritiker', 'Kritiker', 'eleştirmen', 'kriitikır', ['Der {Kritiker} findet den Film schlecht.', 'Eleştirmen filmi kötü buluyor.'], { cat: 'meslek' }),
+    N('die', 'Rezension', 'Rezensionen', 'eleştiri yazısı', 'retsenzyoon', ['Ich lese eine {Rezension} über das Buch.', 'Kitap hakkında bir eleştiri yazısı okuyorum.']),
+    N('die', 'Regie', '-', 'yönetmenlik', 'reejii', ['Die {Regie} ist sehr gut.', 'Yönetmenlik çok iyi.']),
+    N('der', 'Regisseur', 'Regisseure', 'yönetmen', 'rejisöör', ['Der {Regisseur} ist aus Istanbul.', 'Yönetmen İstanbullu.'], { cat: 'meslek' }),
+    N('der', 'Sänger', 'Sänger', 'şarkıcı', 'zengır', ['Der {Sänger} singt sehr schön.', 'Şarkıcı çok güzel söylüyor.'], { cat: 'meslek' }),
+    N('die', 'Sängerin', 'Sängerinnen', 'şarkıcı (kadın)', 'zengırin', ['Die {Sängerin} ist sehr beliebt.', 'Şarkıcı çok sevilir.'], { cat: 'meslek' }),
+    N('die', 'Band', 'Bands', 'müzik grubu', 'bent', ['Mein Sohn spielt in einer {Band}.', 'Oğlum bir müzik grubunda çalıyor.']),
+    N('das', 'Erbe', '-', 'miras', 'erbe', ['Das Haus ist ein {Erbe} von meinem Vater.', 'Ev babamdan kalma bir miras.']),
+    N('das', 'Denkmal', 'Denkmäler', 'anıt', 'denkmaal', ['Das {Denkmal} steht im Zentrum.', 'Anıt merkezde duruyor.']),
+  ],
+});
+
+const egitim = vocab({
+  id: 'b2-k-egitim',
+  title: 'Eğitim ve üniversite',
+  about: 'eğitim, eğitim sistemi, dönem, ders, seminer, ödev, burs, kültürel, tarihî',
+  words: [
+    N('die', 'Bildung', '-', 'eğitim', 'bildung', ['{Bildung} ist der Schlüssel zum Erfolg.', 'Eğitim başarının anahtarıdır.']),
+    N('das', 'Bildungssystem', 'Bildungssysteme', 'eğitim sistemi', 'bildungszüsteem', ['Das {Bildungssystem} ist kompliziert.', 'Eğitim sistemi karmaşık.']),
+    N('das', 'Semester', 'Semester', 'yarıyıl, dönem (üniversite)', 'zemestır', ['Das {Semester} beginnt im Oktober.', 'Dönem ekimde başlıyor.']),
+    N('die', 'Vorlesung', 'Vorlesungen', 'ders (üniversitede)', 'foorleezung', ['Die {Vorlesung} ist sehr voll.', 'Ders çok kalabalık.']),
+    N('das', 'Seminar', 'Seminare', 'seminer', 'zeminaar', ['Im {Seminar} diskutieren wir viel.', 'Seminerde çok tartışıyoruz.']),
+    N('die', 'Hausarbeit', 'Hausarbeiten', 'dönem ödevi (yazılı)', 'hausarbayt', ['Ich schreibe eine {Hausarbeit}.', 'Bir dönem ödevi yazıyorum.']),
+    N('das', 'Stipendium', 'Stipendien', 'burs', 'ştipendium', ['Meine Tochter bekommt ein {Stipendium}.', 'Kızım burs alıyor.']),
+    A('kulturell', 'kültürel', 'kulturel', ['Die Stadt hat ein großes {kulturelles} Angebot.', 'Şehrin kültürel etkinlikleri çok.']),
+    A('historisch', 'tarihî', 'histooriş', ['Das ist ein {historisches} Gebäude.', 'Bu tarihî bir bina.']),
+  ],
+});
+
+const tuketici1 = vocab({
+  id: 'b2-k-tuketici1',
+  title: 'Tüketici hakları (1)',
+  about: 'ev eşyası sigortası, yan gider hesabı, kira indirimi, gürültü, tüketici, yasal garanti',
+  words: [
+    N('der', 'Hausrat', '-', 'ev eşyaları', 'hausraat', ['Unser {Hausrat} ist nicht viel wert.', 'Ev eşyalarımız pek değerli değil.']),
+    N('die', 'Hausratversicherung', 'Hausratversicherungen', 'ev eşyası sigortası', 'hausraatferzihırung', ['Die {Hausratversicherung} bezahlt den Schaden.', 'Ev eşyası sigortası hasarı ödüyor.']),
+    N('die', 'Nebenkostenabrechnung', 'Nebenkostenabrechnungen', 'yan gider hesap dökümü', 'neebınkostınaprehnung', ['Die {Nebenkostenabrechnung} kommt einmal im Jahr.', 'Yan gider hesabı yılda bir kez gelir.']),
+    N('die', 'Mietminderung', 'Mietminderungen', 'kira indirimi (kusur nedeniyle)', 'miitmindırung', ['Die Heizung ist kaputt, ich verlange eine {Mietminderung}.', 'Kalorifer bozuk, kira indirimi talep ediyorum.']),
+    N('die', 'Lärmbelästigung', 'Lärmbelästigungen', 'gürültü rahatsızlığı', 'lermbelestigung', ['Die Party ist eine {Lärmbelästigung}.', 'Parti gürültü rahatsızlığına yol açıyor.']),
+    N('die', 'Hausverwaltung', 'Hausverwaltungen', 'apartman yönetimi', 'hausfervaltung', ['Bitte rufen Sie die {Hausverwaltung} an.', 'Lütfen apartman yönetimini arayın.']),
+    N('der', 'Umbau', 'Umbauten', 'tadilat', 'umbau', ['Wegen des {Umbaus} ist das Geschäft geschlossen.', 'Tadilat nedeniyle dükkân kapalı.']),
+    N('der', 'Verbraucherschutz', '-', 'tüketiciyi koruma', 'ferbrauhırşuts', ['Der {Verbraucherschutz} ist wichtig.', 'Tüketiciyi korumak önemlidir.']),
+    N('der', 'Verbraucher', 'Verbraucher', 'tüketici', 'ferbrauhır', ['Der {Verbraucher} hat Rechte.', 'Tüketicinin hakları var.'], { cat: 'kisi' }),
+    N('die', 'Verbraucherin', 'Verbraucherinnen', 'tüketici (kadın)', 'ferbrauhırin', ['Als {Verbraucherin} kenne ich meine Rechte.', 'Tüketici olarak haklarımı biliyorum.'], { cat: 'kisi' }),
+    N('die', 'Gewährleistung', 'Gewährleistungen', 'yasal garanti', 'geveerlaystung', ['Die {Gewährleistung} dauert zwei Jahre.', 'Yasal garanti iki yıl sürer.']),
+    N('der', 'Kaufvertrag', 'Kaufverträge', 'satış sözleşmesi', 'kauffertraak', ['Wir unterschreiben den {Kaufvertrag}.', 'Satış sözleşmesini imzalıyoruz.']),
+  ],
+});
+
+const tuketici2 = vocab({
+  id: 'b2-k-tuketici2',
+  title: 'Tüketici hakları (2)',
+  about: 'sözleşmeden cayma, iptal etmek, tazminat, sorumluluk, ödeme uyarısı, kredi, ipotek',
+  words: [
+    N('der', 'Rücktritt', 'Rücktritte', 'cayma; istifa', 'rüktrit', ['Der {Rücktritt} vom Vertrag ist möglich.', 'Sözleşmeden cayma mümkün.']),
+    V('widerrufen', 'widerruft', 'hat widerrufen', 'iptal etmek, geri almak', 'viidırruufın', ['Sie können den Vertrag innerhalb von 14 Tagen {widerrufen}.', 'Sözleşmeyi 14 gün içinde iptal edebilirsiniz.']),
+    N('der', 'Schadensersatz', '-', 'tazminat (zarar)', 'şaadınserzats', ['Ich verlange {Schadensersatz}.', 'Tazminat talep ediyorum.']),
+    V('haften', 'haftet', 'hat gehaftet', 'hukuken sorumlu olmak', 'haftın', ['Eltern {haften} für ihre Kinder.', 'Ebeveynler çocuklarından sorumludur.']),
+    N('die', 'Haftung', '-', 'hukukî sorumluluk', 'haftung', ['Wer trägt die {Haftung}?', 'Sorumluluk kimde?']),
+    V('mahnen', 'mahnt', 'hat gemahnt', 'ödeme uyarısı göndermek', 'maanın', ['Die Firma {mahnt} mich.', 'Firma bana ödeme uyarısı gönderiyor.']),
+    N('das', 'Inkasso', '-', 'borç tahsili', 'inkaso', ['Die Rechnung ist jetzt beim {Inkasso}.', 'Fatura şimdi borç tahsil şirketinde.']),
+    N('das', 'Darlehen', 'Darlehen', 'kredi, borç para', 'daarleeın', ['Wir brauchen ein {Darlehen} für das Haus.', 'Ev için krediye ihtiyacımız var.']),
+    N('die', 'Hypothek', 'Hypotheken', 'ipotek', 'hüpoteek', ['Das Haus hat eine {Hypothek}.', 'Evin ipoteği var.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-1': [baglac1, baglac2, zaman1, zaman2],
@@ -717,4 +887,6 @@ export const B2_KELIME: Record<string, Lesson[]> = {
   'b2-5': [saglik1, saglik2, ruh, birlikte1, birlikte2],
   'b2-6': [bilim, dijital1, dijital2, cevre1, cevre2, cevre3],
   'b2-7': [siyaset1, siyaset2, hukuk, olay, basin1, basin2],
+  'b2-8': [arguman1, arguman2, arguman3, ozet],
+  'b2-9': [sanat, sahne, egitim, tuketici1, tuketici2],
 };
