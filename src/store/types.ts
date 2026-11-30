@@ -1,6 +1,7 @@
 // Datenstruktur des gespeicherten Lernstands (lokal auf dem Gerät).
 import type { Exercise } from '../content/types';
 import type { ItemStat } from '../engine/srs';
+import type { TheorySort } from '../content/theory/types';
 
 export type FontSize = 'normal' | 'large' | 'xlarge';
 
@@ -14,6 +15,8 @@ export interface Settings {
   ses: boolean;
   /** Vorlesetempo. */
   sesHizi: SpeechSpeed;
+  /** Reihenfolge der Themenliste „Konu anlatımı“. */
+  konuSira: TheorySort;
 }
 
 export interface BlockState {

@@ -83,6 +83,8 @@ Seit 2.10.0 hat jedes Grammatikthema eine eigene, ausführliche Seite. Die Lekti
 
 Alle deutschen Beispiele sind nach Satzgliedern eingefärbt und benutzen nur Wörter, die bis zur Stufe der Seite eingeführt sind (automatisch geprüft).
 
+Die Themenliste lässt sich auf drei Arten ordnen: **Önerilen** (empfohlene Reihenfolge, nummeriert), **Zorluk** (nach Stufe) und **Gruplar** (nach Gruppe). Die empfohlene Reihenfolge folgt dem Kurs Stufe für Stufe und stellt Grundlagen vor das, was auf ihnen aufbaut – z. B. Leseregeln und Zahlen zuerst, Artikel vor Akkusativ, Satzklammer vor Inversion (Erwerbsreihenfolge, siehe oben), Perfekt vor dem Überblick über die Zeiten, Nebensatz-Wortstellung vor *weil* und *dass*, *zu* + Infinitiv vor *damit / um … zu*, Konjunktiv II vor den höflichen Bitten. Ein Test sichert, dass jedes Thema genau einmal vorkommt und die Stufen auf dem Weg nie wieder leichter werden.
+
 **Cümle yapısı** (7): Almanca cümlenin temeli: fiil 2. yerde *(A1)* · Zaman başta: Heute arbeite ich *(A1)* · İki parçalı fiil: cümle köprüsü *(A1)* · Yan cümle: fiil en sonda *(A2)* · Ortadaki öğelerin sırası *(B1)* · Olumsuzluk: nicht ve kein *(A1)* · Bağlaçlar fiilin yerini nasıl değiştirir? *(A2)*
 
 **Zamanlar** (7): Almancada zamanlar: genel bakış *(A2)* · Şimdiki ve geniş zaman: Präsens *(A1)* · Konuşmada geçmiş zaman: Perfekt *(A2)* · Partizip II nasıl yapılır? *(A2)* · Yazıda geçmiş zaman: Präteritum *(B1)* · Geçmişten önceki geçmiş: Plusquamperfekt *(B1)* · Gelecek zaman: Futur I *(B1)*

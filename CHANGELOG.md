@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2.11.0 – 2026-11-30
+
+**Konu anlatımı: Themen sortieren** (Wunsch: die Themen mit einem Knopf nach empfohlener Reihenfolge, in der alles aufeinander aufbaut, und nach Schwierigkeit ordnen).
+
+- Neuer Umschalter **„Sıralama“** über der Themenliste: **„Önerilen“** – empfohlene Reihenfolge, in der jedes Thema auf den vorherigen aufbaut (nummeriert 1–60, Stufe für Stufe wie im Kurs, Grundlagen zuerst: z. B. Artikel vor Akkusativ, Satzklammer vor Inversion, *zu* + Infinitiv vor *damit / um … zu*); **„Zorluk“** – nach Schwierigkeit von Başlangıç bis B2, mit Überschrift je Stufe; **„Gruplar“** – nach Themengruppen. Die Wahl wird gespeichert, und „Önceki / Sonraki konu“ auf den Themenseiten folgt ihr (mit Anzeige „Önerilen sıra · 7 / 60“).
+- Die Themenkarten zeigen Nummer, Stufe und Gruppe jetzt oben; der Titel hat die volle Breite und bleibt auch bei sehr großer Schrift gut lesbar.
+- Die Hilfe-Seite erklärt die drei Reihenfolgen.
+- Geprüft: 2 923 Unit-Tests (neu: empfohlene Reihenfolge vollständig, Stufen werden nie wieder leichter, Grundlagen zuerst, Sortierung nach Stufe und Gruppe), 15 Browser-Tests (erweitert um alle drei Ansichten und das Speichern der Wahl), Bildschirmfotos bei normaler, großer und sehr großer Schrift.
+
 ## 2.10.0 – 2026-11-30
 
 **Neuer Bereich „Konu anlatımı“ (Theorie)** (Wunsch: alle wichtigen Themen an einer Stelle, sehr ausführlich und farbig erklärt – wie es funktioniert, wie man es anwendet und womit man es verwechseln kann –, ohne sich durch ganze Lektionen klicken zu müssen).

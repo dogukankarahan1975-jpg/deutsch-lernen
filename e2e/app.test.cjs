@@ -356,9 +356,30 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     await page.click('[data-testid=menu-theory]');
     await page.waitForSelector('[data-testid=theory-topic]');
     await noHorizontalScroll(page);
-    assert.ok((await page.locator('[data-testid=theory-cat]').count()) >= 10);
     const all = await page.locator('[data-testid=theory-topic]').count();
     assert.ok(all >= 40, `nur ${all} Themen`);
+    const ids = () => page.$$eval('[data-testid=theory-topic]', (as) => as.map((a) => decodeURIComponent(a.getAttribute('href').split('/konular/')[1])));
+    // Sıralama: empfohlene Reihenfolge ist Standard – nummeriert, beginnt mit den Leseregeln
+    assert.equal(await page.getAttribute('[data-testid=theory-sort-onerilen]', 'aria-checked'), 'true');
+    const path = await ids();
+    assert.equal(path[0], 'okuma-kurallari');
+    assert.equal((await page.textContent('[data-testid=theory-topic-no] >> nth=0')).trim(), '1');
+    // nach Schwierigkeit: Abschnitte von Başlangıç bis B2, andere Reihenfolge als der Lernweg
+    await page.click('[data-testid=theory-sort-zorluk]');
+    await page.waitForSelector('[data-testid=theory-level]');
+    assert.deepEqual(await page.$$eval('[data-testid=theory-level]', (ss) => ss.map((x) => x.getAttribute('data-level'))), ['Başlangıç', 'A1', 'A2', 'B1', 'B1+', 'B2']);
+    assert.notDeepEqual(await ids(), path);
+    await noHorizontalScroll(page);
+    // nach Gruppen
+    await page.click('[data-testid=theory-sort-grup]');
+    await page.waitForSelector('[data-testid=theory-cat]');
+    assert.ok((await page.locator('[data-testid=theory-cat]').count()) >= 10);
+    // Die Wahl bleibt nach dem Neuladen erhalten
+    await page.reload();
+    await page.waitForSelector('[data-testid=theory-cat]');
+    assert.equal(await page.getAttribute('[data-testid=theory-sort-grup]', 'aria-checked'), 'true');
+    await page.click('[data-testid=theory-sort-onerilen]');
+    await page.waitForSelector('[data-testid=theory-path]');
     // Suche: Groß/klein und Umlaute egal
     await page.fill('[data-testid=theory-search]', 'PRÄTERİTUM');
     await page.waitForFunction((n) => document.querySelectorAll('[data-testid=theory-topic]').length < n, all);
@@ -377,6 +398,13 @@ describe('Almanca Öğreniyorum – Browser-Tests', () => {
     assert.ok((await page.locator('[data-layout=slots] .role-v').count()) >= 1, 'Satzbau-Tabelle mit Farbrollen');
     assert.ok((await page.locator('[data-testid=theory-wrong]').count()) >= 1);
     await noHorizontalScroll(page);
+    // Position im Lernweg und „Sonraki konu“ in der gewählten Reihenfolge
+    const i = path.indexOf('cumle-temel');
+    assert.match(await page.textContent('[data-testid=theory-position]'), new RegExp(`Önerilen sıra · ${i + 1} / ${path.length}`));
+    await page.click('[data-testid=theory-next]');
+    await page.waitForSelector(`[data-topic="${path[i + 1]}"]`);
+    await page.click('[data-testid=theory-prev]');
+    await page.waitForSelector('[data-topic=cumle-temel]');
     // Verweis auf ein leicht verwechselbares Thema
     await page.click('[data-testid=theory-confuse-link] >> nth=0');
     await page.waitForFunction(() => {

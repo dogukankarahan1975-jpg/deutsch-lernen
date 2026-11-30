@@ -7,7 +7,8 @@ import { SpeakButton } from '../ui/Speak';
 import { speechText } from '../ui/speech';
 import { ExplainTable } from '../components/ExplainTable';
 import { entryById } from '../content';
-import { loadTheory, theoryCached, THEORY_CATS, type TheoryBlock, type TheoryExample, type TheoryTopic } from '../content/theory';
+import { loadTheory, sortTopics, theoryCached, THEORY_CATS, THEORY_LEVELS, type TheoryBlock, type TheoryExample, type TheorySort, type TheoryTopic } from '../content/theory';
+import { useProgress } from '../store/progress';
 import { rolesIn } from '../engine/text';
 
 /** Lädt die Themenseiten (eigenes Paket) und merkt sie sich. */
@@ -51,16 +52,104 @@ const norm = (s: string) =>
 
 // ---------------- Themenliste ----------------
 
+/** Die drei Reihenfolgen der Themenliste (Knöpfe oben auf der Liste). */
+const SORTS: { id: TheorySort; label: string; long: string; hint: string }[] = [
+  { id: 'onerilen', label: 'Önerilen', long: 'Önerilen sıra', hint: 'Konular birbirinin üzerine kurulur. 1. konudan başla ve sırayla oku. Sıra, derslerin sırasına uyar.' },
+  { id: 'zorluk', label: 'Zorluk', long: 'Zorluk sırası', hint: 'En kolaydan en zora: Başlangıç, A1, A2, B1, B1+, B2.' },
+  { id: 'grup', label: 'Gruplar', long: 'Konu grupları', hint: 'Aynı türden konular bir arada: cümle yapısı, zamanlar, fiiller …' },
+];
+
+/** Kurze Beschreibung jeder Stufe (Ansicht „Zorluk“). */
+const LEVEL_TEXT: Record<TheoryTopic['level'], string> = {
+  Başlangıç: 'En kolay konular: okumak ve saymak.',
+  A1: 'İlk cümleler: şimdiki zaman, sorular, olumsuzluk, modal fiiller.',
+  A2: 'Geçmiş zaman, hâller, edatlar ve ilk yan cümleler.',
+  B1: 'Uzun cümleler, diğer zamanlar, kibar dil, edilgen çatı.',
+  'B1+': 'B1\'i pekiştirmek: Genitiv, lassen, iki parçalı bağlaçlar.',
+  B2: 'En zor konular: resmî dil ve haber dili.',
+};
+
+/** Gewählte Reihenfolge (in den Einstellungen gespeichert, damit sie beim nächsten Öffnen gleich bleibt). */
+function useTheorySort(): TheorySort {
+  return useProgress((s) => s.settings.konuSira) ?? 'onerilen';
+}
+
+function SortSwitch({ sort }: { sort: TheorySort }) {
+  const setSettings = useProgress((s) => s.setSettings);
+  return (
+    <div className="mt-4">
+      <div className="mb-2 text-sm font-bold text-muted" id="konu-sira">
+        Sıralama
+      </div>
+      {/* Nebeneinander, solange es passt; bei großer Schrift untereinander (nie mitten im Wort umbrechen). */}
+      <div className="flex flex-wrap gap-2" role="radiogroup" aria-labelledby="konu-sira">
+        {SORTS.map((o) => (
+          <button
+            key={o.id}
+            type="button"
+            role="radio"
+            aria-checked={sort === o.id}
+            onClick={() => setSettings({ konuSira: o.id })}
+            className={cx(
+              'flex min-h-14 grow items-center justify-center whitespace-nowrap rounded-2xl border-2 px-2 py-2 text-center text-base font-semibold leading-tight',
+              sort === o.id ? 'border-petrol bg-petrol text-white' : 'border-line bg-surface text-petrol-dark active:bg-petrol-soft',
+            )}
+            data-testid={`theory-sort-${o.id}`}
+          >
+            {o.label}
+          </button>
+        ))}
+      </div>
+      <p className="mt-2 text-ink-soft" data-testid="theory-sort-hint">
+        {SORTS.find((o) => o.id === sort)?.hint}
+      </p>
+    </div>
+  );
+}
+
+/** Karte eines Themas: oben Nummer (Lernweg), Stufe und Gruppe, darunter der Titel in voller Breite. */
+function TopicCard({ t, n, showCat }: { t: TheoryTopic; n?: number; showCat?: boolean }) {
+  return (
+    <Card to={paths.theoryTopic(t.id)} className="block p-4" testId="theory-topic">
+      <span className="flex items-center gap-2">
+        {n != null && (
+          <span
+            className="flex h-9 min-w-9 shrink-0 items-center justify-center rounded-full bg-petrol px-2 text-base font-bold text-white"
+            aria-label={`${n}. konu`}
+            data-testid="theory-topic-no"
+          >
+            {n}
+          </span>
+        )}
+        <Pill tone="petrol" className="shrink-0">
+          {t.level}
+        </Pill>
+        {showCat && <span className="min-w-0 text-sm font-semibold text-muted">{THEORY_CATS.find((c) => c.id === t.cat)?.title}</span>}
+      </span>
+      <span className="mt-2 block text-xl font-bold leading-snug text-ink">{t.title}</span>
+      {t.de && (
+        <span lang="de" className="block font-semibold text-petrol">
+          {t.de}
+        </span>
+      )}
+      <span className="mt-0.5 block text-ink-soft">
+        <Tr>{t.short}</Tr>
+      </span>
+    </Card>
+  );
+}
+
 export function TheoryListPage() {
   const { topics, error } = useTheory();
+  const sort = useTheorySort();
   const [q, setQ] = useState('');
   const needle = norm(q.trim());
+  const ordered = useMemo(() => sortTopics(topics ?? [], sort), [topics, sort]);
+  // Nummer im empfohlenen Lernweg (bleibt auch beim Suchen gleich).
+  const pathNo = useMemo(() => new Map(sortTopics(topics ?? [], 'onerilen').map((t, i) => [t.id, i + 1])), [topics]);
   const shown = useMemo(
-    () =>
-      (topics ?? []).filter(
-        (t) => !needle || [t.title, t.de ?? '', t.short, ...(t.keywords ?? [])].some((x) => norm(x).includes(needle)),
-      ),
-    [topics, needle],
+    () => ordered.filter((t) => !needle || [t.title, t.de ?? '', t.short, ...(t.keywords ?? [])].some((x) => norm(x).includes(needle))),
+    [ordered, needle],
   );
 
   return (
@@ -82,6 +171,7 @@ export function TheoryListPage() {
             data-testid="theory-search"
           />
         </label>
+        <SortSwitch sort={sort} />
 
         {!topics ? (
           <Loading error={error} />
@@ -89,6 +179,30 @@ export function TheoryListPage() {
           <p className="py-8 text-center text-lg text-muted" data-testid="theory-empty">
             Bu aramaya uygun konu yok.
           </p>
+        ) : sort === 'onerilen' ? (
+          <ol className="mt-6 flex flex-col gap-3" data-testid="theory-path">
+            {shown.map((t) => (
+              <li key={t.id}>
+                <TopicCard t={t} n={pathNo.get(t.id)} showCat />
+              </li>
+            ))}
+          </ol>
+        ) : sort === 'zorluk' ? (
+          THEORY_LEVELS.map((lv) => {
+            const list = shown.filter((t) => t.level === lv);
+            if (!list.length) return null;
+            return (
+              <section key={lv} className="mt-7" data-testid="theory-level" data-level={lv}>
+                <h2 className="text-2xl font-bold">{lv}</h2>
+                <p className="mb-3 text-ink-soft">{LEVEL_TEXT[lv]}</p>
+                <div className="flex flex-col gap-3">
+                  {list.map((t) => (
+                    <TopicCard key={t.id} t={t} showCat />
+                  ))}
+                </div>
+              </section>
+            );
+          })
         ) : (
           THEORY_CATS.map((cat) => {
             const list = shown.filter((t) => t.cat === cat.id);
@@ -99,22 +213,7 @@ export function TheoryListPage() {
                 <p className="mb-3 text-ink-soft">{cat.text}</p>
                 <div className="flex flex-col gap-3">
                   {list.map((t) => (
-                    <Card key={t.id} to={paths.theoryTopic(t.id)} className="flex items-center gap-3 p-4" testId="theory-topic">
-                      <span className="min-w-0 flex-1">
-                        <span className="block text-xl font-bold text-ink">{t.title}</span>
-                        {t.de && (
-                          <span lang="de" className="block font-semibold text-petrol">
-                            {t.de}
-                          </span>
-                        )}
-                        <span className="mt-0.5 block text-ink-soft">
-                          <Tr>{t.short}</Tr>
-                        </span>
-                      </span>
-                      <Pill tone="petrol" className="shrink-0">
-                        {t.level}
-                      </Pill>
-                    </Card>
+                    <TopicCard key={t.id} t={t} />
                   ))}
                 </div>
               </section>
@@ -137,6 +236,9 @@ export function TheoryTopicPage({ topicId, fromLesson }: { topicId: string; from
   const backLabel = from ? 'Derse dön' : 'Konular';
   const cat = THEORY_CATS.find((c) => c.id === topic?.cat);
   const roles = useMemo(() => (topic ? rolesIn(JSON.stringify(topic.sections)) : []), [topic]);
+  // „Önceki / Sonraki konu“ folgen der Reihenfolge, die in der Themenliste gewählt ist.
+  const sort = useTheorySort();
+  const ordered = useMemo(() => sortTopics(topics ?? [], sort), [topics, sort]);
 
   if (!topics || !topic) {
     return (
@@ -147,9 +249,9 @@ export function TheoryTopicPage({ topicId, fromLesson }: { topicId: string; from
     );
   }
 
-  const idx = topics.indexOf(topic);
-  const prev = topics[idx - 1];
-  const next = topics[idx + 1];
+  const idx = ordered.indexOf(topic);
+  const prev = ordered[idx - 1];
+  const next = ordered[idx + 1];
   const lessons = (topic.lessons ?? []).map((id) => entryById.get(id)).filter((e) => e !== undefined);
 
   return (
@@ -278,7 +380,10 @@ export function TheoryTopicPage({ topicId, fromLesson }: { topicId: string; from
             </div>
           )}
 
-          <nav className="mt-10 grid grid-cols-1 gap-3" aria-label="Diğer konular">
+          <p className="mt-10 text-sm font-semibold text-muted" data-testid="theory-position">
+            {SORTS.find((o) => o.id === sort)?.long} · {idx + 1} / {ordered.length}
+          </p>
+          <nav className="mt-2 grid grid-cols-1 gap-3" aria-label="Diğer konular">
             {prev && (
               <Card to={paths.theoryTopic(prev.id, from)} className="flex items-center gap-3 p-3" testId="theory-prev">
                 <Icon name="back" className="shrink-0 text-muted" />

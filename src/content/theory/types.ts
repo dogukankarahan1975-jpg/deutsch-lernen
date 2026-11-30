@@ -70,3 +70,6 @@ export interface TheoryTopic {
   /** Suchwörter (türkisch oder deutsch). */
   keywords?: string[];
 }
+
+/** Reihenfolge der Themenliste: empfohlene Lesereihenfolge, nach Schwierigkeit (Stufe) oder nach Gruppen. */
+export type TheorySort = 'onerilen' | 'zorluk' | 'grup';
