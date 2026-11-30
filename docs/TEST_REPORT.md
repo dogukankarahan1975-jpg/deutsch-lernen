@@ -1,26 +1,27 @@
 # Testbericht
 
-**Datum:** 29.11.2026 · **Version:** 2.7.1
+**Datum:** 30.11.2026 · **Version:** 2.8.0
 **Umgebung:** Node.js 22.23, Vitest 4.1, Playwright 1.63 (Chromium) mit Geräteprofil **iPhone 13** (390 × 844, Touch, Safari-User-Agent)
 
 ## Ergebnisse
 
 | Prüfung | Befehl | Ergebnis |
 |---|---|---|
-| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 23 vorab gespeicherten Dateien |
-| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 1 243 / 1 243 |
+| Typprüfung + Produktions-Build | `npm run build` | ✅ ohne Fehler, eigene Datei je Stufe, Service Worker mit 24 vorab gespeicherten Dateien |
+| Unit-Tests + Inhaltsprüfung | `npm test` | ✅ 2 733 / 2 733 |
 | Browser-Tests (E2E) | `npm run test:e2e` | ✅ 13 / 13 |
 | Smoke-Test Produktions-Build | Playwright gegen `vite preview` | ✅ Seite lädt, Manifest „Almanca Öğreniyorum“ (standalone), Service Worker registriert, keine Antwort-Markierungen, keine Konsolenfehler |
 | GitHub Actions „Prüfen“ | `npm ci`, `npm test`, `npm run build` auf ubuntu-latest | ✅ erfolgreich |
 
 ### Inhaltsprüfung (`tests/content.test.ts`)
-Für **jede** der 198 fertigen Lektionen:
+Für **jede** der 446 fertigen Lektionen:
 - vollständiger Aufbau (Titel, Ziel, Einführung, Fähigkeit, Erklärung, Zusammenfassung, Wiederholungs- und Testpool)
 - gültige Aufgaben (Lösungsindex, keine doppelten Optionen, Satzbausteine, Fehlerindex, Tipp-Antworten)
 - **nur bereits eingeführte deutsche Wörter** – in Wortbeispielen, Erklärungen, Aufgaben, Antwortoptionen, Lesetexten und Dialogen
 - türkische Aufgabenstellungen, Artikel bei Nomen, Okunuş in Vor-A1
 - Ablauf mit Startwerten 1, 42, 99999: mindestens 15 Übungen, Abschlusskontrolle mit ≥ 5 Aufgaben, keine doppelten Aufgaben im Block, Wortübungen nur mit bekannten Wörtern
 - Kursstruktur: 6 Stufen, alle Kapitel mit Unterkapiteln und Lektionen, eindeutige IDs
+- Wörter (seit 2.8.0): kein Wort zweimal mit derselben Bedeutung, jedes Bild (Emoji) gehört zu genau einem Wort
 
 Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lektion 1) wurde erkannt.
 
@@ -34,7 +35,7 @@ Gegenprobe: Ein absichtlich eingefügtes unbekanntes Wort („Wasser“ in Lekti
 - Sicherung: Export/Import ergibt denselben Stand; fremde/kaputte Dateien werden mit türkischer Meldung abgelehnt
 
 ### Aussprache (`tests/speech.test.ts`)
-- Vorlesetext für **alle 1 335 Wörter und alle Beispielsätze**: nicht leer, mit Artikel, ohne „…“, Klammern, Schrägstriche oder doppelte Leerzeichen; Sonderfälle wie „Liebe … / Lieber …“ → „Liebe, Lieber“, „zum Beispiel (z. B.)“ → „zum Beispiel“
+- Vorlesetext für **alle 4 008 Wörter und alle Beispielsätze**: nicht leer, mit Artikel, ohne „…“, Klammern, Schrägstriche oder doppelte Leerzeichen; Sonderfälle wie „Liebe … / Lieber …“ → „Liebe, Lieber“, „zum Beispiel (z. B.)“ → „zum Beispiel“
 - Stimmenwahl: nie eine nicht-deutsche Stimme; „Anna“ (de-DE) vor Spaßstimmen; verbesserte Stimmen und de-DE bevorzugt
 
 ### Browser-Tests (`e2e/app.test.cjs`, iPhone 13)
@@ -72,7 +73,10 @@ Für 2.7.0 (Aussprache anhören) wurden Wortkarte, Wortübersicht, Zusammenfassu
 
 Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Format vollständig durchgespielt (jede Übung, jede Rückmeldung, Zusammenfassung): keine Überbreite, alle Lektionen bis zum Ende, keine Fehler in der Konsole. Auch sehr lange neue Wörter wie „Vorsorgeuntersuchung“, „Gleichberechtigung“ oder „Mehrgenerationenhaus“ ragen nicht über den Bildschirmrand.
 
+Für 2.8.0 (Wortschatz und Leseregeln) wurden 17 neue Lektionen aus allen Stufen bei sehr großer Schrift im iPhone-Format vollständig durchgespielt – u. a. *Nasıl? (3)*, *Hareket fiilleri*, *Vücudumuz (2)*, *Televizyon*, *Şekiller ve ölçüler*, *Devlet ve siyaset*, *Din ve ibadet*, *Aile (B1+)*, *Tatlar*, *Banka ve birikim*, *Konut piyasası*, *Aşk ve evlilik*, *Nüfus ve göç*, *Deyimler (2) und (3)*, *Üniversite (1)* und die Leselektion *Yabancı kelimeler*: keine Überbreite, alle bis zum Ende, keine Fehler. Bildschirmfotos der Verb-Tabelle (*sich scheiden lassen*), der Deyim-Erklärung und einer Deyim-Lückenaufgabe wurden geprüft. Smoke-Test des Produktions-Builds: Seite lädt, Manifest, Service Worker, keine Antwort-Markierungen, keine Fehler.
+
 ## Bei der Prüfung gefundene und behobene Fehler
+- **Wortschatz-Ausbau (2.8.0):** Die Inhaltsprüfung fand beim Schreiben der neuen Lektionen u. a. Beispielsätze mit Wörtern, die an dieser Stelle noch nicht eingeführt waren (z. B. *schon* in A1, *Klimawandel* vor dem Umwelt-Kapitel) → umformuliert; Wörter, die es schon gab (*bereuen, Abzug, Überstunde*), und gleiche Schreibung mit anderer Bedeutung (*Arm*/*arm*, *Folge*, *Versprechen*) → entfernt bzw. eigene ID; zwei Wörter mit demselben Bild (🧶) → Bild entfernt
 - **Wortübersicht mit Lautsprecher-Knopf (2.7.0):** Der zusätzliche Knopf machte die Spalte mit dem deutschen Wort so schmal, dass lange Wörter Buchstabe für Buchstabe untereinander standen („verwitwet“ schon bei normaler Schrift) – die Überbreiten-Prüfung meldet das nicht, gefunden auf den Bildschirmfotos → die türkische Bedeutung (und in der Zusammenfassung der Status) steht jetzt unter dem deutschen Wort, der Knopf rechts daneben
 - **GitHub-Prüflauf (2.4.0):** Der Test „jede Lektion hat 15–60 Übungen“ prüfte alle Lektionen in einem einzigen Test; mit über 140 Lektionen dauerte das lokal 4,1 s und auf GitHub länger als das Zeitlimit von 5 s → jetzt ein Test pro Lektion (lokal höchstens 85 ms)
 - **Lange Wörter** wie „Staatsangehörigkeit“ oder „Krankenschwester“ waren auf der Wortkarte bei sehr großer Schrift breiter als der Bildschirm, die ganze Seite verrutschte seitlich → die Wortgröße richtet sich nach der Wortlänge, deutsche Wörter werden notfalls umbrochen (auf dem iPhone mit Silbentrennung)
@@ -88,5 +92,5 @@ Für 2.6.0 wurden **alle 27 B2-Lektionen** bei sehr großer Schrift im iPhone-Fo
 ## Nicht getestet / Einschränkungen
 - **Echtes Safari/WebKit auf dem iPhone** (in dieser Umgebung nur Chromium verfügbar). Empfehlung: nach der Veröffentlichung einmal auf dem iPhone durchklicken und „Zum Home-Bildschirm“ testen.
 - **Echte Sprachausgabe:** Klang der deutschen Stimme auf dem iPhone, Lautstärke und Stummschalter (hier gibt es keine Stimmen, die Ausgabe wurde im Test nachgebildet). Empfehlung: auf dem iPhone einmal „Ayarlar → Sesli okunuş → Sesi dene“ antippen.
-- Die Veröffentlichung von 2.7.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
+- Die Veröffentlichung von 2.8.0 auf GitHub Pages: sie geschieht erst nach dem Merge nach `main` (der Ablauf selbst läuft seit den früheren Versionen zuverlässig).
 - Teilen/Download der Sicherungsdatei über das iOS-Teilen-Menü (im Test über die Text-Sicherung geprüft).

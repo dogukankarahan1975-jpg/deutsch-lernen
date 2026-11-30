@@ -27,6 +27,17 @@ Geplante Lektionen (`PlannedLesson`) haben nur Titel, Ziel und Stichpunkte. Sie 
 
 Schreibhilfen (`src/content/helpers.ts`): `noun`, `verb`, `adj`, `phrase` … für Wörter; `gap`, `meaning`, `translate`, `situation`, `compare`, `fix`, `pick`, `order`, `err`, `tf`, `match`, `spell`, `typeIn`, `read` für Aufgaben.
 
+### Wortschatzlektionen (`src/content/vocab.ts`)
+
+Die Wortschatzlektionen („Kelime hazinesi“) werden nicht von Hand mit Aufgaben gefüllt, sondern aus Wörtern mit Beispielsatz erzeugt. `N`, `V`, `A`, `D`, `P`, `O` legen Nomen (mit Artikel und Mehrzahl), Verben (mit er/sie-Form und Perfekt), Adjektive, Adverbien, Wendungen und sonstige Wörter an; im Beispielsatz markieren geschweifte Klammern das neue Wort (`'Ich {reibe} den Käse.'`). `vocab()` baut daraus eine normale Lektion:
+
+- **Wortformen** werden automatisch ergänzt, damit die Inhaltsprüfung Beispielsätze und Tabellen versteht: Verben (ich/du/er/ihr, Vorsilbe, *sich*, Perfekt), Nomen (Mehrzahl, Dativ-Mehrzahl, Genitiv-*s*, schwache Nomen), Adjektive (Endungen).
+- **Erklärkarten:** Nomen-Tabelle *Tekil | Çoğul | Anlamı*, Verb-Tabelle *Fiil | ich | er/sie | Anlamı* (ab A2 mit Perfekt), sonst Beispielsätze; dazu optionale Hinweise (`notes`).
+- **Aufgaben:** Lückensätze mit türkischer Bedeutung (Ablenker sind die markierten Formen anderer Wörter derselben Lektion), Satzverständnis (Satz → türkische Bedeutung) und Satzbau aus kurzen Beispielsätzen. Die übrigen Wortübungen (Bedeutung, Bild, Zuordnen, Artikel, Schreiben) erzeugt die Engine wie bei jeder Lektion.
+- `withVocab(chapter, byChapter)` hängt die Lektionen eines Kapitels als Unterkapitel „Kelime hazinesi“ an (in A1 vor der Abschlusswiederholung). Die Zuordnung steht am Ende jeder `levels/*/kelime.ts`.
+
+Wörter, die schon früher im Kurs vorkommen, behalten ihre ID (Lernstand bleibt erhalten); gleiche Schreibung mit anderer Bedeutung bekommt eine eigene ID (`folge-serie`, `versprechen-n`). Die Inhaltsprüfung meldet doppelte Wörter mit gleicher Bedeutung und doppelt vergebene Bilder.
+
 ### Stufen-Pakete und Laden beim Start
 
 Jede Stufe ist ein eigenes Paket: `src/content/levels/index.ts` listet sie als `import()`-Aufrufe (`LEVEL_LOADERS`), Vite baut daraus je Stufe eine eigene Datei (`basla-….js`, `a1-….js`, `a2-….js`, …). Die Stufen-Dateien hängen nur von den kleinen Schreibhilfen (`build.ts`, `helpers.ts`) ab, nicht vom übrigen App-Code.
