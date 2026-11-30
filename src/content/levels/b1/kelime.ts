@@ -697,6 +697,29 @@ const gelenek = vocab({
     N('der', 'Ramadan', '-', 'ramazan', 'ramadaan', ['Im {Ramadan} essen wir am Abend.', 'Ramazanda akşam yemek yeriz.']),
     N('das', 'Zuckerfest', 'Zuckerfeste', 'Ramazan Bayramı', 'tsukırfest', ['Zum {Zuckerfest} besuchen wir die Familie.', 'Ramazan Bayramı’nda aileyi ziyaret ederiz.']),
     N('das', 'Opferfest', 'Opferfeste', 'Kurban Bayramı', 'opfırfest', ['Das {Opferfest} dauert vier Tage.', 'Kurban Bayramı dört gün sürer.']),
+    N('das', 'Neujahr', '-', 'yeni yıl (1 Ocak)', 'noyyaar', ['An {Neujahr} schlafen viele Leute lange.', 'Yılın ilk günü birçok insan uzun uyur.']),
+    N('der', 'Brauch', 'Bräuche', 'âdet, örf', 'brauh', ['Das ist ein {Brauch} aus der Türkei.', 'Bu Türkiye’den bir âdet.']),
+    A('traditionell', 'geleneksel', 'traditsyonel', ['Am Zuckerfest essen wir {traditionelles} Essen.', 'Ramazan Bayramı’nda geleneksel yemekler yeriz.']),
+  ],
+});
+
+const din = vocab({
+  id: 'b1-k-din',
+  title: 'Din ve ibadet',
+  about: 'Tanrı, dua, namaz kılmak, oruç tutmak, dindar, Kuran, İncil, imam, papaz, ayin, kutsal, iftar',
+  words: [
+    N('der', 'Gott', 'Götter', 'Tanrı, Allah', 'got', ['Viele Menschen glauben an {Gott}.', 'Birçok insan Tanrı’ya inanır.']),
+    N('das', 'Gebet', 'Gebete', 'dua; namaz', 'gebeet', ['Das {Gebet} ist am Freitag in der Moschee.', 'Cuma günü camide namaz var.'], { em: '🤲' }),
+    V('beten', 'betet', 'hat gebetet', 'dua etmek; namaz kılmak', 'beetın', ['Meine Oma {betet} am Abend.', 'Ninem akşamları namaz kılar.']),
+    V('fasten', 'fastet', 'hat gefastet', 'oruç tutmak', 'fastın', ['Im Ramadan {faste} ich.', 'Ramazanda oruç tutarım.']),
+    A('religiös', 'dindar; dinî', 'religyöös', ['Meine Großmutter ist sehr {religiös}.', 'Büyükannem çok dindar.']),
+    N('der', 'Koran', '-', 'Kuran', 'koraan', ['Mein Sohn liest den {Koran}.', 'Oğlum Kuran okuyor.']),
+    N('die', 'Bibel', 'Bibeln', 'İncil', 'biibıl', ['In der Kirche liest man aus der {Bibel}.', 'Kilisede İncil’den okunur.']),
+    N('der', 'Imam', 'Imame', 'imam', 'imaam', ['Der {Imam} spricht in der Moschee.', 'İmam camide konuşuyor.'], { cat: 'kisi' }),
+    N('der', 'Pfarrer', 'Pfarrer', 'papaz, rahip', 'pfarır', ['Der {Pfarrer} hat am Sonntag viel Arbeit.', 'Papazın pazar günü çok işi var.'], { cat: 'kisi' }),
+    N('der', 'Gottesdienst', 'Gottesdienste', 'ayin (kilisede ibadet)', 'gotısdiinst', ['Der {Gottesdienst} beginnt um zehn Uhr.', 'Ayin saat onda başlıyor.']),
+    A('heilig', 'kutsal', 'haylih', ['Der Koran ist ein {heiliges} Buch.', 'Kuran kutsal bir kitap.']),
+    N('das', 'Fastenbrechen', '-', 'iftar', 'fastınbrehın', ['Zum {Fastenbrechen} kommt die ganze Familie.', 'İftara bütün aile geliyor.']),
   ],
 });
 
@@ -716,18 +739,197 @@ const goc = vocab({
   ],
 });
 
+// ================================================================ Ergänzungen: Grundwortschatz B1
+const gorunus2 = vocab({
+  id: 'b1-k-gorunus2',
+  title: 'Dış görünüş (2)',
+  about: 'kırışıklık, çil, bukle, tombul, güçlü, narin, solgun, yara izi, dövme, saç modeli, bakımlı',
+  words: [
+    N('die', 'Falte', 'Falten', 'kırışıklık', 'falte', ['Mein Opa hat viele {Falten} im Gesicht.', 'Dedemin yüzünde çok kırışıklık var.']),
+    N('die', 'Sommersprosse', 'Sommersprossen', 'çil', 'zomırşprose', ['Das Mädchen hat {Sommersprossen}.', 'Kızın çilleri var.']),
+    N('die', 'Locke', 'Locken', 'bukle', 'loke', ['Meine Tochter hat lange {Locken}.', 'Kızımın uzun bukleleri var.']),
+    A('mollig', 'tombul', 'molih', ['Das Baby ist ein bisschen {mollig}.', 'Bebek biraz tombul.']),
+    A('kräftig', 'güçlü, iri yapılı', 'kreftih', ['Mein Bruder ist groß und {kräftig}.', 'Abim uzun boylu ve güçlü.']),
+    A('zierlich', 'narin, ufak tefek', 'tsiirlih', ['Meine Schwester ist klein und {zierlich}.', 'Kız kardeşim kısa ve ufak tefek.']),
+    A('blass', 'solgun', 'blas', ['Du bist so {blass}! Bist du krank?', 'Çok solgunsun! Hasta mısın?']),
+    N('die', 'Narbe', 'Narben', 'yara izi', 'narbe', ['Er hat eine {Narbe} am Arm.', 'Kolunda bir yara izi var.']),
+    N('das', 'Tattoo', 'Tattoos', 'dövme', 'tetuu', ['Mein Sohn möchte ein {Tattoo}.', 'Oğlum dövme yaptırmak istiyor.']),
+    N('die', 'Frisur', 'Frisuren', 'saç modeli', 'friizuur', ['Du hast eine neue {Frisur}!', 'Yeni bir saç modelin var!']),
+    A('gepflegt', 'bakımlı', 'gepfleekt', ['Er ist immer sehr {gepflegt}.', 'O her zaman çok bakımlı.']),
+    A('ungepflegt', 'bakımsız', 'ungepfleekt', ['Der Garten ist {ungepflegt}.', 'Bahçe bakımsız.']),
+  ],
+});
+
+const sekil2 = vocab({
+  id: 'b1-k-sekil2',
+  title: 'Şekiller ve ölçüler',
+  about: 'daire, üçgen, kare, çizgi, yüzey, kenar, derinlik, nesne, metre, santimetre, çap, açı',
+  words: [
+    N('der', 'Kreis', 'Kreise', 'daire, çember', 'krays', ['Malen Sie einen {Kreis}.', 'Bir daire çizin.'], { em: '⭕' }),
+    N('das', 'Dreieck', 'Dreiecke', 'üçgen', 'drayek', ['Ein {Dreieck} hat drei Ecken.', 'Üçgenin üç köşesi vardır.'], { em: '🔺' }),
+    N('das', 'Quadrat', 'Quadrate', 'kare', 'kvadraat', ['Der Tisch hat die Form von einem {Quadrat}.', 'Masa kare şeklinde.'], { em: '🟥' }),
+    N('die', 'Linie', 'Linien', 'çizgi; hat', 'liinye', ['Zeichnen Sie eine {Linie}.', 'Bir çizgi çizin.']),
+    N('die', 'Fläche', 'Flächen', 'yüzey, alan', 'flehe', ['Die {Fläche} der Wohnung ist 80 Quadratmeter.', 'Dairenin alanı 80 metrekare.']),
+    N('die', 'Kante', 'Kanten', 'kenar (keskin)', 'kante', ['Die {Kante} vom Tisch ist spitz.', 'Masanın kenarı sivri.']),
+    N('die', 'Tiefe', 'Tiefen', 'derinlik', 'tiife', ['Der See hat eine {Tiefe} von zehn Metern.', 'Gölün derinliği on metre.']),
+    N('der', 'Gegenstand', 'Gegenstände', 'nesne, eşya', 'geegınştant', ['Auf dem Tisch liegen viele {Gegenstände}.', 'Masanın üstünde birçok eşya var.']),
+    N('der', 'Meter', 'Meter', 'metre', 'meetır', ['Der Tisch ist zwei {Meter} lang.', 'Masa iki metre uzunluğunda.']),
+    N('der', 'Zentimeter', 'Zentimeter', 'santimetre', 'tsentimeetır', ['Das Baby ist 50 {Zentimeter} groß.', 'Bebek 50 santimetre boyunda.']),
+    N('der', 'Durchmesser', 'Durchmesser', 'çap', 'durhmesır', ['Der Kreis hat einen {Durchmesser} von zehn Zentimetern.', 'Dairenin çapı on santimetre.']),
+    N('der', 'Winkel', 'Winkel', 'açı; köşe', 'vinkıl', ['Das Dreieck hat drei {Winkel}.', 'Üçgenin üç açısı var.']),
+  ],
+});
+
+const giyim2 = vocab({
+  id: 'b1-k-giyim2',
+  title: 'Kumaş ve desen',
+  about: 'ipek, desen, çizgili, kareli, puantiyeli, düz renk, kol, yaka, fermuar, düğme, modaya uygun',
+  words: [
+    N('die', 'Seide', '-', 'ipek', 'zayde', ['Die Bluse ist aus {Seide}.', 'Bluz ipekten.']),
+    N('das', 'Muster', 'Muster', 'desen', 'mustır', ['Mir gefällt das {Muster}.', 'Desen hoşuma gidiyor.']),
+    A('gestreift', 'çizgili', 'geştrayft', ['Er trägt ein {gestreiftes} Hemd.', 'Çizgili bir gömlek giyiyor.']),
+    A('kariert', 'kareli', 'kariirt', ['Der Rock ist {kariert}.', 'Etek kareli.']),
+    A('gepunktet', 'puantiyeli', 'gepunktıt', ['Das Kleid ist rot und {gepunktet}.', 'Elbise kırmızı ve puantiyeli.']),
+    A('einfarbig', 'düz renk, tek renk', 'aynfarbih', ['Ich mag {einfarbige} Kleidung.', 'Tek renk kıyafetleri severim.']),
+    N('der', 'Ärmel', 'Ärmel', 'kol (giyside)', 'ermıl', ['Die {Ärmel} sind zu lang.', 'Kollar fazla uzun.']),
+    N('der', 'Kragen', 'Kragen', 'yaka', 'kraagın', ['Der {Kragen} ist schmutzig.', 'Yaka kirli.']),
+    N('der', 'Reißverschluss', 'Reißverschlüsse', 'fermuar', 'raysferşlus', ['Der {Reißverschluss} ist kaputt.', 'Fermuar bozuk.']),
+    N('der', 'Knopf', 'Knöpfe', 'düğme', 'knopf', ['An der Jacke fehlt ein {Knopf}.', 'Ceketin bir düğmesi eksik.']),
+    A('modisch', 'modaya uygun, şık', 'moodiş', ['Meine Tochter ist immer sehr {modisch}.', 'Kızım her zaman çok şık giyinir.']),
+    A('altmodisch', 'demode, eski moda', 'altmoodiş', ['Die Hose ist {altmodisch}.', 'Pantolon demode.']),
+  ],
+});
+
+const cop = vocab({
+  id: 'b1-k-cop',
+  title: 'Çöp ve geri dönüşüm',
+  about: 'çöp ayırma, usulüne göre atmak, konteyner, çöp toplama, hacimli çöp, geri dönüşüm merkezi, organik çöp kutusu',
+  words: [
+    N('die', 'Mülltrennung', '-', 'çöp ayırma', 'mültrenung', ['In Deutschland ist {Mülltrennung} sehr wichtig.', 'Almanya’da çöp ayırma çok önemli.']),
+    V('entsorgen', 'entsorgt', 'hat entsorgt', 'usulüne göre atmak', 'entzorgın', ['Wo kann ich alte Batterien {entsorgen}?', 'Eski pilleri nereye atabilirim?']),
+    N('der', 'Container', 'Container', 'konteyner', 'konteenır', ['Die Flaschen kommen in den {Container}.', 'Şişeler konteynere gider.']),
+    N('die', 'Müllabfuhr', '-', 'çöp toplama (belediye)', 'mülapfuur', ['Die {Müllabfuhr} kommt am Dienstag.', 'Çöp arabası salı günü geliyor.']),
+    N('der', 'Sperrmüll', '-', 'hacimli çöp (eski mobilya vb.)', 'şpermül', ['Das alte Sofa kommt zum {Sperrmüll}.', 'Eski kanepe hacimli çöpe gidiyor.']),
+    N('der', 'Recyclinghof', 'Recyclinghöfe', 'geri dönüşüm merkezi', 'risayklinghoof', ['Wir bringen den Fernseher zum {Recyclinghof}.', 'Televizyonu geri dönüşüm merkezine götürüyoruz.']),
+    N('die', 'Biotonne', 'Biotonnen', 'organik çöp kutusu', 'biyootone', ['Obst und Gemüse kommen in die {Biotonne}.', 'Meyve ve sebze artıkları organik çöpe gider.']),
+    N('der', 'Altglascontainer', 'Altglascontainer', 'cam atık konteyneri', 'altglaaskonteenır', ['Die leeren Flaschen bringe ich zum {Altglascontainer}.', 'Boş şişeleri cam konteynerine götürüyorum.']),
+    N('die', 'Pfandflasche', 'Pfandflaschen', 'depozitolu şişe', 'pfantflaşe', ['{Pfandflaschen} bringe ich zurück in den Supermarkt.', 'Depozitolu şişeleri süpermarkete geri götürüyorum.']),
+    V('ausmisten', 'mistet aus', 'hat ausgemistet', 'gereksiz eşyaları ayıklamak', 'ausmistın', ['Am Wochenende miste ich den Keller {aus}.', 'Hafta sonu bodrumdaki gereksiz eşyaları ayıklıyorum.']),
+  ],
+});
+
+const cografya = vocab({
+  id: 'b1-k-cografya',
+  title: 'Coğrafya',
+  about: 'sahil, kıyı, tepe, vadi, çöl, okyanus, bölge, kırsal, kuzeyinde, güneyinde, doğusunda, batısında',
+  words: [
+    N('die', 'Küste', 'Küsten', 'sahil (deniz kıyısı)', 'küste', ['Wir machen Urlaub an der {Küste}.', 'Sahilde tatil yapıyoruz.']),
+    N('das', 'Ufer', 'Ufer', 'kıyı (göl, nehir)', 'uufır', ['Wir sitzen am {Ufer} vom See.', 'Göl kıyısında oturuyoruz.']),
+    N('der', 'Hügel', 'Hügel', 'tepe', 'hüügıl', ['Das Haus steht auf einem {Hügel}.', 'Ev bir tepenin üstünde.']),
+    N('das', 'Tal', 'Täler', 'vadi', 'taal', ['Das Dorf liegt in einem {Tal}.', 'Köy bir vadide.']),
+    N('die', 'Wüste', 'Wüsten', 'çöl', 'vüüste', ['In der {Wüste} regnet es selten.', 'Çölde nadiren yağmur yağar.'], { em: '🏜️' }),
+    N('der', 'Ozean', 'Ozeane', 'okyanus', 'ootseaan', ['Das Schiff fährt über den {Ozean}.', 'Gemi okyanusu aşıyor.']),
+    N('die', 'Region', 'Regionen', 'bölge', 'regyoon', ['In der {Region} gibt es viel Wald.', 'Bölgede çok orman var.']),
+    A('ländlich', 'kırsal', 'lentlih', ['Wir wohnen sehr {ländlich}.', 'Çok kırsal bir yerde oturuyoruz.']),
+    A('nördlich', 'kuzeyinde', 'nördlih', ['Hamburg liegt {nördlich} von Köln.', 'Hamburg Köln’ün kuzeyinde.']),
+    A('südlich', 'güneyinde', 'züütlih', ['München liegt {südlich} von Frankfurt.', 'Münih Frankfurt’un güneyinde.']),
+    A('östlich', 'doğusunda', 'östlih', ['Berlin liegt {östlich} von Hamburg.', 'Berlin Hamburg’un doğusunda.']),
+    A('westlich', 'batısında', 'vestlih', ['Köln liegt {westlich} von Berlin.', 'Köln Berlin’in batısında.']),
+  ],
+});
+
+const fiil2 = vocab({
+  id: 'b1-k-fiil2',
+  title: 'Önemli fiiller (B1-2)',
+  about: 'çözmek, gerçekleşmek, netleştirmek, azaltmak, yıkmak, seçmek, halletmek, büyütmek, küçültmek, tercih etmek',
+  words: [
+    V('lösen', 'löst', 'hat gelöst', 'çözmek', 'löözın', ['Wir {lösen} das Problem zusammen.', 'Sorunu birlikte çözüyoruz.']),
+    V('stattfinden', 'findet statt', 'hat stattgefunden', 'gerçekleşmek, yapılmak', 'ştatfindın', ['Das Fest findet im Park {statt}.', 'Şenlik parkta yapılıyor.']),
+    V('klären', 'klärt', 'hat geklärt', 'netleştirmek, açıklığa kavuşturmak', 'kleerın', ['Wir müssen das mit dem Chef {klären}.', 'Bunu şefle netleştirmemiz lazım.']),
+    V('reduzieren', 'reduziert', 'hat reduziert', 'azaltmak; indirmek', 'redutsiirın', ['Der Supermarkt {reduziert} die Preise.', 'Süpermarket fiyatları indiriyor.']),
+    V('zerstören', 'zerstört', 'hat zerstört', 'yıkmak, tahrip etmek', 'tserştöörın', ['Der Sturm {zerstört} viele Häuser.', 'Fırtına birçok evi yıkıyor.']),
+    V('auswählen', 'wählt aus', 'hat ausgewählt', 'seçmek (aralarından)', 'ausveelın', ['Bitte wählen Sie eine Farbe {aus}.', 'Lütfen bir renk seçin.']),
+    V('regeln', 'regelt', 'hat geregelt', 'halletmek, düzenlemek', 'reegıln', ['Ich {regle} das für dich.', 'Bunu senin için hallederim.']),
+    V('vergrößern', 'vergrößert', 'hat vergrößert', 'büyütmek', 'fergröösırn', ['Kannst du das Foto {vergrößern}?', 'Fotoğrafı büyütebilir misin?']),
+    V('verkleinern', 'verkleinert', 'hat verkleinert', 'küçültmek', 'ferklaynırn', ['Die Firma {verkleinert} das Büro.', 'Şirket ofisi küçültüyor.']),
+    V('bevorzugen', 'bevorzugt', 'hat bevorzugt', 'tercih etmek', 'befoortsuugın', ['Ich {bevorzuge} Tee.', 'Çayı tercih ederim.']),
+    V('berechnen', 'berechnet', 'hat berechnet', 'hesaplamak', 'berehnın', ['Ich {berechne} die Kosten.', 'Masrafları hesaplıyorum.']),
+    V('entfernen', 'entfernt', 'hat entfernt', 'çıkarmak, gidermek', 'entfernın', ['Wie kann ich den Fleck {entfernen}?', 'Lekeyi nasıl çıkarabilirim?']),
+  ],
+});
+
+const yarisma = vocab({
+  id: 'b1-k-yarisma',
+  title: 'Spor müsabakaları',
+  about: 'yarışma, şampiyona, turnuva, hakem, galibiyet, yenilgi, kazanan, kaybeden, berabere, gol, devre, rakip',
+  words: [
+    N('der', 'Wettkampf', 'Wettkämpfe', 'yarışma (spor)', 'vetkampf', ['Am Samstag hat mein Sohn einen {Wettkampf}.', 'Cumartesi günü oğlumun bir yarışması var.']),
+    N('die', 'Meisterschaft', 'Meisterschaften', 'şampiyona', 'maystırşaft', ['Unsere Mannschaft hat die {Meisterschaft} gewonnen.', 'Takımımız şampiyonayı kazandı.']),
+    N('das', 'Turnier', 'Turniere', 'turnuva', 'turniir', ['Im Sommer gibt es ein {Turnier} für Kinder.', 'Yazın çocuklar için bir turnuva var.']),
+    N('der', 'Schiedsrichter', 'Schiedsrichter', 'hakem', 'şiitsrihtır', ['Der {Schiedsrichter} war nicht gut.', 'Hakem iyi değildi.'], { cat: 'kisi' }),
+    N('der', 'Sieg', 'Siege', 'galibiyet, zafer', 'ziik', ['Wir feiern den {Sieg}!', 'Galibiyeti kutluyoruz!'], { em: '🏆' }),
+    N('die', 'Niederlage', 'Niederlagen', 'yenilgi', 'niidırlaage', ['Nach der {Niederlage} sind alle traurig.', 'Yenilgiden sonra herkes üzgün.']),
+    N('der', 'Sieger', 'Sieger', 'kazanan', 'ziigır', ['Der {Sieger} bekommt einen Preis.', 'Kazanan bir ödül alıyor.'], { cat: 'kisi' }),
+    N('der', 'Verlierer', 'Verlierer', 'kaybeden', 'ferliirır', ['Der {Verlierer} ist traurig.', 'Kaybeden üzgün.'], { cat: 'kisi' }),
+    A('unentschieden', 'berabere', 'unentşiidın', ['Das Spiel ist {unentschieden}.', 'Maç berabere.']),
+    N('das', 'Tor', 'Tore', 'gol; kale; büyük kapı', 'toor', ['Unsere Mannschaft macht ein {Tor}!', 'Takımımız gol atıyor!']),
+    N('die', 'Halbzeit', 'Halbzeiten', 'devre (maçta)', 'halptsayt', ['In der {Halbzeit} trinken die Spieler Wasser.', 'Devre arasında oyuncular su içiyor.']),
+    N('der', 'Gegner', 'Gegner', 'rakip', 'geegnır', ['Der {Gegner} ist sehr stark.', 'Rakip çok güçlü.'], { cat: 'kisi' }),
+  ],
+});
+
+const belirti = vocab({
+  id: 'b1-k-belirti',
+  title: 'Hastalık belirtileri',
+  about: 'baş dönmesi, mide bulantısı, kusmak, ishal, kabızlık, kızarıklık, kaşınmak, kırık, burkulmuş, şişmiş',
+  words: [
+    N('der', 'Schwindel', '-', 'baş dönmesi', 'şvindıl', ['Ich habe {Schwindel} und Kopfschmerzen.', 'Başım dönüyor ve ağrıyor.']),
+    A('schwindlig', 'başı dönen', 'şvindlih', ['Mir ist {schwindlig}.', 'Başım dönüyor.']),
+    N('die', 'Übelkeit', '-', 'mide bulantısı', 'üübılkayt', ['Seit gestern habe ich {Übelkeit}.', 'Dünden beri midem bulanıyor.']),
+    A('übel', 'midesi bulanan; kötü', 'üübıl', ['Mir ist {übel}.', 'Midem bulanıyor.']),
+    V('sich übergeben', 'übergibt sich', 'hat sich übergeben', 'kusmak', 'zih üübırgeebın', ['Das Kind {übergibt} sich.', 'Çocuk kusuyor.']),
+    N('der', 'Durchfall', '-', 'ishal', 'durhfal', ['Das Baby hat {Durchfall}.', 'Bebeğin ishali var.']),
+    N('die', 'Verstopfung', 'Verstopfungen', 'kabızlık', 'ferştopfung', ['Gegen {Verstopfung} hilft viel Wasser.', 'Kabızlığa karşı bol su iyi gelir.']),
+    N('der', 'Ausschlag', 'Ausschläge', 'kızarıklık (ciltte)', 'ausşlaak', ['Das Kind hat einen {Ausschlag} am Bauch.', 'Çocuğun karnında kızarıklık var.']),
+    V('jucken', 'juckt', 'hat gejuckt', 'kaşınmak', 'yukın', ['Mein Arm {juckt}.', 'Kolum kaşınıyor.']),
+    A('gebrochen', 'kırık', 'gebrohın', ['Sein Bein ist {gebrochen}.', 'Bacağı kırık.']),
+    A('verstaucht', 'burkulmuş', 'ferştauht', ['Mein Fuß ist {verstaucht}.', 'Ayağım burkuldu.']),
+    A('geschwollen', 'şişmiş', 'geşvolın', ['Mein Knie ist {geschwollen}.', 'Dizim şişmiş.']),
+  ],
+});
+
+const ofis = vocab({
+  id: 'b1-k-ofis',
+  title: 'Büro malzemeleri',
+  about: 'taramak, yazıcıdan çıkarmak, klasör, dosyalamak, fotokopi makinesi, delgeç, zımba, ataş, zarf, dahili numara',
+  words: [
+    V('scannen', 'scannt', 'hat gescannt', 'taramak (tarayıcıyla)', 'skenın', ['Können Sie die Rechnung {scannen}?', 'Faturayı tarayabilir misiniz?']),
+    V('ausdrucken', 'druckt aus', 'hat ausgedruckt', 'yazıcıdan çıkarmak', 'ausdrukın', ['Ich drucke die Fahrkarte {aus}.', 'Bileti yazıcıdan çıkarıyorum.']),
+    N('der', 'Ordner', 'Ordner', 'klasör', 'ordnır', ['Die Rechnungen sind im {Ordner}.', 'Faturalar klasörde.'], { em: '🗂️' }),
+    V('ablegen', 'legt ab', 'hat abgelegt', 'dosyalamak; bırakmak', 'apleegın', ['Bitte legen Sie die Briefe im Ordner {ab}.', 'Lütfen mektupları klasöre dosyalayın.']),
+    N('die', 'Akte', 'Akten', 'dosya (resmî)', 'akte', ['Ihre {Akte} liegt beim Chef.', 'Dosyanız şefte.'], { em: '📁' }),
+    N('der', 'Kopierer', 'Kopierer', 'fotokopi makinesi', 'kopiirır', ['Der {Kopierer} ist schon wieder kaputt.', 'Fotokopi makinesi yine bozuk.']),
+    N('der', 'Locher', 'Locher', 'delgeç', 'lohır', ['Wo ist der {Locher}?', 'Delgeç nerede?']),
+    N('der', 'Hefter', 'Hefter', 'zımba', 'heftır', ['Der {Hefter} ist leer.', 'Zımba bitti.']),
+    N('die', 'Büroklammer', 'Büroklammern', 'ataş', 'büürooklamır', ['Ich brauche eine {Büroklammer}.', 'Bir ataşa ihtiyacım var.'], { em: '📎' }),
+    N('der', 'Briefumschlag', 'Briefumschläge', 'zarf (mektup)', 'briifumşlaak', ['Der Brief ist im {Briefumschlag}.', 'Mektup zarfın içinde.']),
+    N('die', 'Durchwahl', 'Durchwahlen', 'dahili numara', 'durhvaal', ['Meine {Durchwahl} ist 245.', 'Dahili numaram 245.']),
+    N('der', 'Rückruf', 'Rückrufe', 'geri arama', 'rükruuf', ['Ich warte auf Ihren {Rückruf}.', 'Geri aramanızı bekliyorum.']),
+  ],
+});
+
 /** Wortschatz-Lektionen je Kapitel-ID. */
 export const B1_KELIME: Record<string, Lesson[]> = {
   'b1-1': [zaman, plan, hayvan],
   'b1-2': [sebep, baglac],
   'b1-3': [rica, duygu],
-  'b1-4': [karakter1, karakter2, gorunus, konut],
-  'b1-5': [malzeme, sekil],
-  'b1-6': [uretim, cevre, cihaz],
-  'b1-7': [edatli, fiil, gonullu],
+  'b1-4': [karakter1, karakter2, gorunus, gorunus2, konut],
+  'b1-5': [malzeme, sekil, sekil2, giyim2],
+  'b1-6': [uretim, cevre, cop, cihaz, cografya],
+  'b1-7': [edatli, fiil, fiil2, gonullu, yarisma],
   'b1-8': [tartisma, degerlendirme, durum, kalip],
   'b1-9': [yazisma, formular],
-  'b1-10': [hastane, sigorta, organ],
-  'b1-11': [meslekB1, para, resmi],
-  'b1-12': [toplum, medya, gelenek, goc],
+  'b1-10': [hastane, sigorta, organ, belirti],
+  'b1-11': [meslekB1, para, resmi, ofis],
+  'b1-12': [toplum, medya, gelenek, din, goc],
 };
